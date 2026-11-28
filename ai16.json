@@ -9229,6 +9229,149 @@
    ],
    "auto": true,
    "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_1517c507_q",
+   "label_rw": "Imari Shoramari y'Abafatanyabikorwa n'Abagiraneza",
+   "label_en": "Venture Capital and Angel Investing",
+   "patterns_en": [
+    "How do angel investors operate?",
+    "What is the difference between angel investors and venture capitalists?",
+    "Why do startups need venture capital funding?"
+   ],
+   "patterns_rw": [
+    "Abagiraneza bashora imari bate?",
+    "Itandukaniro riri hagati y'abagiraneza n'abafatanyabikorwa ni irihe?",
+    "Kuki ibigo bitangira bikeneye ubu buryo bwo gutera inkunga?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imari shoramari y'abafatanyabikorwa n'abagiraneza ni uburyo bwo gutera inkunga ibigo bito bitangira bifite amahirwe yo gukura cyane. Abagiraneza batera inkunga mu ntangiriro bakoresheje amafaranga yabo bwite. Naho abafatanyabikorwa bashora amafaranga menshi baturutse mu bigo bikomeye kugira ngo baha ubucuruzi imbaraga zo kwaguka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Venture capital and angel investing are forms of financing for early-stage startups with high growth potential. Angel investors typically invest their own personal capital during the earliest phases. Venture capital firms invest larger amounts of pooled money from various sources to help businesses scale up significantly.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_705e56c0_q",
+   "label_rw": "Imari Nto n'Inguzanyo z'Abaturage",
+   "label_en": "Microfinance and Community Lending",
+   "patterns_en": [
+    "What is microfinance?",
+    "How do community loans help?",
+    "Does microfinance reduce poverty?"
+   ],
+   "patterns_rw": [
+    "Imari nto ni iki?",
+    "Inguzanyo z'abaturage zifasha zite?",
+    "Ese imari nto igabanya ubukene?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imari nto itanga serivisi z'imari ku bantu badafite uburyo bwo kugera ku mabanki asanzwe. Ibyo birimo inguzanyo nto n'ubwizigame. Bifasha abaturage kwiteza imbere binyuze mu mishinga mito no guhangana n'ubukene.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Microfinance provides financial services to individuals who typically lack access to traditional banking. This includes small loans and savings accounts. It helps community members improve their livelihoods through small business ventures and poverty reduction.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_acdd88d6_q",
+   "label_rw": "Amahame y'Imari y'Abayisilamu",
+   "label_en": "Islamic Finance Principles",
+   "patterns_en": [
+    "What distinguishes Islamic finance from conventional finance?",
+    "Is charging interest allowed in Islamic finance?",
+    "Which activities are prohibited in Islamic investments?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitandukanya imari y'Abayisilamu n'iyisanzwe?",
+    "Ese kwaka inyungu biremewe mu mari y'Abayisilamu?",
+    "Ni ibihe bikorwa bibujijwe mu ishoramari ry'Abayisilamu?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Amahame y'imari y'Abayisilamu bushingiye ku mategeko ya Sharia. Ntabwo yemera kwaka cyangwa gutanga inyungu z'amafaranga bizwi nka Riba. Kandi irabuzanya gushora imari mu bikorwa bibujijwe nka inzoga cyangwa urusimbi. Abantu bagomba gusangira ibyago n'inyungu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Islamic finance principles are based on Sharia law. They prohibit charging or paying interest, known as Riba. Investments in forbidden activities like alcohol or gambling are also not allowed. Parties must share risks and profits together.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_9cbb9941_q",
+   "label_rw": "Ifaranga rya elegitoroniki n'ikoranabuhanga rya Blockchain m",
+   "label_en": "Cryptocurrency and Blockchain Finance",
+   "patterns_en": [
+    "How does blockchain technology work?",
+    "Do cryptocurrencies need banks?"
+   ],
+   "patterns_rw": [
+    "Ifaranga rya elegitoroniki ni iki?",
+    "Ikoranabuhanga rya Blockchain rikora ryite?",
+    "Ese ifaranga rya elegitoroniki rikeneye banki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ifaranga rya elegitoroniki ni amafaranga yo kuri mudasobwa akoresha uburyo bwo kuyarinda bita cryptography. Akora ku muyoboro utari uwo mu kigo kimwe hifashishijwe ikoranabuhanga rya Blockchain, ribika ibikorwa byose by'imari kuri mudasobwa nyinshi. Ubu buryo butuma abantu bohererezanya amafaranga ubwabo nta banki zirimo, nubwo agaciro kayo gashobora guhindagurika cyane.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Cryptocurrency is digital money that uses cryptography for security. It usually operates on decentralized networks using blockchain technology, which records all transactions across a network of computers. This system allows peer-to-peer transfers without traditional intermediaries like banks, though its value can be highly volatile.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_ef62db37_q",
+   "label_rw": "Amahame y'ibanze y'imari y'ibigo",
+   "label_en": "Corporate Finance Fundamentals",
+   "patterns_en": [
+    "What is corporate finance?",
+    "What is the main goal of corporate finance?",
+    "How do businesses manage their finances?"
+   ],
+   "patterns_rw": [
+    "Ni iki cy'ingenzi mu mari y'ibigo?",
+    "Intego nyamukuru y'imari y'ibigo ni iyihe?",
+    "Ese ibigo bishakisha amafaranga gute?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imari y'ibigo yita ku buryo ibigo bifata ibyemezo by'ishoramari, uko bishakisha amafaranga, n'uko bicunga umutungo. Intego nyamukuru ni uguteza imbere agaciro k'ikigo no kuzamura inyungu z'abanyamigabane. Ibi bisaba gusesengura ingano y'amafaranga asohoka n'injira ndetse no kugabanya ibyago.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Corporate finance focuses on how businesses make investment decisions, raise capital, and manage assets. The primary goal is to maximize company value and shareholders' wealth. This requires analyzing cash flows, profitability, and managing financial risks.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_f5a39f1f_q",
+   "label_rw": "Imyitwarire ibogamye mu myanzuro y'imari",
+   "label_en": "Behavioral Biases in Financial Decisions",
+   "patterns_en": [
+    "What are behavioral biases in financial decisions?",
+    "What causes people to make poor financial choices?",
+    "How does behavior affect investment outcomes?"
+   ],
+   "patterns_rw": [
+    "Imyitwarire ibogamye mu myanzuro y'imari ni iki?",
+    "Ni iki gitera abantu gufata ibyemezo bibi by'imari?",
+    "Ni gute imyitwarire igira ingaruka ku ishoramari?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imyitwarire ibogamye mu myanzuro y'imari ni uburyo bw'imitekerereze buhita buyobora abantu mu gufata ibyemezo bitari byiza ku bijyanye n'amafaranga yabo. Ibi bikunze gutera abantu kwirinda igihombo bikabije cyangwa kwishingikiriza cyane ku bintu byabaye mbere. Ibi bishobora gutuma abantu batakaza amafaranga mu ishoramari.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Behavioral biases in financial decisions are psychological patterns that often lead individuals to make suboptimal choices regarding their money. These tendencies usually cause people to overreact to potential losses or rely too heavily on past experiences, which can negatively impact investment outcomes.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
   }
  ],
  "knowledge": [
@@ -16833,6 +16976,125 @@
     "bees",
     "honey",
     "culture"
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_1517c507",
+   "category": "finance",
+   "title_rw": "Imari Shoramari y'Abafatanyabikorwa n'Abagiraneza",
+   "title_en": "Venture Capital and Angel Investing",
+   "summary_rw": "Imari shoramari y'abafatanyabikorwa n'abagiraneza ni uburyo bwo gutera inkunga ibigo bito bitangira bifite amahirwe yo gukura cyane. Abagiraneza batera inkunga mu ntangiriro bakoresheje amafaranga yabo bwite. Naho abafatanyabikorwa bashora amafaranga menshi baturutse mu bigo bikomeye kugira ngo baha ubucuruzi imbaraga zo kwaguka.",
+   "summary_en": "Venture capital and angel investing are forms of financing for early-stage startups with high growth potential. Angel investors typically invest their own personal capital during the earliest phases. Venture capital firms invest larger amounts of pooled money from various sources to help businesses scale up significantly.",
+   "keywords": [
+    "imari",
+    "shoramari",
+    "ubucuruzi",
+    "abagiraneza",
+    "finance",
+    "venture capital",
+    "angel investing",
+    "startups"
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_705e56c0",
+   "category": "finance",
+   "title_rw": "Imari Nto n'Inguzanyo z'Abaturage",
+   "title_en": "Microfinance and Community Lending",
+   "summary_rw": "Imari nto itanga serivisi z'imari ku bantu badafite uburyo bwo kugera ku mabanki asanzwe. Ibyo birimo inguzanyo nto n'ubwizigame. Bifasha abaturage kwiteza imbere binyuze mu mishinga mito no guhangana n'ubukene.",
+   "summary_en": "Microfinance provides financial services to individuals who typically lack access to traditional banking. This includes small loans and savings accounts. It helps community members improve their livelihoods through small business ventures and poverty reduction.",
+   "keywords": [
+    "imari",
+    "inguzanyo",
+    "ubwizigame",
+    "abaturage",
+    "microfinance",
+    "loans",
+    "savings",
+    "finance"
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_acdd88d6",
+   "category": "finance",
+   "title_rw": "Amahame y'Imari y'Abayisilamu",
+   "title_en": "Islamic Finance Principles",
+   "summary_rw": "Amahame y'imari y'Abayisilamu bushingiye ku mategeko ya Sharia. Ntabwo yemera kwaka cyangwa gutanga inyungu z'amafaranga bizwi nka Riba. Kandi irabuzanya gushora imari mu bikorwa bibujijwe nka inzoga cyangwa urusimbi. Abantu bagomba gusangira ibyago n'inyungu.",
+   "summary_en": "Islamic finance principles are based on Sharia law. They prohibit charging or paying interest, known as Riba. Investments in forbidden activities like alcohol or gambling are also not allowed. Parties must share risks and profits together.",
+   "keywords": [
+    "imari",
+    "finance",
+    "sharia",
+    "riba",
+    "inyungu",
+    "interest",
+    "abayisilamu",
+    "islamic"
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_9cbb9941",
+   "category": "finance",
+   "title_rw": "Ifaranga rya elegitoroniki n'ikoranabuhanga rya Blockchain mu mari",
+   "title_en": "Cryptocurrency and Blockchain Finance",
+   "summary_rw": "Ifaranga rya elegitoroniki ni amafaranga yo kuri mudasobwa akoresha uburyo bwo kuyarinda bita cryptography. Akora ku muyoboro utari uwo mu kigo kimwe hifashishijwe ikoranabuhanga rya Blockchain, ribika ibikorwa byose by'imari kuri mudasobwa nyinshi. Ubu buryo butuma abantu bohererezanya amafaranga ubwabo nta banki zirimo, nubwo agaciro kayo gashobora guhindagurika cyane.",
+   "summary_en": "Cryptocurrency is digital money that uses cryptography for security. It usually operates on decentralized networks using blockchain technology, which records all transactions across a network of computers. This system allows peer-to-peer transfers without traditional intermediaries like banks, though its value can be highly volatile.",
+   "keywords": [
+    "cryptocurrency",
+    "ifaranga",
+    "blockchain",
+    "ikoranabuhanga",
+    "finance",
+    "imari",
+    "digital"
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_ef62db37",
+   "category": "finance",
+   "title_rw": "Amahame y'ibanze y'imari y'ibigo",
+   "title_en": "Corporate Finance Fundamentals",
+   "summary_rw": "Imari y'ibigo yita ku buryo ibigo bifata ibyemezo by'ishoramari, uko bishakisha amafaranga, n'uko bicunga umutungo. Intego nyamukuru ni uguteza imbere agaciro k'ikigo no kuzamura inyungu z'abanyamigabane. Ibi bisaba gusesengura ingano y'amafaranga asohoka n'injira ndetse no kugabanya ibyago.",
+   "summary_en": "Corporate finance focuses on how businesses make investment decisions, raise capital, and manage assets. The primary goal is to maximize company value and shareholders' wealth. This requires analyzing cash flows, profitability, and managing financial risks.",
+   "keywords": [
+    "imari",
+    "ubucuruzi",
+    "ishoramari",
+    "amafaranga",
+    "finance",
+    "business",
+    "investment",
+    "capital"
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_f5a39f1f",
+   "category": "finance",
+   "title_rw": "Imyitwarire ibogamye mu myanzuro y'imari",
+   "title_en": "Behavioral Biases in Financial Decisions",
+   "summary_rw": "Imyitwarire ibogamye mu myanzuro y'imari ni uburyo bw'imitekerereze buhita buyobora abantu mu gufata ibyemezo bitari byiza ku bijyanye n'amafaranga yabo. Ibi bikunze gutera abantu kwirinda igihombo bikabije cyangwa kwishingikiriza cyane ku bintu byabaye mbere. Ibi bishobora gutuma abantu batakaza amafaranga mu ishoramari.",
+   "summary_en": "Behavioral biases in financial decisions are psychological patterns that often lead individuals to make suboptimal choices regarding their money. These tendencies usually cause people to overreact to potential losses or rely too heavily on past experiences, which can negatively impact investment outcomes.",
+   "keywords": [
+    "imari",
+    "finance",
+    "imyitwarire",
+    "behavior",
+    "ibyemezo",
+    "decisions",
+    "ishoramari",
+    "investment"
    ],
    "auto": true,
    "taught": "2026-11-28"
