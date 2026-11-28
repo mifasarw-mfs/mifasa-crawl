@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28T18:35:10.283Z",
+ "updated": "2026-11-28T19:44:15.111Z",
  "letters": {
   "a": {
    "words": 799,
    "defined": 177
   },
   "b": {
-   "words": 856,
+   "words": 857,
    "defined": 126
   },
   "c": {
@@ -50,7 +50,7 @@
    "defined": 66
   },
   "m": {
-   "words": 520,
+   "words": 521,
    "defined": 83
   },
   "n": {
@@ -106,6 +106,6 @@
    "defined": 3
   }
  },
- "total": 10362,
+ "total": 10364,
  "defined": 2100
 }

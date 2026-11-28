@@ -1,7 +1,27 @@
 {
  "day": "2026-11-28",
- "count": 69,
+ "count": 70,
  "articles": [
+  {
+   "id": "crawl_yjbx6i",
+   "title": "A defence with relegation written all over it - no honeymoon period for Pochettino",
+   "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T19:36:59.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg",
+   "title_en": "A defence with relegation written all over it - no honeymoon period for Pochettino",
+   "summary_en": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+   "share_id": "MN202611_yjbx6i3ul4"
+  },
   {
    "id": "crawl_y0htnv",
    "title": "From jeers to European dreams - how Farke transformed Leeds",
@@ -1406,5 +1426,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-28T19:01:49.605Z"
+ "updated": "2026-11-28T19:44:13.899Z"
 }
