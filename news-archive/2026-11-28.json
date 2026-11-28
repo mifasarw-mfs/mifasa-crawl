@@ -1,7 +1,47 @@
 {
  "day": "2026-11-28",
- "count": 78,
+ "count": 80,
  "articles": [
+  {
+   "id": "crawl_mb9c32",
+   "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+   "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T21:26:08.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5563/live/38d73080-eb6f-11f1-a306-ff3ced3f36cb.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5563/live/38d73080-eb6f-11f1-a306-ff3ced3f36cb.png",
+   "title_en": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+   "summary_en": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
+   "share_id": "MN202611_mb9c3219ho"
+  },
+  {
+   "id": "crawl_1px7xo4",
+   "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+   "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T21:24:22.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9e0/live/63520890-eb69-11f1-b72d-1b436cf7f1f0.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9e0/live/63520890-eb69-11f1-b72d-1b436cf7f1f0.jpg",
+   "title_en": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+   "summary_en": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+   "share_id": "MN202611_1px7xo40u4y"
+  },
   {
    "id": "crawl_ugwgp4",
    "title": "BK Foundation yiyemeje gutera ibiti ibihumbi 250 bitarenze mu 2027",
@@ -1590,5 +1630,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-28T20:34:20.983Z"
+ "updated": "2026-11-28T21:35:24.956Z"
 }
