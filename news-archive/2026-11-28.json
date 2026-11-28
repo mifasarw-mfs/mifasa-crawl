@@ -1,6 +1,6 @@
 {
  "day": "2026-11-28",
- "count": 82,
+ "count": 83,
  "articles": [
   {
    "id": "crawl_1gwjz30",
@@ -21,6 +21,26 @@
    "title_en": "Match of the Day",
    "summary_en": "Highlights from four Premier League matches, including Manchester United v Brentford.",
    "share_id": "MN202611_1gwjz30iire"
+  },
+  {
+   "id": "crawl_dvj56l",
+   "title": "La Liga condemns racist abuse of Williams brothers",
+   "summary": "Brothers Nico and Inaki Williams are allegedly racially abused during Athletic Club's 4-3 win at Malaga.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T22:30:30.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7a9/live/7add8e70-eb74-11f1-94c8-71bc9a2f4525.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7a9/live/7add8e70-eb74-11f1-94c8-71bc9a2f4525.jpg",
+   "title_en": "La Liga condemns racist abuse of Williams brothers",
+   "summary_en": "Brothers Nico and Inaki Williams are allegedly racially abused during Athletic Club's 4-3 win at Malaga.",
+   "share_id": "MN202611_dvj56lf4kb"
   },
   {
    "id": "crawl_1ngstnb",
@@ -1673,5 +1693,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-28T22:34:10.113Z"
+ "updated": "2026-11-28T22:51:13.774Z"
 }
