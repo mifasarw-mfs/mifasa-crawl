@@ -1,7 +1,27 @@
 {
  "day": "2026-11-28",
- "count": 83,
+ "count": 84,
  "articles": [
+  {
+   "id": "crawl_qhck1g",
+   "title": "Investigation under way into E.coli outbreak linked to nursery",
+   "summary": "The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected.",
+   "link": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T22:58:23.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5260/live/915e7310-2404-11ef-b479-218cd9628f98.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5260/live/915e7310-2404-11ef-b479-218cd9628f98.png",
+   "title_en": "Investigation under way into E.coli outbreak linked to nursery",
+   "summary_en": "The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected.",
+   "share_id": "MN202611_qhck1g5gia"
+  },
   {
    "id": "crawl_1gwjz30",
    "title": "Match of the Day",
@@ -1693,5 +1713,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-28T22:51:13.774Z"
+ "updated": "2026-11-28T23:27:45.388Z"
 }

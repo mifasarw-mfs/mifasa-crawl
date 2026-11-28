@@ -1,5 +1,25 @@
 [
  {
+  "id": "crawl_qhck1g",
+  "title": "Investigation under way into E.coli outbreak linked to nursery",
+  "summary": "The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected.",
+  "link": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
+  "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-28T22:58:23.000Z",
+  "source": "BBC Health",
+  "category": "health",
+  "lang": "en",
+  "keywords": [
+   "BBC Health",
+   "health"
+  ],
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5260/live/915e7310-2404-11ef-b479-218cd9628f98.png",
+  "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5260/live/915e7310-2404-11ef-b479-218cd9628f98.png",
+  "title_en": "Investigation under way into E.coli outbreak linked to nursery",
+  "summary_en": "The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected.",
+  "share_id": "MN202611_qhck1g5gia"
+ },
+ {
   "id": "crawl_1gwjz30",
   "title": "Match of the Day",
   "summary": "Highlights from four Premier League matches, including Manchester United v Brentford.",
@@ -16867,31 +16887,5 @@
   "title_en": "Spurs 'a match for anyone' as win at Man City boosts European hopes",
   "summary_en": "Women's Champions League qualification may have seemed fanciful for Tottenham at the start of the season - but they are firmly in the mix after winning at Manchester City.",
   "share_id": "MN202611_r2siejkft5"
- },
- {
-  "id": "crawl_1et7o6s",
-  "title": "🔴LIVE: AMAKURU Y'IJORO || TARIKI 22.11.2026",
-  "summary": "#RBANews #RBAAmakuru #Rwanda Join this channel to get access to perks: @RadioRwanda Umva Radio Rwanda: www.rba.co.rw/radio #RBANews #RBAAmakuru #Rwanda #RBAHafiYawe Click here to SUBSCRIBE : https://www.youtube.com/@RadioRwanda/... Follow us on Twitter: https://twitter.com/rbarwanda https://twitter.com/Radiorwanda_RBA https://twitter.com/RwandaTV https://twitter.com/KC2_RW Follow us on IG:…",
-  "link": "https://www.youtube.com/watch?v=cLtwjHoin58",
-  "url": "https://www.youtube.com/watch?v=cLtwjHoin58",
-  "date": "2026-11-22T16:01:42.000Z",
-  "source": "Radio Rwanda YouTube",
-  "category": "news",
-  "lang": "rw",
-  "keywords": [
-   "Radio Rwanda YouTube",
-   "news",
-   "video"
-  ],
-  "video": {
-   "provider": "youtube",
-   "id": "cLtwjHoin58"
-  },
-  "type": "video",
-  "image": "https://i4.ytimg.com/vi/cLtwjHoin58/hqdefault.jpg",
-  "thumbnail": "https://i4.ytimg.com/vi/cLtwjHoin58/hqdefault.jpg",
-  "title_rw": "🔴LIVE: AMAKURU Y'IJORO || TARIKI 22.11.2026",
-  "summary_rw": "#RBANews #RBAAmakuru #Rwanda Join this channel to get access to perks: @RadioRwanda Umva Radio Rwanda: www.rba.co.rw/radio #RBANews #RBAAmakuru #Rwanda #RBAHafiYawe Click here to SUBSCRIBE : https://www.youtube.com/@RadioRwanda/... Follow us on Twitter: https://twitter.com/rbarwanda https://twitter.com/Radiorwanda_RBA https://twitter.com/RwandaTV https://twitter.com/KC2_RW Follow us on IG:…",
-  "share_id": "MN202611_1et7o6s3r0y"
  }
 ]

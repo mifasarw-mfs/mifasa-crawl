@@ -5,8 +5,17 @@
     <link>https://mifasarw.neocities.org/</link>
     <description>Inkuru zigezweho mu Rwanda no ku Isi, na Video za MIFASARW.</description>
     <language>rw</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:33:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:58:23 GMT</lastBuildDate>
     <atom:link href="https://mifasarw.neocities.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Investigation under way into E.coli outbreak linked to nursery</title>
+      <link>https://mifasarw.neocities.org/s/MN202611_qhck1g5gia.html</link>
+      <guid isPermaLink="true">https://mifasarw.neocities.org/s/MN202611_qhck1g5gia.html</guid>
+      <pubDate>Sat, 28 Nov 2026 22:58:23 GMT</pubDate>
+      <category>health</category>
+      <description>The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected. (Source: BBC Health)</description>
+      <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5260/live/915e7310-2404-11ef-b479-218cd9628f98.png"/>
+    </item>
     <item>
       <title>Match of the Day</title>
       <link>https://mifasarw.neocities.org/s/MN202611_1gwjz30iire.html</link>
@@ -533,15 +542,6 @@
       <category>world</category>
       <description>A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby. (Source: BBC World)</description>
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"/>
-    </item>
-    <item>
-      <title>VAYO:Nindirimbo Richard Nick yahuriyemo na Pastor Julienne Kabanda</title>
-      <link>https://mifasarw.neocities.org/s/MN202611_1hv3dhy1j1w.html</link>
-      <guid isPermaLink="true">https://mifasarw.neocities.org/s/MN202611_1hv3dhy1j1w.html</guid>
-      <pubDate>Sat, 28 Nov 2026 10:14:22 GMT</pubDate>
-      <category>news</category>
-      <description>Umuramyi Richard Nick Ngendahayo usanzwe akorera umuziki we muri Leta Zunze Ubumwe za Amerika, yatangaje ko mu ndirimbo zizagaragara kuri album ye nshya yise ‘Mutima Vol.3’ harimo iyo yakoranye (…) (Isoko: Kigali Today)</description>
-      <media:thumbnail url="https://www.kigalitoday.com/IMG/png/2026-11-28_12_12_11-179563255740493067_0cecb5661b_jpg_1000_666_.png"/>
     </item>
   </channel>
 </rss>
