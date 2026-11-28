@@ -1,7 +1,27 @@
 {
  "day": "2026-11-28",
- "count": 68,
+ "count": 69,
  "articles": [
+  {
+   "id": "crawl_y0htnv",
+   "title": "From jeers to European dreams - how Farke transformed Leeds",
+   "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T18:51:44.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png",
+   "title_en": "From jeers to European dreams - how Farke transformed Leeds",
+   "summary_en": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
+   "share_id": "MN202611_y0htnv9r2h"
+  },
   {
    "id": "crawl_151lrv5",
    "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
@@ -1386,5 +1406,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-28T18:35:06.880Z"
+ "updated": "2026-11-28T19:01:49.605Z"
 }
