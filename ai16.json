@@ -9158,6 +9158,77 @@
    ],
    "auto": true,
    "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_78bb1bc9_q",
+   "label_rw": "Umuhanzo n'Imyambarire ya Kera",
+   "label_en": "Traditional Rwandan Clothing and Bark Cloth",
+   "patterns_en": [
+    "What was umuhanzo made from?",
+    "How was bark cloth processed in traditional Rwanda?",
+    "Who wore cow hide in ancient Rwanda?"
+   ],
+   "patterns_rw": [
+    "Umuhanzo wakorwaga mu ki?",
+    "Ni iki cyakoreshwaga mu gutunganya umuhanzo?",
+    "Ni bande bambaraga uruhu rw'inka mu Rwanda rwo hambere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abantu bambaraga imyenda ikozwe mu bark cloth yitwa umuhanzo. Iyi myenda bayikoraga banyuze ku giti cyitwa umureere cyangwa umuvumu. Bayitunganyaga bakoresheje ibiti bihoniye kugira ngo yorohere. Nyuma y'aho, uruhu rw'inka rwarakoreshejwe cyane n'abari mu cyiciro cy'icyubahiro.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, people wore clothing made from bark cloth known as umuhanzo. This material was usually produced from the bark of specific trees like the fig tree. Artisans beat the bark with mallets until it became soft and flexible. Later, cow hide also became widely used, especially by people of high status.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_732ab801_q",
+   "label_rw": "Imigani n'Imvugo By'Imigenurano",
+   "label_en": "Rwandan Traditional Proverbs and Idioms",
+   "patterns_en": [
+    "What is the purpose of proverbs and idioms in Rwanda?",
+    "Why are proverbs taught to children?",
+    "What is the role of traditional idioms in culture?"
+   ],
+   "patterns_rw": [
+    "Imigani n'imvugo bimaze iki mu Rwanda?",
+    "Ni iki gituma imigani yigishwa abana?",
+    "Uruhare rw'imigenurano mu muco ni uruhe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imigani n'imvugo z'imigenurano ni uburyo bukomeye bwo gutanga inama no gusobanura ubuzima mu Rwanda. Zifasha abantu kwiga imyitwarire myiza n'umuco nyarwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional proverbs and idioms are an important way of giving advice and explaining life in Rwanda. They help people learn good behavior and Rwandan culture.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_eb643a97_q",
+   "label_rw": "Ubworozi bw'Inzuki bwa Kera n'Umuco wo Gusarura Ubuki",
+   "label_en": "Traditional Rwandan Honey Harvesting and Apiculture",
+   "patterns_en": [
+    "What materials were used for traditional beehives in Rwanda?",
+    "Why was honey harvesting usually done at night?",
+    "What was the cultural importance of honey in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyakoreshwaga nk'imizinga ya kera mu Rwanda?",
+    "Kuki gusarura ubuki byakorwaga nijoro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, ubworozi bw'inzuki bwari igikorwa cy'ingenzi cyane. Aborozi bakoreshaga imizinga yabumbye cyangwa iboshye mu biti. Gusarura ubuki byakorwaga nijoro hifashishijwe umuri w'umuriro kugira ngo inzuki zitagira uwo zigirira nabi. Ubuki bwafatwaga nk'ikiribwa cy'agaciro gakomeye kandi bwakoreshwaga mu mihango no mu buvuzi gakondo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, apiculture was an important economic and cultural activity. Beekeepers typically used traditional hives made of woven materials or bark hung in trees. Honey harvesting was usually done at night using smoke to calm the bees. Honey was considered a valuable food and was used in various cultural ceremonies and traditional medicine.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
   }
  ],
  "knowledge": [
@@ -16703,6 +16774,65 @@
     "pariki",
     "park",
     "conservation"
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_78bb1bc9",
+   "category": "culture",
+   "title_rw": "Umuhanzo n'Imyambarire ya Kera",
+   "title_en": "Traditional Rwandan Clothing and Bark Cloth",
+   "summary_rw": "Mu Rwanda rwo hambere, abantu bambaraga imyenda ikozwe mu bark cloth yitwa umuhanzo. Iyi myenda bayikoraga banyuze ku giti cyitwa umureere cyangwa umuvumu. Bayitunganyaga bakoresheje ibiti bihoniye kugira ngo yorohere. Nyuma y'aho, uruhu rw'inka rwarakoreshejwe cyane n'abari mu cyiciro cy'icyubahiro.",
+   "summary_en": "In traditional Rwanda, people wore clothing made from bark cloth known as umuhanzo. This material was usually produced from the bark of specific trees like the fig tree. Artisans beat the bark with mallets until it became soft and flexible. Later, cow hide also became widely used, especially by people of high status.",
+   "keywords": [
+    "umuhanzo",
+    "bark cloth",
+    "imyambarire",
+    "clothing",
+    "umuco",
+    "culture",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_732ab801",
+   "category": "culture",
+   "title_rw": "Imigani n'Imvugo By'Imigenurano",
+   "title_en": "Rwandan Traditional Proverbs and Idioms",
+   "summary_rw": "Imigani n'imvugo z'imigenurano ni uburyo bukomeye bwo gutanga inama no gusobanura ubuzima mu Rwanda. Zifasha abantu kwiga imyitwarire myiza n'umuco nyarwanda.",
+   "summary_en": "Traditional proverbs and idioms are an important way of giving advice and explaining life in Rwanda. They help people learn good behavior and Rwandan culture.",
+   "keywords": [
+    "imigani",
+    "imvugo",
+    "umuco",
+    "ubuzima",
+    "proverbs",
+    "idioms",
+    "culture",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_eb643a97",
+   "category": "culture",
+   "title_rw": "Ubworozi bw'Inzuki bwa Kera n'Umuco wo Gusarura Ubuki",
+   "title_en": "Traditional Rwandan Honey Harvesting and Apiculture",
+   "summary_rw": "Mu Rwanda rwo hambere, ubworozi bw'inzuki bwari igikorwa cy'ingenzi cyane. Aborozi bakoreshaga imizinga yabumbye cyangwa iboshye mu biti. Gusarura ubuki byakorwaga nijoro hifashishijwe umuri w'umuriro kugira ngo inzuki zitagira uwo zigirira nabi. Ubuki bwafatwaga nk'ikiribwa cy'agaciro gakomeye kandi bwakoreshwaga mu mihango no mu buvuzi gakondo.",
+   "summary_en": "In traditional Rwanda, apiculture was an important economic and cultural activity. Beekeepers typically used traditional hives made of woven materials or bark hung in trees. Honey harvesting was usually done at night using smoke to calm the bees. Honey was considered a valuable food and was used in various cultural ceremonies and traditional medicine.",
+   "keywords": [
+    "inzuki",
+    "ubuki",
+    "umbinga",
+    "umuco",
+    "ubworozi",
+    "bees",
+    "honey",
+    "culture"
    ],
    "auto": true,
    "taught": "2026-11-28"
