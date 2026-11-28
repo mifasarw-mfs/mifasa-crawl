@@ -1,7 +1,27 @@
 {
  "day": "2026-11-28",
- "count": 70,
+ "count": 71,
  "articles": [
+  {
+   "id": "crawl_qd81cd",
+   "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+   "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T19:39:15.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae77/live/3d63d8d0-eb54-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae77/live/3d63d8d0-eb54-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+   "summary_en": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
+   "share_id": "MN202611_qd81cdzyqz"
+  },
   {
    "id": "crawl_yjbx6i",
    "title": "A defence with relegation written all over it - no honeymoon period for Pochettino",
@@ -1426,5 +1446,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-28T19:44:13.899Z"
+ "updated": "2026-11-28T19:51:05.945Z"
 }
