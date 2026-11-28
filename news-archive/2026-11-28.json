@@ -1,7 +1,30 @@
 {
  "day": "2026-11-28",
- "count": 80,
+ "count": 81,
  "articles": [
+  {
+   "id": "crawl_1ngstnb",
+   "title": "U Rwanda rugiye kongera umubare wa laboratwari zifite ubushobozi mpuzamahanga",
+   "summary": "U Rwanda rugiye kongera umubare wa Laboratwari zifite ubushobozi buri ku rwego mpuzamahanga (Reference Laboratory), zigere kuri 7, mu rwego rwo kurushaho gutanga serivisi z’ubuvuzi zinoze kandi (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/u-rwanda-rugiye-kongera-umubare-wa-laboratwari-zifite-ubushobozi-mpuzamahanga",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/u-rwanda-rugiye-kongera-umubare-wa-laboratwari-zifite-ubushobozi-mpuzamahanga",
+   "date": "2026-11-28T22:03:40.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-11-28_at_19.55_51.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-11-28_at_19.55_51.jpg",
+   "title_rw": "U Rwanda rugiye kongera umubare wa laboratwari zifite ubushobozi mpuzamahanga",
+   "summary_rw": "U Rwanda rugiye kongera umubare wa Laboratwari zifite ubushobozi buri ku rwego mpuzamahanga (Reference Laboratory), zigere kuri 7, mu rwego rwo kurushaho gutanga serivisi z’ubuvuzi zinoze kandi (…)",
+   "share_id": "MN202611_1ngstnb0511"
+  },
   {
    "id": "crawl_mb9c32",
    "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
@@ -1630,5 +1653,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-28T21:35:24.956Z"
+ "updated": "2026-11-28T22:09:31.471Z"
 }
