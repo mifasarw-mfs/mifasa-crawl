@@ -1,6 +1,6 @@
 {
  "day": "2026-11-28",
- "count": 88,
+ "count": 89,
  "articles": [
   {
    "id": "crawl_1mo08qx",
@@ -1713,6 +1713,26 @@
    "share_id": "MN202611_1aicgiy5czs"
   },
   {
+   "id": "crawl_1ex4lf0",
+   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+   "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T01:12:28.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bf6/live/878d30a0-ea4b-11f1-b220-b9f21129b546.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bf6/live/878d30a0-ea4b-11f1-b220-b9f21129b546.jpg",
+   "title_en": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+   "summary_en": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+   "share_id": "MN202611_1ex4lf0xhvu"
+  },
+  {
    "id": "crawl_125g80c",
    "title": "Should I get a flu vaccine now?",
    "summary": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
@@ -1793,5 +1813,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-29T10:47:13.774Z"
+ "updated": "2026-11-29T19:44:17.812Z"
 }

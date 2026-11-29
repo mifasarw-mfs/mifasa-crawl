@@ -1,7 +1,27 @@
 {
  "day": "2026-11-29",
- "count": 63,
+ "count": 64,
  "articles": [
+  {
+   "id": "crawl_3qxt1o",
+   "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
+   "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T19:02:26.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81e2/live/9c0b3b90-ec1b-11f1-b11d-3991e70125bb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81e2/live/9c0b3b90-ec1b-11f1-b11d-3991e70125bb.jpg",
+   "title_en": "Police charge Hearts fan over alleged hate crime at Celtic match",
+   "summary_en": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
+   "share_id": "MN202611_3qxt1oqpii"
+  },
   {
    "id": "crawl_1trmd2g",
    "title": "Brilliant Bouaddi and Anderson impress - player ratings for Arsenal v Man City",
@@ -1279,5 +1299,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T18:38:30.511Z"
+ "updated": "2026-11-29T19:44:17.810Z"
 }
