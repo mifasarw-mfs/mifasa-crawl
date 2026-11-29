@@ -1,7 +1,27 @@
 {
  "day": "2026-11-29",
- "count": 85,
+ "count": 86,
  "articles": [
+  {
+   "id": "crawl_97ebn4",
+   "title": "Watch: Match of the Day",
+   "summary": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T22:37:17.011Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppp7bz.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppp7bz.jpg",
+   "title_en": "Watch: Match of the Day",
+   "summary_en": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
+   "share_id": "MN202611_97ebn4gxam"
+  },
   {
    "id": "crawl_tsqf71",
    "title": "109-year-old Sirius win Swedish title for first time on dramatic final day",
@@ -1721,5 +1741,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T22:14:06.319Z"
+ "updated": "2026-11-29T22:38:10.051Z"
 }
