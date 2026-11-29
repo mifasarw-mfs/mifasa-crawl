@@ -1,7 +1,27 @@
 {
  "day": "2026-11-29",
- "count": 24,
+ "count": 25,
  "articles": [
+  {
+   "id": "crawl_1wx7y47",
+   "title": "Israeli leadership rivals begin talks to break election deadlock",
+   "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T09:15:55.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+   "title_en": "Israeli leadership rivals begin talks to break election deadlock",
+   "summary_en": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+   "share_id": "MN202611_1wx7y470ul1"
+  },
   {
    "id": "crawl_1i217",
    "title": "Espagne: Ibiro vy'amatora vyuguruye icese mu matora rusangi",
@@ -489,5 +509,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T09:14:45.837Z"
+ "updated": "2026-11-29T09:45:35.959Z"
 }
