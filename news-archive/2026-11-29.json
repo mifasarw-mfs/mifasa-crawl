@@ -1,7 +1,27 @@
 {
  "day": "2026-11-29",
- "count": 86,
+ "count": 87,
  "articles": [
+  {
+   "id": "crawl_4jtyc3",
+   "title": "Flights delayed across US on busiest travel day of year",
+   "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T23:33:59.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87d1/live/e35a95b0-ec41-11f1-adcd-6304d2de02a9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87d1/live/e35a95b0-ec41-11f1-adcd-6304d2de02a9.jpg",
+   "title_en": "Flights delayed across US on busiest travel day of year",
+   "summary_en": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+   "share_id": "MN202611_4jtyc3musx"
+  },
   {
    "id": "crawl_97ebn4",
    "title": "Watch: Match of the Day",
@@ -1741,5 +1761,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T22:38:10.051Z"
+ "updated": "2026-11-29T23:36:16.967Z"
 }
