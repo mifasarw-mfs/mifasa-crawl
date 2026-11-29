@@ -1,6 +1,6 @@
 {
  "day": "2026-11-28",
- "count": 86,
+ "count": 87,
  "articles": [
   {
    "id": "crawl_1mo08qx",
@@ -104,6 +104,26 @@
    "title_rw": "U Rwanda rugiye kongera umubare wa laboratwari zifite ubushobozi mpuzamahanga",
    "summary_rw": "U Rwanda rugiye kongera umubare wa Laboratwari zifite ubushobozi buri ku rwego mpuzamahanga (Reference Laboratory), zigere kuri 7, mu rwego rwo kurushaho gutanga serivisi z’ubuvuzi zinoze kandi (…)",
    "share_id": "MN202611_1ngstnb0511"
+  },
+  {
+   "id": "crawl_49cyoc",
+   "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+   "summary": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+   "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T22:03:14.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg",
+   "title_en": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+   "summary_en": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+   "share_id": "MN202611_49cyoc5v56"
   },
   {
    "id": "crawl_mb9c32",
@@ -1753,5 +1773,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-29T04:09:59.372Z"
+ "updated": "2026-11-29T08:23:32.907Z"
 }

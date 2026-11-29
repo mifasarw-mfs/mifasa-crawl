@@ -1,6 +1,6 @@
 {
  "day": "2026-11-27",
- "count": 113,
+ "count": 114,
  "articles": [
   {
    "id": "crawl_7yi676",
@@ -524,6 +524,26 @@
    "title_rw": "Banki ya Kigali yizihije imyaka 60 ishimangira uruhare rw'ikoranabuhanga muri serivisi z'imari",
    "summary_rw": "Banki ya Kigali (BK) ikomeje ibikorwa byo kwizihiza imyaka 60 imaze ikorera mu Rwanda, ishimangira ko izakomeza guhanga udushya no guteza imbere ikoranabuhanga mu kugeza serivisi z’imari ku bantu (…)",
    "share_id": "MN202611_1nlbc5jm25h"
+  },
+  {
+   "id": "crawl_uos1gz",
+   "title": "Chicken Shop Date: The perfect end or a disappointing send-off?",
+   "summary": "Amelia Dimoldenberg has called time on her hit YouTube series Chicken Shop Date after more than a decade.",
+   "link": "https://www.bbc.co.uk/news/articles/ckz74123x2jvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckz74123x2jvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-27T18:02:25.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f5c/live/bdb95030-a84e-11f1-80f8-c33181935c5a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f5c/live/bdb95030-a84e-11f1-80f8-c33181935c5a.jpg",
+   "title_en": "Chicken Shop Date: The perfect end or a disappointing send-off?",
+   "summary_en": "Amelia Dimoldenberg has called time on her hit YouTube series Chicken Shop Date after more than a decade.",
+   "share_id": "MN202611_uos1gzkxxt"
   },
   {
    "id": "crawl_zfnabw",
@@ -2331,5 +2351,5 @@
    "share_id": "MN202611_1qm1qzzungt"
   }
  ],
- "updated": "2026-11-28T15:15:03.500Z"
+ "updated": "2026-11-29T08:23:32.908Z"
 }
