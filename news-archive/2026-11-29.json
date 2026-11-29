@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 26,
+ "count": 28,
  "articles": [
   {
    "id": "crawl_8we0n0",
@@ -64,6 +64,26 @@
    "share_id": "MN202611_1i217f0h5"
   },
   {
+   "id": "crawl_kasufu",
+   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+   "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T08:54:20.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+   "title_en": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+   "summary_en": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+   "share_id": "MN202611_kasufulqwo"
+  },
+  {
    "id": "crawl_146i0it",
    "title": "Spiro yishyuriye ubwisungane mu kwivuza abantu 1,000 inatera ibiti byo kubungabunga ibidukikije",
    "summary": "Ikigo Spiro Rwanda cyishyuriye abaturage 1,000 ubwisungane mu kwivuza, ndetse gifatanya n’abaturage bo mu Murenge wa Bumbogo gutera ibiti mu rwego rwo kubungabunga ibidukikije no kubaka ahazaza (…)",
@@ -84,6 +104,26 @@
    "title_rw": "Spiro yishyuriye ubwisungane mu kwivuza abantu 1,000 inatera ibiti byo kubungabunga ibidukikije",
    "summary_rw": "Ikigo Spiro Rwanda cyishyuriye abaturage 1,000 ubwisungane mu kwivuza, ndetse gifatanya n’abaturage bo mu Murenge wa Bumbogo gutera ibiti mu rwego rwo kubungabunga ibidukikije no kubaka ahazaza (…)",
    "share_id": "MN202611_146i0it57ur"
+  },
+  {
+   "id": "crawl_gg53q2",
+   "title": "Why Spain's election is so important",
+   "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+   "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T08:41:47.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Why Spain's election is so important",
+   "summary_en": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+   "share_id": "MN202611_gg53q21qt4"
   },
   {
    "id": "crawl_1nib729",
@@ -530,5 +570,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T10:03:19.375Z"
+ "updated": "2026-11-29T10:47:13.770Z"
 }

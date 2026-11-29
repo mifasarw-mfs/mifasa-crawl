@@ -1,6 +1,6 @@
 {
  "day": "2026-11-28",
- "count": 87,
+ "count": 88,
  "articles": [
   {
    "id": "crawl_1mo08qx",
@@ -365,6 +365,26 @@
    "title_en": "From jeers to European dreams - how Farke transformed Leeds",
    "summary_en": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
    "share_id": "MN202611_y0htnv9r2h"
+  },
+  {
+   "id": "crawl_1cpvpkb",
+   "title": "Sky still the limit for Wrexham - Parkin",
+   "summary": "Departing assistant manager Steve Parkin believes the sky is the limit for Wrexham as he leaves the Championship club following 292 matches in the dugout.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx7v21l9mgpzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx7v21l9mgpzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T18:11:38.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25cf/live/719725e0-eb53-11f1-9cf7-135cfa88f02c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25cf/live/719725e0-eb53-11f1-9cf7-135cfa88f02c.jpg",
+   "title_en": "Sky still the limit for Wrexham - Parkin",
+   "summary_en": "Departing assistant manager Steve Parkin believes the sky is the limit for Wrexham as he leaves the Championship club following 292 matches in the dugout.",
+   "share_id": "MN202611_1cpvpkbnmyx"
   },
   {
    "id": "crawl_151lrv5",
@@ -1773,5 +1793,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-29T08:23:32.907Z"
+ "updated": "2026-11-29T10:47:13.774Z"
 }
