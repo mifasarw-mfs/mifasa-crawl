@@ -1,6 +1,6 @@
 {
  "day": "2026-11-27",
- "count": 114,
+ "count": 115,
  "articles": [
   {
    "id": "crawl_7yi676",
@@ -184,6 +184,26 @@
    "title_en": "The little Welsh town that transformed a Strictly star's career",
    "summary_en": "Layton Williams credits living and working in a small Welsh town with transforming his career.",
    "share_id": "MN202611_79r4ltk12n"
+  },
+  {
+   "id": "crawl_1l5rk1q",
+   "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
+   "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-27T22:03:22.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/daa6/live/05399b00-ea84-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/daa6/live/05399b00-ea84-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Catherine's emotional cancer documentary strips away the stiff upper lip",
+   "summary_en": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
+   "share_id": "MN202611_1l5rk1qkgik"
   },
   {
    "id": "crawl_4y3h3t",
@@ -2351,5 +2371,5 @@
    "share_id": "MN202611_1qm1qzzungt"
   }
  ],
- "updated": "2026-11-29T08:23:32.908Z"
+ "updated": "2026-11-29T22:14:06.321Z"
 }
