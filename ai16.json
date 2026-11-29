@@ -9513,6 +9513,149 @@
    ],
    "auto": true,
    "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_e9ada110_q",
+   "label_rw": "Ubumenyi bw'ibanze mu bushakashatsi ku isoko",
+   "label_en": "Market research fundamentals",
+   "patterns_en": [
+    "What is market research?",
+    "Why is market research important?",
+    "How is data gathered in market research?"
+   ],
+   "patterns_rw": [
+    "Ubushakashatsi ku isoko ni iki?",
+    "Ni iki gituma ubushakashatsi ku isoko bufite akamaro?",
+    "Amakuru akoreshwa mu bushakashatsi akorwa ate?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubushakashatsi ku isoko ni igikorwa cyo gukusanya no gusesengura amakuru yerekeye abakiriya n'ibicuruzwa. Bufasha abacuruzi kumenya ibyo abaguzi bakenye no gufata ibyemezo byiza. Buri na hamwe mu buryo bwo kugabanya ibyago mu bucuruzi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Market research is the process of gathering and analyzing data about customers and products. It helps businesses understand consumer needs and make better decisions. It is generally considered an effective method to reduce business risks.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_dcf9b45c_q",
+   "label_rw": "Uburyo bwo gushyiraho ibiciro",
+   "label_en": "Pricing strategies for goods and services",
+   "patterns_en": [
+    "What are common pricing strategies?",
+    "How do businesses determine prices?",
+    "Why is pricing important for business?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bwiza bwo gushyiraho ibiciro?",
+    "Ese ibiciro bishingira kuri iki?",
+    "Ni gute isoko rigena ibiciro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gushyiraho ibiciro bifasha ubucuruzi kumenya agaciro k'ibicuruzwa na serivisi. Hari uburyo butandukanye nko gushingira ku kiguzi cy'umusaruro, ku isoko cyangwa ku gaciro abakiriya baha icyo gicuruzwa. Guhitamo uburyo bwiza bifasha isosiyeteunguka kandi igahangana n'abandi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Pricing strategies help businesses determine the value of their goods and services. Common approaches include cost-plus pricing, market-based pricing, and value-based pricing. Choosing the right strategy usually helps a company remain profitable and competitive.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_20cdef3b_q",
+   "label_rw": "Gucunga umutungo ukoreshwa buri munsi",
+   "label_en": "Working capital management",
+   "patterns_en": [
+    "What is working capital management?",
+    "How can a business improve its working capital?",
+    "Why is managing short-term assets important for companies?"
+   ],
+   "patterns_rw": [
+    "Ni iki gisobanuro cyo gucunga umutungo ukoreshwa buri munsi?",
+    "Ni gute ubucuruzi bushobora kunonosora gucunga umutungo wabwo?",
+    "Kuki gucunga umutungo ukoreshwa ariingenzi mu bucuruzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gucunga umutungo ukoreshwa buri munsi ni uburyo bw'imari bugamije kugira ngo urwego rw'imari y'agateganyo rw'uruganda cyangwa ubucuruzi rufite ubushobozi buhagije bwo kwishyura imyenda ya vuba no gukomeza imirimo yabo ya buri munsi. Bifasha mu kuringaniza umutungo uri mu bubiko, amafaranga ari mu maboko n'abishyura.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Working capital management is a financial strategy that aims to ensure a company has sufficient short-term assets to cover its short-term debts and daily operational expenses. It helps balance inventory, cash, and accounts receivable to maintain liquidity.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_f42613ed_q",
+   "label_rw": "Uburenganzira bw'umutungo bwite mu bucuruzi",
+   "label_en": "Intellectual property rights in business",
+   "patterns_en": [
+    "What is important in intellectual property rights?",
+    "How do intellectual property rights help business owners?",
+    "What are examples of intellectual property in business?"
+   ],
+   "patterns_rw": [
+    "Ni iki cy'ingenzi mu burenganzira bw'umutungo bwite?",
+    "Uburenganzira bw'umutungo bwite bufasha gute abashabitsi?",
+    "Ni izihe ngero z'umutungo bwite mu bucuruzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Uburenganzira bw'umutungo bwite burinda ibihangano n'ibicuruzwa by'ibigo. Bifasha abashabitsi kwihaza mu isoko no kwirinda ko abandi bakoresha ibitekerezo byabo nta burenganzira. Muri ubu burenganzira harimo ibirango by'ubucuruzi n'ibihangano byanditse.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Intellectual property rights protect a company's creations and products. They help business owners maintain a competitive advantage and prevent others from using their ideas without authorization. These rights typically include trademarks and copyrights.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_5cbabbe9_q",
+   "label_rw": "Ubufatanye mu Bucuruzi",
+   "label_en": "Business Partnerships",
+   "patterns_en": [
+    "Why are business partnerships important?",
+    "How do entrepreneurs combine their strengths?",
+    "How do partnerships help reduce risks?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma ubufatanye mu bucuruzi ari ingenzi?",
+    "Ni gute abashoramari bahuza imbaraga?",
+    "Ese ubufatanye bufasha iki mu kugabanya ibyago?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gukora amatsinda n'ubufatanye mu bucuruzi bifasha abashoramari guhuza imbaraga, ubumenyi n'amikoro. Ibi bituma bageza ku isoko ibicuruzwa byiza kandi byagutse. Ubufatanye bufasha n'abashoramari kugabanya ibyago by'igihombo mu iterambere ry'ubucuruzi bwabo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Business networking and partnerships help entrepreneurs combine their strengths, expertise, and resources. This enables them to deliver better and wider products to the market. Partnerships also help investors reduce business risks and foster growth.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_c13e9c55_q",
+   "label_rw": "Kumenyekanisha ubucuruzi bwato ku mbuga nkoranyambaga na int",
+   "label_en": "Digital presence for small businesses",
+   "patterns_en": [
+    "How can I get customers online?",
+    "What are the benefits of having a website?"
+   ],
+   "patterns_rw": [
+    "Ni gute nabona abakiriya binyuze kuri interineti?",
+    "Ese imbuga nkoranyambaga zifasha zate ubucuruzi?",
+    "Ni izihe nyungu zo kugira urubuga rwa interineti?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kugira urubuga rwa interineti n'impapuro ku mbuga nkoranyambaga bifasha abacuruzi bato kugera ku bakiriya benshi. Ibi bituma amasoko yaguka kandi bikongera icyizere hagati y'umucuruzi n'umuguzi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Having a website and active social media pages helps small businesses reach a wider audience. This digital presence expands markets and generally builds trust between the business and customers.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
   }
  ],
  "knowledge": [
@@ -17356,6 +17499,126 @@
     "kingdom",
     "history",
     "monarchy"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_e9ada110",
+   "category": "business",
+   "title_rw": "Ubumenyi bw'ibanze mu bushakashatsi ku isoko",
+   "title_en": "Market research fundamentals",
+   "summary_rw": "Ubushakashatsi ku isoko ni igikorwa cyo gukusanya no gusesengura amakuru yerekeye abakiriya n'ibicuruzwa. Bufasha abacuruzi kumenya ibyo abaguzi bakenye no gufata ibyemezo byiza. Buri na hamwe mu buryo bwo kugabanya ibyago mu bucuruzi.",
+   "summary_en": "Market research is the process of gathering and analyzing data about customers and products. It helps businesses understand consumer needs and make better decisions. It is generally considered an effective method to reduce business risks.",
+   "keywords": [
+    "ubucuruzi",
+    "isoko",
+    "amakuru",
+    "abakiriya",
+    "business",
+    "market",
+    "research",
+    "customers"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_dcf9b45c",
+   "category": "business",
+   "title_rw": "Uburyo bwo gushyiraho ibiciro",
+   "title_en": "Pricing strategies for goods and services",
+   "summary_rw": "Gushyiraho ibiciro bifasha ubucuruzi kumenya agaciro k'ibicuruzwa na serivisi. Hari uburyo butandukanye nko gushingira ku kiguzi cy'umusaruro, ku isoko cyangwa ku gaciro abakiriya baha icyo gicuruzwa. Guhitamo uburyo bwiza bifasha isosiyeteunguka kandi igahangana n'abandi.",
+   "summary_en": "Pricing strategies help businesses determine the value of their goods and services. Common approaches include cost-plus pricing, market-based pricing, and value-based pricing. Choosing the right strategy usually helps a company remain profitable and competitive.",
+   "keywords": [
+    "ibiciro",
+    "ubucuruzi",
+    "isoko",
+    "umusaruro",
+    "pricing",
+    "business",
+    "market",
+    "profit"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_20cdef3b",
+   "category": "business",
+   "title_rw": "Gucunga umutungo ukoreshwa buri munsi",
+   "title_en": "Working capital management",
+   "summary_rw": "Gucunga umutungo ukoreshwa buri munsi ni uburyo bw'imari bugamije kugira ngo urwego rw'imari y'agateganyo rw'uruganda cyangwa ubucuruzi rufite ubushobozi buhagije bwo kwishyura imyenda ya vuba no gukomeza imirimo yabo ya buri munsi. Bifasha mu kuringaniza umutungo uri mu bubiko, amafaranga ari mu maboko n'abishyura.",
+   "summary_en": "Working capital management is a financial strategy that aims to ensure a company has sufficient short-term assets to cover its short-term debts and daily operational expenses. It helps balance inventory, cash, and accounts receivable to maintain liquidity.",
+   "keywords": [
+    "umutungo",
+    "ubucuruzi",
+    "imari",
+    "ububiko",
+    "working",
+    "capital",
+    "management",
+    "finance"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_f42613ed",
+   "category": "business",
+   "title_rw": "Uburenganzira bw'umutungo bwite mu bucuruzi",
+   "title_en": "Intellectual property rights in business",
+   "summary_rw": "Uburenganzira bw'umutungo bwite burinda ibihangano n'ibicuruzwa by'ibigo. Bifasha abashabitsi kwihaza mu isoko no kwirinda ko abandi bakoresha ibitekerezo byabo nta burenganzira. Muri ubu burenganzira harimo ibirango by'ubucuruzi n'ibihangano byanditse.",
+   "summary_en": "Intellectual property rights protect a company's creations and products. They help business owners maintain a competitive advantage and prevent others from using their ideas without authorization. These rights typically include trademarks and copyrights.",
+   "keywords": [
+    "uburenganzira",
+    "umutungo",
+    "ubucuruzi",
+    "ibirango",
+    "rights",
+    "property",
+    "business",
+    "trademarks"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_5cbabbe9",
+   "category": "business",
+   "title_rw": "Ubufatanye mu Bucuruzi",
+   "title_en": "Business Partnerships",
+   "summary_rw": "Gukora amatsinda n'ubufatanye mu bucuruzi bifasha abashoramari guhuza imbaraga, ubumenyi n'amikoro. Ibi bituma bageza ku isoko ibicuruzwa byiza kandi byagutse. Ubufatanye bufasha n'abashoramari kugabanya ibyago by'igihombo mu iterambere ry'ubucuruzi bwabo.",
+   "summary_en": "Business networking and partnerships help entrepreneurs combine their strengths, expertise, and resources. This enables them to deliver better and wider products to the market. Partnerships also help investors reduce business risks and foster growth.",
+   "keywords": [
+    "ubucuruzi",
+    "ubufatanye",
+    "amatsinda",
+    "isoko",
+    "business",
+    "partnerships",
+    "networking",
+    "market"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_c13e9c55",
+   "category": "business",
+   "title_rw": "Kumenyekanisha ubucuruzi bwato ku mbuga nkoranyambaga na interineti",
+   "title_en": "Digital presence for small businesses",
+   "summary_rw": "Kugira urubuga rwa interineti n'impapuro ku mbuga nkoranyambaga bifasha abacuruzi bato kugera ku bakiriya benshi. Ibi bituma amasoko yaguka kandi bikongera icyizere hagati y'umucuruzi n'umuguzi.",
+   "summary_en": "Having a website and active social media pages helps small businesses reach a wider audience. This digital presence expands markets and generally builds trust between the business and customers.",
+   "keywords": [
+    "ubucuruzi",
+    "business",
+    "interineti",
+    "internet",
+    "imbuga nkoranyambaga",
+    "social media",
+    "abakiriya",
+    "customers"
    ],
    "auto": true,
    "taught": "2026-11-29"
