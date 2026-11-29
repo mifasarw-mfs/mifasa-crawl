@@ -9417,6 +9417,78 @@
    ],
    "auto": true,
    "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_7cac3845_q",
+   "label_rw": "Sisitemu yo Kugenzura Verisiyo (Git)",
+   "label_en": "Version Control Systems (Git)",
+   "patterns_en": [
+    "What is Git in software development?",
+    "How does Git help developers collaborate in teams?",
+    "Why do programmers use Git?"
+   ],
+   "patterns_rw": [
+    "Git ni iki mu iterambere rya software?",
+    "Ni gute Git ifasha abakozi gukorana mu tsinda?",
+    "Kuki abashinzwe gukora porogaramu bakoresha Git?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Git ni sisitemu yo kugenzura verisiyo ikoreshwa cyane mu iterambere rya software. Ifasha abateza imbere porogaramu gukurikirana impinduka mu makode yabo no gukorana neza mu tsinda. Buri mukozi ashobora kugira kopi ye bwite ya porogaramu, agakora impinduka, hanyuma akazihuza n'iza abandi nta mbogamizi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Git is a widely used version control system in software development. It helps developers track changes in their source code and collaborate effectively in teams. Each developer can maintain their own copy of the codebase, make modifications, and merge them with others smoothly.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_9c4aad93_q",
+   "label_rw": "Abagenzuzi b'Umuvuduko mu Miyoboro",
+   "label_en": "Load Balancers in Network Architecture",
+   "patterns_en": [
+    "What does a load balancer do?",
+    "Why are load balancers used?",
+    "How do load balancers help servers?"
+   ],
+   "patterns_rw": [
+    "Umugenzuzi w'umuvuduko akora iki?",
+    "Kuki hakoreshwa abagenzuzi b'umuvuduko?",
+    "Ni gute umugenzuzi w'umuvuduko afasha seriveri?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Umugenzuzi w'umuvuduko ni igikoresho cyangwa porogaramu ikwirakwiza ubusabe bw'abakoresha kuri mudasobwa nyinshi zitanga serivisi. Ibi bifasha mu kongera ubushobozi bwa serivisi no kutica akazi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A load balancer is a device or software that distributes network traffic across multiple servers. This process helps improve system reliability and ensures continuous availability.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_0434ba32_q",
+   "label_rw": "Amahame ya Serivisi za Web za RESTful",
+   "label_en": "RESTful Web Services Principles",
+   "patterns_en": [
+    "What HTTP methods are used in RESTful services?",
+    "Are RESTful web services stateless?",
+    "Why are RESTful services important for web applications?"
+   ],
+   "patterns_rw": [
+    "Ni izihe nzira zikoreshwa muri RESTful?",
+    "Ese serivisi za RESTful zibika amakuru ya buri mukoresha?",
+    "Ni iki gituma RESTful ikoreshwa cyane kuri interineti?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Serivisi za web za RESTful ni uburyo bwo gukora serivisi zikoresha protocol ya HTTP. Zishingiye ku mahame arimo gukoresha inzira nka GET, POST, PUT, na DELETE. Izi serivisi ntizibika amakuru ya buri mukoresha ku ruhande rwa seriveri mu gihe ziri gukora. Zifasha porogaramu zitandukanye kuvugana neza kuri interineti.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "RESTful web services are an architectural style for designing networked applications using HTTP protocols. They rely on standard methods like GET, POST, PUT, and DELETE. These services are typically stateless, meaning the server does not store client context between requests. They enable different software systems to communicate efficiently over the internet.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
   }
  ],
  "knowledge": [
@@ -17180,6 +17252,66 @@
     "soil",
     "ibinyabuzima",
     "organisms"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_7cac3845",
+   "category": "technology",
+   "title_rw": "Sisitemu yo Kugenzura Verisiyo (Git)",
+   "title_en": "Version Control Systems (Git)",
+   "summary_rw": "Git ni sisitemu yo kugenzura verisiyo ikoreshwa cyane mu iterambere rya software. Ifasha abateza imbere porogaramu gukurikirana impinduka mu makode yabo no gukorana neza mu tsinda. Buri mukozi ashobora kugira kopi ye bwite ya porogaramu, agakora impinduka, hanyuma akazihuza n'iza abandi nta mbogamizi.",
+   "summary_en": "Git is a widely used version control system in software development. It helps developers track changes in their source code and collaborate effectively in teams. Each developer can maintain their own copy of the codebase, make modifications, and merge them with others smoothly.",
+   "keywords": [
+    "git",
+    "software",
+    "kode",
+    "verisiyo",
+    "code",
+    "version",
+    "development",
+    "iterambere"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_9c4aad93",
+   "category": "technology",
+   "title_rw": "Abagenzuzi b'Umuvuduko mu Miyoboro",
+   "title_en": "Load Balancers in Network Architecture",
+   "summary_rw": "Umugenzuzi w'umuvuduko ni igikoresho cyangwa porogaramu ikwirakwiza ubusabe bw'abakoresha kuri mudasobwa nyinshi zitanga serivisi. Ibi bifasha mu kongera ubushobozi bwa serivisi no kutica akazi.",
+   "summary_en": "A load balancer is a device or software that distributes network traffic across multiple servers. This process helps improve system reliability and ensures continuous availability.",
+   "keywords": [
+    "load balancer",
+    "network",
+    "server",
+    "traffic",
+    "technology",
+    "umugenzuzi",
+    "umuyoboro",
+    "mudasobwa"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_0434ba32",
+   "category": "technology",
+   "title_rw": "Amahame ya Serivisi za Web za RESTful",
+   "title_en": "RESTful Web Services Principles",
+   "summary_rw": "Serivisi za web za RESTful ni uburyo bwo gukora serivisi zikoresha protocol ya HTTP. Zishingiye ku mahame arimo gukoresha inzira nka GET, POST, PUT, na DELETE. Izi serivisi ntizibika amakuru ya buri mukoresha ku ruhande rwa seriveri mu gihe ziri gukora. Zifasha porogaramu zitandukanye kuvugana neza kuri interineti.",
+   "summary_en": "RESTful web services are an architectural style for designing networked applications using HTTP protocols. They rely on standard methods like GET, POST, PUT, and DELETE. These services are typically stateless, meaning the server does not store client context between requests. They enable different software systems to communicate efficiently over the internet.",
+   "keywords": [
+    "rest",
+    "http",
+    "api",
+    "web",
+    "serivisi",
+    "services",
+    "protocol",
+    "internet"
    ],
    "auto": true,
    "taught": "2026-11-29"
