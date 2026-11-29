@@ -1,7 +1,27 @@
 {
  "day": "2026-11-29",
- "count": 28,
+ "count": 31,
  "articles": [
+  {
+   "id": "crawl_19ggfdf",
+   "title": "The stone that helped Darwin study earthworms",
+   "summary": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T11:31:19.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9576/live/2ff2b470-e995-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9576/live/2ff2b470-e995-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "The stone that helped Darwin study earthworms",
+   "summary_en": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
+   "share_id": "MN202611_19ggfdf9bu9"
+  },
   {
    "id": "crawl_8we0n0",
    "title": "Gen. Muhoozi Warns DRC’s Foreign Affairs Minister",
@@ -82,6 +102,26 @@
    "title_en": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
    "summary_en": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
    "share_id": "MN202611_kasufulqwo"
+  },
+  {
+   "id": "crawl_kt5onb",
+   "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
+   "summary": "BBC Sport NI looks at how Republic of Ireland will try to contain Poland's prolific captain Ewa Pajor over two legs as they look to qualify for the Women's World Cup.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg2dx3qxzyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2dx3qxzyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T08:51:18.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21fd/live/81aa5570-dea5-11f1-ba3d-fd2bdbd4e88e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21fd/live/81aa5570-dea5-11f1-ba3d-fd2bdbd4e88e.jpg",
+   "title_en": "Stopping Pajor key to Republic of Ireland World Cup hopes",
+   "summary_en": "BBC Sport NI looks at how Republic of Ireland will try to contain Poland's prolific captain Ewa Pajor over two legs as they look to qualify for the Women's World Cup.",
+   "share_id": "MN202611_kt5onbxm1x"
   },
   {
    "id": "crawl_146i0it",
@@ -550,6 +590,26 @@
    "share_id": "MN202611_k12n7qfyp0"
   },
   {
+   "id": "crawl_proazu",
+   "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+   "summary": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T00:01:11.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75d5/live/5747d2b0-ea64-11f1-ad88-915444d789fa.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75d5/live/5747d2b0-ea64-11f1-ad88-915444d789fa.jpg",
+   "title_en": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+   "summary_en": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
+   "share_id": "MN202611_proazuh7go"
+  },
+  {
    "id": "crawl_6xfu5q",
    "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
    "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
@@ -570,5 +630,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T10:47:13.770Z"
+ "updated": "2026-11-29T11:40:33.101Z"
 }
