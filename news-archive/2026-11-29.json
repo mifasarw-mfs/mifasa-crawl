@@ -1,7 +1,27 @@
 {
  "day": "2026-11-29",
- "count": 2,
+ "count": 3,
  "articles": [
+  {
+   "id": "crawl_1jgrttk",
+   "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+   "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+   "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T00:58:01.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png",
+   "title_en": "Can Kenya's rising political star turn popularity into a presidential bid?",
+   "summary_en": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+   "share_id": "MN202611_1jgrttkkqae"
+  },
   {
    "id": "crawl_92jgo2",
    "title": "What Farke is doing right at Leeds United",
@@ -43,5 +63,5 @@
    "share_id": "MN202611_k12n7qfyp0"
   }
  ],
- "updated": "2026-11-29T00:09:59.079Z"
+ "updated": "2026-11-29T01:16:05.569Z"
 }
