@@ -1,7 +1,47 @@
 {
  "day": "2026-11-29",
- "count": 79,
+ "count": 81,
  "articles": [
+  {
+   "id": "crawl_tsj1f4",
+   "title": "Who has made Troy's Premier League team of the week?",
+   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T21:32:07.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4013/live/4bb795a0-5990-11ef-8f0f-0577398c3339.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4013/live/4bb795a0-5990-11ef-8f0f-0577398c3339.jpg",
+   "title_en": "Who has made Troy's Premier League team of the week?",
+   "summary_en": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "share_id": "MN202611_tsj1f4aytq"
+  },
+  {
+   "id": "crawl_1gfdnaf",
+   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T21:25:49.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
+   "title_en": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "summary_en": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+   "share_id": "MN202611_1gfdnaf6jr9"
+  },
   {
    "id": "crawl_8grsau",
    "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
@@ -1599,5 +1639,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T21:24:55.553Z"
+ "updated": "2026-11-29T21:38:41.841Z"
 }
