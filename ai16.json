@@ -9372,6 +9372,27 @@
    ],
    "auto": true,
    "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_1c2358f2_q",
+   "label_rw": "Imikino Gakondo y'Abanyarwanda",
+   "label_en": "Traditional Rwandan Games",
+   "patterns_en": [
+    "What forms of recreation were used by the youth?"
+   ],
+   "patterns_rw": [
+    "Ese imikino gakondo yafashaga iki abanyarwanda?",
+    "Ni ubuhe buryo bwo kwidagadura bwakoreshwaga n'urubyiruko?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imikino gakondo y'abanyarwanda yari ifite akamaro gakomeye mu mibereho n'imibanire y'abaturage. Imwe muri yo nka Igisoro yafashaga abantu kunoza ubwenge no kwibaza kuri gahunda z'imikino.indi nka Gusimbuka urugo cyangwa se kunyonga amagare y'ibiti byafashaga mu myitozo ngororamubiri no kwidagadura mu bana n'urubyiruko.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional Rwandan games played an important role in the social life and community bonding of the people. Games like Igisoro helped people improve their strategic thinking and cognitive skills. Other activities like jumping rope or racing wooden bicycles promoted physical fitness and provided entertainment for children and youth.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
   }
  ],
  "knowledge": [
@@ -17098,6 +17119,26 @@
    ],
    "auto": true,
    "taught": "2026-11-28"
+  },
+  {
+   "id": "ai16_1c2358f2",
+   "category": "rwanda",
+   "title_rw": "Imikino Gakondo y'Abanyarwanda",
+   "title_en": "Traditional Rwandan Games",
+   "summary_rw": "Imikino gakondo y'abanyarwanda yari ifite akamaro gakomeye mu mibereho n'imibanire y'abaturage. Imwe muri yo nka Igisoro yafashaga abantu kunoza ubwenge no kwibaza kuri gahunda z'imikino.indi nka Gusimbuka urugo cyangwa se kunyonga amagare y'ibiti byafashaga mu myitozo ngororamubiri no kwidagadura mu bana n'urubyiruko.",
+   "summary_en": "Traditional Rwandan games played an important role in the social life and community bonding of the people. Games like Igisoro helped people improve their strategic thinking and cognitive skills. Other activities like jumping rope or racing wooden bicycles promoted physical fitness and provided entertainment for children and youth.",
+   "keywords": [
+    "imikino",
+    "gakondo",
+    "igisoro",
+    "umuco",
+    "games",
+    "traditional",
+    "culture",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
   }
  ]
 }
