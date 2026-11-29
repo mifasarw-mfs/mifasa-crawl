@@ -1,7 +1,67 @@
 {
  "day": "2026-11-29",
- "count": 4,
+ "count": 9,
  "articles": [
+  {
+   "id": "crawl_1ixxk4j",
+   "title": "Israel: Netanyahu asaba ko hoshingwa reta y'ubumwe aho uwo bahanganye Eisenkot yobanza kuba umushikiranganji wa mbere",
+   "summary": "Eisenkot yishuye mu gutumira Netanyahu, kw’ihoteli iwe, mu biganiro “vy’ukuri kandi vyihuta”.",
+   "link": "https://www.bbc.com/gahuza/articles/cqr7g01ee4eyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cqr7g01ee4eyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T04:04:33.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
+   "title_rw": "Israel: Netanyahu asaba ko hoshingwa reta y'ubumwe aho uwo bahanganye Eisenkot yobanza kuba umushikiranganji wa mbere",
+   "summary_rw": "Eisenkot yishuye mu gutumira Netanyahu, kw’ihoteli iwe, mu biganiro “vy’ukuri kandi vyihuta”.",
+   "share_id": "MN202611_1ixxk4jqgld"
+  },
+  {
+   "id": "crawl_yqsqt7",
+   "title": "Google halts 'illegal construction' of Belgian AI data centre",
+   "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T02:28:05.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+   "title_en": "Google halts 'illegal construction' of Belgian AI data centre",
+   "summary_en": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+   "share_id": "MN202611_yqsqt7lna1"
+  },
+  {
+   "id": "crawl_udv9lx",
+   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+   "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+   "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T02:17:31.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+   "summary_en": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+   "share_id": "MN202611_udv9lxo62r"
+  },
   {
    "id": "crawl_1jgrttk",
    "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
@@ -44,6 +104,26 @@
    "share_id": "MN202611_jz43szudnl"
   },
   {
+   "id": "crawl_utevuh",
+   "title": "Watch: Flight aborts landing at LAX due to earthquake",
+   "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+   "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T00:15:37.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
+   "title_en": "Watch: Flight aborts landing at LAX due to earthquake",
+   "summary_en": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+   "share_id": "MN202611_utevuhbixj"
+  },
+  {
    "id": "crawl_92jgo2",
    "title": "What Farke is doing right at Leeds United",
    "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
@@ -82,7 +162,27 @@
    "title_en": "How 'clever' Damsgaard picked apart Man Utd",
    "summary_en": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
    "share_id": "MN202611_k12n7qfyp0"
+  },
+  {
+   "id": "crawl_6xfu5q",
+   "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+   "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+   "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T00:00:53.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
+   "title_en": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+   "summary_en": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+   "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T02:01:58.154Z"
+ "updated": "2026-11-29T04:09:59.371Z"
 }
