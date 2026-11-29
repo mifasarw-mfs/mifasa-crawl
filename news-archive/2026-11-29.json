@@ -1,7 +1,27 @@
 {
  "day": "2026-11-29",
- "count": 56,
+ "count": 57,
  "articles": [
+  {
+   "id": "crawl_9jvtxg",
+   "title": "Wales' largest health board won't be broken up, minister says",
+   "summary": "Mabon ap Gwynfor says Betsi Cadwaladr health board needs \"stability\" following another damning report.",
+   "link": "https://www.bbc.co.uk/news/articles/cm752q26pdw2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm752q26pdw2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T17:25:43.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29bf/live/eb854e80-7494-11f1-836e-590d2e88ca8d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29bf/live/eb854e80-7494-11f1-836e-590d2e88ca8d.jpg",
+   "title_en": "Wales' largest health board won't be broken up, minister says",
+   "summary_en": "Mabon ap Gwynfor says Betsi Cadwaladr health board needs \"stability\" following another damning report.",
+   "share_id": "MN202611_9jvtxgoqea"
+  },
   {
    "id": "crawl_krmg6e",
    "title": "Crystal Palace need to strengthen in January - Frank",
@@ -1139,5 +1159,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T17:23:42.371Z"
+ "updated": "2026-11-29T17:36:26.474Z"
 }
