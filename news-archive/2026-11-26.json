@@ -1,6 +1,6 @@
 {
  "day": "2026-11-26",
- "count": 122,
+ "count": 123,
  "articles": [
   {
    "id": "crawl_42ivnx",
@@ -1530,6 +1530,26 @@
    "share_id": "MN202611_felgiyi3t4"
   },
   {
+   "id": "crawl_15674ts",
+   "title": "What's gone wrong at Poundland?",
+   "summary": "Poundland has collapse into administration. Why?",
+   "link": "https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-26T10:15:47.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d4/live/d044d390-e990-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d4/live/d044d390-e990-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "What's gone wrong at Poundland?",
+   "summary_en": "Poundland has collapse into administration. Why?",
+   "share_id": "MN202611_15674ts01am"
+  },
+  {
    "id": "crawl_bz2lir",
    "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
    "summary": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
@@ -2474,5 +2494,5 @@
    "share_id": "MN202611_xrss11lohv"
   }
  ],
- "updated": "2026-11-27T11:45:20.034Z"
+ "updated": "2026-11-29T12:48:06.787Z"
 }

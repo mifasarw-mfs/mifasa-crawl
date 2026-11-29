@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-29T11:43:03.486Z",
+ "updated": "2026-11-29T12:48:11.014Z",
  "letters": {
   "a": {
-   "words": 811,
+   "words": 813,
    "defined": 181
   },
   "b": {
-   "words": 868,
+   "words": 869,
    "defined": 130
   },
   "c": {
-   "words": 746,
+   "words": 747,
    "defined": 253
   },
   "d": {
@@ -70,15 +70,15 @@
    "defined": 6
   },
   "r": {
-   "words": 656,
+   "words": 657,
    "defined": 116
   },
   "s": {
-   "words": 847,
+   "words": 849,
    "defined": 213
   },
   "t": {
-   "words": 430,
+   "words": 431,
    "defined": 101
   },
   "u": {
@@ -106,6 +106,6 @@
    "defined": 3
   }
  },
- "total": 10520,
+ "total": 10528,
  "defined": 2250
 }
