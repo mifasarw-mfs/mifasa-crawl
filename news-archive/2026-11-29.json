@@ -1,7 +1,47 @@
 {
  "day": "2026-11-29",
- "count": 50,
+ "count": 52,
  "articles": [
+  {
+   "id": "crawl_11qfbxc",
+   "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+   "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+   "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T15:53:06.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5202/live/a975bae0-ec06-11f1-869f-09f725991889.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5202/live/a975bae0-ec06-11f1-869f-09f725991889.jpg",
+   "title_en": "Flood risk and travel warning as heavy rain to hit Scotland",
+   "summary_en": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+   "share_id": "MN202611_11qfbxc88e6"
+  },
+  {
+   "id": "crawl_qjh85a",
+   "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+   "summary": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T15:43:50.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3beb/live/b63d5360-ec05-11f1-869f-09f725991889.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3beb/live/b63d5360-ec05-11f1-869f-09f725991889.jpg",
+   "title_en": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+   "summary_en": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
+   "share_id": "MN202611_qjh85a95jw"
+  },
   {
    "id": "crawl_1qgi4nq",
    "title": "'100% sure there was contact' - Bellingham denies diving",
@@ -1019,5 +1059,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T15:35:12.826Z"
+ "updated": "2026-11-29T15:55:16.339Z"
 }
