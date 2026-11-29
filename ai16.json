@@ -9489,6 +9489,30 @@
    ],
    "auto": true,
    "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_4806d668_q",
+   "label_rw": "Ubwami bw'u Burundi",
+   "label_en": "The Kingdom of Burundi",
+   "patterns_en": [
+    "When was the Kingdom of Burundi abolished?",
+    "Who ruled the Kingdom of Burundi?",
+    "In what year did Burundi become a republic?"
+   ],
+   "patterns_rw": [
+    "Ubwami bw'u Burundi bwacitse ryari?",
+    "Ni nde wategekaga u Burundi mu gihe cy'ubwami?",
+    "U Burundi bwabaye repubulika mu mwaka uwuhe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubwami bw'u Burundi bwari ubwami bwa kera mu Karere k'Ibiyaga Bigari bya Afurika. Bwategekwaga n'umwami witwaga Mwami. Abaganza n'abami bayoboye u Burundi kugeza mu 1966 ubwo bwami bwavanwagaho. Icyo gihe u Burundi bwabaye repubulika.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Kingdom of Burundi was a traditional monarchy in the African Great Lakes region. It was ruled by a monarch known as the Mwami. The royal clan held power until the monarchy was abolished in 1966, after which Burundi became a republic.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
   }
  ],
  "knowledge": [
@@ -17312,6 +17336,26 @@
     "services",
     "protocol",
     "internet"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_4806d668",
+   "category": "history",
+   "title_rw": "Ubwami bw'u Burundi",
+   "title_en": "The Kingdom of Burundi",
+   "summary_rw": "Ubwami bw'u Burundi bwari ubwami bwa kera mu Karere k'Ibiyaga Bigari bya Afurika. Bwategekwaga n'umwami witwaga Mwami. Abaganza n'abami bayoboye u Burundi kugeza mu 1966 ubwo bwami bwavanwagaho. Icyo gihe u Burundi bwabaye repubulika.",
+   "summary_en": "The Kingdom of Burundi was a traditional monarchy in the African Great Lakes region. It was ruled by a monarch known as the Mwami. The royal clan held power until the monarchy was abolished in 1966, after which Burundi became a republic.",
+   "keywords": [
+    "ubwami",
+    "burundi",
+    "mwami",
+    "amateka",
+    "repubulika",
+    "kingdom",
+    "history",
+    "monarchy"
    ],
    "auto": true,
    "taught": "2026-11-29"
