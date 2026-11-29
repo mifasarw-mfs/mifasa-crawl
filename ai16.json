@@ -9393,6 +9393,30 @@
    ],
    "auto": true,
    "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_45f37344_q",
+   "label_rw": "Umuzenguruko wa Nayitrojenje",
+   "label_en": "The Nitrogen Cycle",
+   "patterns_en": [
+    "What is the nitrogen cycle?",
+    "What helps convert nitrogen in the soil?",
+    "Why is nitrogen important for living organisms?"
+   ],
+   "patterns_rw": [
+    "Umuzenguruko wa nayitrojenje ni iki?",
+    "Ni iki gifasha mu guhindura nayitrojenje mu butaka?",
+    "Kuki nayitrojenje ari ingenzi ku binyabuzima?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Umuzenguruko wa nayitrojenje ni uburyo nayitrojenje ihindagurika ikagera mu kirere, mu butaka no mu bidendezi. Ibitera imborera n'ibihingwa bifasha mu guhindura nayitrojenje kugira ngo ikoreshwe n'ibinyabuzima.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The nitrogen cycle is the biogeochemical process by which nitrogen is converted between its various chemical forms in the atmosphere, soil, and aquatic ecosystems. Bacteria and plants play a key role in fixing and transforming nitrogen so it can be used by living organisms.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
   }
  ],
  "knowledge": [
@@ -17136,6 +17160,26 @@
     "traditional",
     "culture",
     "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_45f37344",
+   "category": "science",
+   "title_rw": "Umuzenguruko wa Nayitrojenje",
+   "title_en": "The Nitrogen Cycle",
+   "summary_rw": "Umuzenguruko wa nayitrojenje ni uburyo nayitrojenje ihindagurika ikagera mu kirere, mu butaka no mu bidendezi. Ibitera imborera n'ibihingwa bifasha mu guhindura nayitrojenje kugira ngo ikoreshwe n'ibinyabuzima.",
+   "summary_en": "The nitrogen cycle is the biogeochemical process by which nitrogen is converted between its various chemical forms in the atmosphere, soil, and aquatic ecosystems. Bacteria and plants play a key role in fixing and transforming nitrogen so it can be used by living organisms.",
+   "keywords": [
+    "nayitrojenje",
+    "nitrogen",
+    "umuzenguruko",
+    "cycle",
+    "ubutaka",
+    "soil",
+    "ibinyabuzima",
+    "organisms"
    ],
    "auto": true,
    "taught": "2026-11-29"
