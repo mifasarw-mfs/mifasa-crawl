@@ -1,7 +1,87 @@
 {
  "day": "2026-11-29",
- "count": 45,
+ "count": 49,
  "articles": [
+  {
+   "id": "crawl_n5aq95",
+   "title": "Police at Man Utd training ground over fan protest",
+   "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T14:59:24.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c7d/live/400cefd0-ec04-11f1-869f-09f725991889.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c7d/live/400cefd0-ec04-11f1-869f-09f725991889.png",
+   "title_en": "Police at Man Utd training ground over fan protest",
+   "summary_en": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+   "share_id": "MN202611_n5aq953mpz"
+  },
+  {
+   "id": "crawl_cwb988",
+   "title": "Kagame Meets Qatar Amir to Advance Rwanda-Qatar Relations",
+   "summary": "DOHA – President Paul Kagame and Qatar’s Amir, Sheikh Tamim bin Hamad Al Thani, met in Doha on Sunday to strengthen a relationship that has developed through major infrastructure investment,… The post Kagame Meets Qatar Amir to Advance Rwanda-Qatar Relations appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/11/kagame-meets-qatar-amir-to-advance-rwanda-qatar-relations/",
+   "url": "https://www.ktpress.rw/2026/11/kagame-meets-qatar-amir-to-advance-rwanda-qatar-relations/",
+   "date": "2026-11-29T14:52:14.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "National",
+    "big-story"
+   ],
+   "title_en": "Kagame Meets Qatar Amir to Advance Rwanda-Qatar Relations",
+   "summary_en": "DOHA – President Paul Kagame and Qatar’s Amir, Sheikh Tamim bin Hamad Al Thani, met in Doha on Sunday to strengthen a relationship that has developed through major infrastructure investment,… The post Kagame Meets Qatar Amir to Advance Rwanda-Qatar Relations appeared first on KT PRESS .",
+   "share_id": "MN202611_cwb98878ly"
+  },
+  {
+   "id": "crawl_2osemq",
+   "title": "Moyes praises 'excellent' Everton players after derby draw",
+   "summary": "Everton manager David Moyes says his players delivered some \"excellent performances\" as they fought back to earn a draw in the Merseyside derby.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c50mdlepwvg4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c50mdlepwvg4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T14:51:19.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3f3/live/d1530f40-ec01-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3f3/live/d1530f40-ec01-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Moyes praises 'excellent' Everton players after derby draw",
+   "summary_en": "Everton manager David Moyes says his players delivered some \"excellent performances\" as they fought back to earn a draw in the Merseyside derby.",
+   "share_id": "MN202611_2osemq5q40"
+  },
+  {
+   "id": "crawl_1mpwla2",
+   "title": "Point not good enough for Liverpool - Iraola",
+   "summary": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T14:45:28.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ae3/live/4c7c1a00-ec01-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ae3/live/4c7c1a00-ec01-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Point not good enough for Liverpool - Iraola",
+   "summary_en": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
+   "share_id": "MN202611_1mpwla29wrc"
+  },
   {
    "id": "crawl_clfgsc",
    "title": "Doha: Perezida Kagame yagiranye ibiganiro n'umuyobozi w'ikirenga wa Qatar",
@@ -919,5 +999,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T14:42:49.679Z"
+ "updated": "2026-11-29T15:12:38.512Z"
 }
