@@ -1,7 +1,87 @@
 {
  "day": "2026-11-29",
- "count": 57,
+ "count": 61,
  "articles": [
+  {
+   "id": "crawl_1tk3ric",
+   "title": "Bayern keeper Neuer to retire at end of season",
+   "summary": "Injured Bayern Munich goalkeeper Manuel Neuer says he expects to retire at the end of this season.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T17:58:44.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d81/live/35c2f4f0-ec1a-11f1-b11d-3991e70125bb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d81/live/35c2f4f0-ec1a-11f1-b11d-3991e70125bb.jpg",
+   "title_en": "Bayern keeper Neuer to retire at end of season",
+   "summary_en": "Injured Bayern Munich goalkeeper Manuel Neuer says he expects to retire at the end of this season.",
+   "share_id": "MN202611_1tk3ricvowy"
+  },
+  {
+   "id": "crawl_8yebme",
+   "title": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
+   "summary": "Manchester City were furious when Jurrien Timber escaped a red card for pulling Jeremy Doku's hair. Were they right?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T17:52:23.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1e2/live/090a2280-ec1a-11f1-b11d-3991e70125bb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1e2/live/090a2280-ec1a-11f1-b11d-3991e70125bb.jpg",
+   "title_en": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
+   "summary_en": "Manchester City were furious when Jurrien Timber escaped a red card for pulling Jeremy Doku's hair. Were they right?",
+   "share_id": "MN202611_8yebmeab04"
+  },
+  {
+   "id": "crawl_9x01g1",
+   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+   "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+   "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T17:36:28.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
+   "title_en": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+   "summary_en": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+   "share_id": "MN202611_9x01g1sxwv"
+  },
+  {
+   "id": "crawl_1agvqp5",
+   "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
+   "summary": "It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T17:33:55.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3404/live/a96fad20-ec16-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3404/live/a96fad20-ec16-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Wasteful, ill-disciplined Sunderland are own worst enemies",
+   "summary_en": "It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
+   "share_id": "MN202611_1agvqp5no3r"
+  },
   {
    "id": "crawl_9jvtxg",
    "title": "Wales' largest health board won't be broken up, minister says",
@@ -1159,5 +1239,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T17:36:26.474Z"
+ "updated": "2026-11-29T18:07:23.800Z"
 }
