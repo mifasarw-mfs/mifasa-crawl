@@ -20,6 +20,32 @@
   "share_id": "MN202611_1ixxk4jqgld"
  },
  {
+  "id": "crawl_bm62o",
+  "title": "Ubusobanuro bwinzozi zisubiyemo inshuro irenze imwe,Imana iba irikukubwira ibigiye kukubaho,icyakorw",
+  "summary": "Ubusobanuro bwinzozi zisubiyemo inshuro irenze imwe,Imana iba irikukubwira ibigiye kukubaho,icyakorw",
+  "link": "https://www.youtube.com/watch?v=GAsrVWaRipE",
+  "url": "https://www.youtube.com/watch?v=GAsrVWaRipE",
+  "date": "2026-11-29T04:02:45.000Z",
+  "source": "Rocky Entertainment YouTube",
+  "category": "entertainment",
+  "lang": "rw",
+  "keywords": [
+   "Rocky Entertainment YouTube",
+   "entertainment",
+   "video"
+  ],
+  "video": {
+   "provider": "youtube",
+   "id": "GAsrVWaRipE"
+  },
+  "type": "video",
+  "image": "https://i4.ytimg.com/vi/GAsrVWaRipE/hqdefault.jpg",
+  "thumbnail": "https://i4.ytimg.com/vi/GAsrVWaRipE/hqdefault.jpg",
+  "title_rw": "Ubusobanuro bwinzozi zisubiyemo inshuro irenze imwe,Imana iba irikukubwira ibigiye kukubaho,icyakorw",
+  "summary_rw": "Ubusobanuro bwinzozi zisubiyemo inshuro irenze imwe,Imana iba irikukubwira ibigiye kukubaho,icyakorw",
+  "share_id": "MN202611_bm62omavy"
+ },
+ {
   "id": "crawl_xr7wat",
   "title": "U Rwanda rusubije ntambabazi,Kayikwamba mukiganiro yibasiye u Rwanda bikomeye,bamusubije mungingo 6",
   "summary": "U Rwanda rusubije ntambabazi,Kayikwamba mukiganiro yibasiye u Rwanda bikomeye,bamusubije mungingo 6",
@@ -188,8 +214,8 @@
  },
  {
   "id": "crawl_6xfu5q",
-  "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-  "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+  "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+  "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
   "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
   "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
   "date": "2026-11-29T00:00:53.000Z",
@@ -202,8 +228,8 @@
   ],
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
-  "title_en": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-  "summary_en": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+  "title_en": "Israeli leadership rivals to hold critical talks to break election deadlock",
+  "summary_en": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
   "share_id": "MN202611_6xfu5q8qmk"
  },
  {
@@ -16866,25 +16892,5 @@
   "title_en": "Long-lost Chevalier landscape found in charity shop",
   "summary_en": "Cape Schanck, Victoria, is set to go under the hammer at Olympia Auctions in London on 9 December.",
   "share_id": "MN202611_hsmf99fbq3"
- },
- {
-  "id": "crawl_1xvd119",
-  "title": "'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
-  "summary": "The BBC's Sarah Rainsford reports from the scene of a collapsed residential building in Ukraine's Kyiv region.",
-  "link": "https://www.bbc.co.uk/news/videos/cre3dvd1k9y1o?at_medium=RSS&at_campaign=rss",
-  "url": "https://www.bbc.co.uk/news/videos/cre3dvd1k9y1o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-22T17:57:43.000Z",
-  "source": "BBC World",
-  "category": "world",
-  "lang": "en",
-  "keywords": [
-   "BBC World",
-   "world"
-  ],
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57f/live/25f17b40-e69e-11f1-9d9b-5dad4444a651.jpg",
-  "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57f/live/25f17b40-e69e-11f1-9d9b-5dad4444a651.jpg",
-  "title_en": "'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
-  "summary_en": "The BBC's Sarah Rainsford reports from the scene of a collapsed residential building in Ukraine's Kyiv region.",
-  "share_id": "MN202611_1xvd1195m57"
  }
 ]
