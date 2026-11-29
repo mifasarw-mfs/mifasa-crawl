@@ -1,7 +1,70 @@
 {
  "day": "2026-11-29",
- "count": 21,
+ "count": 24,
  "articles": [
+  {
+   "id": "crawl_1i217",
+   "title": "Espagne: Ibiro vy'amatora vyuguruye icese mu matora rusangi",
+   "summary": "Abanya Espagne amamiriyoni bitezwe kuja gutora muri aya matora yahamagajwe n'umushikiranganji wa mbere, amezi umunani imbere y'ikiringo yari ategekanirijweko.",
+   "link": "https://www.bbc.com/gahuza/articles/cm9w9d0pkv92o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cm9w9d0pkv92o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T09:07:35.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a68/live/2f187fb0-ebc7-11f1-9e29-3b663044d5ea.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a68/live/2f187fb0-ebc7-11f1-9e29-3b663044d5ea.jpg",
+   "title_rw": "Espagne: Ibiro vy'amatora vyuguruye icese mu matora rusangi",
+   "summary_rw": "Abanya Espagne amamiriyoni bitezwe kuja gutora muri aya matora yahamagajwe n'umushikiranganji wa mbere, amezi umunani imbere y'ikiringo yari ategekanirijweko.",
+   "share_id": "MN202611_1i217f0h5"
+  },
+  {
+   "id": "crawl_146i0it",
+   "title": "Spiro yishyuriye ubwisungane mu kwivuza abantu 1,000 inatera ibiti byo kubungabunga ibidukikije",
+   "summary": "Ikigo Spiro Rwanda cyishyuriye abaturage 1,000 ubwisungane mu kwivuza, ndetse gifatanya n’abaturage bo mu Murenge wa Bumbogo gutera ibiti mu rwego rwo kubungabunga ibidukikije no kubaka ahazaza (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/spiro-yishyuriye-ubwisungane-mu-kwivuza-abantu-1-000-inatera-ibiti-byo-kubungabunga-ibidukikije",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/spiro-yishyuriye-ubwisungane-mu-kwivuza-abantu-1-000-inatera-ibiti-byo-kubungabunga-ibidukikije",
+   "date": "2026-11-29T08:46:46.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-11-29_at_09.36_51_1_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-11-29_at_09.36_51_1_.jpg",
+   "title_rw": "Spiro yishyuriye ubwisungane mu kwivuza abantu 1,000 inatera ibiti byo kubungabunga ibidukikije",
+   "summary_rw": "Ikigo Spiro Rwanda cyishyuriye abaturage 1,000 ubwisungane mu kwivuza, ndetse gifatanya n’abaturage bo mu Murenge wa Bumbogo gutera ibiti mu rwego rwo kubungabunga ibidukikije no kubaka ahazaza (…)",
+   "share_id": "MN202611_146i0it57ur"
+  },
+  {
+   "id": "crawl_1nib729",
+   "title": "DRC Military Spies Arrest 15 ex-French Soldiers",
+   "summary": "Congolese Military Spies attached to Agence nationale de renseignements (ANR) (National Intelligence Agency) are reportedly interrogating a group of foreign elements with military background for suspicious activities in the country. Taarifa Investigative Desk has established that on November 10th, a total of sixty people, including French, Russian and Colombian nationals, were detained at the…",
+   "link": "https://taarifa.rw/2026/11/29/drc-military-spies-arrest-15-former-french-soldiers/",
+   "url": "https://taarifa.rw/2026/11/29/drc-military-spies-arrest-15-former-french-soldiers/",
+   "date": "2026-11-29T08:33:54.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "DRC Special Edition"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/11/Screenshot_20261129-105025.jpg?fit=720%2C677&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/11/Screenshot_20261129-105025.jpg?fit=720%2C677&ssl=1",
+   "title_en": "DRC Military Spies Arrest 15 ex-French Soldiers",
+   "summary_en": "Congolese Military Spies attached to Agence nationale de renseignements (ANR) (National Intelligence Agency) are reportedly interrogating a group of foreign elements with military background for suspicious activities in the country. Taarifa Investigative Desk has established that on November 10th, a total of sixty people, including French, Russian and Colombian nationals, were detained at the…",
+   "share_id": "MN202611_1nib729t9nj"
+  },
   {
    "id": "crawl_kmfyqs",
    "title": "The Beach Boys co-founder Mike Love dies aged 85",
@@ -426,5 +489,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T08:23:32.906Z"
+ "updated": "2026-11-29T09:14:45.837Z"
 }
