@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 52,
+ "count": 53,
  "articles": [
   {
    "id": "crawl_11qfbxc",
@@ -21,6 +21,26 @@
    "title_en": "Flood risk and travel warning as heavy rain to hit Scotland",
    "summary_en": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
    "share_id": "MN202611_11qfbxc88e6"
+  },
+  {
+   "id": "crawl_iofold",
+   "title": "Reality bites for 'pathetic' Cardiff in derby loss",
+   "summary": "Cardiff City's lack of depth is exposed and their defending labelled \"pathetic\" as they are beaten 3-0 by Swansea City.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c674292k81wxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c674292k81wxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T15:46:33.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd7b/live/fee69f60-ec03-11f1-869f-09f725991889.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd7b/live/fee69f60-ec03-11f1-869f-09f725991889.jpg",
+   "title_en": "Reality bites for 'pathetic' Cardiff in derby loss",
+   "summary_en": "Cardiff City's lack of depth is exposed and their defending labelled \"pathetic\" as they are beaten 3-0 by Swansea City.",
+   "share_id": "MN202611_iofold7lzz"
   },
   {
    "id": "crawl_qjh85a",
@@ -1059,5 +1079,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T15:55:16.339Z"
+ "updated": "2026-11-29T16:33:30.253Z"
 }
