@@ -1,7 +1,27 @@
 {
  "day": "2026-11-29",
- "count": 10,
+ "count": 11,
  "articles": [
+  {
+   "id": "crawl_1bv38ff",
+   "title": "'Défense' isa n'iy'umurwi wo mu cicaro ca kabiri - Intango ya Pochettino ntizokworoha muri Man Utd",
+   "summary": "Mu nkino zitatu za mbere za Mauricio Pochettino, Manchester United yakubiswe ibitsindo 10.",
+   "link": "https://www.bbc.com/gahuza/articles/crp3ev8ee9jqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/crp3ev8ee9jqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T06:17:20.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1653/live/7d9c9780-ebad-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1653/live/7d9c9780-ebad-11f1-99a1-253766e7ad8b.jpg",
+   "title_rw": "'Défense' isa n'iy'umurwi wo mu cicaro ca kabiri - Intango ya Pochettino ntizokworoha muri Man Utd",
+   "summary_rw": "Mu nkino zitatu za mbere za Mauricio Pochettino, Manchester United yakubiswe ibitsindo 10.",
+   "share_id": "MN202611_1bv38ffw4w9"
+  },
   {
    "id": "crawl_1bqfnqr",
    "title": "APR FC itsinze Police FC ikomeza kugana ahabi",
@@ -206,5 +226,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T05:12:50.457Z"
+ "updated": "2026-11-29T06:24:56.029Z"
 }
