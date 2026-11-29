@@ -1,7 +1,47 @@
 {
  "day": "2026-11-29",
- "count": 76,
+ "count": 79,
  "articles": [
+  {
+   "id": "crawl_8grsau",
+   "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+   "summary": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T21:16:24.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/530b/live/cda33060-ec32-11f1-8af5-9744093ca9e9.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/530b/live/cda33060-ec32-11f1-8af5-9744093ca9e9.png",
+   "title_en": "Richarlison on Man Utd's radar for January - Monday's gossip",
+   "summary_en": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
+   "share_id": "MN202611_8grsaunrok"
+  },
+  {
+   "id": "crawl_hpnsm2",
+   "title": "Harry Styles fan injured after falling from balcony at concert",
+   "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+   "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T21:00:57.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Harry Styles fan injured after falling from balcony at concert",
+   "summary_en": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+   "share_id": "MN202611_hpnsm2gp2w"
+  },
   {
    "id": "crawl_1d9uubh",
    "title": "Arsenal not at their best - but do they have realistic title rivals?",
@@ -61,6 +101,26 @@
    "title_en": "Raphinha scores hat-trick in five-star Barcelona win",
    "summary_en": "Raphinha stars for Barcelona as they thrash Deportivo in their La Liga clash, leaving Hansi Flick's side five points clear at the top of the table following Real Madrid's loss to Alaves.",
    "share_id": "MN202611_d45kp5iw6f"
+  },
+  {
+   "id": "crawl_1cinl9y",
+   "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+   "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+   "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T20:01:22.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ee4/live/23062040-ec32-11f1-8af5-9744093ca9e9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ee4/live/23062040-ec32-11f1-8af5-9744093ca9e9.jpg",
+   "title_en": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+   "summary_en": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+   "share_id": "MN202611_1cinl9yghqs"
   },
   {
    "id": "crawl_15pr6zh",
@@ -1539,5 +1599,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T20:40:43.806Z"
+ "updated": "2026-11-29T21:24:55.553Z"
 }
