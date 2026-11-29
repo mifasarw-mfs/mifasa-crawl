@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 3,
+ "count": 4,
  "articles": [
   {
    "id": "crawl_1jgrttk",
@@ -21,6 +21,27 @@
    "title_en": "Can Kenya's rising political star turn popularity into a presidential bid?",
    "summary_en": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
    "share_id": "MN202611_1jgrttkkqae"
+  },
+  {
+   "id": "crawl_jz43sz",
+   "title": "Rwanda Ranked Eighth Globally for Projected 2026 Economic Growth",
+   "summary": "Rwanda is projected to grow by 7.4% in 2026, ranking eighth among 191 economies in the IMF’s October outlook. That is more than twice the projected global rate of 3.1% and would make Rwanda the third-fastest-growing African economy in the ranking, after South Sudan at 10.5% and Ethiopia at 9.2%. Uganda is forecast to grow […] The post Rwanda Ranked Eighth Globally for Projected 2026 Economic…",
+   "link": "https://taarifa.rw/2026/11/29/rwanda-ranked-eighth-globally-for-projected-2026-economic-growth/",
+   "url": "https://taarifa.rw/2026/11/29/rwanda-ranked-eighth-globally-for-projected-2026-economic-growth/",
+   "date": "2026-11-29T00:49:22.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Business"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/11/IMG_8626.jpeg?fit=711%2C431&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/11/IMG_8626.jpeg?fit=711%2C431&ssl=1",
+   "title_en": "Rwanda Ranked Eighth Globally for Projected 2026 Economic Growth",
+   "summary_en": "Rwanda is projected to grow by 7.4% in 2026, ranking eighth among 191 economies in the IMF’s October outlook. That is more than twice the projected global rate of 3.1% and would make Rwanda the third-fastest-growing African economy in the ranking, after South Sudan at 10.5% and Ethiopia at 9.2%. Uganda is forecast to grow […] The post Rwanda Ranked Eighth Globally for Projected 2026 Economic…",
+   "share_id": "MN202611_jz43szudnl"
   },
   {
    "id": "crawl_92jgo2",
@@ -63,5 +84,5 @@
    "share_id": "MN202611_k12n7qfyp0"
   }
  ],
- "updated": "2026-11-29T01:16:05.569Z"
+ "updated": "2026-11-29T02:01:58.154Z"
 }
