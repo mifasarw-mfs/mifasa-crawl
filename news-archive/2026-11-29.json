@@ -1,7 +1,47 @@
 {
  "day": "2026-11-29",
- "count": 61,
+ "count": 63,
  "articles": [
+  {
+   "id": "crawl_1trmd2g",
+   "title": "Brilliant Bouaddi and Anderson impress - player ratings for Arsenal v Man City",
+   "summary": "How Arsenal and Man City players rated in Sunday's Premier League match.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T18:34:56.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b27/live/3dc1d310-ec1f-11f1-b11d-3991e70125bb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b27/live/3dc1d310-ec1f-11f1-b11d-3991e70125bb.jpg",
+   "title_en": "Brilliant Bouaddi and Anderson impress - player ratings for Arsenal v Man City",
+   "summary_en": "How Arsenal and Man City players rated in Sunday's Premier League match.",
+   "share_id": "MN202611_1trmd2geah2"
+  },
+  {
+   "id": "crawl_1k0t60p",
+   "title": "Palace 'embarrassing' in defeat but can they turn it around?",
+   "summary": "Crystal Palace's 3-2 home defeat by Hull in a \"must-win\" game was \"embarrassing\" according to goalscorer Jorgen Strand Larsen - but he still sees a way out of trouble for the Eagles.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T18:08:47.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d97/live/2d21fbb0-ec1b-11f1-b11d-3991e70125bb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d97/live/2d21fbb0-ec1b-11f1-b11d-3991e70125bb.jpg",
+   "title_en": "Palace 'embarrassing' in defeat but can they turn it around?",
+   "summary_en": "Crystal Palace's 3-2 home defeat by Hull in a \"must-win\" game was \"embarrassing\" according to goalscorer Jorgen Strand Larsen - but he still sees a way out of trouble for the Eagles.",
+   "share_id": "MN202611_1k0t60pl3fb"
+  },
   {
    "id": "crawl_1tk3ric",
    "title": "Bayern keeper Neuer to retire at end of season",
@@ -1239,5 +1279,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T18:07:23.800Z"
+ "updated": "2026-11-29T18:38:30.511Z"
 }

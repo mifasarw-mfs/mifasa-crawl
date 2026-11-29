@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:36:27.872Z",
+ "updated": "2026-11-29T18:38:33.030Z",
  "letters": {
   "a": {
    "words": 817,
@@ -18,7 +18,7 @@
    "defined": 157
   },
   "e": {
-   "words": 368,
+   "words": 370,
    "defined": 123
   },
   "f": {
@@ -34,7 +34,7 @@
    "defined": 108
   },
   "i": {
-   "words": 775,
+   "words": 778,
    "defined": 90
   },
   "j": {
@@ -62,7 +62,7 @@
    "defined": 38
   },
   "p": {
-   "words": 570,
+   "words": 571,
    "defined": 126
   },
   "q": {
@@ -70,7 +70,7 @@
    "defined": 6
   },
   "r": {
-   "words": 658,
+   "words": 660,
    "defined": 116
   },
   "s": {
@@ -90,7 +90,7 @@
    "defined": 23
   },
   "w": {
-   "words": 274,
+   "words": 275,
    "defined": 56
   },
   "x": {
@@ -106,6 +106,6 @@
    "defined": 3
   }
  },
- "total": 10570,
+ "total": 10579,
  "defined": 2250
 }
