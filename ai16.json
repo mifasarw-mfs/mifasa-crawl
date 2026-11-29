@@ -9656,6 +9656,54 @@
    ],
    "auto": true,
    "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_cdeffa55_q",
+   "label_rw": "Inkombe y'Amabuye y'Agaciro ya Great Barrier",
+   "label_en": "The Great Barrier Reef",
+   "patterns_en": [
+    "Where is the Great Barrier Reef located?",
+    "What makes the Great Barrier Reef unique?",
+    "What kind of marine life lives in the Great Barrier Reef?"
+   ],
+   "patterns_rw": [
+    "Inkombe ya Great Barrier iherereye he?",
+    "Ni iki gituma Inkombe ya Great Barrier yihariye?",
+    "Ni izihe nyamaswa ziba mu Nkombe ya Great Barrier?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Inkombe y'Amabuye y'Agaciro ya Great Barrier ni yo nkombe nini y'amabuye y'agaciro yo mu mazi ku isi. Iherereye mu Nyanja ya Pacific ku nkombe za Australia. Igizwe n'amatsinda y'amabuye menshi cyane ashobora no kugaragara uturutse mu kirere. Iha ubuzima ubwoko bwinshi bw'ibinyabuzima byo mu mazi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Great Barrier Reef is the world's largest coral reef system. It is located in the Pacific Ocean off the coast of Australia. It is composed of thousands of individual reefs and can be seen from space. It supports a wide diversity of marine life.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_7ab92a71_q",
+   "label_rw": "Inyanja ya Atalantika",
+   "label_en": "The Atlantic Ocean",
+   "patterns_en": [
+    "What is the ranking of the Atlantic Ocean by size?",
+    "Which continents does the Atlantic Ocean separate?",
+    "How much of the Earth's surface does the Atlantic Ocean cover?"
+   ],
+   "patterns_rw": [
+    "Inyanja ya Atalantika ni iya angahe mu bunini?",
+    "Inyanja ya Atalantika igabanya iyihe migabane?",
+    "Ni iki cyerekeye ubuso bw'isi bwafatwa na Atalantika?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Inyanja ya Atalantika ni yo nyanja ya kabiri mu bunini ku isi. Ifata kimwe cya gatanu cy'ubuso bw'isi. Igabanya umugabane w'Amerika n'iy'Uburayi na Afurika.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Atlantic Ocean is the second-largest of the world's oceans. It covers about one-fifth of Earth's surface area. It separates the Americas from Europe and Africa.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
   }
  ],
  "knowledge": [
@@ -17619,6 +17667,46 @@
     "social media",
     "abakiriya",
     "customers"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_cdeffa55",
+   "category": "world",
+   "title_rw": "Inkombe y'Amabuye y'Agaciro ya Great Barrier",
+   "title_en": "The Great Barrier Reef",
+   "summary_rw": "Inkombe y'Amabuye y'Agaciro ya Great Barrier ni yo nkombe nini y'amabuye y'agaciro yo mu mazi ku isi. Iherereye mu Nyanja ya Pacific ku nkombe za Australia. Igizwe n'amatsinda y'amabuye menshi cyane ashobora no kugaragara uturutse mu kirere. Iha ubuzima ubwoko bwinshi bw'ibinyabuzima byo mu mazi.",
+   "summary_en": "The Great Barrier Reef is the world's largest coral reef system. It is located in the Pacific Ocean off the coast of Australia. It is composed of thousands of individual reefs and can be seen from space. It supports a wide diversity of marine life.",
+   "keywords": [
+    "inkombe",
+    "amabuye",
+    "amazi",
+    "australia",
+    "reef",
+    "coral",
+    "ocean",
+    "pacific"
+   ],
+   "auto": true,
+   "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_7ab92a71",
+   "category": "world",
+   "title_rw": "Inyanja ya Atalantika",
+   "title_en": "The Atlantic Ocean",
+   "summary_rw": "Inyanja ya Atalantika ni yo nyanja ya kabiri mu bunini ku isi. Ifata kimwe cya gatanu cy'ubuso bw'isi. Igabanya umugabane w'Amerika n'iy'Uburayi na Afurika.",
+   "summary_en": "The Atlantic Ocean is the second-largest of the world's oceans. It covers about one-fifth of Earth's surface area. It separates the Americas from Europe and Africa.",
+   "keywords": [
+    "inyanja",
+    "ocean",
+    "atalantika",
+    "atlantic",
+    "isi",
+    "earth",
+    "amazi",
+    "water"
    ],
    "auto": true,
    "taught": "2026-11-29"
