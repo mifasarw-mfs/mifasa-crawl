@@ -1,7 +1,7 @@
 [
  {
   "id": "crawl_4jtyc3",
-  "title": "Flights delayed across US on busiest travel day of year",
+  "title": "Flights delayed across US on one of busiest travel days of the year",
   "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
   "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
   "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
@@ -15,9 +15,29 @@
   ],
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87d1/live/e35a95b0-ec41-11f1-adcd-6304d2de02a9.jpg",
   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87d1/live/e35a95b0-ec41-11f1-adcd-6304d2de02a9.jpg",
-  "title_en": "Flights delayed across US on busiest travel day of year",
+  "title_en": "Flights delayed across US on one of busiest travel days of the year",
   "summary_en": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
   "share_id": "MN202611_4jtyc3musx"
+ },
+ {
+  "id": "crawl_1cn8x3l",
+  "title": "Has Scotland got another three-team title race on its hands?",
+  "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-29T23:16:23.000Z",
+  "source": "BBC Football",
+  "category": "sports",
+  "lang": "en",
+  "keywords": [
+   "BBC Football",
+   "sports"
+  ],
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png",
+  "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png",
+  "title_en": "Has Scotland got another three-team title race on its hands?",
+  "summary_en": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+  "share_id": "MN202611_1cn8x3l0ui7"
  },
  {
   "id": "crawl_97ebn4",
@@ -16854,28 +16874,5 @@
   "title_rw": "Cyera kabaye tugiye kumenya Umwami w'Afurika",
   "summary_rw": "Nyuma y’impaka nyinshi, ibihano n’ibirego, hagiye gutangwazwa umwanzuro ku wegukanye igikombe cy’Afurika cya 2025 nyuma yuko cyegukanywe na Seneragl itsinze Maroke (Morocco) ariko ikaza ku (…)",
   "share_id": "MN202611_ip2ehb37ot"
- },
- {
-  "id": "crawl_3gmpgg",
-  "title": "Abarundi basabye Perezida Ndayisimiye kwerekana aho yakuye amagambo asebya nkana mugenzi we w'u Rwanda",
-  "summary": "Amagambo Perezida w’u Burundi, Évariste Ndayishimiye, yavuze ashinja Perezida w’u Rwanda Paul Kagame kugira uruhare mu itegurwa ry’ubwicanyi bw’abanyeshuri b’Abahutu muri Kaminuza y’u Burundi mu (…)",
-  "link": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/abarundi-basabye-perezida-ndayisimiye-kwerekana-aho-yakuye-amagambo-asebya-nkana-mugenzi-we-w-u-rwanda",
-  "url": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/abarundi-basabye-perezida-ndayisimiye-kwerekana-aho-yakuye-amagambo-asebya-nkana-mugenzi-we-w-u-rwanda",
-  "date": "2026-11-23T14:21:59.000Z",
-  "source": "Kigali Today",
-  "category": "news",
-  "lang": "rw",
-  "keywords": [
-   "Kigali Today",
-   "news",
-   "Mu mahanga",
-   "MobileBigStory",
-   "Oswald Niyonzima"
-  ],
-  "image": "https://www.kigalitoday.com/IMG/png/2026-11-23_16_20_19-_123277452_nday.jpg_webp_800_450_.png",
-  "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-11-23_16_20_19-_123277452_nday.jpg_webp_800_450_.png",
-  "title_rw": "Abarundi basabye Perezida Ndayisimiye kwerekana aho yakuye amagambo asebya nkana mugenzi we w'u Rwanda",
-  "summary_rw": "Amagambo Perezida w’u Burundi, Évariste Ndayishimiye, yavuze ashinja Perezida w’u Rwanda Paul Kagame kugira uruhare mu itegurwa ry’ubwicanyi bw’abanyeshuri b’Abahutu muri Kaminuza y’u Burundi mu (…)",
-  "share_id": "MN202611_3gmpgg5xry"
  }
 ]

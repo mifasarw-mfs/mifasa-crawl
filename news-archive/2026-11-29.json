@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 87,
+ "count": 88,
  "articles": [
   {
    "id": "crawl_4jtyc3",
@@ -21,6 +21,26 @@
    "title_en": "Flights delayed across US on busiest travel day of year",
    "summary_en": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
    "share_id": "MN202611_4jtyc3musx"
+  },
+  {
+   "id": "crawl_1cn8x3l",
+   "title": "Has Scotland got another three-team title race on its hands?",
+   "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T23:16:23.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png",
+   "title_en": "Has Scotland got another three-team title race on its hands?",
+   "summary_en": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+   "share_id": "MN202611_1cn8x3l0ui7"
   },
   {
    "id": "crawl_97ebn4",
@@ -1761,5 +1781,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T23:36:16.967Z"
+ "updated": "2026-11-29T23:39:02.050Z"
 }
