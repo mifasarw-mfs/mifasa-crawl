@@ -1,7 +1,27 @@
 {
  "day": "2026-11-29",
- "count": 49,
+ "count": 50,
  "articles": [
+  {
+   "id": "crawl_1qgi4nq",
+   "title": "'100% sure there was contact' - Bellingham denies diving",
+   "summary": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T15:11:52.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfcc/live/59c5c8e0-ec02-11f1-869f-09f725991889.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfcc/live/59c5c8e0-ec02-11f1-869f-09f725991889.jpg",
+   "title_en": "'100% sure there was contact' - Bellingham denies diving",
+   "summary_en": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
+   "share_id": "MN202611_1qgi4nqa22c"
+  },
   {
    "id": "crawl_n5aq95",
    "title": "Police at Man Utd training ground over fan protest",
@@ -999,5 +1019,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T15:12:38.512Z"
+ "updated": "2026-11-29T15:35:12.826Z"
 }
