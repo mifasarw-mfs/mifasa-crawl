@@ -1,7 +1,87 @@
 {
  "day": "2026-11-30",
- "count": 88,
+ "count": 92,
  "articles": [
+  {
+   "id": "crawl_ds8ihk",
+   "title": "East Midlands Railway to enter public ownership in May",
+   "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T17:33:44.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg",
+   "title_en": "East Midlands Railway to enter public ownership in May",
+   "summary_en": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+   "share_id": "MN202611_ds8ihk1eye"
+  },
+  {
+   "id": "crawl_ecb44a",
+   "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
+   "summary": "Manchester City write to the Premier League referees' body to complain about five incidents during Sunday's draw with Arsenal.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T17:24:26.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+   "title_en": "Man City contact Pro Ref over five incidents in Arsenal draw",
+   "summary_en": "Manchester City write to the Premier League referees' body to complain about five incidents during Sunday's draw with Arsenal.",
+   "share_id": "MN202611_ecb44a73i0"
+  },
+  {
+   "id": "crawl_z8c203",
+   "title": "BK Group Nine-Month Profit Hits Rwf89.1 Billion as Bank of Kigali Deposits Grow 22 Percent",
+   "summary": "KIGALI – BK Group Plc posted a consolidated net profit of Rwf89.1 billion for the nine months to September 2026, up 6.7 percent year-on-year, as its main subsidiary, Bank of… The post BK Group Nine-Month Profit Hits Rwf89.1 Billion as Bank of Kigali Deposits Grow 22 Percent appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/11/bk-group-nine-month-profit-hits-rwf89-1-billion-as-bank-of-kigali-deposits-grow-22-percent/",
+   "url": "https://www.ktpress.rw/2026/11/bk-group-nine-month-profit-hits-rwf89-1-billion-as-bank-of-kigali-deposits-grow-22-percent/",
+   "date": "2026-11-30T17:20:59.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Companies",
+    "latestnews"
+   ],
+   "title_en": "BK Group Nine-Month Profit Hits Rwf89.1 Billion as Bank of Kigali Deposits Grow 22 Percent",
+   "summary_en": "KIGALI – BK Group Plc posted a consolidated net profit of Rwf89.1 billion for the nine months to September 2026, up 6.7 percent year-on-year, as its main subsidiary, Bank of… The post BK Group Nine-Month Profit Hits Rwf89.1 Billion as Bank of Kigali Deposits Grow 22 Percent appeared first on KT PRESS .",
+   "share_id": "MN202611_z8c203e9j5"
+  },
+  {
+   "id": "crawl_8s4s9",
+   "title": "'We don't want other families to go through what we did'",
+   "summary": "The Frew family aim to raise awareness after the death of 10-year-old Robbie, who had a rare type of tumour known as a cancerous ependymoma.",
+   "link": "https://www.bbc.co.uk/news/videos/cwly4zm1d133o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cwly4zm1d133o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T17:01:52.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f68/live/953932b0-ecdc-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f68/live/953932b0-ecdc-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "'We don't want other families to go through what we did'",
+   "summary_en": "The Frew family aim to raise awareness after the death of 10-year-old Robbie, who had a rare type of tumour known as a cancerous ependymoma.",
+   "share_id": "MN202611_8s4s9orvb"
+  },
   {
    "id": "crawl_4tdwoy",
    "title": "Returning Grainger aims to prolong Wales' World Cup wait",
@@ -1796,5 +1876,5 @@
    "share_id": "MN202611_153u3xqn0ek"
   }
  ],
- "updated": "2026-11-30T16:54:11.774Z"
+ "updated": "2026-11-30T17:48:21.247Z"
 }
