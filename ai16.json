@@ -10160,6 +10160,102 @@
    ],
    "auto": true,
    "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_8ef0946d_q",
+   "label_rw": "Ubuvuzi gakondo n'imiti y'abakurambere mu Rwanda",
+   "label_en": "Rwandan Traditional Medicine and Healing Practices",
+   "patterns_en": [
+    "How is traditional medicine practiced in Rwanda?",
+    "What materials are used in traditional remedies?",
+    "How is traditional healing knowledge passed down?"
+   ],
+   "patterns_rw": [
+    "Ubuvuzi gakondo mu Rwanda bukorwa ute?",
+    "Ni iki gikoreshwa mu miti gakondo?",
+    "Ubumenyi bw'ubuvuzi gakondo bugarukwaho gute?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubuvuzi gakondo mu Rwanda bushingiye ku ikoreshwa ry'ibimera n'ibyatsi bivura indwara zitandukanye. Abavuzi gakondo bazwi nka abapfumu cyangwa abavuzi b'imiti gakondo batoza abana babo ubu bumenyi kugira ngo butazima. Ibi bikorwa bifasha mu buvuzi bw'ibanze mu baturage benshi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional medicine in Rwanda relies on the use of plants and herbs to treat various ailments. Traditional healers pass this knowledge down to their descendants to preserve the heritage. These practices often provide primary healthcare support for many local communities.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_e729d362_q",
+   "label_rw": "Ubucuzi bw'icyuma mu Rwanda rwo hambere",
+   "label_en": "Traditional Rwandan Metallurgy and Blacksmithing",
+   "patterns_en": [
+    "How was traditional blacksmithing practiced in early Rwanda?",
+    "What kind of tools were made by Rwandan blacksmiths?",
+    "What was the social status of blacksmiths in society?"
+   ],
+   "patterns_rw": [
+    "Ubucuzi bw'icyuma mu Rwanda rwo hambere bwakorwate?",
+    "Ni ibikoresho ki byakorwaga n'abacuzi b'abanyarwanda?",
+    "Umwuga w'ubucuzi wafatishwaga agaciro ki mu muryango?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubucuzi bw'icyuma bwari umuco n'umurimo ukomeye mu Rwanda rwo hambere. Abacuzi bakoreshaga amatako n'ibumba mu gushungura ubutaka burimo icyuma. Bakoraga ibikoresho bitandukanye birimo amasuka, amacumu, n'ibyuma byo guhiga. Uyu mwuga wafatishwaga agaciro gakomeye mu muryango nyarwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional blacksmithing was an important cultural and economic activity in early Rwanda. Blacksmiths used furnaces and clay to smelt iron ore from the soil. They manufactured various tools including hoes, spears, and hunting knives. This profession held a high status in Rwandan society.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_2d57323a_q",
+   "label_rw": "Umuco wo Gusuhuza no Kwakira Abashyitsi mu Rwanda",
+   "label_en": "Traditional Rwandan Greeting Customs and Etiquette",
+   "patterns_en": [
+    "What characterizes greetings in Rwandan culture?",
+    "How are guests traditionally welcomed in Rwanda?",
+    "Why is offering water important when hosting guests?"
+   ],
+   "patterns_rw": [
+    "Ni iki kiranga gusuhuza mu muco nyarwanda?",
+    "Bagenza bate bakira abashyitsi mu Rwanda?",
+    "Kuki gutanga amazi ari ingenzi mu kwakira abashyitsi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gusuhuza mu Rwanda ni ikimenyetso cy'icyubahiro n'ubupfura. Abantu bakunze guhana amaboko bashyigikira ukuboko kw'iburyo. Kwakira abashyitsi bikorwa neza baha amazi yo kunywa nk'ikimenyetso cy'amahoro no kubakira neza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Greeting in Rwanda is a sign of respect and politeness. People usually shake hands while supporting the right arm. Welcoming guests involves offering drinking water as a symbol of peace and hospitality.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_d34a9b94_q",
+   "label_rw": "Ubumenyi bw'Ikirere mu Rwanda rwa Kera",
+   "label_en": "Rwandan Traditional Astronomy",
+   "patterns_en": [
+    "How did ancient Rwandans use stars for agriculture?",
+    "What role did stargazing play in traditional Rwandan society?",
+    "How were seasons predicted in ancient Rwanda?"
+   ],
+   "patterns_rw": [
+    "Abanyarwanda bo hambere bakoreshaga bate inyenyeri mu buhinzi?",
+    "Inyenyeri zari zifite akahe kamaro mu muryango nyarwanda wa kera?",
+    "Bamenyaga bate ibihe mu Rwanda rwa kera?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwa kera, abantu bakoreshaga ubumenyi bw'inyenyeri n'ikirere kugira ngo bayobore ubuhinzi, batangaze ibihe by'ikirere, kandi boroze amatungo. Ababonaga ibirere bakurikiranaga inyenyeri zimwe na zimwe n'amakumbi yazo kugira ngo bamenye impinduka z'ibihe, igihe cy'ihinga, n'igihe cy'imvura n'izuba.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Historically, Rwandan communities used traditional astronomy and stargazing to guide agricultural activities, predict weather patterns, and manage livestock. Observers tracked specific stars and constellations to determine seasonal changes, planting times, and the timing of the rainy and dry seasons.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
   }
  ],
  "knowledge": [
@@ -18538,6 +18634,85 @@
     "topography",
     "temperature",
     "environment"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_8ef0946d",
+   "category": "culture",
+   "title_rw": "Ubuvuzi gakondo n'imiti y'abakurambere mu Rwanda",
+   "title_en": "Rwandan Traditional Medicine and Healing Practices",
+   "summary_rw": "Ubuvuzi gakondo mu Rwanda bushingiye ku ikoreshwa ry'ibimera n'ibyatsi bivura indwara zitandukanye. Abavuzi gakondo bazwi nka abapfumu cyangwa abavuzi b'imiti gakondo batoza abana babo ubu bumenyi kugira ngo butazima. Ibi bikorwa bifasha mu buvuzi bw'ibanze mu baturage benshi.",
+   "summary_en": "Traditional medicine in Rwanda relies on the use of plants and herbs to treat various ailments. Traditional healers pass this knowledge down to their descendants to preserve the heritage. These practices often provide primary healthcare support for many local communities.",
+   "keywords": [
+    "ubuvuzi",
+    "gakondo",
+    "imiti",
+    "ibimera",
+    "medicine",
+    "traditional",
+    "herbs",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_e729d362",
+   "category": "culture",
+   "title_rw": "Ubucuzi bw'icyuma mu Rwanda rwo hambere",
+   "title_en": "Traditional Rwandan Metallurgy and Blacksmithing",
+   "summary_rw": "Ubucuzi bw'icyuma bwari umuco n'umurimo ukomeye mu Rwanda rwo hambere. Abacuzi bakoreshaga amatako n'ibumba mu gushungura ubutaka burimo icyuma. Bakoraga ibikoresho bitandukanye birimo amasuka, amacumu, n'ibyuma byo guhiga. Uyu mwuga wafatishwaga agaciro gakomeye mu muryango nyarwanda.",
+   "summary_en": "Traditional blacksmithing was an important cultural and economic activity in early Rwanda. Blacksmiths used furnaces and clay to smelt iron ore from the soil. They manufactured various tools including hoes, spears, and hunting knives. This profession held a high status in Rwandan society.",
+   "keywords": [
+    "ubucuzi",
+    "icyuma",
+    "umuco",
+    "amateka",
+    "blacksmithing",
+    "iron",
+    "culture",
+    "history"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_2d57323a",
+   "category": "culture",
+   "title_rw": "Umuco wo Gusuhuza no Kwakira Abashyitsi mu Rwanda",
+   "title_en": "Traditional Rwandan Greeting Customs and Etiquette",
+   "summary_rw": "Gusuhuza mu Rwanda ni ikimenyetso cy'icyubahiro n'ubupfura. Abantu bakunze guhana amaboko bashyigikira ukuboko kw'iburyo. Kwakira abashyitsi bikorwa neza baha amazi yo kunywa nk'ikimenyetso cy'amahoro no kubakira neza.",
+   "summary_en": "Greeting in Rwanda is a sign of respect and politeness. People usually shake hands while supporting the right arm. Welcoming guests involves offering drinking water as a symbol of peace and hospitality.",
+   "keywords": [
+    "umuco",
+    "culture",
+    "gusuhuza",
+    "greetings",
+    "ubupfura",
+    "hospitality",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_d34a9b94",
+   "category": "culture",
+   "title_rw": "Ubumenyi bw'Ikirere mu Rwanda rwa Kera",
+   "title_en": "Rwandan Traditional Astronomy",
+   "summary_rw": "Mu Rwanda rwa kera, abantu bakoreshaga ubumenyi bw'inyenyeri n'ikirere kugira ngo bayobore ubuhinzi, batangaze ibihe by'ikirere, kandi boroze amatungo. Ababonaga ibirere bakurikiranaga inyenyeri zimwe na zimwe n'amakumbi yazo kugira ngo bamenye impinduka z'ibihe, igihe cy'ihinga, n'igihe cy'imvura n'izuba.",
+   "summary_en": "Historically, Rwandan communities used traditional astronomy and stargazing to guide agricultural activities, predict weather patterns, and manage livestock. Observers tracked specific stars and constellations to determine seasonal changes, planting times, and the timing of the rainy and dry seasons.",
+   "keywords": [
+    "astronomy",
+    "stargazing",
+    "rwanda",
+    "agriculture",
+    "ubumenyi",
+    "inyenyeri",
+    "ikirere",
+    "amateka"
    ],
    "auto": true,
    "taught": "2026-11-30"
