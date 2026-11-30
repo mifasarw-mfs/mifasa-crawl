@@ -10256,6 +10256,126 @@
    ],
    "auto": true,
    "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_4c1fbdba_q",
+   "label_rw": "Ubumenyi bw'Imari ku Bana",
+   "label_en": "Financial Literacy for Children",
+   "patterns_en": [
+    "What helps children learn to save?",
+    "How does financial literacy help children?",
+    "How can we train children to manage money?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyatuma abana bamenya kuzigama?",
+    "Ese ubumenyi bw'imari bufasha bute abana?",
+    "Ni gute twatoza abana gucunga amafaranga?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubumenyi bw'imari bufasha abana gusobanukirwa akamaro ko kuzigama no gucunga amafaranga bakiri bato. Kwigisha abana gutandukanya ibyo bakeneye n'ibyo bifuza bituma bagira imyitwarire myiza y'imari mu gihe kizaza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial literacy helps children understand the importance of saving and managing money at an early age. Teaching kids to distinguish between needs and wants helps them develop good financial habits for the future.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_4ee2373c_q",
+   "label_rw": "Inkunga y'Abaturage n'Inguzanyo z'Abantu ku Bandi",
+   "label_en": "Crowdfunding and Peer-to-Peer Lending",
+   "patterns_en": [
+    "What is crowdfunding?",
+    "How does peer-to-peer lending work?",
+    "Why do people use alternative financing?"
+   ],
+   "patterns_rw": [
+    "Inkunga y'abaturage ni iki?",
+    "Inguzanyo z'abantu ku bandi zikorwa zite?",
+    "Ni gute ubu buryo bufasha abashoramari?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Inkunga y'abaturage ni uburyo bwo gukusanya amafaranga mu bantu benshi bifashishije interineti kugira ngo bashyigikire umushinga cyangwa igitekerezo. Inguzanyo z'abantu ku bandi zihuza abashaka inguzanyo n'abatanga amafaranga nta kigo cya banki kigiye hagati. Ubu buryo bufasha abantu kubona amafaranga mu buryo bworoshye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Crowdfunding is a method of raising money from a large number of people, usually via the internet, to support a project or idea. Peer-to-peer lending connects borrowers directly with lenders without using a traditional bank as an intermediary. These methods generally help individuals and small businesses access alternative financing.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_bdbc2b02_q",
+   "label_rw": "Ubumenyi bw'Imari ku Bagore b'Abacuruzi",
+   "label_en": "Financial Literacy for Women Entrepreneurs",
+   "patterns_en": [
+    "What is financial literacy for women entrepreneurs?",
+    "How do women manage their business budgets?",
+    "How does financial knowledge help women grow their businesses?"
+   ],
+   "patterns_rw": [
+    "Ubumenyi bw'imari ni iki ku bagore b'abacuruzi?",
+    "Ni gute abagore bagenzura ingengo y'imari yabo?",
+    "Ese ubumenyi bw'imari bufasha ute ubucuruzi bw'abagore?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubumenyi bw'imari bufasha abagore b'abacuruzi gucunga neza amafaranga yabo. Bwigisha uko bakora ingengo y'imari, uko bizigama, n'uko basaba inguzanyo. Ibi bituma ubucuruzi bwabo bwiyongera kandi bugateza imbere imiryango yabo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial literacy helps women entrepreneurs manage their money effectively. It teaches budgeting, saving, and how to access loans. This knowledge helps their businesses grow and improves the well-being of their families.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_10cce9a0_q",
+   "label_rw": "Umutekano w'Amakuru y'Imari mu Ikoranabuhanga",
+   "label_en": "Personal Cybersecurity in Digital Banking",
+   "patterns_en": [
+    "How can I avoid digital banking fraud?",
+    "Should I ever share my bank password with someone?",
+    "What are signs that my bank account has been compromised?"
+   ],
+   "patterns_rw": [
+    "Ni gute nakwirinda uburyarya mu ikoranabuhanga ryo muri banki?",
+    "Ese nshobora gusangiza umuntu ijambo ry'ibanga rya banki?",
+    "Ni iki cyatuma umenye ko konti yawe yibwe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gukoresha ikoranabuhanga ryo muri banki bisaba kwitonda. Ugomba kurinda ijambo ry'ibanga ryawe. Ntugasangize umuntu n'umwe amakuru y'ingenzi ya konti yawe. Koresha uburyo bwo kwemeza umwirondoro kabiri niba buhari. Buri gihe genzura ibikorwa bya konti yawe kugira ngo umenye niba nta mafaranga yibwe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Using digital banking requires caution. You must protect your password and PIN. Never share your confidential account details with anyone. Use two-factor authentication when available. Always monitor your account activities to detect any unauthorized transactions promptly.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_742013c9_q",
+   "label_rw": "Imicungire y'Imari mu Bigo Biciriritse",
+   "label_en": "SME Financial Management",
+   "patterns_en": [
+    "Why is financial management important?",
+    "How can you track cash inflows and outflows?",
+    "How does a budget help a business?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma imicungire y'imari ari ngombwa?",
+    "Ni gute wafata neza amafaranga yinjira n'asohoka?",
+    "Ese ingengo y'imari ifasha gute ubucuruzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imicungire y'imari ni ngombwa ku bigo biciriritse kugira ngo bikore neza. Bisaba gucunga neza amafaranga yinjira n'asohoka no gutegura ingengo y'imari. Ibyo bifasha sosiyete kwishyura imyenda nogukomeza gukora mu gihe kirekire.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial management is essential for small and medium enterprises to operate successfully. It requires properly tracking cash inflows and outflows and preparing budgets. This helps the business pay debts and remain sustainable over the long term.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
   }
  ],
  "knowledge": [
@@ -18713,6 +18833,105 @@
     "inyenyeri",
     "ikirere",
     "amateka"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_4c1fbdba",
+   "category": "finance",
+   "title_rw": "Ubumenyi bw'Imari ku Bana",
+   "title_en": "Financial Literacy for Children",
+   "summary_rw": "Ubumenyi bw'imari bufasha abana gusobanukirwa akamaro ko kuzigama no gucunga amafaranga bakiri bato. Kwigisha abana gutandukanya ibyo bakeneye n'ibyo bifuza bituma bagira imyitwarire myiza y'imari mu gihe kizaza.",
+   "summary_en": "Financial literacy helps children understand the importance of saving and managing money at an early age. Teaching kids to distinguish between needs and wants helps them develop good financial habits for the future.",
+   "keywords": [
+    "imari",
+    "finance",
+    "ubumenyi",
+    "literacy",
+    "kuzigama",
+    "saving",
+    "abana",
+    "children"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_4ee2373c",
+   "category": "finance",
+   "title_rw": "Inkunga y'Abaturage n'Inguzanyo z'Abantu ku Bandi",
+   "title_en": "Crowdfunding and Peer-to-Peer Lending",
+   "summary_rw": "Inkunga y'abaturage ni uburyo bwo gukusanya amafaranga mu bantu benshi bifashishije interineti kugira ngo bashyigikire umushinga cyangwa igitekerezo. Inguzanyo z'abantu ku bandi zihuza abashaka inguzanyo n'abatanga amafaranga nta kigo cya banki kigiye hagati. Ubu buryo bufasha abantu kubona amafaranga mu buryo bworoshye.",
+   "summary_en": "Crowdfunding is a method of raising money from a large number of people, usually via the internet, to support a project or idea. Peer-to-peer lending connects borrowers directly with lenders without using a traditional bank as an intermediary. These methods generally help individuals and small businesses access alternative financing.",
+   "keywords": [
+    "inkunga",
+    "inguzanyo",
+    "amafaranga",
+    "ubucuruzi",
+    "interineti",
+    "crowdfunding",
+    "finance"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_bdbc2b02",
+   "category": "finance",
+   "title_rw": "Ubumenyi bw'Imari ku Bagore b'Abacuruzi",
+   "title_en": "Financial Literacy for Women Entrepreneurs",
+   "summary_rw": "Ubumenyi bw'imari bufasha abagore b'abacuruzi gucunga neza amafaranga yabo. Bwigisha uko bakora ingengo y'imari, uko bizigama, n'uko basaba inguzanyo. Ibi bituma ubucuruzi bwabo bwiyongera kandi bugateza imbere imiryango yabo.",
+   "summary_en": "Financial literacy helps women entrepreneurs manage their money effectively. It teaches budgeting, saving, and how to access loans. This knowledge helps their businesses grow and improves the well-being of their families.",
+   "keywords": [
+    "imari",
+    "ubucuruzi",
+    "abagore",
+    "ubumenyi",
+    "finance",
+    "business",
+    "women",
+    "entrepreneurship"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_10cce9a0",
+   "category": "finance",
+   "title_rw": "Umutekano w'Amakuru y'Imari mu Ikoranabuhanga",
+   "title_en": "Personal Cybersecurity in Digital Banking",
+   "summary_rw": "Gukoresha ikoranabuhanga ryo muri banki bisaba kwitonda. Ugomba kurinda ijambo ry'ibanga ryawe. Ntugasangize umuntu n'umwe amakuru y'ingenzi ya konti yawe. Koresha uburyo bwo kwemeza umwirondoro kabiri niba buhari. Buri gihe genzura ibikorwa bya konti yawe kugira ngo umenye niba nta mafaranga yibwe.",
+   "summary_en": "Using digital banking requires caution. You must protect your password and PIN. Never share your confidential account details with anyone. Use two-factor authentication when available. Always monitor your account activities to detect any unauthorized transactions promptly.",
+   "keywords": [
+    "umutekano",
+    "ikoranabuhanga",
+    "banki",
+    "ijambo ry'ibanga",
+    "security",
+    "digital banking",
+    "password",
+    "finance"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_742013c9",
+   "category": "finance",
+   "title_rw": "Imicungire y'Imari mu Bigo Biciriritse",
+   "title_en": "SME Financial Management",
+   "summary_rw": "Imicungire y'imari ni ngombwa ku bigo biciriritse kugira ngo bikore neza. Bisaba gucunga neza amafaranga yinjira n'asohoka no gutegura ingengo y'imari. Ibyo bifasha sosiyete kwishyura imyenda nogukomeza gukora mu gihe kirekire.",
+   "summary_en": "Financial management is essential for small and medium enterprises to operate successfully. It requires properly tracking cash inflows and outflows and preparing budgets. This helps the business pay debts and remain sustainable over the long term.",
+   "keywords": [
+    "imari",
+    "finance",
+    "ubucuruzi",
+    "business",
+    "ingengo y'imari",
+    "budget",
+    "amafaranga",
+    "money"
    ],
    "auto": true,
    "taught": "2026-11-30"
