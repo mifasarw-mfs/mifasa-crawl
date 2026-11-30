@@ -9752,6 +9752,102 @@
    ],
    "auto": true,
    "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_cca5217a_q",
+   "label_rw": "Gushya kw'uruhu bitewe n'imiti",
+   "label_en": "Chemical burns and acid safety",
+   "patterns_en": [
+    "what should you do if chemicals burn your skin?",
+    "why is protective gear important when handling chemicals?",
+    "what are the steps to take after acid exposure?"
+   ],
+   "patterns_rw": [
+    "wakora iki iyo umuti utwitse uruhu?",
+    "kuki ari ngombwa kwambara ubwirinzi ukoresha imiti?",
+    "wakora iki niba aside iguye mu maso?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imiti ikomeye nka aside ishobora gutwika uruhu igihe ihuye narwo. Mu gihe bibaye, ugomba gukaraba aho byafashe n'amazi menshi mu gihe cy'iminota mirongo itari mike. Ugomba kwirinda ko umuti winjira mu maso cyangwa ngo uhumeke imyuka yayo. Kwambara ibikoresho by'ubwirinzi ni ngombwa mu gihe ukoresha imiti.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Strong chemicals like acids can cause severe burns upon contact with skin. In case of exposure, rinse the affected area with plenty of water for several minutes. Avoid getting chemicals in the eyes or inhaling their fumes. Wearing protective equipment is essential when handling hazardous chemicals.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_4e95b435_q",
+   "label_rw": "Ubwirinzi mu buhinzi n'imashini ziremereye",
+   "label_en": "Safety around heavy machinery and agriculture tools",
+   "patterns_en": [
+    "What should be considered when using agricultural machinery?",
+    "How can a person prevent accidents caused by farming tools?",
+    "What clothing is appropriate for farm workers?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyitonderwa mu gukoresha imashini z'ubuhinzi?",
+    "Ni gute umuntu yirindaimpanuka ziterwa n'ibikoresho by'ubuhinzi?",
+    "Ni izihe myenda ikwiye abakozi b'ubuhinzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gukoresha imashini ziremereye n'ibikoresho by'ubuhinzi bisaba ubwirinzi budasanzwe. Abakozi bagomba kwambara imyenda ikwiye idashobora gufatwa n'imashini. Bagomba kandi kwitaza ibice byose byegeranye n'ibyuma bikora kugira ngo birindeimpanuka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Using heavy machinery and agriculture tools requires special safety measures. Workers must wear appropriate clothing that cannot get caught in moving parts. They should also maintain a safe distance from active mechanical components to prevent accidents.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_59d8eb51_q",
+   "label_rw": "Ubwirinzi bw'umugenzi mu modoka rusange",
+   "label_en": "Passenger safety in public transport",
+   "patterns_en": [
+    "What should a passenger do to stay safe?",
+    "Is wearing a seatbelt important?",
+    "How should we behave in public transport?"
+   ],
+   "patterns_rw": [
+    "Ni iki umugenzi yakora kugira ngo agire umutekano?",
+    "Ese kwambara umukand'umutekano ni ngombwa?",
+    "Ni gute twitwara mu modoka rusange?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Abagenzi mu modoka rusange bagomba kwicara neza kandi bakagana aho banyura hateganijwe. Ni byiza ko buri mugenzi yica umukand'umutekano niba uhari. Kwitondera ibintu byawe no kumvira amategeko y'abashinzwe umutekano bifasha mu rugendo rutekanye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Passengers in public transport should sit properly and use designated entry and exit points. It is advisable to wear a seatbelt when available. Being aware of your belongings and following safety instructions helps ensure a safe journey.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_6ebe53e7_q",
+   "label_rw": "Kwirinda Inkangu",
+   "label_en": "Landslide Safety",
+   "patterns_en": [
+    "What causes landslides?",
+    "How can we prevent landslides?",
+    "Which areas are most prone to landslides?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyateza inkangu?",
+    "Twirinda dute inkangu?",
+    "Ni he hantu hagaragara inkangu cyane?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Inkangu n'imyigaruko yazo zishobora kwirindwa. Mu gihe cy'imvura nyinshi, abantu batuye mu manegeka cyangwa ahantu hahanamye bagomba kwimuka. Ni ngombwa gutera ibiti no gucukura imiringoti y'amazi kugira ngo ubutaka budasenyuka. Ubutegetsi bushyiraho ingamba zo kumenyesha abaturage mbere y'uko ibiza biba.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Landslides and their impacts can be mitigated. During heavy rains, people living in high-risk or steep areas should relocate. It is important to plant trees and dig drainage channels to prevent soil erosion. Authorities implement early warning systems to inform residents before disasters occur.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
   }
  ],
  "knowledge": [
@@ -17794,6 +17890,86 @@
     "treading water",
     "umupira",
     "sports"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_cca5217a",
+   "category": "safety",
+   "title_rw": "Gushya kw'uruhu bitewe n'imiti",
+   "title_en": "Chemical burns and acid safety",
+   "summary_rw": "Imiti ikomeye nka aside ishobora gutwika uruhu igihe ihuye narwo. Mu gihe bibaye, ugomba gukaraba aho byafashe n'amazi menshi mu gihe cy'iminota mirongo itari mike. Ugomba kwirinda ko umuti winjira mu maso cyangwa ngo uhumeke imyuka yayo. Kwambara ibikoresho by'ubwirinzi ni ngombwa mu gihe ukoresha imiti.",
+   "summary_en": "Strong chemicals like acids can cause severe burns upon contact with skin. In case of exposure, rinse the affected area with plenty of water for several minutes. Avoid getting chemicals in the eyes or inhaling their fumes. Wearing protective equipment is essential when handling hazardous chemicals.",
+   "keywords": [
+    "imiti",
+    "aside",
+    "ubwirinzi",
+    "gushya",
+    "amazi",
+    "safety",
+    "chemicals",
+    "acid"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_4e95b435",
+   "category": "safety",
+   "title_rw": "Ubwirinzi mu buhinzi n'imashini ziremereye",
+   "title_en": "Safety around heavy machinery and agriculture tools",
+   "summary_rw": "Gukoresha imashini ziremereye n'ibikoresho by'ubuhinzi bisaba ubwirinzi budasanzwe. Abakozi bagomba kwambara imyenda ikwiye idashobora gufatwa n'imashini. Bagomba kandi kwitaza ibice byose byegeranye n'ibyuma bikora kugira ngo birindeimpanuka.",
+   "summary_en": "Using heavy machinery and agriculture tools requires special safety measures. Workers must wear appropriate clothing that cannot get caught in moving parts. They should also maintain a safe distance from active mechanical components to prevent accidents.",
+   "keywords": [
+    "ubwirinzi",
+    "safety",
+    "imashini",
+    "machinery",
+    "ubuhinzi",
+    "agriculture",
+    "impanuka",
+    "accidents"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_59d8eb51",
+   "category": "safety",
+   "title_rw": "Ubwirinzi bw'umugenzi mu modoka rusange",
+   "title_en": "Passenger safety in public transport",
+   "summary_rw": "Abagenzi mu modoka rusange bagomba kwicara neza kandi bakagana aho banyura hateganijwe. Ni byiza ko buri mugenzi yica umukand'umutekano niba uhari. Kwitondera ibintu byawe no kumvira amategeko y'abashinzwe umutekano bifasha mu rugendo rutekanye.",
+   "summary_en": "Passengers in public transport should sit properly and use designated entry and exit points. It is advisable to wear a seatbelt when available. Being aware of your belongings and following safety instructions helps ensure a safe journey.",
+   "keywords": [
+    "ubwirinzi",
+    "umugenzi",
+    "modoka",
+    "rusange",
+    "safety",
+    "passenger",
+    "bus",
+    "transport"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_6ebe53e7",
+   "category": "safety",
+   "title_rw": "Kwirinda Inkangu",
+   "title_en": "Landslide Safety",
+   "summary_rw": "Inkangu n'imyigaruko yazo zishobora kwirindwa. Mu gihe cy'imvura nyinshi, abantu batuye mu manegeka cyangwa ahantu hahanamye bagomba kwimuka. Ni ngombwa gutera ibiti no gucukura imiringoti y'amazi kugira ngo ubutaka budasenyuka. Ubutegetsi bushyiraho ingamba zo kumenyesha abaturage mbere y'uko ibiza biba.",
+   "summary_en": "Landslides and their impacts can be mitigated. During heavy rains, people living in high-risk or steep areas should relocate. It is important to plant trees and dig drainage channels to prevent soil erosion. Authorities implement early warning systems to inform residents before disasters occur.",
+   "keywords": [
+    "inkangu",
+    "landslide",
+    "umutekano",
+    "safety",
+    "imvura",
+    "rain",
+    "ubutaka",
+    "soil"
    ],
    "auto": true,
    "taught": "2026-11-30"
