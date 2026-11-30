@@ -5,8 +5,17 @@
     <link>https://mifasarw.neocities.org/</link>
     <description>Inkuru zigezweho mu Rwanda no ku Isi, na Video za MIFASARW.</description>
     <language>rw</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:33:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:50:11 GMT</lastBuildDate>
     <atom:link href="https://mifasarw.neocities.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BBC funding must be 'fair to everyone', PM says after licence fee speculation</title>
+      <link>https://mifasarw.neocities.org/s/MN202611_1wa4quuxnbo.html</link>
+      <guid isPermaLink="true">https://mifasarw.neocities.org/s/MN202611_1wa4quuxnbo.html</guid>
+      <pubDate>Mon, 30 Nov 2026 17:50:11 GMT</pubDate>
+      <category>entertainment</category>
+      <description>There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix. (Source: BBC Entertainment)</description>
+      <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebb1/live/9882fbc0-ecb6-11f1-8c26-c73f200610dd.jpg"/>
+    </item>
     <item>
       <title>East Midlands Railway to enter public ownership in May</title>
       <link>https://mifasarw.neocities.org/s/MN202611_ds8ihk1eye.html</link>
@@ -22,7 +31,7 @@
       <guid isPermaLink="true">https://mifasarw.neocities.org/s/MN202611_ecb44a73i0.html</guid>
       <pubDate>Mon, 30 Nov 2026 17:24:26 GMT</pubDate>
       <category>sports</category>
-      <description>Manchester City write to the Premier League referees' body to complain about five incidents during Sunday's draw with Arsenal. (Source: BBC Football)</description>
+      <description>Manchester City write to the Premier League referees' body to complain about five incidents during Sunday's draw against Arsenal. (Source: BBC Football)</description>
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg"/>
     </item>
     <item>
@@ -531,15 +540,6 @@
       <category>world</category>
       <description>The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map. (Source: BBC World)</description>
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg"/>
-    </item>
-    <item>
-      <title>Powerful Alaska earthquake prompts brief tsunami warning</title>
-      <link>https://mifasarw.neocities.org/s/MN202611_prkc9wd8qq.html</link>
-      <guid isPermaLink="true">https://mifasarw.neocities.org/s/MN202611_prkc9wd8qq.html</guid>
-      <pubDate>Mon, 30 Nov 2026 09:52:09 GMT</pubDate>
-      <category>world</category>
-      <description>The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live. (Source: BBC World)</description>
-      <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e0a/live/cc649670-eca1-11f1-b49d-d3d9eece4b14.jpg"/>
     </item>
   </channel>
 </rss>
