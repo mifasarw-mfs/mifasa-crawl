@@ -1,5 +1,25 @@
 [
  {
+  "id": "crawl_1wa4quu",
+  "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
+  "summary": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix.",
+  "link": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno?at_medium=RSS&at_campaign=rss",
+  "url": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno?at_medium=RSS&at_campaign=rss",
+  "date": "2026-11-30T17:50:11.000Z",
+  "source": "BBC Entertainment",
+  "category": "entertainment",
+  "lang": "en",
+  "keywords": [
+   "BBC Entertainment",
+   "entertainment"
+  ],
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebb1/live/9882fbc0-ecb6-11f1-8c26-c73f200610dd.jpg",
+  "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebb1/live/9882fbc0-ecb6-11f1-8c26-c73f200610dd.jpg",
+  "title_en": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
+  "summary_en": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix.",
+  "share_id": "MN202611_1wa4quuxnbo"
+ },
+ {
   "id": "crawl_ds8ihk",
   "title": "East Midlands Railway to enter public ownership in May",
   "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
@@ -22,7 +42,7 @@
  {
   "id": "crawl_ecb44a",
   "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
-  "summary": "Manchester City write to the Premier League referees' body to complain about five incidents during Sunday's draw with Arsenal.",
+  "summary": "Manchester City write to the Premier League referees' body to complain about five incidents during Sunday's draw against Arsenal.",
   "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
   "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
   "date": "2026-11-30T17:24:26.000Z",
@@ -36,7 +56,7 @@
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
   "title_en": "Man City contact Pro Ref over five incidents in Arsenal draw",
-  "summary_en": "Manchester City write to the Premier League referees' body to complain about five incidents during Sunday's draw with Arsenal.",
+  "summary_en": "Manchester City write to the Premier League referees' body to complain about five incidents during Sunday's draw against Arsenal.",
   "share_id": "MN202611_ecb44a73i0"
  },
  {
@@ -16826,25 +16846,5 @@
   "title_en": "Mass badger cull ruled out by Welsh government after speculation",
   "summary_en": "Plaid Cymru ministers rule out mass badger cull as part of new plans to tackle bovine tuberculosis.",
   "share_id": "MN202611_11eycehr8vb"
- },
- {
-  "id": "crawl_22go08",
-  "title": "Car bomb tears through Colombian city wounding more than 20",
-  "summary": "The explosion is the latest in a string of attacks on buildings housing the security forces and government offices.",
-  "link": "https://www.bbc.co.uk/news/articles/cjqlq2n4np7do?at_medium=RSS&at_campaign=rss",
-  "url": "https://www.bbc.co.uk/news/articles/cjqlq2n4np7do?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-24T11:45:52.000Z",
-  "source": "BBC World",
-  "category": "world",
-  "lang": "en",
-  "keywords": [
-   "BBC World",
-   "world"
-  ],
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17c0/live/f8f77110-e811-11f1-99a1-253766e7ad8b.jpg",
-  "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17c0/live/f8f77110-e811-11f1-99a1-253766e7ad8b.jpg",
-  "title_en": "Car bomb tears through Colombian city wounding more than 20",
-  "summary_en": "The explosion is the latest in a string of attacks on buildings housing the security forces and government offices.",
-  "share_id": "MN202611_22go08dmg6"
  }
 ]
