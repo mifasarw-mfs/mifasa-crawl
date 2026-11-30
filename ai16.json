@@ -9968,6 +9968,30 @@
    ],
    "auto": true,
    "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_5c5040ae_q",
+   "label_rw": "Imbonerahamwe n'Imibare ndakumirwa",
+   "label_en": "Matrices and Determinants",
+   "patterns_en": [
+    "What is a matrix in mathematics?",
+    "How is a determinant calculated?",
+    "What are matrices used for?"
+   ],
+   "patterns_rw": [
+    "Imbonerahamwe ni iki mu mibare?",
+    "Imibare ndakumirwa ibarwa ite?",
+    "Imbonerahamwe zikoreshwa mu ki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imbonerahamwe ni urutonde rw'imibare ruri mu nkingi n'imirongo. Imibare ndakumirwa ni umubare wihariye ushobora kubarwa ku mbonerahamwe ifite imirongo ingana n'inkingi. Ibi bikoreshwa mu gukemura ibibazo by'imibare ihuriweho.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A matrix is a rectangular array of numbers arranged in rows and columns. A determinant is a special scalar value that can be computed from a square matrix. These concepts are used to solve systems of linear equations.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
   }
  ],
  "knowledge": [
@@ -18186,6 +18210,26 @@
     "kinyarwanda",
     "ururimi",
     "language"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_5c5040ae",
+   "category": "math",
+   "title_rw": "Imbonerahamwe n'Imibare ndakumirwa",
+   "title_en": "Matrices and Determinants",
+   "summary_rw": "Imbonerahamwe ni urutonde rw'imibare ruri mu nkingi n'imirongo. Imibare ndakumirwa ni umubare wihariye ushobora kubarwa ku mbonerahamwe ifite imirongo ingana n'inkingi. Ibi bikoreshwa mu gukemura ibibazo by'imibare ihuriweho.",
+   "summary_en": "A matrix is a rectangular array of numbers arranged in rows and columns. A determinant is a special scalar value that can be computed from a square matrix. These concepts are used to solve systems of linear equations.",
+   "keywords": [
+    "imbonerahamwe",
+    "imibare",
+    "imirongo",
+    "inkingi",
+    "matrix",
+    "determinant",
+    "equations",
+    "math"
    ],
    "auto": true,
    "taught": "2026-11-30"
