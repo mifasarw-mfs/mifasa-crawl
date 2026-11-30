@@ -9848,6 +9848,126 @@
    ],
    "auto": true,
    "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_bac81825_q",
+   "label_rw": "Inshingiro z'amajwi n'imisakuzo mu Kinyarwanda",
+   "label_en": "Kinyarwanda tonal patterns and pitch accent",
+   "patterns_en": [
+    "What causes tone differences in Kinyarwanda?",
+    "Is Kinyarwanda a tonal language?",
+    "How does pitch accent change in a sentence?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera itandukaniro ry'amajwi mu Kinyarwanda?",
+    "Ese Kinyarwanda ni ururimi rw'amajwi?",
+    "Imisakuzo ihinduka itate mu nteruro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kinyarwanda ni ururimi rw'amajwi. Buri ijambo rifite ijwi ryo hejuru cyangwa ryo hepansi. Ibi bigena ubusobanuro bw'amagambo mu buryo butandukanye. Imisakuzo ihinduka bitewe n'aho ijambo riherereye mu nteruro.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Kinyarwanda is a tonal language. Every word features high or low tones. These pitch patterns often distinguish word meanings. The accent can change depending on the word's position in a sentence.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_3b404120_q",
+   "label_rw": "Uduvugo n'ubusobanuro bw'ibintu mu Kinyarwanda",
+   "label_en": "Kinyarwanda ideophones and interjections",
+   "patterns_en": [
+    "What are ideophones in Kinyarwanda?",
+    "How do descriptive words help in communication?",
+    "Where are these expressions used?"
+   ],
+   "patterns_rw": [
+    "Uduvugo ni iki mu Kinyarwanda?",
+    "Ese ubusobanuro bw'ibintu bufasha iki?",
+    "Ni gute amagambo y'ubuvugo akoreshwa?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Uduvugo n'ubusobanuro bw'ibintu ni amagambo akoreshwa mu Kinyarwanda kugira ngo asobanure ibikorwa cyangwa imiterere y'ibintu mu buryo bwihuse kandi bunoze. Aya magambo afasha mu kugaragaza amajwi cyangwa isura y'ibintu bidasanzwe mu mvugo y'abaturage.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Ideophones and interjections are words used in Kinyarwanda to describe actions or states of objects quickly and vividly. These words help express sounds or visual characteristics of things in daily communication.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_cff3ac9c_q",
+   "label_rw": "Ubwaguzi bw'inshingiro mu Kinyarwanda",
+   "label_en": "Verb extensions in Kinyarwanda",
+   "patterns_en": [
+    "What are verb extensions in Kinyarwanda?",
+    "How do stative verb extensions function?",
+    "What is the role of applicative extensions in Kinyarwanda grammar?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyitwa ubwaguzi bw'inshinga mu Kinyarwanda?",
+    "Inshinga z'imimerere zikora gute mu Kinyarwanda?",
+    "Ubwaguzi bwihuriweho bufasha mu ki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kinyarwanda ni ururimi rwa Niger-Congo rukoresha ibimenyetso by'inyongera ku nshinga kugira ngo zihindure ubusobanuro. Inshinga z'imimerere zigaragaza uko ikintu kiri cyangwa imiterere yacyo. Inshinga zihuriweho cyangwa se izisobanura aho cyangwa icyo igikorwa cyakoreweho zifasha kuvuga ko igikorwa cyakozwe hagamijwe ikintu runaka cyangwa hifashishijwe igikoresho.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Kinyarwanda is a Niger-Congo language that uses suffixes on verbs to modify their basic meanings. Stative extensions typically indicate a state or condition of the subject. Applicative extensions generally introduce a new argument to the verb, such as a location, beneficiary, or instrument associated with the action.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_c3cca46c_q",
+   "label_rw": "Amashami y'aho n'impinota zaho mu Kinyarwanda",
+   "label_en": "Locative noun classes and suffixes in Kinyarwanda",
+   "patterns_en": [
+    "What are the locative classes in Kinyarwanda?",
+    "How are locative suffixes used in Kinyarwanda?",
+    "Which noun classes represent locations in Kinyarwanda?"
+   ],
+   "patterns_rw": [
+    "Amashami y'aho mu Kinyarwanda ni ayahe?",
+    "Class 16 mu Kinyarwanda ikoreshwa ryari?",
+    "Ni gute ibibanza bigaragazwa mu Kinyarwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kinyarwanda gifite amashami y'aho atatu yihariye ari yo 16, 17, na 18. Aya mashami agaragaza aho ikintu kiri cyangwa aho kiva. Akoresha impinota nk'aho, iyo, na hano. Izi mpfashanyo zifasha kuvuga aho ibintu biherereye mu buryo bwuzuye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Kinyarwanda features three specific locative noun classes known as classes 16, 17, and 18. These classes indicate the location of an entity or where it comes from. They utilize suffixes and prefixes to express spatial relations clearly, helping speakers describe exact positions and directions.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_fd93eebe_q",
+   "label_rw": "Imibare mu Kinyarwanda",
+   "label_en": "Numerals in Kinyarwanda",
+   "patterns_en": [
+    "What is the difference between cardinal and ordinal numbers?",
+    "Where do basic numbers start in Kinyarwanda?",
+    "What are ordinal numbers used for?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitandukanya imibare y'ibanze n'urutonde?",
+    "Imibare mu Kinyarwanda itangirira kuri hehe?",
+    "Ese urutonde rw'imibare rukoreshwa mu ki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imibare y'ibanze mu Kinyarwanda itangirira kuri rimwe kugera ku icyenda. Urutonde rw'imibare rukoreshwa mu kugaragaza isano cyangwa umwanya w'intu ku murongo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Basic numerals in Kinyarwanda start from one to nine. Ordinal numbers are typically used to show position or order in a sequence.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
   }
  ],
  "knowledge": [
@@ -17970,6 +18090,102 @@
     "rain",
     "ubutaka",
     "soil"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_bac81825",
+   "category": "language",
+   "title_rw": "Inshingiro z'amajwi n'imisakuzo mu Kinyarwanda",
+   "title_en": "Kinyarwanda tonal patterns and pitch accent",
+   "summary_rw": "Kinyarwanda ni ururimi rw'amajwi. Buri ijambo rifite ijwi ryo hejuru cyangwa ryo hepansi. Ibi bigena ubusobanuro bw'amagambo mu buryo butandukanye. Imisakuzo ihinduka bitewe n'aho ijambo riherereye mu nteruro.",
+   "summary_en": "Kinyarwanda is a tonal language. Every word features high or low tones. These pitch patterns often distinguish word meanings. The accent can change depending on the word's position in a sentence.",
+   "keywords": [
+    "inyandiko",
+    "amajwi",
+    "ururimi",
+    "kinyarwanda",
+    "grammar",
+    "tone",
+    "pitch",
+    "language"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_3b404120",
+   "category": "language",
+   "title_rw": "Uduvugo n'ubusobanuro bw'ibintu mu Kinyarwanda",
+   "title_en": "Kinyarwanda ideophones and interjections",
+   "summary_rw": "Uduvugo n'ubusobanuro bw'ibintu ni amagambo akoreshwa mu Kinyarwanda kugira ngo asobanure ibikorwa cyangwa imiterere y'ibintu mu buryo bwihuse kandi bunoze. Aya magambo afasha mu kugaragaza amajwi cyangwa isura y'ibintu bidasanzwe mu mvugo y'abaturage.",
+   "summary_en": "Ideophones and interjections are words used in Kinyarwanda to describe actions or states of objects quickly and vividly. These words help express sounds or visual characteristics of things in daily communication.",
+   "keywords": [
+    "uduvugo",
+    "kinyarwanda",
+    "amagambo",
+    "imvugo",
+    "ideophones",
+    "interjections",
+    "language"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_cff3ac9c",
+   "category": "language",
+   "title_rw": "Ubwaguzi bw'inshingiro mu Kinyarwanda",
+   "title_en": "Verb extensions in Kinyarwanda",
+   "summary_rw": "Kinyarwanda ni ururimi rwa Niger-Congo rukoresha ibimenyetso by'inyongera ku nshinga kugira ngo zihindure ubusobanuro. Inshinga z'imimerere zigaragaza uko ikintu kiri cyangwa imiterere yacyo. Inshinga zihuriweho cyangwa se izisobanura aho cyangwa icyo igikorwa cyakoreweho zifasha kuvuga ko igikorwa cyakozwe hagamijwe ikintu runaka cyangwa hifashishijwe igikoresho.",
+   "summary_en": "Kinyarwanda is a Niger-Congo language that uses suffixes on verbs to modify their basic meanings. Stative extensions typically indicate a state or condition of the subject. Applicative extensions generally introduce a new argument to the verb, such as a location, beneficiary, or instrument associated with the action.",
+   "keywords": [
+    "kinyarwanda",
+    "grammar",
+    "verbs",
+    "extensions",
+    "niger-congo",
+    "ubwaguzi",
+    "inshinga"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_c3cca46c",
+   "category": "language",
+   "title_rw": "Amashami y'aho n'impinota zaho mu Kinyarwanda",
+   "title_en": "Locative noun classes and suffixes in Kinyarwanda",
+   "summary_rw": "Kinyarwanda gifite amashami y'aho atatu yihariye ari yo 16, 17, na 18. Aya mashami agaragaza aho ikintu kiri cyangwa aho kiva. Akoresha impinota nk'aho, iyo, na hano. Izi mpfashanyo zifasha kuvuga aho ibintu biherereye mu buryo bwuzuye.",
+   "summary_en": "Kinyarwanda features three specific locative noun classes known as classes 16, 17, and 18. These classes indicate the location of an entity or where it comes from. They utilize suffixes and prefixes to express spatial relations clearly, helping speakers describe exact positions and directions.",
+   "keywords": [
+    "kinyarwanda",
+    "grammar",
+    "locative",
+    "classes",
+    "suffixes",
+    "indimi",
+    "languages"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_fd93eebe",
+   "category": "language",
+   "title_rw": "Imibare mu Kinyarwanda",
+   "title_en": "Numerals in Kinyarwanda",
+   "summary_rw": "Imibare y'ibanze mu Kinyarwanda itangirira kuri rimwe kugera ku icyenda. Urutonde rw'imibare rukoreshwa mu kugaragaza isano cyangwa umwanya w'intu ku murongo.",
+   "summary_en": "Basic numerals in Kinyarwanda start from one to nine. Ordinal numbers are typically used to show position or order in a sequence.",
+   "keywords": [
+    "imibare",
+    "numerals",
+    "urutonde",
+    "sequence",
+    "kinyarwanda",
+    "ururimi",
+    "language"
    ],
    "auto": true,
    "taught": "2026-11-30"
