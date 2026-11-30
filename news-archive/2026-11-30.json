@@ -1,7 +1,27 @@
 {
  "day": "2026-11-30",
- "count": 15,
+ "count": 16,
  "articles": [
+  {
+   "id": "crawl_1isj15m",
+   "title": "Kim Jong Un agiye kugirira uruzinduko mu Bushinwa – bivugwa n'ibitangazamakuru bya leta",
+   "summary": "Uru ruzinduko rwaba rubaye inama inama ya kabiri Kim agiranye na Xi muri uyu mwaka, nyuma yuko Xi agiriye uruzinduko i Pyongyang muri Kamena (6).",
+   "link": "https://www.bbc.co.uk/gahuza/live/cw3dgnke11j7t?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/gahuza/live/cw3dgnke11j7t?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T04:56:54.045Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c2f/live/f9d9aa40-ec70-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c2f/live/f9d9aa40-ec70-11f1-a094-5fdc692f3e33.jpg",
+   "title_rw": "Kim Jong Un agiye kugirira uruzinduko mu Bushinwa – bivugwa n'ibitangazamakuru bya leta",
+   "summary_rw": "Uru ruzinduko rwaba rubaye inama inama ya kabiri Kim agiranye na Xi muri uyu mwaka, nyuma yuko Xi agiriye uruzinduko i Pyongyang muri Kamena (6).",
+   "share_id": "MN202611_1isj15mbm9k"
+  },
   {
    "id": "crawl_w7f2c2",
    "title": "In Rwanda, Free HIV/AIDS Prevention Drug Is Rolled Out Nationwide",
@@ -308,5 +328,5 @@
    "share_id": "MN202611_153u3xqn0ek"
   }
  ],
- "updated": "2026-11-30T03:33:33.228Z"
+ "updated": "2026-11-30T04:58:10.357Z"
 }
