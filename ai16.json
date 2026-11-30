@@ -9992,6 +9992,102 @@
    ],
    "auto": true,
    "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_ebc81de9_q",
+   "label_rw": "Gukora no Kubika Ubwatsi bw'Amatungo bwumye (Silaje)",
+   "label_en": "Silage Making and Preservation",
+   "patterns_en": [
+    "What is silage?",
+    "How is silage preserved?",
+    "Why is silage beneficial for livestock during the dry season?"
+   ],
+   "patterns_rw": [
+    "Silaje ni iki?",
+    "Ni gute ubwatsi bwa silaje bubikwa?",
+    "Kuki silaje ari nziza ku matungo mu gihe cy'izuba?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Silaje ni uburyo bwo kubika ubwatsi bw'amatungo kugira ngo buzaryoke kandi bufite intungamubiri mu gihe cy'izuba. Ubwatsi burakatwa, bugashyirwa mu rwobo cyangwa mu mifuka, bugapfunikwa neza ngo umwuka n'amazi bitinjiramo. Muri ubu buryo nta mwuka uba uhari, za bagiteri zibyaza aside zirakorera muri ubwo bwatsi zikabufasha kutabora.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Silage is a method of preserving fodder for livestock to ensure nutritious feed during the dry season. The forage is chopped, packed tightly into silos or bags, and sealed completely to exclude air and water. Under these anaerobic conditions, fermentation by lactic acid bacteria preserves the forage and prevents spoilage.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_6ad5a08c_q",
+   "label_rw": "Gufata Nitrogen mu Butaka binyuze mu Bimera",
+   "label_en": "Biological Nitrogen Fixation",
+   "patterns_en": [
+    "How does biological nitrogen fixation work?",
+    "Which plants help fix nitrogen in the soil?",
+    "Why is nitrogen important for plants?"
+   ],
+   "patterns_rw": [
+    "Gufata nitrogen mu butaka bikorwa bite?",
+    "Ni ayahe matungo cyangwa ibimera bifasha gufata nitrogen?",
+    "Kuki nitrogen ari ingenzi ku bimera?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gufata nitrogen ni uburyo ibimera bimwe na bimwe, cyane cyane ibinyamisogwe, bikorana na bagiteri kugira ngo zikure nitrogen mu kirere ziyihindure ifumbire mu butaka. Ibi bituma ubutaka bugira intungamubiri zifasha ibimera gukura neza ntafumbire y'imiti ikoreshejwe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Biological nitrogen fixation is a natural process where certain plants, especially legumes, work with bacteria to convert atmospheric nitrogen into nutrients in the soil. This process enriches the soil and helps plants grow well without synthetic fertilizers.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_32a5863d_q",
+   "label_rw": "Ingamba z'Ubuhinzi bushingiye ku Imvura",
+   "label_en": "Rainfed Farming Strategies",
+   "patterns_en": [
+    "What are rainfed farming strategies in Rwanda?",
+    "How do farmers control soil erosion?",
+    "Why is the timing of rainfall important in agriculture?"
+   ],
+   "patterns_rw": [
+    "Ni izihe ngamba z'ubuhinzi bushingiye ku imvura mu Rwanda?",
+    "Ni gute abahinzi barwanya isuri?",
+    "Kuki igihe cy'imvura ari ngombwa mu buhinzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubuhinzi bushingiye ku imvura bukoresha amazi y'imvura kugira ngo imyaka ikure. Mu Rwanda, abahinzi bitabira ingamba nko gufata amazi, kurwanya isuri, no gutera igihe gikwiye kugira ngo umusaruro wiyongere nubwo imvura ishobora guhindagurika.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Rainfed agriculture relies on natural precipitation for crop growth. In Rwanda, farmers use strategies such as water harvesting, soil erosion control, and optimal planting timing to increase yields despite variable rainfall patterns.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_3d619bef_q",
+   "label_rw": "Ubworozi bw'Inka z'Amata ku Rwego Ruto",
+   "label_en": "Small-scale Dairy Farming",
+   "patterns_en": [
+    "Why is small-scale dairy farming popular?",
+    "How do farmers care for their dairy cows?",
+    "What are the benefits of milk for families in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma ubworozi bw'inka z'amata bworohera abaturage?",
+    "Ni gute aborozi bita ku nka zabo?",
+    "Ese amata afasha iki imiryango mu Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubworozi bw'inka z'amata ku rwego ruto bufasha imiryango nyamwinshi mu Rwanda kubona amafaranga n'ibiribwa. Abarinzi b'inka bakoresha ubutaka butoya. Batanga ibiryo byiza kandi bakitondera ubuzima bw'inka kugira ngo zitange amata menshi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Small-scale dairy farming helps many families in Rwanda earn income and secure food using limited land. Farmers usually provide quality feed and monitor cow health to maintain high milk production.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
   }
  ],
  "knowledge": [
@@ -18230,6 +18326,86 @@
     "determinant",
     "equations",
     "math"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_ebc81de9",
+   "category": "agriculture",
+   "title_rw": "Gukora no Kubika Ubwatsi bw'Amatungo bwumye (Silaje)",
+   "title_en": "Silage Making and Preservation",
+   "summary_rw": "Silaje ni uburyo bwo kubika ubwatsi bw'amatungo kugira ngo buzaryoke kandi bufite intungamubiri mu gihe cy'izuba. Ubwatsi burakatwa, bugashyirwa mu rwobo cyangwa mu mifuka, bugapfunikwa neza ngo umwuka n'amazi bitinjiramo. Muri ubu buryo nta mwuka uba uhari, za bagiteri zibyaza aside zirakorera muri ubwo bwatsi zikabufasha kutabora.",
+   "summary_en": "Silage is a method of preserving fodder for livestock to ensure nutritious feed during the dry season. The forage is chopped, packed tightly into silos or bags, and sealed completely to exclude air and water. Under these anaerobic conditions, fermentation by lactic acid bacteria preserves the forage and prevents spoilage.",
+   "keywords": [
+    "silaje",
+    "ubwatsi",
+    "amatungo",
+    "ubuhinzi",
+    "silage",
+    "fodder",
+    "agriculture",
+    "livestock"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_6ad5a08c",
+   "category": "agriculture",
+   "title_rw": "Gufata Nitrogen mu Butaka binyuze mu Bimera",
+   "title_en": "Biological Nitrogen Fixation",
+   "summary_rw": "Gufata nitrogen ni uburyo ibimera bimwe na bimwe, cyane cyane ibinyamisogwe, bikorana na bagiteri kugira ngo zikure nitrogen mu kirere ziyihindure ifumbire mu butaka. Ibi bituma ubutaka bugira intungamubiri zifasha ibimera gukura neza ntafumbire y'imiti ikoreshejwe.",
+   "summary_en": "Biological nitrogen fixation is a natural process where certain plants, especially legumes, work with bacteria to convert atmospheric nitrogen into nutrients in the soil. This process enriches the soil and helps plants grow well without synthetic fertilizers.",
+   "keywords": [
+    "nitrogen",
+    "ubutaka",
+    "ibinyamisogwe",
+    "ifumbire",
+    "bagiteri",
+    "soil",
+    "legumes",
+    "fertilizer"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_32a5863d",
+   "category": "agriculture",
+   "title_rw": "Ingamba z'Ubuhinzi bushingiye ku Imvura",
+   "title_en": "Rainfed Farming Strategies",
+   "summary_rw": "Ubuhinzi bushingiye ku imvura bukoresha amazi y'imvura kugira ngo imyaka ikure. Mu Rwanda, abahinzi bitabira ingamba nko gufata amazi, kurwanya isuri, no gutera igihe gikwiye kugira ngo umusaruro wiyongere nubwo imvura ishobora guhindagurika.",
+   "summary_en": "Rainfed agriculture relies on natural precipitation for crop growth. In Rwanda, farmers use strategies such as water harvesting, soil erosion control, and optimal planting timing to increase yields despite variable rainfall patterns.",
+   "keywords": [
+    "ubuhinzi",
+    "imvura",
+    "isuri",
+    "umusaruro",
+    "agriculture",
+    "rainfall",
+    "farming",
+    "strategies"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_3d619bef",
+   "category": "agriculture",
+   "title_rw": "Ubworozi bw'Inka z'Amata ku Rwego Ruto",
+   "title_en": "Small-scale Dairy Farming",
+   "summary_rw": "Ubworozi bw'inka z'amata ku rwego ruto bufasha imiryango nyamwinshi mu Rwanda kubona amafaranga n'ibiribwa. Abarinzi b'inka bakoresha ubutaka butoya. Batanga ibiryo byiza kandi bakitondera ubuzima bw'inka kugira ngo zitange amata menshi.",
+   "summary_en": "Small-scale dairy farming helps many families in Rwanda earn income and secure food using limited land. Farmers usually provide quality feed and monitor cow health to maintain high milk production.",
+   "keywords": [
+    "ubworozi",
+    "dairy",
+    "inka",
+    "cows",
+    "amata",
+    "milk",
+    "u rwanda",
+    "rwanda"
    ],
    "auto": true,
    "taught": "2026-11-30"
