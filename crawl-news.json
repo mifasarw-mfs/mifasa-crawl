@@ -1,5 +1,31 @@
 [
  {
+  "id": "crawl_1xmnt2u",
+  "title": "Muganga wa pirate @pirate01 #genzcomedyshowkigali",
+  "summary": "Gen-z Comedy Show Iba Kabiri mu kwezi, IBERA CAMP KIGALI Gen-z Comedy show Hosts Rwandan Comedians twice a month in Kigali. Follow us on Instagram for Weekly Show updates https://instagram.com/gen_zcomedy_show",
+  "link": "https://www.youtube.com/shorts/2-3C4FD480I",
+  "url": "https://www.youtube.com/shorts/2-3C4FD480I",
+  "date": "2026-11-30T20:38:06.000Z",
+  "source": "Gen-Z Comedy Show YouTube",
+  "category": "entertainment",
+  "lang": "rw",
+  "keywords": [
+   "Gen-Z Comedy Show YouTube",
+   "entertainment",
+   "video"
+  ],
+  "video": {
+   "provider": "youtube",
+   "id": "2-3C4FD480I"
+  },
+  "type": "video",
+  "image": "https://i3.ytimg.com/vi/2-3C4FD480I/hqdefault.jpg",
+  "thumbnail": "https://i3.ytimg.com/vi/2-3C4FD480I/hqdefault.jpg",
+  "title_rw": "Muganga wa pirate @pirate01 #genzcomedyshowkigali",
+  "summary_rw": "Gen-z Comedy Show Iba Kabiri mu kwezi, IBERA CAMP KIGALI Gen-z Comedy show Hosts Rwandan Comedians twice a month in Kigali. Follow us on Instagram for Weekly Show updates https://instagram.com/gen_zcomedy_show",
+  "share_id": "MN202611_1xmnt2uzo9g"
+ },
+ {
   "id": "crawl_jdz1oi",
   "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
   "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
@@ -2703,12 +2729,12 @@
   "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
   "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
   "date": "2026-11-30T00:01:40.000Z",
-  "source": "BBC World",
-  "category": "world",
+  "source": "BBC Africa",
+  "category": "news",
   "lang": "en",
   "keywords": [
-   "BBC World",
-   "world"
+   "BBC Africa",
+   "news"
   ],
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a6c/live/0902e760-ec9a-11f1-a094-5fdc692f3e33.jpg",
   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a6c/live/0902e760-ec9a-11f1-a094-5fdc692f3e33.jpg",
@@ -16856,25 +16882,5 @@
   "title_en": "Defender Heaven open to leaving Man Utd",
   "summary_en": "Manchester United defender Ayden Heaven is open to a loan move in January amid concerns over his game time as his side battles in the Premier League relegation zone.",
   "share_id": "MN202611_1hfl73yd4ik"
- },
- {
-  "id": "crawl_1otuxas",
-  "title": "Cas rules Senegal are Afcon 2025 champions",
-  "summary": "Ian Williams from BBC Sport Africa explains how Senegal have been reinstated as Africa Cup of Nations champions ten months after the game was played.",
-  "link": "https://www.bbc.co.uk/sport/football/videos/c623jgkvly7xo?at_medium=RSS&at_campaign=rss",
-  "url": "https://www.bbc.co.uk/sport/football/videos/c623jgkvly7xo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-24T15:46:59.000Z",
-  "source": "BBC Sport Africa",
-  "category": "sports",
-  "lang": "en",
-  "keywords": [
-   "BBC Sport Africa",
-   "sports"
-  ],
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7412/live/e0422bb0-e81b-11f1-99b6-a35a62fa4264.jpg",
-  "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7412/live/e0422bb0-e81b-11f1-99b6-a35a62fa4264.jpg",
-  "title_en": "Cas rules Senegal are Afcon 2025 champions",
-  "summary_en": "Ian Williams from BBC Sport Africa explains how Senegal have been reinstated as Africa Cup of Nations champions ten months after the game was played.",
-  "share_id": "MN202611_1otuxas88s2"
  }
 ]
