@@ -1,7 +1,70 @@
 {
  "day": "2026-11-30",
- "count": 45,
+ "count": 49,
  "articles": [
+  {
+   "id": "crawl_1uukc74",
+   "title": "EAC Business Summit to Address Financing Gaps Among SMEs",
+   "summary": "An upcoming regional Business Summit is set to address financing gaps, improve access to business advisory services and strengthen opportunities for cross-border trade. Small and medium-sized enterprises (SMEs) in East Africa are set to benefit from the Summit on December 3 and 4 at Strathmore University in Nairobi. Strathmore Research and Consultancy Centre (SRCC), in […] The post EAC Business…",
+   "link": "https://taarifa.rw/2026/11/30/eac-business-summit-to-address-financing-gaps-among-smes/",
+   "url": "https://taarifa.rw/2026/11/30/eac-business-summit-to-address-financing-gaps-among-smes/",
+   "date": "2026-11-30T11:22:28.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Business"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/11/Screenshot_20261130-132154.jpg?fit=615%2C328&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/11/Screenshot_20261130-132154.jpg?fit=615%2C328&ssl=1",
+   "title_en": "EAC Business Summit to Address Financing Gaps Among SMEs",
+   "summary_en": "An upcoming regional Business Summit is set to address financing gaps, improve access to business advisory services and strengthen opportunities for cross-border trade. Small and medium-sized enterprises (SMEs) in East Africa are set to benefit from the Summit on December 3 and 4 at Strathmore University in Nairobi. Strathmore Research and Consultancy Centre (SRCC), in […] The post EAC Business…",
+   "share_id": "MN202611_1uukc74tlpa"
+  },
+  {
+   "id": "crawl_12unrcw",
+   "title": "Volleyball: Amakipe ya Police yasoje imikino ibanza yemye.",
+   "summary": "Imikino ibanza ya shampiyona ya volleyball mu Rwanda umwaka wa 2026-2027, yashyizweho akadomo kuri iki cyumweru hakinwa umunsi wa karindwi n’umunsi wa gatanu. Ni imikino yasize amakipe ya (…)",
+   "link": "https://www.kigalitoday.com/imikino/volleyball/article/volleyball-amakipe-ya-police-yasoje-imikino-ibanza-yemye",
+   "url": "https://www.kigalitoday.com/imikino/volleyball/article/volleyball-amakipe-ya-police-yasoje-imikino-ibanza-yemye",
+   "date": "2026-11-30T10:38:49.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Volleyball",
+    "Amon B. Nuwamanya"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-11-29_at_20.26_34.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-11-29_at_20.26_34.jpg",
+   "title_rw": "Volleyball: Amakipe ya Police yasoje imikino ibanza yemye.",
+   "summary_rw": "Imikino ibanza ya shampiyona ya volleyball mu Rwanda umwaka wa 2026-2027, yashyizweho akadomo kuri iki cyumweru hakinwa umunsi wa karindwi n’umunsi wa gatanu. Ni imikino yasize amakipe ya (…)",
+   "share_id": "MN202611_12unrcwgqzi"
+  },
+  {
+   "id": "crawl_rtz5w7",
+   "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+   "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+   "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T10:37:42.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5607/live/2a68dea0-eca9-11f1-b49d-d3d9eece4b14.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5607/live/2a68dea0-eca9-11f1-b49d-d3d9eece4b14.jpg",
+   "title_en": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+   "summary_en": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+   "share_id": "MN202611_rtz5w7s2d1"
+  },
   {
    "id": "crawl_1dt5tu0",
    "title": "Should I fix my energy bill? Four things to consider as prices soar",
@@ -21,6 +84,26 @@
    "title_en": "Should I fix my energy bill? Four things to consider as prices soar",
    "summary_en": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
    "share_id": "MN202611_1dt5tu0xy3q"
+  },
+  {
+   "id": "crawl_38ram8",
+   "title": "Some Scots in higher council tax bands to get £100 energy payment",
+   "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T10:10:09.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d65/live/63f7c220-eca0-11f1-b49d-d3d9eece4b14.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d65/live/63f7c220-eca0-11f1-b49d-d3d9eece4b14.jpg",
+   "title_en": "Some Scots in higher council tax bands to get £100 energy payment",
+   "summary_en": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+   "share_id": "MN202611_38ram8k732"
   },
   {
    "id": "crawl_prkc9w",
@@ -914,5 +997,5 @@
    "share_id": "MN202611_153u3xqn0ek"
   }
  ],
- "updated": "2026-11-30T10:28:32.643Z"
+ "updated": "2026-11-30T11:32:39.341Z"
 }
