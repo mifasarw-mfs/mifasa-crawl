@@ -1,7 +1,27 @@
 {
  "day": "2026-11-30",
- "count": 105,
+ "count": 106,
  "articles": [
+  {
+   "id": "crawl_jdz1oi",
+   "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+   "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+   "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T20:25:07.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+   "title_en": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+   "summary_en": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+   "share_id": "MN202611_jdz1oiry5c"
+  },
   {
    "id": "crawl_agi0gh",
    "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
@@ -2136,5 +2156,5 @@
    "share_id": "MN202611_153u3xqn0ek"
   }
  ],
- "updated": "2026-11-30T20:31:47.508Z"
+ "updated": "2026-11-30T20:43:16.680Z"
 }
