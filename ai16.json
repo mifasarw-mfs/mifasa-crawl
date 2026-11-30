@@ -9704,6 +9704,54 @@
    ],
    "auto": true,
    "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_5b5421ef_q",
+   "label_rw": "Ibikoresho by'ubwato n'uburyo bwo kubupajaho",
+   "label_en": "Rowing equipment and stroke technique",
+   "patterns_en": [
+    "What are the basic equipment used in rowing?",
+    "How many phases are there in a rowing stroke technique?",
+    "What is the purpose of sliding seats in a rowing boat?"
+   ],
+   "patterns_rw": [
+    "Ibikoresho by'ibanze mu bwato bw'abapaji ni ibihe?",
+    "Uburyo bwo gupajaho bugizwe n'ibyiciro bingahe?",
+    "Intego y'intebe zinyeganyega mu bwato ni iyihe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Muri siporo y'ubwato bw'abapaji, abakinnyi bakoresha ubwato, imigozi cyangwa imipaji, n'intebe zinyeganyega. Uburyo bwo kubupajaho bugizwe n'ibyiciro bine: gufata umugozi, gukurura, kuwukuramo no kwitegura kongera gukurura.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In the sport of rowing, athletes use a boat, oars or sculls, and sliding seats. The stroke technique usually consists of four main phases: the catch, the drive, the finish, and the recovery.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_2457b796_q",
+   "label_rw": "Amategeko y'Umukino wo muri Piscine n'Uburyo bwo Kurengera A",
+   "label_en": "Water Polo Rules and Treading Water",
+   "patterns_en": [
+    "Why are water polo players not allowed to touch the bottom of the pool?",
+    "What is the specific treading water technique used in water polo?",
+    "What is the main objective of a water polo game?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma abakinnyi ba water polo badakora hasi ya piscine?",
+    "Uburyo bwo kurengera amazi bukoreshwa muri water polo bwitwa iki?",
+    "Intego y'umukino wa water polo ni iyihe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Water polo ni umukino wo muri piscine aho amakipe abiri agerageza gutsinda ibitego binyuze mu guta umupira mu izamu ry'abanywanyi. Abakinnyi ntibemerewe gukora hasi ya piscine, bityo bagomba gukoresha uburyo bwo kurengera amazi buzwi nka eggbeater kick kugira ngo bagume hejuru kandi bashobore kwibona mu mazi igihe kinini.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Water polo is a team water sport where two teams aim to score goals by throwing the ball into the opponent's net. Players are generally not allowed to touch the bottom of the pool, so they must use a continuous treading water technique known as the eggbeater kick to stay afloat and maneuver during play.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
   }
  ],
  "knowledge": [
@@ -17710,6 +17758,45 @@
    ],
    "auto": true,
    "taught": "2026-11-29"
+  },
+  {
+   "id": "ai16_5b5421ef",
+   "category": "sports",
+   "title_rw": "Ibikoresho by'ubwato n'uburyo bwo kubupajaho",
+   "title_en": "Rowing equipment and stroke technique",
+   "summary_rw": "Muri siporo y'ubwato bw'abapaji, abakinnyi bakoresha ubwato, imigozi cyangwa imipaji, n'intebe zinyeganyega. Uburyo bwo kubupajaho bugizwe n'ibyiciro bine: gufata umugozi, gukurura, kuwukuramo no kwitegura kongera gukurura.",
+   "summary_en": "In the sport of rowing, athletes use a boat, oars or sculls, and sliding seats. The stroke technique usually consists of four main phases: the catch, the drive, the finish, and the recovery.",
+   "keywords": [
+    "ubwato",
+    "imipaji",
+    "siporo",
+    "rowing",
+    "boat",
+    "oars",
+    "technique"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_2457b796",
+   "category": "sports",
+   "title_rw": "Amategeko y'Umukino wo muri Piscine n'Uburyo bwo Kurengera Amazi",
+   "title_en": "Water Polo Rules and Treading Water",
+   "summary_rw": "Water polo ni umukino wo muri piscine aho amakipe abiri agerageza gutsinda ibitego binyuze mu guta umupira mu izamu ry'abanywanyi. Abakinnyi ntibemerewe gukora hasi ya piscine, bityo bagomba gukoresha uburyo bwo kurengera amazi buzwi nka eggbeater kick kugira ngo bagume hejuru kandi bashobore kwibona mu mazi igihe kinini.",
+   "summary_en": "Water polo is a team water sport where two teams aim to score goals by throwing the ball into the opponent's net. Players are generally not allowed to touch the bottom of the pool, so they must use a continuous treading water technique known as the eggbeater kick to stay afloat and maneuver during play.",
+   "keywords": [
+    "water polo",
+    "piscine",
+    "amageko",
+    "rules",
+    "amazu",
+    "treading water",
+    "umupira",
+    "sports"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
   }
  ]
 }
