@@ -1,7 +1,27 @@
 {
  "day": "2026-11-30",
- "count": 25,
+ "count": 27,
  "articles": [
+  {
+   "id": "crawl_ll1bzd",
+   "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+   "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T07:22:31.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Chancellor to advise households to fix energy prices ahead of January increase",
+   "summary_en": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "share_id": "MN202611_ll1bzdu8g7"
+  },
   {
    "id": "crawl_6ew5s0",
    "title": "'Artificial light threatens bat populations'",
@@ -141,6 +161,26 @@
    "title_en": "Family calls for clinical trials 'sooner' after son's brain tumour death",
    "summary_en": "Robbie Frew from Larkhall died in October after being diagnosed with an ependymoma in 2021.",
    "share_id": "MN202611_12gozcqhvtk"
+  },
+  {
+   "id": "crawl_1s9b5vh",
+   "title": "Underdogs Wales aim to take down 'top dogs' Norway",
+   "summary": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T05:19:59.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/243e/live/afc17010-ea71-11f1-a828-d384c0290f6b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/243e/live/afc17010-ea71-11f1-a828-d384c0290f6b.jpg",
+   "title_en": "Underdogs Wales aim to take down 'top dogs' Norway",
+   "summary_en": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday.",
+   "share_id": "MN202611_1s9b5vh33a3"
   },
   {
    "id": "crawl_lf2h9o",
@@ -508,5 +548,5 @@
    "share_id": "MN202611_153u3xqn0ek"
   }
  ],
- "updated": "2026-11-30T06:46:03.942Z"
+ "updated": "2026-11-30T07:36:02.991Z"
 }
