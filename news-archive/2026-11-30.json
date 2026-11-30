@@ -1,7 +1,27 @@
 {
  "day": "2026-11-30",
- "count": 87,
+ "count": 88,
  "articles": [
+  {
+   "id": "crawl_4tdwoy",
+   "title": "Returning Grainger aims to prolong Wales' World Cup wait",
+   "summary": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup. Now, as Norway boss, she wants to prolong their wait.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T16:42:14.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07ed/live/7b68a1d0-ecb0-11f1-8c26-c73f200610dd.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07ed/live/7b68a1d0-ecb0-11f1-8c26-c73f200610dd.jpg",
+   "title_en": "Returning Grainger aims to prolong Wales' World Cup wait",
+   "summary_en": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup. Now, as Norway boss, she wants to prolong their wait.",
+   "share_id": "MN202611_4tdwoy9w2o"
+  },
   {
    "id": "crawl_ty31ae",
    "title": "Why Chelsea are backing Alonso despite another difficult run",
@@ -1776,5 +1796,5 @@
    "share_id": "MN202611_153u3xqn0ek"
   }
  ],
- "updated": "2026-11-30T16:47:35.310Z"
+ "updated": "2026-11-30T16:54:11.774Z"
 }
