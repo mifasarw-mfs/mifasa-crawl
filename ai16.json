@@ -10088,6 +10088,78 @@
    ],
    "auto": true,
    "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_13de3588_q",
+   "label_rw": "Uburyo bwo Gufata Amazi y'Imvura",
+   "label_en": "Rainwater Harvesting Techniques",
+   "patterns_en": [
+    "How can we harvest rainwater?",
+    "What are the benefits of rainwater harvesting?",
+    "Which techniques are used to collect water in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni gute twafata amazi y'imvura?",
+    "Ese gufata amazi y'imvura bifite akahe kamaro?",
+    "Ni ubuhe buryo bukoreshwa mu gufata amazi mu Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gufata amazi y'imvura ni uburyo bwo gukusanya no kubika amazi ava ku bisenge cyangwa ku butaka kugira ngo azakoreshwe mu gihe cy'izuba. Mu Rwanda, ubu buryo bufasha mu kurwanya isuri no kubona amazi meza yo kuhira imyaka cyangwa gukoresha mu rugo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Rainwater harvesting is the method of collecting and storing water from rooftops or land surfaces for later use during dry periods. In Rwanda, this technique helps prevent soil erosion and provides accessible water for agricultural irrigation or household use.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_34c2108e_q",
+   "label_rw": "Isuzuma ry'Ingaruka z'Imishinga ku Bidukikije",
+   "label_en": "Environmental Impact Assessment",
+   "patterns_en": [
+    "What is the definition of an Environmental Impact Assessment?",
+    "How does an environmental assessment help before a project starts?",
+    "Why is it important to conduct an environmental impact assessment?"
+   ],
+   "patterns_rw": [
+    "Ni iki gisobanuro cy'isuzuma ry'ingaruka z'imishinga ku bidukikije?",
+    "Ese isuzuma ry'ibidukikije rifasha iki mbere y'uko umushinga utangira?",
+    "Kuki ari ngombwa gukora isuzuma ry'ibidukikije?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Isuzuma ry'Ingaruka z'Imishinga ku Bidukikije ni uburyo bukoreshwa mu ishami ry'ibidukikije kugira ngo harebwe ingaruka mbi cyangwa nziza umushinga ushobora kugira. Rifasha mu gufata ibyemezo no gukumira ibyangiza mbere y'uko umushinga utangira.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "An Environmental Impact Assessment is a process used in environmental management to evaluate the potential positive or negative effects of a project. It helps in decision-making and preventing environmental damage before a project begins.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_cc74f821_q",
+   "label_rw": "Ikirere Gito n'Imiterere y'Ubutaka",
+   "label_en": "Microclimate and Topography",
+   "patterns_en": [
+    "How does topography affect the microclimate?",
+    "In what ways do hills alter local temperatures?",
+    "Why do small areas develop unique weather conditions?"
+   ],
+   "patterns_rw": [
+    "Imiterere y'ubutaka igira izihe ngaruka ku kirere gito?",
+    "Ni gute imisozi ihindura ubushyuhe bw'ahantu runaka?",
+    "Kuki uturere duto rushobora kugira ikirere cyihariye?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imiterere y'ubutaka igira uruhare runini ku kirere gito cy'aho runaka. Imisozi n'ibibaya bihindura ubushyuhe n'umuyaga. Ahantu hamanika cyangwa hageramo izuba ryinshi huba hafite ubushyuhe butandukanye n'ahakonje cyangwa ahari igicucu. Ibi bituma uturere duto tugira imiterere y'ikirere yihariye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Topography significantly influences the local microclimate of an area. Hills and valleys alter temperature and wind patterns. Slopes facing the sun generally experience different temperatures compared to shaded or lower areas. This causes small regions to develop distinct weather characteristics.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
   }
  ],
  "knowledge": [
@@ -18406,6 +18478,66 @@
     "milk",
     "u rwanda",
     "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_13de3588",
+   "category": "environment",
+   "title_rw": "Uburyo bwo Gufata Amazi y'Imvura",
+   "title_en": "Rainwater Harvesting Techniques",
+   "summary_rw": "Gufata amazi y'imvura ni uburyo bwo gukusanya no kubika amazi ava ku bisenge cyangwa ku butaka kugira ngo azakoreshwe mu gihe cy'izuba. Mu Rwanda, ubu buryo bufasha mu kurwanya isuri no kubona amazi meza yo kuhira imyaka cyangwa gukoresha mu rugo.",
+   "summary_en": "Rainwater harvesting is the method of collecting and storing water from rooftops or land surfaces for later use during dry periods. In Rwanda, this technique helps prevent soil erosion and provides accessible water for agricultural irrigation or household use.",
+   "keywords": [
+    "amazi",
+    "imvura",
+    "ubuhinzi",
+    "isuri",
+    "rwanda",
+    "water",
+    "rain",
+    "harvesting"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_34c2108e",
+   "category": "environment",
+   "title_rw": "Isuzuma ry'Ingaruka z'Imishinga ku Bidukikije",
+   "title_en": "Environmental Impact Assessment",
+   "summary_rw": "Isuzuma ry'Ingaruka z'Imishinga ku Bidukikije ni uburyo bukoreshwa mu ishami ry'ibidukikije kugira ngo harebwe ingaruka mbi cyangwa nziza umushinga ushobora kugira. Rifasha mu gufata ibyemezo no gukumira ibyangiza mbere y'uko umushinga utangira.",
+   "summary_en": "An Environmental Impact Assessment is a process used in environmental management to evaluate the potential positive or negative effects of a project. It helps in decision-making and preventing environmental damage before a project begins.",
+   "keywords": [
+    "ibidukikije",
+    "environment",
+    "isuzuma",
+    "assessment",
+    "umushinga",
+    "project",
+    "ingaruka",
+    "impact"
+   ],
+   "auto": true,
+   "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_cc74f821",
+   "category": "environment",
+   "title_rw": "Ikirere Gito n'Imiterere y'Ubutaka",
+   "title_en": "Microclimate and Topography",
+   "summary_rw": "Imiterere y'ubutaka igira uruhare runini ku kirere gito cy'aho runaka. Imisozi n'ibibaya bihindura ubushyuhe n'umuyaga. Ahantu hamanika cyangwa hageramo izuba ryinshi huba hafite ubushyuhe butandukanye n'ahakonje cyangwa ahari igicucu. Ibi bituma uturere duto tugira imiterere y'ikirere yihariye.",
+   "summary_en": "Topography significantly influences the local microclimate of an area. Hills and valleys alter temperature and wind patterns. Slopes facing the sun generally experience different temperatures compared to shaded or lower areas. This causes small regions to develop distinct weather characteristics.",
+   "keywords": [
+    "ikirere",
+    "ubutaka",
+    "imisozi",
+    "ubushyuhe",
+    "microclimate",
+    "topography",
+    "temperature",
+    "environment"
    ],
    "auto": true,
    "taught": "2026-11-30"
