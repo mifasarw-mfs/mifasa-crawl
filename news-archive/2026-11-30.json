@@ -1,7 +1,87 @@
 {
  "day": "2026-11-30",
- "count": 93,
+ "count": 97,
  "articles": [
+  {
+   "id": "crawl_1ojz1ai",
+   "title": "Former U2 manager Paul McGuinness has died aged 75",
+   "summary": "Paul McGuinness, who managed U2 for 35 years, has died aged 75.",
+   "link": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T18:30:37.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b8f9/live/c26ac450-ecec-11f1-bea7-dbdff43ac2cf.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b8f9/live/c26ac450-ecec-11f1-bea7-dbdff43ac2cf.jpg",
+   "title_en": "Former U2 manager Paul McGuinness has died aged 75",
+   "summary_en": "Paul McGuinness, who managed U2 for 35 years, has died aged 75.",
+   "share_id": "MN202611_1ojz1airxrc"
+  },
+  {
+   "id": "crawl_95aqiw",
+   "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+   "summary": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T18:28:53.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efa9/live/22e8e820-ecde-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efa9/live/22e8e820-ecde-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+   "summary_en": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
+   "share_id": "MN202611_95aqiw6pwm"
+  },
+  {
+   "id": "crawl_9dkllo",
+   "title": "Surgeons involved in 'avoidable deaths' still working in Aberdeen",
+   "summary": "Laura Skaife-Knight told the BBC some of the staff involved were carrying out \"lower complexity\" surgeries.",
+   "link": "https://www.bbc.co.uk/news/videos/cjx2rdl64vkeo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cjx2rdl64vkeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T18:12:54.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b50/live/2ca80520-ece9-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b50/live/2ca80520-ece9-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Surgeons involved in 'avoidable deaths' still working in Aberdeen",
+   "summary_en": "Laura Skaife-Knight told the BBC some of the staff involved were carrying out \"lower complexity\" surgeries.",
+   "share_id": "MN202611_9dklloh8oq"
+  },
+  {
+   "id": "crawl_165f7sx",
+   "title": "How to follow Women's World Cup play-off qualifiers on BBC",
+   "summary": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T17:54:33.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713c/live/37e40dc0-e989-11f1-a094-5fdc692f3e33.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713c/live/37e40dc0-e989-11f1-a094-5fdc692f3e33.png",
+   "title_en": "How to follow Women's World Cup play-off qualifiers on BBC",
+   "summary_en": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC.",
+   "share_id": "MN202611_165f7sx757j"
+  },
   {
    "id": "crawl_1wa4quu",
    "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
@@ -1896,5 +1976,5 @@
    "share_id": "MN202611_153u3xqn0ek"
   }
  ],
- "updated": "2026-11-30T17:56:37.287Z"
+ "updated": "2026-11-30T18:45:46.968Z"
 }
