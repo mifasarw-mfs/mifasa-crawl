@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 88,
+ "count": 89,
  "articles": [
   {
    "id": "crawl_4jtyc3",
@@ -21,6 +21,26 @@
    "title_en": "Flights delayed across US on busiest travel day of year",
    "summary_en": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
    "share_id": "MN202611_4jtyc3musx"
+  },
+  {
+   "id": "crawl_1p4od37",
+   "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+   "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T23:19:35.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+   "title_en": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+   "summary_en": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+   "share_id": "MN202611_1p4od37h9k1"
   },
   {
    "id": "crawl_1cn8x3l",
@@ -1781,5 +1801,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-29T23:39:02.050Z"
+ "updated": "2026-11-30T01:55:07.954Z"
 }
