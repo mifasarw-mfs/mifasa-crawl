@@ -1,7 +1,27 @@
 {
  "day": "2026-11-29",
- "count": 90,
+ "count": 91,
  "articles": [
+  {
+   "id": "crawl_oc4dxv",
+   "title": "Musetti leads Italy to fourth straight Davis Cup",
+   "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+   "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T23:53:23.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb7e/live/2dcbebf0-ec4a-11f1-ab49-81fc5f09120f.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb7e/live/2dcbebf0-ec4a-11f1-ab49-81fc5f09120f.jpg",
+   "title_en": "Musetti leads Italy to fourth straight Davis Cup",
+   "summary_en": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+   "share_id": "MN202611_oc4dxvhpf5"
+  },
   {
    "id": "crawl_4jtyc3",
    "title": "Flights delayed across US on busiest travel day of year",
@@ -1821,5 +1841,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-30T02:51:21.022Z"
+ "updated": "2026-11-30T09:08:42.706Z"
 }
