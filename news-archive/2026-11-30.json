@@ -1,7 +1,47 @@
 {
  "day": "2026-11-30",
- "count": 16,
+ "count": 18,
  "articles": [
+  {
+   "id": "crawl_o1yfx5",
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T06:02:15.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
+   "title_en": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "summary_en": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "share_id": "MN202611_o1yfx5rcdz"
+  },
+  {
+   "id": "crawl_12gozcq",
+   "title": "Family calls for clinical trials 'sooner' after son's brain tumour death",
+   "summary": "Robbie Frew from Larkhall died in October after being diagnosed with an ependymoma in 2021.",
+   "link": "https://www.bbc.co.uk/news/articles/cjr4gq9vxe21o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cjr4gq9vxe21o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T06:00:34.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5495/live/6530a8a0-ebe2-11f1-8b3e-2f7fe53d3e04.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5495/live/6530a8a0-ebe2-11f1-8b3e-2f7fe53d3e04.jpg",
+   "title_en": "Family calls for clinical trials 'sooner' after son's brain tumour death",
+   "summary_en": "Robbie Frew from Larkhall died in October after being diagnosed with an ependymoma in 2021.",
+   "share_id": "MN202611_12gozcqhvtk"
+  },
   {
    "id": "crawl_1isj15m",
    "title": "Kim Jong Un agiye kugirira uruzinduko mu Bushinwa – bivugwa n'ibitangazamakuru bya leta",
@@ -328,5 +368,5 @@
    "share_id": "MN202611_153u3xqn0ek"
   }
  ],
- "updated": "2026-11-30T04:58:10.357Z"
+ "updated": "2026-11-30T06:03:44.015Z"
 }
