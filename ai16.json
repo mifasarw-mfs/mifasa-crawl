@@ -10688,6 +10688,78 @@
    ],
    "auto": true,
    "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_1d803ef0_q",
+   "label_rw": "Ubwami bwa Ndorwa",
+   "label_en": "The Kingdom of Ndorwa",
+   "patterns_en": [
+    "Where was the Kingdom of Ndorwa located?",
+    "Who conquered the Kingdom of Ndorwa?",
+    "Which modern countries occupy the former territory of Ndorwa?"
+   ],
+   "patterns_rw": [
+    "Ubwami bwa Ndorwa bwahoze he?",
+    "Ni bande batsinze Ubwami bwa Ndorwa?",
+    "Ubutaka bwa Ndorwa buri mu bihugu iki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubwami bwa Ndorwa bwahoze ari ubwami bwa kera mu karere k'ibiyaga bigari by'Afurika. Ubu ubutaka bwaho burabarizwa mu majyaruguru y'u Rwanda no mu majyepfo ya Uganda. Icyo bwami bwaje gutsindwa no kwigarurirwa n'u Rwanda mu binyejana byashize.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Kingdom of Ndorwa was an ancient kingdom in the African Great Lakes region. Its former territory is now located in northern Rwanda and southern Uganda. The kingdom was eventually conquered and integrated into Rwanda in past centuries.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_3f790e0b_q",
+   "label_rw": "Ubutaka bwa Nduga mu Mateka y'u Rwanda",
+   "label_en": "The Nduga Region in Rwandan History",
+   "patterns_en": [
+    "What is Nduga in Rwandan history?",
+    "Where is the Nduga region located?",
+    "Why is Nduga significant in the kingdom?"
+   ],
+   "patterns_rw": [
+    "Nduga ni iki mu mateka y'u Rwanda?",
+    "Ni he hantu haherereye Nduga?",
+    "Ni iki gituma Nduga yihariye mu bwami?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Nduga ni agace k'amateka gakomeye mu Rwanda. Ni hamwe mu hantu hatuwe mbere mu gihugu cy'u Rwanda rwo hambere. Aka gace gafite umwanya wihariye mu miterere y'ubwami bw'u Rwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Nduga is a historically significant region in Rwanda. It is one of the earlier settled areas in ancient Rwanda. This region holds a special place in the historical structure of the Rwandan kingdom.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_25441803_q",
+   "label_rw": "Amateka y'Umunyu w'Uwinsumira",
+   "label_en": "The History of Uwinsumira Salt",
+   "patterns_en": [
+    "Where is Uwinsumira located?",
+    "What was the salt from Uwinsumira used for?",
+    "Who engaged in the salt trade at Uwinsumira?"
+   ],
+   "patterns_rw": [
+    "Uwinsumira iherereye he?",
+    "Ese umunyu w'Uwinsumira wakoreshwaga mu ki?",
+    "Ni bande bakoreraga ubucuruzi bw'umunyu i Uwinsumira?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Uwinsumira ni umwe mu misozi y'amateka aho abantu bavumbuye umunyu wo mu Biyaga Bigari byo hambere. Uyu munyu wari ingenzi cyane mu bucuruzi no mu mibereho y'Abanyarwanda bo hambere mbere y'uko habaho umunyu utunganyije w'ubu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Uwinsumira is a historical site where ancient people mined salt in the greater Great Lakes region. This salt was very important for trade and daily life in early Rwandan society before modern refined salt became available.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
   }
  ],
  "knowledge": [
@@ -19501,6 +19573,63 @@
     "seriveri",
     "server",
     "urubuga"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_1d803ef0",
+   "category": "history",
+   "title_rw": "Ubwami bwa Ndorwa",
+   "title_en": "The Kingdom of Ndorwa",
+   "summary_rw": "Ubwami bwa Ndorwa bwahoze ari ubwami bwa kera mu karere k'ibiyaga bigari by'Afurika. Ubu ubutaka bwaho burabarizwa mu majyaruguru y'u Rwanda no mu majyepfo ya Uganda. Icyo bwami bwaje gutsindwa no kwigarurirwa n'u Rwanda mu binyejana byashize.",
+   "summary_en": "The Kingdom of Ndorwa was an ancient kingdom in the African Great Lakes region. Its former territory is now located in northern Rwanda and southern Uganda. The kingdom was eventually conquered and integrated into Rwanda in past centuries.",
+   "keywords": [
+    "ndorwa",
+    "ubwami",
+    "rwanda",
+    "uganda",
+    "amateka",
+    "kingdom",
+    "history"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_3f790e0b",
+   "category": "history",
+   "title_rw": "Ubutaka bwa Nduga mu Mateka y'u Rwanda",
+   "title_en": "The Nduga Region in Rwandan History",
+   "summary_rw": "Nduga ni agace k'amateka gakomeye mu Rwanda. Ni hamwe mu hantu hatuwe mbere mu gihugu cy'u Rwanda rwo hambere. Aka gace gafite umwanya wihariye mu miterere y'ubwami bw'u Rwanda.",
+   "summary_en": "Nduga is a historically significant region in Rwanda. It is one of the earlier settled areas in ancient Rwanda. This region holds a special place in the historical structure of the Rwandan kingdom.",
+   "keywords": [
+    "nduga",
+    "amateka",
+    "rwanda",
+    "ubwami",
+    "history",
+    "kingdom"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_25441803",
+   "category": "history",
+   "title_rw": "Amateka y'Umunyu w'Uwinsumira",
+   "title_en": "The History of Uwinsumira Salt",
+   "summary_rw": "Uwinsumira ni umwe mu misozi y'amateka aho abantu bavumbuye umunyu wo mu Biyaga Bigari byo hambere. Uyu munyu wari ingenzi cyane mu bucuruzi no mu mibereho y'Abanyarwanda bo hambere mbere y'uko habaho umunyu utunganyije w'ubu.",
+   "summary_en": "Uwinsumira is a historical site where ancient people mined salt in the greater Great Lakes region. This salt was very important for trade and daily life in early Rwandan society before modern refined salt became available.",
+   "keywords": [
+    "umunyu",
+    "salt",
+    "uwinsumira",
+    "amateka",
+    "history",
+    "ubucuruzi",
+    "trade",
+    "rwanda"
    ],
    "auto": true,
    "taught": "2026-12-01"
