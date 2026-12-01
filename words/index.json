@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-01T05:43:23.045Z",
+ "updated": "2026-12-01T08:10:26.889Z",
  "letters": {
   "a": {
-   "words": 850,
-   "defined": 186
+   "words": 856,
+   "defined": 187
   },
   "b": {
-   "words": 909,
+   "words": 913,
    "defined": 135
   },
   "c": {
-   "words": 777,
-   "defined": 263
+   "words": 780,
+   "defined": 264
   },
   "d": {
-   "words": 494,
+   "words": 498,
    "defined": 173
   },
   "e": {
-   "words": 378,
-   "defined": 136
+   "words": 379,
+   "defined": 137
   },
   "f": {
    "words": 427,
-   "defined": 177
+   "defined": 179
   },
   "g": {
    "words": 375,
    "defined": 69
   },
   "h": {
-   "words": 343,
-   "defined": 114
+   "words": 345,
+   "defined": 115
   },
   "i": {
-   "words": 814,
+   "words": 818,
    "defined": 95
   },
   "j": {
@@ -46,43 +46,43 @@
    "defined": 20
   },
   "l": {
-   "words": 273,
-   "defined": 98
+   "words": 274,
+   "defined": 102
   },
   "m": {
-   "words": 548,
-   "defined": 124
+   "words": 550,
+   "defined": 127
   },
   "n": {
-   "words": 279,
+   "words": 280,
    "defined": 45
   },
   "o": {
-   "words": 181,
-   "defined": 62
+   "words": 182,
+   "defined": 64
   },
   "p": {
-   "words": 601,
-   "defined": 142
+   "words": 603,
+   "defined": 151
   },
   "q": {
-   "words": 31,
+   "words": 32,
    "defined": 7
   },
   "r": {
-   "words": 693,
-   "defined": 119
+   "words": 694,
+   "defined": 121
   },
   "s": {
-   "words": 888,
-   "defined": 226
+   "words": 893,
+   "defined": 228
   },
   "t": {
-   "words": 459,
+   "words": 462,
    "defined": 104
   },
   "u": {
-   "words": 471,
+   "words": 472,
    "defined": 20
   },
   "v": {
@@ -90,7 +90,7 @@
    "defined": 26
   },
   "w": {
-   "words": 290,
+   "words": 292,
    "defined": 59
   },
   "x": {
@@ -98,7 +98,7 @@
    "defined": 0
   },
   "y": {
-   "words": 273,
+   "words": 275,
    "defined": 9
   },
   "z": {
@@ -106,6 +106,6 @@
    "defined": 3
   }
  },
- "total": 11013,
- "defined": 2430
+ "total": 11059,
+ "defined": 2458
 }

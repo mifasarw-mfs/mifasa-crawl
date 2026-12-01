@@ -1,6 +1,6 @@
 {
  "day": "2026-11-25",
- "count": 132,
+ "count": 133,
  "articles": [
   {
    "id": "crawl_dbhcg0",
@@ -1642,6 +1642,26 @@
    "share_id": "MN202611_llxq3eqmk8"
   },
   {
+   "id": "crawl_1tygcar",
+   "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
+   "summary": "The verdict follows a months-long trial in New York.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-25T10:52:09.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0cb/live/da83bf80-e849-11f1-aa88-031e8213533d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0cb/live/da83bf80-e849-11f1-aa88-031e8213533d.jpg",
+   "title_en": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
+   "summary_en": "The verdict follows a months-long trial in New York.",
+   "share_id": "MN202611_1tygcar98rl"
+  },
+  {
    "id": "crawl_lwyd6n",
    "title": "Lincoln sack head coach duo Cohen and Shaw",
    "summary": "Lincoln sack head coaches Chris Cohen and Tom Shaw just six months after they took joint charge of the Championship side.",
@@ -2686,5 +2706,5 @@
    "share_id": "MN202611_bihwaeasr8"
   }
  ],
- "updated": "2026-12-01T04:34:55.725Z"
+ "updated": "2026-12-01T08:09:24.652Z"
 }
