@@ -1,7 +1,28 @@
 {
  "day": "2026-12-01",
- "count": 7,
+ "count": 8,
  "articles": [
+  {
+   "id": "crawl_t8uajf",
+   "title": "Rwanda, DP World Sign Agreements to Expand Kigali and Rubavu Logistics Hubs",
+   "summary": "The Government of Rwanda has signed agreements with global logistics company DP World to expand the Kigali Logistics Platform and Rubavu Logistics Hub, in a move aimed at strengthening the country’s trade infrastructure and positioning Rwanda as a major logistics gateway for the region. The agreements were signed by Rwanda’s Minister of Trade and Industry, […] The post Rwanda, DP World Sign…",
+   "link": "https://taarifa.rw/2026/12/01/rwanda-dp-world-sign-agreements-to-expand-kigali-and-rubavu-logistics-hubs/",
+   "url": "https://taarifa.rw/2026/12/01/rwanda-dp-world-sign-agreements-to-expand-kigali-and-rubavu-logistics-hubs/",
+   "date": "2026-12-01T03:07:09.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Business"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/HYZC-A6XgAAddQO.jpg?fit=2560%2C1890&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/HYZC-A6XgAAddQO.jpg?fit=2560%2C1890&ssl=1",
+   "title_en": "Rwanda, DP World Sign Agreements to Expand Kigali and Rubavu Logistics Hubs",
+   "summary_en": "The Government of Rwanda has signed agreements with global logistics company DP World to expand the Kigali Logistics Platform and Rubavu Logistics Hub, in a move aimed at strengthening the country’s trade infrastructure and positioning Rwanda as a major logistics gateway for the region. The agreements were signed by Rwanda’s Minister of Trade and Industry, […] The post Rwanda, DP World Sign…",
+   "share_id": "MN202612_t8uajfkjp5"
+  },
   {
    "id": "crawl_pq4zda",
    "title": "US issues rare warning over risks of doing business in China",
@@ -143,5 +164,5 @@
    "share_id": "MN202612_1x6xs1oqoii"
   }
  ],
- "updated": "2026-12-01T02:31:07.342Z"
+ "updated": "2026-12-01T03:29:52.445Z"
 }
