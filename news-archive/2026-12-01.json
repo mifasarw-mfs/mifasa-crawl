@@ -1,7 +1,299 @@
 {
  "day": "2026-12-01",
- "count": 55,
+ "count": 69,
  "articles": [
+  {
+   "id": "crawl_hndxd3",
+   "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+   "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T15:41:55.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+   "summary_en": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+   "share_id": "MN202612_hndxd36ttx"
+  },
+  {
+   "id": "crawl_1qesqs",
+   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T15:29:23.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+   "title_en": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "summary_en": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+   "share_id": "MN202612_1qesqsbr6q"
+  },
+  {
+   "id": "crawl_kusc9h",
+   "title": "I was rescued by boat but heavy rain ruined my car",
+   "summary": "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock.",
+   "link": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T15:28:54.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af70/live/af995e50-ed95-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af70/live/af995e50-ed95-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "I was rescued by boat but heavy rain ruined my car",
+   "summary_en": "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock.",
+   "share_id": "MN202612_kusc9hozcj"
+  },
+  {
+   "id": "crawl_xnqb2l",
+   "title": "Ubushakashatsi bugaragaza ko Urubyiruko rw'u Rwanda runyuzwe n'isaranganywa ry'ubukungu kurusha ahandi",
+   "summary": "Ubushakashatsi ku bitekerezo by’urubyiruko rwo muri Afurika (African Youth Survey 2026) bwagaragaje ko 92% by’urubyiruko rwo mu Rwanda rwemera ko ubukungu bw’igihugu butanga amahirwe yo gutera (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/ubushakashatsi-bugaragaza-ko-urubyiruko-rw-u-rwanda-runyuzwe-n-isaranganywa-ry-ubukungu-kurusha-ahandi",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/ubushakashatsi-bugaragaza-ko-urubyiruko-rw-u-rwanda-runyuzwe-n-isaranganywa-ry-ubukungu-kurusha-ahandi",
+   "date": "2026-12-01T15:18:29.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-01_17_16_56-whatsapp-image-2026-03-31-at-11.57.25_jpeg_1080_720_.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-01_17_16_56-whatsapp-image-2026-03-31-at-11.57.25_jpeg_1080_720_.png",
+   "title_rw": "Ubushakashatsi bugaragaza ko Urubyiruko rw'u Rwanda runyuzwe n'isaranganywa ry'ubukungu kurusha ahandi",
+   "summary_rw": "Ubushakashatsi ku bitekerezo by’urubyiruko rwo muri Afurika (African Youth Survey 2026) bwagaragaje ko 92% by’urubyiruko rwo mu Rwanda rwemera ko ubukungu bw’igihugu butanga amahirwe yo gutera (…)",
+   "share_id": "MN202612_xnqb2lgqej"
+  },
+  {
+   "id": "crawl_1sgvnod",
+   "title": "Abatari bake barakajwe n'igitero c'intagondwa z'Abanya-Israel zaturiye amasengero muri Cisjordanie",
+   "summary": "Amasengero abiri yononekaye, rimwe muri yo rikaba ryononekaye cane, abakoze iki gitero basize ivyandiko bivuga ngo \"intambara nyeranda\".",
+   "link": "https://www.bbc.com/gahuza/articles/cq8j4w7ll3d4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cq8j4w7ll3d4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T15:15:25.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg",
+   "title_rw": "Abatari bake barakajwe n'igitero c'intagondwa z'Abanya-Israel zaturiye amasengero muri Cisjordanie",
+   "summary_rw": "Amasengero abiri yononekaye, rimwe muri yo rikaba ryononekaye cane, abakoze iki gitero basize ivyandiko bivuga ngo \"intambara nyeranda\".",
+   "share_id": "MN202612_1sgvnodok57"
+  },
+  {
+   "id": "crawl_1g4r7z6",
+   "title": "Mustinzi Ange agiye gukora ubukwe",
+   "summary": "Myugariro w’ikipe ya Zira FC yo muri Azerbaijan ndetse n’ikipe y’igihugu y’u Rwanda “Amavubi” Mustinzi Ange yamaze gushyira hanze amataliki y’ubukwe bwe n’umukinzi we Batakariza. Nyuma (…)",
+   "link": "https://www.kigalitoday.com/imikino/football/article/mustinzi-ange-agiye-gukora-ubukwe",
+   "url": "https://www.kigalitoday.com/imikino/football/article/mustinzi-ange-agiye-gukora-ubukwe",
+   "date": "2026-12-01T15:14:14.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Football",
+    "Amon B. Nuwamanya"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/img_3083-2.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/img_3083-2.jpg",
+   "title_rw": "Mustinzi Ange agiye gukora ubukwe",
+   "summary_rw": "Myugariro w’ikipe ya Zira FC yo muri Azerbaijan ndetse n’ikipe y’igihugu y’u Rwanda “Amavubi” Mustinzi Ange yamaze gushyira hanze amataliki y’ubukwe bwe n’umukinzi we Batakariza. Nyuma (…)",
+   "share_id": "MN202612_1g4r7z6a0n4"
+  },
+  {
+   "id": "crawl_1s5ez7y",
+   "title": "Archers cast 'delighted' show will stay in city",
+   "summary": "But the cast say celebrations are \"slightly muted\" without further details.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlydkyd1930o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmlydkyd1930o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T15:08:16.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/381e/live/78102330-e82a-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/381e/live/78102330-e82a-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Archers cast 'delighted' show will stay in city",
+   "summary_en": "But the cast say celebrations are \"slightly muted\" without further details.",
+   "share_id": "MN202612_1s5ez7y7vos"
+  },
+  {
+   "id": "crawl_10ddmv8",
+   "title": "Kabila yategetse abarwanyi ba FRN kurinda abaturage no gusubiza ibitero bigabwa na Leta ya RDC",
+   "summary": "Umuyobozi w’Ihuriro ry’Ingabo zirwanya ubutegetsi bwa Repubulika Iharanira Demokarasi ya Congo (Front pour la Refondation de la Nation -FRN), Joseph Kabila, yatangaje ko yategetse abarwanyi be (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/kabila-yategetse-abarwanyi-ba-frn-kurinda-abaturage-no-gusubiza-ibitero-bigabwa-na-leta-ya-rdc",
+   "url": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/kabila-yategetse-abarwanyi-ba-frn-kurinda-abaturage-no-gusubiza-ibitero-bigabwa-na-leta-ya-rdc",
+   "date": "2026-12-01T15:02:13.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu mahanga",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-01_17_00_08-afp_6acdc261adbc-1791869537_jpg_770_513_.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-01_17_00_08-afp_6acdc261adbc-1791869537_jpg_770_513_.png",
+   "title_rw": "Kabila yategetse abarwanyi ba FRN kurinda abaturage no gusubiza ibitero bigabwa na Leta ya RDC",
+   "summary_rw": "Umuyobozi w’Ihuriro ry’Ingabo zirwanya ubutegetsi bwa Repubulika Iharanira Demokarasi ya Congo (Front pour la Refondation de la Nation -FRN), Joseph Kabila, yatangaje ko yategetse abarwanyi be (…)",
+   "share_id": "MN202612_10ddmv80u76"
+  },
+  {
+   "id": "crawl_mqjhk",
+   "title": "Rwanda Plans Over 500,000-Tonne Port in Karongi to Link Trade With DRC",
+   "summary": "Rwanda plans to develop a major port on Lake Kivu in Karongi District, with the capacity to handle up to 580,000 tonnes of cargo when fully developed, as part of… The post Rwanda Plans Over 500,000-Tonne Port in Karongi to Link Trade With DRC appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/rwanda-plans-over-500000-tonne-port-in-karongi-to-link-trade-with-drc/",
+   "url": "https://www.ktpress.rw/2026/12/rwanda-plans-over-500000-tonne-port-in-karongi-to-link-trade-with-drc/",
+   "date": "2026-12-01T14:56:25.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Economy",
+    "big-story"
+   ],
+   "title_en": "Rwanda Plans Over 500,000-Tonne Port in Karongi to Link Trade With DRC",
+   "summary_en": "Rwanda plans to develop a major port on Lake Kivu in Karongi District, with the capacity to handle up to 580,000 tonnes of cargo when fully developed, as part of… The post Rwanda Plans Over 500,000-Tonne Port in Karongi to Link Trade With DRC appeared first on KT PRESS .",
+   "share_id": "MN202612_mqjhkigp2"
+  },
+  {
+   "id": "crawl_18rzy5d",
+   "title": "Man Utd director of football Wilcox leaves club",
+   "summary": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League strugglers.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T14:27:16.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0a5/live/49974310-ed81-11f1-b51d-fbf7c298adc7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0a5/live/49974310-ed81-11f1-b51d-fbf7c298adc7.jpg",
+   "title_en": "Man Utd director of football Wilcox leaves club",
+   "summary_en": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League strugglers.",
+   "share_id": "MN202612_18rzy5drvjz"
+  },
+  {
+   "id": "crawl_3f8624",
+   "title": "FRN ishobora gufata Uvira igihe icyo ari cyo cyose",
+   "summary": "Amakuru aturuka ku bari hafi y’aho urugamba ruri kubera, aravuga ko Ingabo za FRN zishobora gufata Umujyi wa Uvira igihe icyo ari cyo cyose. Umunyamakuru Jean Baptiste Nibishaka umaze igihe (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/frn-ishobora-gufata-uvira-igihe-icyo-ari-cyo-cyose",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/frn-ishobora-gufata-uvira-igihe-icyo-ari-cyo-cyose",
+   "date": "2026-12-01T14:08:47.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-01_16_07_25-20251216a827cc9133e74eed8d872fb3a1ed2dc2_9b179544f9b541cd8091d452ccb778fd_jpg_1.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-01_16_07_25-20251216a827cc9133e74eed8d872fb3a1ed2dc2_9b179544f9b541cd8091d452ccb778fd_jpg_1.png",
+   "title_rw": "FRN ishobora gufata Uvira igihe icyo ari cyo cyose",
+   "summary_rw": "Amakuru aturuka ku bari hafi y’aho urugamba ruri kubera, aravuga ko Ingabo za FRN zishobora gufata Umujyi wa Uvira igihe icyo ari cyo cyose. Umunyamakuru Jean Baptiste Nibishaka umaze igihe (…)",
+   "share_id": "MN202612_3f8624jn4a"
+  },
+  {
+   "id": "crawl_1lsv1go",
+   "title": "Ford to end car production in Germany after more than 100 years",
+   "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+   "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T13:54:09.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+   "title_en": "Ford to end car production in Germany after more than 100 years",
+   "summary_en": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+   "share_id": "MN202612_1lsv1gonxxi"
+  },
+  {
+   "id": "crawl_i96t2c",
+   "title": "East African Judges Confront Case Backlogs, Workload and Funding Challenges in Push for Faster Justice",
+   "summary": "KIGALI – For citizens waiting years for court decisions, the promise of justice can lose meaning when cases remain unresolved. Across East Africa, judicial institutions are facing mounting pressure to… The post East African Judges Confront Case Backlogs, Workload and Funding Challenges in Push for Faster Justice appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/east-african-judges-confront-case-backlogs-workload-and-funding-challenges-in-push-for-faster-justice/",
+   "url": "https://www.ktpress.rw/2026/12/east-african-judges-confront-case-backlogs-workload-and-funding-challenges-in-push-for-faster-justice/",
+   "date": "2026-12-01T13:53:19.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "National",
+    "big-story",
+    "latestnews"
+   ],
+   "title_en": "East African Judges Confront Case Backlogs, Workload and Funding Challenges in Push for Faster Justice",
+   "summary_en": "KIGALI – For citizens waiting years for court decisions, the promise of justice can lose meaning when cases remain unresolved. Across East Africa, judicial institutions are facing mounting pressure to… The post East African Judges Confront Case Backlogs, Workload and Funding Challenges in Push for Faster Justice appeared first on KT PRESS .",
+   "share_id": "MN202612_i96t2cnmgy"
+  },
+  {
+   "id": "crawl_1cy44gv",
+   "title": "Modi government's bills to expand parliament clear first hurdle",
+   "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
+   "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T13:35:54.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db1d/live/7a32e1e0-ed69-11f1-ae3c-8f16736f1535.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db1d/live/7a32e1e0-ed69-11f1-ae3c-8f16736f1535.jpg",
+   "title_en": "Modi government's bills to expand parliament clear first hurdle",
+   "summary_en": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
+   "share_id": "MN202612_1cy44gvx0xp"
+  },
   {
    "id": "crawl_1oamhik",
    "title": "Channel 4 board member resigns over Huw Edwards documentary",
@@ -1119,5 +1411,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-01T13:35:12.853Z"
+ "updated": "2026-12-01T15:46:19.330Z"
 }
