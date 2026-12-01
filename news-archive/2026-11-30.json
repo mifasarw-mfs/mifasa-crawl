@@ -1,6 +1,6 @@
 {
  "day": "2026-11-30",
- "count": 120,
+ "count": 121,
  "articles": [
   {
    "id": "crawl_10xw5u0",
@@ -181,6 +181,26 @@
    "title_en": "Football Daily",
    "summary_en": "Mark Chapman is joined by Chris Sutton, Andros Townsend and Rory Smith.",
    "share_id": "MN202611_1cresaa3uts"
+  },
+  {
+   "id": "crawl_h7qboc",
+   "title": "Nations Championship Review as SA beaten in final",
+   "summary": "Ugo, Danny and Chris reflect on a sensational autumn of rugby.",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqpyxk?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pqpyxk?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T21:21:00.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0lwzcxx.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0lwzcxx.jpg",
+   "title_en": "Nations Championship Review as SA beaten in final",
+   "summary_en": "Ugo, Danny and Chris reflect on a sensational autumn of rugby.",
+   "share_id": "MN202611_h7qbocjg6y"
   },
   {
    "id": "crawl_b5d02m",
@@ -2436,5 +2456,5 @@
    "share_id": "MN202611_153u3xqn0ek"
   }
  ],
- "updated": "2026-12-01T08:09:24.648Z"
+ "updated": "2026-12-01T11:00:21.989Z"
 }
