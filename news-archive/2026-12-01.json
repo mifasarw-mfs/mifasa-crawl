@@ -1,7 +1,127 @@
 {
  "day": "2026-12-01",
- "count": 100,
+ "count": 106,
  "articles": [
+  {
+   "id": "crawl_b548x1",
+   "title": "Channel 4 drops Huw Edwards documentary after backlash",
+   "summary": "The broadcaster makes a late U-turn after \"unprecedented levels of concern raised by victims' groups\".",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T22:56:51.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg",
+   "title_en": "Channel 4 drops Huw Edwards documentary after backlash",
+   "summary_en": "The broadcaster makes a late U-turn after \"unprecedented levels of concern raised by victims' groups\".",
+   "share_id": "MN202612_b548x1x5dv"
+  },
+  {
+   "id": "crawl_1bniczu",
+   "title": "Thomas-Asante double earns Coventry win over relegation rivals Ipswich",
+   "summary": "Brandon Thomas-Asante's double secures a vital win for Coventry City over relegation rivals Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T22:54:12.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4724/live/8ef8fd30-edd7-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4724/live/8ef8fd30-edd7-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Thomas-Asante double earns Coventry win over relegation rivals Ipswich",
+   "summary_en": "Brandon Thomas-Asante's double secures a vital win for Coventry City over relegation rivals Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory.",
+   "share_id": "MN202612_1bniczuvoh4"
+  },
+  {
+   "id": "crawl_1wgdmh7",
+   "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
+   "summary": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T22:51:38.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1d/live/8a18dc80-edd8-11f1-99b6-a35a62fa4264.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1d/live/8a18dc80-edd8-11f1-99b6-a35a62fa4264.png",
+   "title_en": "Bayern still want Ngumoha deal - Wednesday's gossip",
+   "summary_en": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
+   "share_id": "MN202612_1wgdmh75jvt"
+  },
+  {
+   "id": "crawl_tv0nhe",
+   "title": "What did we learn from NI's friendlies against Greece?",
+   "summary": "BBC Sport NI explores some of the main talking points following Northern Ireland's double-header against Greece.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq1k9p4j13pzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq1k9p4j13pzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T22:47:03.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab61/live/a1ee3a70-edd4-11f1-a750-ab88967d5025.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab61/live/a1ee3a70-edd4-11f1-a750-ab88967d5025.jpg",
+   "title_en": "What did we learn from NI's friendlies against Greece?",
+   "summary_en": "BBC Sport NI explores some of the main talking points following Northern Ireland's double-header against Greece.",
+   "share_id": "MN202612_tv0nheskw0"
+  },
+  {
+   "id": "crawl_vi4wyr",
+   "title": "Bullish Wilkinson says Wales can still reach World Cup",
+   "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T22:35:45.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa68/live/ffd7c520-edcf-11f1-a750-ab88967d5025.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa68/live/ffd7c520-edcf-11f1-a750-ab88967d5025.jpg",
+   "title_en": "Bullish Wilkinson says Wales can still reach World Cup",
+   "summary_en": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
+   "share_id": "MN202612_vi4wyrwudd"
+  },
+  {
+   "id": "crawl_9guod4",
+   "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+   "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T22:32:29.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+   "summary_en": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+   "share_id": "MN202612_9guod4nkty"
+  },
   {
    "id": "crawl_10xfl8b",
    "title": "Norway comeback sinks Wales in World Cup play-off",
@@ -2031,5 +2151,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-01T21:50:26.117Z"
+ "updated": "2026-12-01T23:01:13.201Z"
 }
