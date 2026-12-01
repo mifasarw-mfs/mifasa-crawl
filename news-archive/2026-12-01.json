@@ -1,7 +1,67 @@
 {
  "day": "2026-12-01",
- "count": 25,
+ "count": 28,
  "articles": [
+  {
+   "id": "crawl_gv0htq",
+   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+   "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T09:17:47.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg",
+   "title_en": "Below-inflation public sector pay would be a 'disgrace', union says",
+   "summary_en": "The Treasury has warned government departments against offering more than they can afford next year.",
+   "share_id": "MN202612_gv0htqteak"
+  },
+  {
+   "id": "crawl_1ortoi9",
+   "title": "Play or play-off? Conflicting priorities in Ward household",
+   "summary": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T08:59:01.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff6/live/3a29d8d0-ecdb-11f1-bea7-dbdff43ac2cf.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff6/live/3a29d8d0-ecdb-11f1-bea7-dbdff43ac2cf.jpg",
+   "title_en": "Play or play-off? Conflicting priorities in Ward household",
+   "summary_en": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland.",
+   "share_id": "MN202612_1ortoi9llwv"
+  },
+  {
+   "id": "crawl_1tm065d",
+   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T08:40:34.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "summary_en": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+   "share_id": "MN202612_1tm065dt2m7"
+  },
   {
    "id": "crawl_pw139h",
    "title": "Umukerarugendo w'Umurusiya yishwe n'imvubu muri Afrika y'Epfo",
@@ -507,5 +567,5 @@
    "share_id": "MN202612_1x6xs1oqoii"
   }
  ],
- "updated": "2026-12-01T08:09:24.647Z"
+ "updated": "2026-12-01T09:19:42.141Z"
 }
