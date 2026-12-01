@@ -10760,6 +10760,28 @@
    ],
    "auto": true,
    "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_5df675da_q",
+   "label_rw": "Imisozi ya Himalaya",
+   "label_en": "The Himalayas",
+   "patterns_en": [
+    "What is the highest peak in the Himalayas?",
+    "What role do the Himalayas play in the climate?"
+   ],
+   "patterns_rw": [
+    "Ni uwuhe musozi muremuri cyane muri Himalaya?",
+    "Imisozi ya Himalaya igira uruhare ki ku kirere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imisozi ya Himalaya ni umunyururu w'imisozi yo muri Asia. Igaragaramo imisozi miremire cyane ku isi, harimo na Mount Everest. Uyu munyururu w'imisozi utandukanya ibibaya byo mu Buhinde n'ubutaka bwo mu turere twa Tibet. Imisozi ya Himalaya ifite uruhare runini mu micungire y'ikirere n'amazi muri ako karere.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Himalayas are a mountain range in Asia. They include some of the highest peaks in the world, such as Mount Everest. This mountain range separates the plains of the Indian subcontinent from the Tibetan Plateau. The Himalayas play a major role in regional climate patterns and water resources.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
   }
  ],
  "knowledge": [
@@ -19630,6 +19652,25 @@
     "ubucuruzi",
     "trade",
     "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_5df675da",
+   "category": "world",
+   "title_rw": "Imisozi ya Himalaya",
+   "title_en": "The Himalayas",
+   "summary_rw": "Imisozi ya Himalaya ni umunyururu w'imisozi yo muri Asia. Igaragaramo imisozi miremire cyane ku isi, harimo na Mount Everest. Uyu munyururu w'imisozi utandukanya ibibaya byo mu Buhinde n'ubutaka bwo mu turere twa Tibet. Imisozi ya Himalaya ifite uruhare runini mu micungire y'ikirere n'amazi muri ako karere.",
+   "summary_en": "The Himalayas are a mountain range in Asia. They include some of the highest peaks in the world, such as Mount Everest. This mountain range separates the plains of the Indian subcontinent from the Tibetan Plateau. The Himalayas play a major role in regional climate patterns and water resources.",
+   "keywords": [
+    "himalayas",
+    "imisozi",
+    "asia",
+    "everest",
+    "mountains",
+    "tibet",
+    "buhinde"
    ],
    "auto": true,
    "taught": "2026-12-01"
