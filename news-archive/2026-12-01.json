@@ -1,7 +1,210 @@
 {
  "day": "2026-12-01",
- "count": 42,
+ "count": 53,
  "articles": [
+  {
+   "id": "crawl_14ziw2p",
+   "title": "Canada warns some public websites may go offline after AI cyber threats",
+   "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T12:44:26.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
+   "title_en": "Canada warns some public websites may go offline after AI cyber threats",
+   "summary_en": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+   "share_id": "MN202612_14ziw2pbsjj"
+  },
+  {
+   "id": "crawl_hy0urm",
+   "title": "Haiti's security forces raid notorious gang stronghold",
+   "summary": "The Grand Ravine neighbourhood is controlled by a gang infamous for kidnapping for ransom.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3eg0j8v9xzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eg0j8v9xzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T12:30:16.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f2c/live/cc0e3800-ed70-11f1-99a1-253766e7ad8b.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f2c/live/cc0e3800-ed70-11f1-99a1-253766e7ad8b.png",
+   "title_en": "Haiti's security forces raid notorious gang stronghold",
+   "summary_en": "The Grand Ravine neighbourhood is controlled by a gang infamous for kidnapping for ransom.",
+   "share_id": "MN202612_hy0urmtr8g"
+  },
+  {
+   "id": "crawl_19icxjs",
+   "title": "Duterte defence dismiss death squad accusations as 'folklore'",
+   "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
+   "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T12:24:00.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e83f/live/809daa20-ed7c-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e83f/live/809daa20-ed7c-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Duterte defence dismiss death squad accusations as 'folklore'",
+   "summary_en": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
+   "share_id": "MN202612_19icxjs5u0m"
+  },
+  {
+   "id": "crawl_1leiyd",
+   "title": "Shoppers and staff rescued from flooded retail park",
+   "summary": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
+   "link": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T12:08:11.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ac5/live/0498c8e0-ed7e-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ac5/live/0498c8e0-ed7e-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Shoppers and staff rescued from flooded retail park",
+   "summary_en": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
+   "share_id": "MN202612_1leiydb61f"
+  },
+  {
+   "id": "crawl_xzyjxd",
+   "title": "Ferraris and Lamborghinis linked to South African probe into fraud by foreign crime gangs",
+   "summary": "Some foreign nationals are accused of using fake passports and expired immigration papers to register vehicles.",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2elevj3e5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2elevj3e5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T12:02:35.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40e7/live/11a8a2e0-ed5a-11f1-9331-5f10f19f68d9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40e7/live/11a8a2e0-ed5a-11f1-9331-5f10f19f68d9.jpg",
+   "title_en": "Ferraris and Lamborghinis linked to South African probe into fraud by foreign crime gangs",
+   "summary_en": "Some foreign nationals are accused of using fake passports and expired immigration papers to register vehicles.",
+   "share_id": "MN202612_xzyjxdrge7"
+  },
+  {
+   "id": "crawl_pbqmf",
+   "title": "What are the rules on red-card suspensions?",
+   "summary": "For players receiving red cards in football, the nature of their offence determines how long the suspension they serve will be",
+   "link": "https://www.bbc.co.uk/sport/articles/c64gnpek0ljdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/articles/c64gnpek0ljdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T11:56:02.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c711/live/c992a1f0-ed76-11f1-85fa-2f5ea19ff05f.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c711/live/c992a1f0-ed76-11f1-85fa-2f5ea19ff05f.jpg",
+   "title_en": "What are the rules on red-card suspensions?",
+   "summary_en": "For players receiving red cards in football, the nature of their offence determines how long the suspension they serve will be",
+   "share_id": "MN202612_pbqmf1m05"
+  },
+  {
+   "id": "crawl_mjpef",
+   "title": "Rihanna yavuze, ku ncuro ya mbere, ku gitero c'amasasu 'giteye ubwoba' cagabwe iwe n'imodoka yariko irarengana",
+   "summary": "Umugore w'imyaka 36 yarafashwe, yagirizwa kugerageza kwica abantu mu kurasa amasasu kuri urwo rugo, ariko we yarahakanye ivyo yagirizwa.",
+   "link": "https://www.bbc.com/gahuza/articles/cr62pd35lnl6o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cr62pd35lnl6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T11:54:07.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+   "title_rw": "Rihanna yavuze, ku ncuro ya mbere, ku gitero c'amasasu 'giteye ubwoba' cagabwe iwe n'imodoka yariko irarengana",
+   "summary_rw": "Umugore w'imyaka 36 yarafashwe, yagirizwa kugerageza kwica abantu mu kurasa amasasu kuri urwo rugo, ariko we yarahakanye ivyo yagirizwa.",
+   "share_id": "MN202612_mjpefgnud"
+  },
+  {
+   "id": "crawl_e630po",
+   "title": "Minisitiri w'Intebe yasabye ibihugu bya Afurika gukemura ibibazo bitinza ubutabera",
+   "summary": "Minisitiri w’Intebe w’u Rwanda, Dr. Justin Nsengiyumva, yasabye abacamanza n’abandi bakozi b’inzego z’ubutabera bo mu bihugu byo muri Afurika by’umwihariko iy’Iburasirazuba, gushyira imbaraga mu (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/minisitiri-w-intebe-yasabye-ibihugu-bya-afurika-gukemura-ibibazo-bitinza-ubutabera",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/minisitiri-w-intebe-yasabye-ibihugu-bya-afurika-gukemura-ibibazo-bitinza-ubutabera",
+   "date": "2026-12-01T11:40:26.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-01_at_12.41_15_1_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-01_at_12.41_15_1_.jpg",
+   "title_rw": "Minisitiri w'Intebe yasabye ibihugu bya Afurika gukemura ibibazo bitinza ubutabera",
+   "summary_rw": "Minisitiri w’Intebe w’u Rwanda, Dr. Justin Nsengiyumva, yasabye abacamanza n’abandi bakozi b’inzego z’ubutabera bo mu bihugu byo muri Afurika by’umwihariko iy’Iburasirazuba, gushyira imbaraga mu (…)",
+   "share_id": "MN202612_e630poeyka"
+  },
+  {
+   "id": "crawl_1lc40mb",
+   "title": "Entire world needs VAR explanation - Maresca",
+   "summary": "Manchester City manager Enzo Maresca says the \"entire world\" needs an explanation about the descisions made during his side's 2-2 draw with Arsenal.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c63eg0jq2x24o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c63eg0jq2x24o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T11:39:46.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82c6/live/4fb77720-ed7b-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82c6/live/4fb77720-ed7b-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Entire world needs VAR explanation - Maresca",
+   "summary_en": "Manchester City manager Enzo Maresca says the \"entire world\" needs an explanation about the descisions made during his side's 2-2 draw with Arsenal.",
+   "share_id": "MN202612_1lc40mbhc3l"
+  },
+  {
+   "id": "crawl_h2d9z",
+   "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+   "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+   "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T11:36:02.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+   "summary_en": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+   "share_id": "MN202612_h2d9zzbpx"
+  },
   {
    "id": "crawl_19l3mpb",
    "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
@@ -21,6 +224,27 @@
    "title_en": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
    "summary_en": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance.",
    "share_id": "MN202612_19l3mpbwj65"
+  },
+  {
+   "id": "crawl_mhcg0n",
+   "title": "PM Opens Five-Star Mövenpick Kigali as Hotel Reveals 98% of Business Partners Are Rwandan",
+   "summary": "Prime Minister Justin Nsengiyumva has officially opened Mövenpick Hotel Kigali, a new five-star establishment that strengthens Rwanda’s growing hospitality industry and expands the capital’s capacity to accommodate international conferences, business travellers and tourists. The opening marks another milestone in Rwanda’s efforts to position Kigali as a competitive destination for international…",
+   "link": "https://taarifa.rw/2026/12/01/pm-opens-five-star-movenpick-kigali-as-hotel-reveals-98-of-business-partners-are-rwandan/",
+   "url": "https://taarifa.rw/2026/12/01/pm-opens-five-star-movenpick-kigali-as-hotel-reveals-98-of-business-partners-are-rwandan/",
+   "date": "2026-12-01T11:24:40.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Business"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/B3ECCBE7-B48A-4F13-80D2-772022737685.jpeg?fit=2048%2C1709&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/B3ECCBE7-B48A-4F13-80D2-772022737685.jpeg?fit=2048%2C1709&ssl=1",
+   "title_en": "PM Opens Five-Star Mövenpick Kigali as Hotel Reveals 98% of Business Partners Are Rwandan",
+   "summary_en": "Prime Minister Justin Nsengiyumva has officially opened Mövenpick Hotel Kigali, a new five-star establishment that strengthens Rwanda’s growing hospitality industry and expands the capital’s capacity to accommodate international conferences, business travellers and tourists. The opening marks another milestone in Rwanda’s efforts to position Kigali as a competitive destination for international…",
+   "share_id": "MN202612_mhcg0nguid"
   },
   {
    "id": "crawl_1ftrytu",
@@ -855,5 +1079,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-01T11:34:59.507Z"
+ "updated": "2026-12-01T13:10:26.677Z"
 }
