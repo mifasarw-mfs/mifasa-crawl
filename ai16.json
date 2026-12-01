@@ -10616,6 +10616,78 @@
    ],
    "auto": true,
    "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_e98a8d87_q",
+   "label_rw": "Imiterere ya porogaramu zicagaguye",
+   "label_en": "Microservices architecture",
+   "patterns_en": [
+    "What is microservices architecture?",
+    "How do independent microservices communicate?",
+    "What are the benefits of using microservices?"
+   ],
+   "patterns_rw": [
+    "Imiterere ya porogaramu zicagaguye ni iki?",
+    "Bice bitoya bya porogaramu bihana amakuru bite?",
+    "Ni iki cyiza cyo gukoresha microservices?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imiterere ya porogaramu zicagaguye ni uburyo bwo kubaka porogaramu ya mudasobwa ikozwe mu bice bitoya byigenga. Buri gice gishinzwe umurimo wacyo wihariye kandi bigahana amakuru hifashishijwe API. Ibi bifasha abahanga koroshya ivugurura ryazo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Microservices architecture is an approach to software development where an application is built as a collection of small, independent services. Each service runs a specific business process and communicates via APIs. This approach generally makes applications easier to update and scale.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_886512ea_q",
+   "label_rw": "Inzu zikwirakwiza amakuru ya interineti hafi y'abakoresha (C",
+   "label_en": "Content Delivery Networks (CDN)",
+   "patterns_en": [
+    "What is a CDN?",
+    "How does a CDN reduce website loading time?",
+    "What are the benefits of using a CDN?"
+   ],
+   "patterns_rw": [
+    "CDN ni iki?",
+    "Ni gute CDN igabanya igihe cyo gutegereza urubuga?",
+    "Ni izihe nyungu za CDN ku bakoresha interineti?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "CDN ni urusobe rw'amaseriveri atatanye ku isi hose. Afasha mu kugeza amakuru ya interineti ku bakoresha vuba. Agabanya igihe bifata ngo urubuga rugaragare. Bizamura ubuziranenge bwa interineti.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A CDN is a network of distributed proxy servers. It helps deliver internet content to users quickly. It reduces the time it takes for a website to load. This improves overall web performance.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_aff82aa2_q",
+   "label_rw": "Ikoranabuhanga rya WebSockets",
+   "label_en": "WebSockets Technology",
+   "patterns_en": [
+    "What is WebSockets technology?",
+    "How does it differ from standard HTTP?",
+    "Why are WebSockets good for real-time communication?"
+   ],
+   "patterns_rw": [
+    "WebSockets ni iki mu ikoranabuhanga?",
+    "Bitandukanye ute na HTTP isanzwe?",
+    "Kuki WebSockets ari nziza mu itumanaho ry'igihe nyacyo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "WebSockets ni ikoranabuhanga ryemerera itumanaho ry'igihe nyacyo hagati y'urubuga rw'abakoresha na seriveri. Bitandukanye na HTTP isanzwe, WebSocket ifungura inzira imwe ikomeza gufata isano, yemerera ko amakuru atembera mu mpande zombi ako kanya nta gucika intege.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "WebSockets is a technology that enables real-time communication between a web client and a server. Unlike standard HTTP, a WebSocket opens a single persistent connection, allowing data to flow bidirectionally instantly without interruption.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
   }
  ],
  "knowledge": [
@@ -19370,6 +19442,65 @@
     "digestion",
     "health",
     "food"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_e98a8d87",
+   "category": "technology",
+   "title_rw": "Imiterere ya porogaramu zicagaguye",
+   "title_en": "Microservices architecture",
+   "summary_rw": "Imiterere ya porogaramu zicagaguye ni uburyo bwo kubaka porogaramu ya mudasobwa ikozwe mu bice bitoya byigenga. Buri gice gishinzwe umurimo wacyo wihariye kandi bigahana amakuru hifashishijwe API. Ibi bifasha abahanga koroshya ivugurura ryazo.",
+   "summary_en": "Microservices architecture is an approach to software development where an application is built as a collection of small, independent services. Each service runs a specific business process and communicates via APIs. This approach generally makes applications easier to update and scale.",
+   "keywords": [
+    "microservices",
+    "porogaramu",
+    "software",
+    "api",
+    "imiterere",
+    "architecture",
+    "mudasobwa"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_886512ea",
+   "category": "technology",
+   "title_rw": "Inzu zikwirakwiza amakuru ya interineti hafi y'abakoresha (CDN)",
+   "title_en": "Content Delivery Networks (CDN)",
+   "summary_rw": "CDN ni urusobe rw'amaseriveri atatanye ku isi hose. Afasha mu kugeza amakuru ya interineti ku bakoresha vuba. Agabanya igihe bifata ngo urubuga rugaragare. Bizamura ubuziranenge bwa interineti.",
+   "summary_en": "A CDN is a network of distributed proxy servers. It helps deliver internet content to users quickly. It reduces the time it takes for a website to load. This improves overall web performance.",
+   "keywords": [
+    "cdn",
+    "interineti",
+    "seriveri",
+    "amakuru",
+    "ubushobozi",
+    "internet",
+    "servers",
+    "performance"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_aff82aa2",
+   "category": "technology",
+   "title_rw": "Ikoranabuhanga rya WebSockets",
+   "title_en": "WebSockets Technology",
+   "summary_rw": "WebSockets ni ikoranabuhanga ryemerera itumanaho ry'igihe nyacyo hagati y'urubuga rw'abakoresha na seriveri. Bitandukanye na HTTP isanzwe, WebSocket ifungura inzira imwe ikomeza gufata isano, yemerera ko amakuru atembera mu mpande zombi ako kanya nta gucika intege.",
+   "summary_en": "WebSockets is a technology that enables real-time communication between a web client and a server. Unlike standard HTTP, a WebSocket opens a single persistent connection, allowing data to flow bidirectionally instantly without interruption.",
+   "keywords": [
+    "websockets",
+    "itumanaho",
+    "communication",
+    "igihenyacyo",
+    "realtime",
+    "seriveri",
+    "server",
+    "urubuga"
    ],
    "auto": true,
    "taught": "2026-12-01"
