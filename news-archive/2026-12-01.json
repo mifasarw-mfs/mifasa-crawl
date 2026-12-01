@@ -1,7 +1,27 @@
 {
  "day": "2026-12-01",
- "count": 106,
+ "count": 107,
  "articles": [
+  {
+   "id": "crawl_1j7hlf1",
+   "title": "Lampard praises 'invaluable' match-winner Thomas-Asante",
+   "summary": "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq8e09wkre1yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq8e09wkre1yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T23:08:31.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b970/live/00eafe50-edda-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b970/live/00eafe50-edda-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Lampard praises 'invaluable' match-winner Thomas-Asante",
+   "summary_en": "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town.",
+   "share_id": "MN202612_1j7hlf1uwwb"
+  },
   {
    "id": "crawl_b548x1",
    "title": "Channel 4 drops Huw Edwards documentary after backlash",
@@ -2151,5 +2171,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-01T23:01:13.201Z"
+ "updated": "2026-12-01T23:34:39.228Z"
 }
