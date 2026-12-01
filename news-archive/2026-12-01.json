@@ -1,7 +1,107 @@
 {
  "day": "2026-12-01",
- "count": 2,
+ "count": 7,
  "articles": [
+  {
+   "id": "crawl_pq4zda",
+   "title": "US issues rare warning over risks of doing business in China",
+   "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T01:55:03.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
+   "title_en": "US issues rare warning over risks of doing business in China",
+   "summary_en": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+   "share_id": "MN202612_pq4zdaxvu4"
+  },
+  {
+   "id": "crawl_1clawma",
+   "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+   "summary": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T00:57:54.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f487/live/91974770-ed16-11f1-8d9d-ab1261085ca0.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f487/live/91974770-ed16-11f1-8d9d-ab1261085ca0.jpg",
+   "title_en": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+   "summary_en": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
+   "share_id": "MN202612_1clawma3t34"
+  },
+  {
+   "id": "crawl_uynbp0",
+   "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+   "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+   "link": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T00:40:19.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+   "summary_en": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+   "share_id": "MN202612_uynbp0g85u"
+  },
+  {
+   "id": "crawl_kkg40j",
+   "title": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+   "summary": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T00:28:30.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e0a/live/f7f38500-0d5c-11f1-b5e2-dd58fc65f0f6.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e0a/live/f7f38500-0d5c-11f1-b5e2-dd58fc65f0f6.jpg",
+   "title_en": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+   "summary_en": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
+   "share_id": "MN202612_kkg40j90hd"
+  },
+  {
+   "id": "crawl_1h7ujnv",
+   "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "summary": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
+   "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T00:21:48.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "summary_en": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
+   "share_id": "MN202612_1h7ujnvng4p"
+  },
   {
    "id": "crawl_65zvjd",
    "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
@@ -43,5 +143,5 @@
    "share_id": "MN202612_1x6xs1oqoii"
   }
  ],
- "updated": "2026-12-01T00:27:24.678Z"
+ "updated": "2026-12-01T02:31:07.342Z"
 }
