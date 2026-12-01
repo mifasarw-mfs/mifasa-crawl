@@ -1,7 +1,87 @@
 {
  "day": "2026-12-01",
- "count": 86,
+ "count": 90,
  "articles": [
+  {
+   "id": "crawl_xykqa3",
+   "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+   "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T19:34:05.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb83/live/d7d23a00-edad-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb83/live/d7d23a00-edad-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+   "summary_en": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
+   "share_id": "MN202612_xykqa3cnop"
+  },
+  {
+   "id": "crawl_1bshe27",
+   "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+   "summary": "The star of films like The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
+   "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T19:32:14.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6c4/live/c9d76d20-edb8-11f1-841d-a532edfc37e5.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6c4/live/c9d76d20-edb8-11f1-841d-a532edfc37e5.jpg",
+   "title_en": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+   "summary_en": "The star of films like The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
+   "share_id": "MN202612_1bshe27aaj1"
+  },
+  {
+   "id": "crawl_krgl6b",
+   "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+   "summary": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
+   "link": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T19:24:34.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg",
+   "title_en": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+   "summary_en": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
+   "share_id": "MN202612_krgl6b9hn5"
+  },
+  {
+   "id": "crawl_18q1ec2",
+   "title": "Highlights: Northern Ireland beat Greece in friendly",
+   "summary": "Watch highlights as Northern Ireland beat Greece 4-1 in a friendly international at Inver Park.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T18:56:56.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c557/live/9bc04330-edb8-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c557/live/9bc04330-edb8-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Highlights: Northern Ireland beat Greece in friendly",
+   "summary_en": "Watch highlights as Northern Ireland beat Greece 4-1 in a friendly international at Inver Park.",
+   "share_id": "MN202612_18q1ec2eptc"
+  },
   {
    "id": "crawl_4n57yg",
    "title": "Former Man Utd coach Binnion named Blackpool boss",
@@ -1751,5 +1831,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-01T19:21:37.788Z"
+ "updated": "2026-12-01T19:45:56.421Z"
 }
