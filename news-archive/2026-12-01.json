@@ -1,7 +1,107 @@
 {
  "day": "2026-12-01",
- "count": 81,
+ "count": 86,
  "articles": [
+  {
+   "id": "crawl_4n57yg",
+   "title": "Former Man Utd coach Binnion named Blackpool boss",
+   "summary": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T18:08:58.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb9/live/12900830-ed03-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb9/live/12900830-ed03-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Former Man Utd coach Binnion named Blackpool boss",
+   "summary_en": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+   "share_id": "MN202612_4n57yg17c6"
+  },
+  {
+   "id": "crawl_1cwhikv",
+   "title": "Sir Michael Caine: A life in pictures",
+   "summary": "A look back at the life of the veteran award-winning British star who has died at the age of 93.",
+   "link": "https://www.bbc.co.uk/news/articles/c6p2elxqp2xo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6p2elxqp2xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T18:04:14.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/769d/live/767e41e0-edb7-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/769d/live/767e41e0-edb7-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Sir Michael Caine: A life in pictures",
+   "summary_en": "A look back at the life of the veteran award-winning British star who has died at the age of 93.",
+   "share_id": "MN202612_1cwhikv9mul"
+  },
+  {
+   "id": "crawl_16t0fks",
+   "title": "New children's hospital now £130m over budget, says whistleblower",
+   "summary": "The new Children's Hospital in Belfast is now up to £130m over budget and its opening date is set to be further delayed.",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pl773346o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pl773346o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T18:02:08.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecf8/live/e4cbf2d0-1098-11f0-b6ff-f7b4e8c1b1b9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecf8/live/e4cbf2d0-1098-11f0-b6ff-f7b4e8c1b1b9.jpg",
+   "title_en": "New children's hospital now £130m over budget, says whistleblower",
+   "summary_en": "The new Children's Hospital in Belfast is now up to £130m over budget and its opening date is set to be further delayed.",
+   "share_id": "MN202612_16t0fkstc1m"
+  },
+  {
+   "id": "crawl_1sf6jg1",
+   "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+   "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T17:47:29.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+   "summary_en": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+   "share_id": "MN202612_1sf6jg1zfwv"
+  },
+  {
+   "id": "crawl_1lz7uen",
+   "title": "Sir Michael Caine: A life on the big screen",
+   "summary": "Caine's films - from The Italian Job to Alfie and Batman - helped cement him as one of Britain's greatest actors.",
+   "link": "https://www.bbc.co.uk/news/videos/cmde1697xx0lo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cmde1697xx0lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T17:33:28.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a74d/live/4aab63a0-edac-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a74d/live/4aab63a0-edac-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Sir Michael Caine: A life on the big screen",
+   "summary_en": "Caine's films - from The Italian Job to Alfie and Batman - helped cement him as one of Britain's greatest actors.",
+   "share_id": "MN202612_1lz7uen0fil"
+  },
   {
    "id": "crawl_1wf917k",
    "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
@@ -1651,5 +1751,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-01T17:33:34.916Z"
+ "updated": "2026-12-01T19:21:37.788Z"
 }
