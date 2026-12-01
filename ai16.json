@@ -10544,6 +10544,78 @@
    ],
    "auto": true,
    "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_db19e4b2_q",
+   "label_rw": "Gusobanukirwa ibinyabutabire by'amavuta menshi mu maraso",
+   "label_en": "Understanding high cholesterol",
+   "patterns_en": [
+    "What is high cholesterol?",
+    "What causes high cholesterol?",
+    "How can you lower high cholesterol?"
+   ],
+   "patterns_rw": [
+    "Amavuta menshi mu maraso ni iki?",
+    "Ni iki gitera amavuta menshi mu maraso?",
+    "Wagabanya ute amavuta menshi mu maraso?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Amavuta menshi mu maraso ni ikibazo aho ibinyabutabire by'amavuta byitwa cholesterol biba ari byinshi cyane mu mubiri. Ibi bishobora gutera indwara z'umutima n'izindi ngorane zikomeye z'ubuzima. Kurya indyo yuzuye no gukora imyitozo ngorangingo bifasha kugabanya ibyo byago.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "High cholesterol is a condition where fatty substances build up in the blood. This can lead to heart disease and other serious health problems. Eating a healthy diet and exercising regularly help lower these risks.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_b1aadb90_q",
+   "label_rw": "Kwiruinda amabuye mu mpyiko",
+   "label_en": "Preventing kidney stones",
+   "patterns_en": [
+    "What causes kidney stones?",
+    "How much water should I drink daily?",
+    "Which foods increase the risk?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera amabuye mu mpyiko?",
+    "Wafata amazi angahe ku munsi?",
+    "Ni ibihe biryo byongera ibyago?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kunywa amazi menshi bifasha mu kwiruinda amabuye mu mpyiko. Amazi atuma imyanda isohoka mu mubiri idafatanye ngo ibe amabuye. Kurya umunyu muke no kugabanya inyama zitukura nabyo birafasha.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Drinking plenty of water helps prevent kidney stones. Water flushes waste from the body before it can form hard deposits. Eating less salt and reducing red meat intake also helps.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_8fc948ca_q",
+   "label_rw": "Imigenzo myiza yo gusaya ibiryo neza",
+   "label_en": "Healthy digestion habits",
+   "patterns_en": [
+    "What helps with good digestion?",
+    "How does drinking water aid digestion?",
+    "What is a good way to eat?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyafasha gusaya ibiryo neza?",
+    "Ese kunywa amazi bifasha bite mu gusaya ibiryo?",
+    "Ni ubuhe buryo bwiza bwo kurya?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gusaya ibiryo neza bifasha umubiri gukora neza. Kurya buhoro ukata ibiryo bito bito bifasha inda. Kunywa amazi ahagije bituma ibiryo bigenda neza mu nzira yabyo. Gukora siporo byongerera umubiri imbaraga mu gusaya ibiryo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Good digestion helps the body function properly. Eating slowly and chewing food thoroughly aids the stomach. Drinking enough water helps food move smoothly through the digestive tract. Regular physical activity generally supports healthy digestion.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
   }
  ],
  "knowledge": [
@@ -19238,6 +19310,66 @@
     "health",
     "indwara",
     "diseases"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_db19e4b2",
+   "category": "health",
+   "title_rw": "Gusobanukirwa ibinyabutabire by'amavuta menshi mu maraso",
+   "title_en": "Understanding high cholesterol",
+   "summary_rw": "Amavuta menshi mu maraso ni ikibazo aho ibinyabutabire by'amavuta byitwa cholesterol biba ari byinshi cyane mu mubiri. Ibi bishobora gutera indwara z'umutima n'izindi ngorane zikomeye z'ubuzima. Kurya indyo yuzuye no gukora imyitozo ngorangingo bifasha kugabanya ibyo byago.",
+   "summary_en": "High cholesterol is a condition where fatty substances build up in the blood. This can lead to heart disease and other serious health problems. Eating a healthy diet and exercising regularly help lower these risks.",
+   "keywords": [
+    "cholesterol",
+    "amavuta",
+    "umutima",
+    "ubuzima",
+    "indyo",
+    "blood",
+    "health",
+    "heart"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_b1aadb90",
+   "category": "health",
+   "title_rw": "Kwiruinda amabuye mu mpyiko",
+   "title_en": "Preventing kidney stones",
+   "summary_rw": "Kunywa amazi menshi bifasha mu kwiruinda amabuye mu mpyiko. Amazi atuma imyanda isohoka mu mubiri idafatanye ngo ibe amabuye. Kurya umunyu muke no kugabanya inyama zitukura nabyo birafasha.",
+   "summary_en": "Drinking plenty of water helps prevent kidney stones. Water flushes waste from the body before it can form hard deposits. Eating less salt and reducing red meat intake also helps.",
+   "keywords": [
+    "impyiko",
+    "kidneys",
+    "amabuye",
+    "stones",
+    "amazi",
+    "water",
+    "ubuzima",
+    "health"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_8fc948ca",
+   "category": "health",
+   "title_rw": "Imigenzo myiza yo gusaya ibiryo neza",
+   "title_en": "Healthy digestion habits",
+   "summary_rw": "Gusaya ibiryo neza bifasha umubiri gukora neza. Kurya buhoro ukata ibiryo bito bito bifasha inda. Kunywa amazi ahagije bituma ibiryo bigenda neza mu nzira yabyo. Gukora siporo byongerera umubiri imbaraga mu gusaya ibiryo.",
+   "summary_en": "Good digestion helps the body function properly. Eating slowly and chewing food thoroughly aids the stomach. Drinking enough water helps food move smoothly through the digestive tract. Regular physical activity generally supports healthy digestion.",
+   "keywords": [
+    "gusaya",
+    "ibiryo",
+    "ubuzima",
+    "amazi",
+    "siporo",
+    "digestion",
+    "health",
+    "food"
    ],
    "auto": true,
    "taught": "2026-12-01"
