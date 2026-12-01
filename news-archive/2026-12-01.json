@@ -1,7 +1,47 @@
 {
  "day": "2026-12-01",
- "count": 53,
+ "count": 55,
  "articles": [
+  {
+   "id": "crawl_1oamhik",
+   "title": "Channel 4 board member resigns over Huw Edwards documentary",
+   "summary": "The resignation comes after criticism from sexual abuse survivors of the decision to air the documentary.",
+   "link": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T13:22:44.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4221/live/57cdbec0-ed89-11f1-97fd-45a1fb62e199.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4221/live/57cdbec0-ed89-11f1-97fd-45a1fb62e199.jpg",
+   "title_en": "Channel 4 board member resigns over Huw Edwards documentary",
+   "summary_en": "The resignation comes after criticism from sexual abuse survivors of the decision to air the documentary.",
+   "share_id": "MN202612_1oamhikfdze"
+  },
+  {
+   "id": "crawl_11zu37f",
+   "title": "Littler would pick Man Utd staying up over third world title",
+   "summary": "Luke Littler says he would prefer Manchester United avoiding Premier League relegation to winning a third world darts title in a row.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cwp9dk587v43o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cwp9dk587v43o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T13:21:28.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cf7/live/039a9920-ed86-11f1-bf9c-c38b45a8293b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cf7/live/039a9920-ed86-11f1-bf9c-c38b45a8293b.jpg",
+   "title_en": "Littler would pick Man Utd staying up over third world title",
+   "summary_en": "Luke Littler says he would prefer Manchester United avoiding Premier League relegation to winning a third world darts title in a row.",
+   "share_id": "MN202612_11zu37fgxuh"
+  },
   {
    "id": "crawl_14ziw2p",
    "title": "Canada warns some public websites may go offline after AI cyber threats",
@@ -1079,5 +1119,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-01T13:10:26.677Z"
+ "updated": "2026-12-01T13:35:12.853Z"
 }
