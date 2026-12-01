@@ -1,7 +1,67 @@
 {
  "day": "2026-12-01",
- "count": 96,
+ "count": 100,
  "articles": [
+  {
+   "id": "crawl_10xfl8b",
+   "title": "Norway comeback sinks Wales in World Cup play-off",
+   "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T21:39:47.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c37/live/2b6d8640-edce-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c37/live/2b6d8640-edce-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Norway comeback sinks Wales in World Cup play-off",
+   "summary_en": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
+   "share_id": "MN202612_10xfl8bswpl"
+  },
+  {
+   "id": "crawl_12bycrp",
+   "title": "Have England made most of lengthy World Cup qualification?",
+   "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T21:38:17.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb0f/live/cf0f7730-edca-11f1-a750-ab88967d5025.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb0f/live/cf0f7730-edca-11f1-a750-ab88967d5025.jpg",
+   "title_en": "Have England made most of lengthy World Cup qualification?",
+   "summary_en": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
+   "share_id": "MN202612_12bycrpqa6b"
+  },
+  {
+   "id": "crawl_1vznc6m",
+   "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
+   "summary": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
+   "link": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T21:24:15.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab7a/live/e01f52a0-edc7-11f1-b7a3-452f692948d0.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab7a/live/e01f52a0-edc7-11f1-b7a3-452f692948d0.jpg",
+   "title_en": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
+   "summary_en": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
+   "share_id": "MN202612_1vznc6m95l8"
+  },
   {
    "id": "crawl_zkalsa",
    "title": "RRA becomes first public institution in Africa to receive UNDP Gender Equality Seal",
@@ -62,6 +122,26 @@
    "title_en": "Tech Life",
    "summary_en": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
    "share_id": "MN202612_wdpw1wj0ki"
+  },
+  {
+   "id": "crawl_jz7zlq",
+   "title": "Tech Life",
+   "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T20:30:00.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg",
+   "title_en": "Tech Life",
+   "summary_en": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+   "share_id": "MN202612_jz7zlqz998"
   },
   {
    "id": "crawl_xyx8ds",
@@ -1951,5 +2031,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-01T21:21:30.189Z"
+ "updated": "2026-12-01T21:50:26.117Z"
 }
