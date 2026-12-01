@@ -10472,6 +10472,78 @@
    ],
    "auto": true,
    "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_36e33b7b_q",
+   "label_rw": "Urukurikirane rw'Karubone",
+   "label_en": "The Carbon Cycle",
+   "patterns_en": [
+    "What is the carbon cycle?",
+    "How do plants absorb carbon?",
+    "How does carbon return to the atmosphere?"
+   ],
+   "patterns_rw": [
+    "Urukurikirane rw'karubone ni iki?",
+    "Ni gute ibimera bifata karubone?",
+    "Karubone isubira ite mu kirere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Urukurikirane rw'karubone ni uburyo karubone igenda yimuka hagati y'ikirere, ubutaka, n'ibinyabuzima. Ibimera bifata karubone yo mu kirere mu gikorwa cya fotosintezi. Iyo ibinyabuzima bipfye cyangwa bitwitse ibicanwa, karubone isubira mu kirere. Iyi nzira ni ingenzi mu kugenga ibihe by'isi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The carbon cycle is the process by which carbon moves between the atmosphere, land, and living organisms. Plants absorb carbon dioxide from the atmosphere during photosynthesis. When organisms die or fossil fuels are burned, carbon is released back into the atmosphere. This cycle is essential for regulating the Earth's climate.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_54850ef0_q",
+   "label_rw": "Sisitemu y'Imisemburo mu Muntu",
+   "label_en": "Human Endocrine System",
+   "patterns_en": [
+    "What secretes hormones in the body?",
+    "How do hormones work in the body?",
+    "Which organs make up the endocrine system?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera imisemburo mu mubiri?",
+    "Imisemburo ikora ute mu mubiri?",
+    "Ni izihe ngingo zigize sisitemu y'imisemburo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Sisitemu y'imisemburo igizwe n'uduce dutandukanye two mu mubiri dusohora imisemburo. Imisemburo ni ubutumwa bw'imiti bugenga imikorere y'umubiri nko gukura, gusya ibiryo, n'amarangamutima. Iyi misemburo inyura mu maraso ikagera ku ngingo zose zikenewe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The human endocrine system consists of glands that secrete hormones. Hormones are chemical messengers that regulate body functions such as growth, metabolism, and mood. These hormones travel through the bloodstream to target organs throughout the body.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_64f91588_q",
+   "label_rw": "Udukoko duto na Bacteria",
+   "label_en": "Microorganisms and Bacteria",
+   "patterns_en": [
+    "What causes certain diseases?",
+    "Are all bacteria bad?",
+    "Where are bacteria found?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera indwara zimwe na zimwe?",
+    "Ese bacteria zose ni mbi?",
+    "Bacteria ziboneka he?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Bacteria ni udukoko duto cyane tugizwe n'akagingo kamwe. Ziboneka hose ku isi. Zimwe zifasha umubiri mu igaya ry'ibiryo. Izindi zitera indwara zitandukanye ku bantu n'inyamaswa.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Bacteria are very small single-celled microorganisms. They are found everywhere on Earth. Some bacteria help the body digest food. Others cause various diseases in humans and animals.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
   }
  ],
  "knowledge": [
@@ -19108,6 +19180,64 @@
     "veterinary",
     "herbs",
     "livestock"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_36e33b7b",
+   "category": "science",
+   "title_rw": "Urukurikirane rw'Karubone",
+   "title_en": "The Carbon Cycle",
+   "summary_rw": "Urukurikirane rw'karubone ni uburyo karubone igenda yimuka hagati y'ikirere, ubutaka, n'ibinyabuzima. Ibimera bifata karubone yo mu kirere mu gikorwa cya fotosintezi. Iyo ibinyabuzima bipfye cyangwa bitwitse ibicanwa, karubone isubira mu kirere. Iyi nzira ni ingenzi mu kugenga ibihe by'isi.",
+   "summary_en": "The carbon cycle is the process by which carbon moves between the atmosphere, land, and living organisms. Plants absorb carbon dioxide from the atmosphere during photosynthesis. When organisms die or fossil fuels are burned, carbon is released back into the atmosphere. This cycle is essential for regulating the Earth's climate.",
+   "keywords": [
+    "karubone",
+    "carbon",
+    "ikirere",
+    "atmosphere",
+    "ibimera",
+    "plants",
+    "ibihe",
+    "climate"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_54850ef0",
+   "category": "science",
+   "title_rw": "Sisitemu y'Imisemburo mu Muntu",
+   "title_en": "Human Endocrine System",
+   "summary_rw": "Sisitemu y'imisemburo igizwe n'uduce dutandukanye two mu mubiri dusohora imisemburo. Imisemburo ni ubutumwa bw'imiti bugenga imikorere y'umubiri nko gukura, gusya ibiryo, n'amarangamutima. Iyi misemburo inyura mu maraso ikagera ku ngingo zose zikenewe.",
+   "summary_en": "The human endocrine system consists of glands that secrete hormones. Hormones are chemical messengers that regulate body functions such as growth, metabolism, and mood. These hormones travel through the bloodstream to target organs throughout the body.",
+   "keywords": [
+    "imisemburo",
+    "hormones",
+    "umubiri",
+    "body",
+    "glands",
+    "maraso",
+    "blood"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_64f91588",
+   "category": "science",
+   "title_rw": "Udukoko duto na Bacteria",
+   "title_en": "Microorganisms and Bacteria",
+   "summary_rw": "Bacteria ni udukoko duto cyane tugizwe n'akagingo kamwe. Ziboneka hose ku isi. Zimwe zifasha umubiri mu igaya ry'ibiryo. Izindi zitera indwara zitandukanye ku bantu n'inyamaswa.",
+   "summary_en": "Bacteria are very small single-celled microorganisms. They are found everywhere on Earth. Some bacteria help the body digest food. Others cause various diseases in humans and animals.",
+   "keywords": [
+    "bacteria",
+    "udukoko duto",
+    "microorganisms",
+    "ubuzima",
+    "health",
+    "indwara",
+    "diseases"
    ],
    "auto": true,
    "taught": "2026-12-01"
