@@ -1,7 +1,47 @@
 {
  "day": "2026-12-01",
- "count": 38,
+ "count": 42,
  "articles": [
+  {
+   "id": "crawl_19l3mpb",
+   "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+   "summary": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T11:29:49.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f97/live/1c1102c0-ed66-11f1-ae3c-8f16736f1535.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f97/live/1c1102c0-ed66-11f1-ae3c-8f16736f1535.jpg",
+   "title_en": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+   "summary_en": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance.",
+   "share_id": "MN202612_19l3mpbwj65"
+  },
+  {
+   "id": "crawl_1ftrytu",
+   "title": "French mother sentenced to 16 years for role as IS propagandist",
+   "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
+   "link": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T11:16:35.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9c6/live/2a02a2b0-ed6d-11f1-ae3c-8f16736f1535.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9c6/live/2a02a2b0-ed6d-11f1-ae3c-8f16736f1535.jpg",
+   "title_en": "French mother sentenced to 16 years for role as IS propagandist",
+   "summary_en": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
+   "share_id": "MN202612_1ftrytukvao"
+  },
   {
    "id": "crawl_30f9o9",
    "title": "£1m appeal to address 'critical moment' for nature",
@@ -23,6 +63,26 @@
    "share_id": "MN202612_30f9o9c847"
   },
   {
+   "id": "crawl_1o2vyfr",
+   "title": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
+   "summary": "The former BBC News presenter pleaded guilty in 2024 to making indecent images of children.",
+   "link": "https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T10:52:44.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d39/live/0fc75000-ed6b-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d39/live/0fc75000-ed6b-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
+   "summary_en": "The former BBC News presenter pleaded guilty in 2024 to making indecent images of children.",
+   "share_id": "MN202612_1o2vyfrouwl"
+  },
+  {
    "id": "crawl_1ia309a",
    "title": "'Entire world' needs to see answers from VAR - Maresca",
    "summary": "Manchester City manager Enzo Maresca says the \"entire world\" needs to see an explanation following his side's controversial draw at Arsenal on Sunday but the Italian says the club still \"trust\" the video assistant referee (VAR).",
@@ -41,6 +101,27 @@
    "title_en": "'Entire world' needs to see answers from VAR - Maresca",
    "summary_en": "Manchester City manager Enzo Maresca says the \"entire world\" needs to see an explanation following his side's controversial draw at Arsenal on Sunday but the Italian says the club still \"trust\" the video assistant referee (VAR).",
    "share_id": "MN202612_1ia309auxnw"
+  },
+  {
+   "id": "crawl_xl9x9j",
+   "title": "Rwanda Pushes for Stronger African Role in AI Development Through Regional Academy",
+   "summary": "Rwanda is stepping up efforts to strengthen Africa’s capacity in artificial intelligence (AI), with a renewed focus on developing local expertise and ensuring the continent plays an active role in shaping technologies that are increasingly transforming economies and societies. Minister of ICT and Innovation, Paula Musoni, highlighted the importance of advancing Africa’s AI capabilities while […]…",
+   "link": "https://taarifa.rw/2026/12/01/rwanda-pushes-for-stronger-african-role-in-ai-development-through-regional-academy/",
+   "url": "https://taarifa.rw/2026/12/01/rwanda-pushes-for-stronger-african-role-in-ai-development-through-regional-academy/",
+   "date": "2026-12-01T10:42:49.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Startups & Innovation"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/FB_IMG_1796118705514.jpg?fit=1080%2C720&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/FB_IMG_1796118705514.jpg?fit=1080%2C720&ssl=1",
+   "title_en": "Rwanda Pushes for Stronger African Role in AI Development Through Regional Academy",
+   "summary_en": "Rwanda is stepping up efforts to strengthen Africa’s capacity in artificial intelligence (AI), with a renewed focus on developing local expertise and ensuring the continent plays an active role in shaping technologies that are increasingly transforming economies and societies. Minister of ICT and Innovation, Paula Musoni, highlighted the importance of advancing Africa’s AI capabilities while […]…",
+   "share_id": "MN202612_xl9x9jcy9x"
   },
   {
    "id": "crawl_w5dhgt",
@@ -774,5 +855,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-01T11:00:21.987Z"
+ "updated": "2026-12-01T11:34:59.507Z"
 }
