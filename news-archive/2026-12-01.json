@@ -1,7 +1,27 @@
 {
  "day": "2026-12-01",
- "count": 8,
+ "count": 9,
  "articles": [
+  {
+   "id": "crawl_2lwjih",
+   "title": "Umucamanza wo muri Amerika yabaye ahagaritse iraswa ryari riteganyijwe ry'umusirikare wishe bagenzi be",
+   "summary": "Byari biteganyijwe ko Nidal Hasan yicwa arashwe ku itariki ya 3 y'uku kwezi kubera igitero cyo mu 2009, ubwo yicaga arashe abasirikare 13 badafite intwaro, agakomeretsa n'abandi 32.",
+   "link": "https://www.bbc.co.uk/gahuza/live/cq4gnpml5yjjt?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/gahuza/live/cq4gnpml5yjjt?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T04:33:43.664Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6210/live/e05fd920-ed3a-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6210/live/e05fd920-ed3a-11f1-a094-5fdc692f3e33.jpg",
+   "title_rw": "Umucamanza wo muri Amerika yabaye ahagaritse iraswa ryari riteganyijwe ry'umusirikare wishe bagenzi be",
+   "summary_rw": "Byari biteganyijwe ko Nidal Hasan yicwa arashwe ku itariki ya 3 y'uku kwezi kubera igitero cyo mu 2009, ubwo yicaga arashe abasirikare 13 badafite intwaro, agakomeretsa n'abandi 32.",
+   "share_id": "MN202612_2lwjiht6lj"
+  },
   {
    "id": "crawl_t8uajf",
    "title": "Rwanda, DP World Sign Agreements to Expand Kigali and Rubavu Logistics Hubs",
@@ -164,5 +184,5 @@
    "share_id": "MN202612_1x6xs1oqoii"
   }
  ],
- "updated": "2026-12-01T03:29:52.445Z"
+ "updated": "2026-12-01T04:34:55.722Z"
 }

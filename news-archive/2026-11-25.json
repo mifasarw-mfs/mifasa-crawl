@@ -1,6 +1,6 @@
 {
  "day": "2026-11-25",
- "count": 131,
+ "count": 132,
  "articles": [
   {
    "id": "crawl_dbhcg0",
@@ -2366,6 +2366,26 @@
    "share_id": "MN202611_186sttllqaf"
   },
   {
+   "id": "crawl_171sce2",
+   "title": "US attorney general dodges questions about Nvidia investigation",
+   "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
+   "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-25T03:44:07.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/067a/live/dc6baca0-e839-11f1-a094-5fdc692f3e33.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/067a/live/dc6baca0-e839-11f1-a094-5fdc692f3e33.png",
+   "title_en": "US attorney general dodges questions about Nvidia investigation",
+   "summary_en": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
+   "share_id": "MN202611_171sce2l8uw"
+  },
+  {
    "id": "crawl_15h8e4g",
    "title": "Moment Chinese space mission lifts off with first Pakistan astronaut aboard",
    "summary": "China launched its Shenzhou-24 space mission to bring three astronauts to its Tiangong space station.",
@@ -2666,5 +2686,5 @@
    "share_id": "MN202611_bihwaeasr8"
   }
  ],
- "updated": "2026-11-26T08:53:17.750Z"
+ "updated": "2026-12-01T04:34:55.725Z"
 }
