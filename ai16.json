@@ -10376,6 +10376,102 @@
    ],
    "auto": true,
    "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_703065f8_q",
+   "label_rw": "Umuco wo gushyingura no kwunamira mu Rwanda",
+   "label_en": "Traditional Rwandan burial and mourning customs",
+   "patterns_en": [
+    "What characterized traditional burial customs in Rwanda?",
+    "What is the role of family during the mourning period?",
+    "How did people comfort the bereaved?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyaranze umuco wo gushyingura mu Rwanda?",
+    "Uruhare rw'umuryango mu gihe cy'icyunamo ni uruhe?",
+    "Ni gute abantu bahumurizaga ababuze ababo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu muco nyarwanda, gushyingura no kwunamira byari bikubiyemo ubufatanye n'ubumwe bw'umuryango n'abaturanyi. Abapfuye bahambwaga n'imiryango yabo hashingiwe ku myemerere ya gakondo cyangwa idini. Abantu bateranaga kugira ngo bihombe ndetse no guhumuriza abasizwe n'uwapfuye. Iminsi yo kwunamira yatangaga umwanya wo kwibuka nyakwigendera no gutanga inkunga ku bapfakazi n'imfubyi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwandan culture, burial and mourning involved community solidarity and family support. The deceased were buried by relatives according to traditional or religious beliefs. People gathered to comfort the bereaved family. The mourning period provided time to remember the departed person and offer practical assistance to widows and orphans.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_67ccb85b_q",
+   "label_rw": "Uburere n'uburezi bwa Kinyarwanda rwo hambere",
+   "label_en": "Traditional Rwandan child-rearing and education",
+   "patterns_en": [
+    "What was traditional Rwandan education based on?",
+    "What methods were used to teach children in the past?",
+    "What was the main goal of traditional Rwandan upbringing?"
+   ],
+   "patterns_rw": [
+    "Uburere n'uburezi bwo hambere bushingiye kuki?",
+    "Ni izihe nzira zakoreshwaga mu kwigisha abana?",
+    "Intego y'uburere bwa kinyarwanda rwo hambere yari iyihe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Uburere n'uburezi bwa kinyarwanda rwo hambere bwashingiye kuco bita ubupfura. Ababyeyi n'abakuze bigishaga abana imico myiza, gukunda umurimo, no kubaha abantu bose binyuze mu migani, ibisakuzo, n'ibitaramo. Ibyo byose byafashaga umwana gukura aba umuturage mwiza ufite akamaro mu muryango.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional Rwandan child-rearing and education were based on a cultural concept called ubupfura, meaning integrity and good manners. Elders taught children moral values, hard work, and respect through folktales, riddles, and evening gatherings. These methods helped children grow into responsible members of society.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_2cb7329c_q",
+   "label_rw": "Uburyo bwo gucana umuriro mu Rwanda rwo hambere",
+   "label_en": "Traditional Rwandan fire-making methods",
+   "patterns_en": [
+    "What methods were used to make fire in traditional Rwanda?",
+    "What materials were used to generate fire traditionally?",
+    "How was friction used to start a fire in the past?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bwakoreshwaga mu gucana umuriro mu Rwanda rwo hambere?",
+    "Ni ibiki byifashishwaga ngo haboneke umuriro ku buryo gakondo?",
+    "Ni gute inkanka yakoreshwaga mu gucana umuriro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abantu bakoreshaga uburyo bw'inkanka cyangwa guteranya inkwi n'amabuye yo guhanahana imbaraga kugira ngo babone umuriro. Ubundi buryo bwakoreshwaga bwishingikirizaga ku gushyushya inkoni hakoreshejwe ukuboko cyangwa umugozi kugira ngo zibashe gufatisha ibishishwa byumye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, people used friction methods involving specific pieces of wood to generate heat and create fire. Another common technique involved rubbing or rotating a wooden stick rapidly against a baseboard to ignite dry tinder.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_5ef463d3_q",
+   "label_rw": "Ubuvuzi bw'amatungo n'ibimera",
+   "label_en": "Traditional Rwandan veterinary herbal practices",
+   "patterns_en": [
+    "What was used to treat livestock in traditional Rwanda?",
+    "How was traditional veterinary knowledge passed down?",
+    "Which animals were treated using herbs?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyakoreshwaga mu kuvura amatungo mu Rwanda rwo hambere?",
+    "Ubumenyi bw'ubuvuzi bw'amatungo bwaherezwaga gute?",
+    "Ni ayahe matungo yavurishwaga ibimera?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Aborozi b'Abanyarwanda bo hambere bakoreshaga ibimera bitandukanye mu kuvura indwara z'amatungo. Ibiti n'ibyatsi byatoranywaga hashingiwe ku bumenyi bw'abakurambere bahahererekanyaga mu magambo. Ubu buryo bwari bufashije mu kwita ku buzima bw'inka n'andi matungo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional Rwandan herders historically used various plants to treat livestock diseases. Trees and herbs were selected based on ancestral knowledge passed down orally. This method helped maintain the health of cattle and other domestic animals.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
   }
  ],
  "knowledge": [
@@ -18935,6 +19031,86 @@
    ],
    "auto": true,
    "taught": "2026-11-30"
+  },
+  {
+   "id": "ai16_703065f8",
+   "category": "rwanda",
+   "title_rw": "Umuco wo gushyingura no kwunamira mu Rwanda",
+   "title_en": "Traditional Rwandan burial and mourning customs",
+   "summary_rw": "Mu muco nyarwanda, gushyingura no kwunamira byari bikubiyemo ubufatanye n'ubumwe bw'umuryango n'abaturanyi. Abapfuye bahambwaga n'imiryango yabo hashingiwe ku myemerere ya gakondo cyangwa idini. Abantu bateranaga kugira ngo bihombe ndetse no guhumuriza abasizwe n'uwapfuye. Iminsi yo kwunamira yatangaga umwanya wo kwibuka nyakwigendera no gutanga inkunga ku bapfakazi n'imfubyi.",
+   "summary_en": "In traditional Rwandan culture, burial and mourning involved community solidarity and family support. The deceased were buried by relatives according to traditional or religious beliefs. People gathered to comfort the bereaved family. The mourning period provided time to remember the departed person and offer practical assistance to widows and orphans.",
+   "keywords": [
+    "gushyingura",
+    "burial",
+    "kwunamira",
+    "mourning",
+    "umuco",
+    "culture",
+    "umuryango",
+    "family"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_67ccb85b",
+   "category": "rwanda",
+   "title_rw": "Uburere n'uburezi bwa Kinyarwanda rwo hambere",
+   "title_en": "Traditional Rwandan child-rearing and education",
+   "summary_rw": "Uburere n'uburezi bwa kinyarwanda rwo hambere bwashingiye kuco bita ubupfura. Ababyeyi n'abakuze bigishaga abana imico myiza, gukunda umurimo, no kubaha abantu bose binyuze mu migani, ibisakuzo, n'ibitaramo. Ibyo byose byafashaga umwana gukura aba umuturage mwiza ufite akamaro mu muryango.",
+   "summary_en": "Traditional Rwandan child-rearing and education were based on a cultural concept called ubupfura, meaning integrity and good manners. Elders taught children moral values, hard work, and respect through folktales, riddles, and evening gatherings. These methods helped children grow into responsible members of society.",
+   "keywords": [
+    "uburere",
+    "uburezi",
+    "umuco",
+    "ubupfura",
+    "culture",
+    "education",
+    "rwandan",
+    "children"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_2cb7329c",
+   "category": "rwanda",
+   "title_rw": "Uburyo bwo gucana umuriro mu Rwanda rwo hambere",
+   "title_en": "Traditional Rwandan fire-making methods",
+   "summary_rw": "Mu Rwanda rwo hambere, abantu bakoreshaga uburyo bw'inkanka cyangwa guteranya inkwi n'amabuye yo guhanahana imbaraga kugira ngo babone umuriro. Ubundi buryo bwakoreshwaga bwishingikirizaga ku gushyushya inkoni hakoreshejwe ukuboko cyangwa umugozi kugira ngo zibashe gufatisha ibishishwa byumye.",
+   "summary_en": "In traditional Rwanda, people used friction methods involving specific pieces of wood to generate heat and create fire. Another common technique involved rubbing or rotating a wooden stick rapidly against a baseboard to ignite dry tinder.",
+   "keywords": [
+    "umuriro",
+    "fire",
+    "inkanka",
+    "friction",
+    "u rwanda",
+    "rwanda",
+    "amateka",
+    "history"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_5ef463d3",
+   "category": "rwanda",
+   "title_rw": "Ubuvuzi bw'amatungo n'ibimera",
+   "title_en": "Traditional Rwandan veterinary herbal practices",
+   "summary_rw": "Aborozi b'Abanyarwanda bo hambere bakoreshaga ibimera bitandukanye mu kuvura indwara z'amatungo. Ibiti n'ibyatsi byatoranywaga hashingiwe ku bumenyi bw'abakurambere bahahererekanyaga mu magambo. Ubu buryo bwari bufashije mu kwita ku buzima bw'inka n'andi matungo.",
+   "summary_en": "Traditional Rwandan herders historically used various plants to treat livestock diseases. Trees and herbs were selected based on ancestral knowledge passed down orally. This method helped maintain the health of cattle and other domestic animals.",
+   "keywords": [
+    "ubuvuzi",
+    "amatungo",
+    "ibimera",
+    "umuco",
+    "rwanda",
+    "veterinary",
+    "herbs",
+    "livestock"
+   ],
+   "auto": true,
+   "taught": "2026-12-01"
   }
  ]
 }
