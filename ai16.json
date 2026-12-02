@@ -10998,6 +10998,51 @@
    ],
    "auto": true,
    "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_9f2b84e3_q",
+   "label_rw": "Imibare y'ibanze n'ibyagabanya",
+   "label_en": "Prime Numbers and Factoring",
+   "patterns_en": [
+    "What are factors in math?",
+    "What is the smallest prime number?"
+   ],
+   "patterns_rw": [
+    "Umubare w'ibanze ni iki?",
+    "Ibyagabanya bisobanura iki?",
+    "Ni uwuhe mubare w'ibanze muto cyane?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Umubare w'ibanze ni umubare wose uruta rimwe ugabanywa gusa na rimwe n'ubwayo. Ibyagabanya ni imibare ishobora kugabanya undi mubare nta yisigaje. Buri mubare ugizwe n'imibare y'ibanze.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A prime number is a whole number greater than one that can only be divided by one and itself. Factors are numbers that divide evenly into another number. Every composite number is made of prime factors.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_8aa59ed6_q",
+   "label_rw": "Ibarura ry'Ijanisha",
+   "label_en": "Percentage Calculations",
+   "patterns_en": [
+    "How do you calculate a percentage of money?",
+    "What is a percentage used for?"
+   ],
+   "patterns_rw": [
+    "Ni gute babara ijanisha ry'amafaranga?",
+    "Ijanisha rikoreshwa mu ki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ijanisha ni uburyo bwo kwerekana umubare nk'igice cy'ijana. Bikoreshwa mu buzima bwa buri munsi mu kubara inyungu, imisoro, ndetse no kugabanya ibiciro mu maduka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A percentage is a way of expressing a number as a fraction of 100. It is commonly used in everyday life to calculate profits, taxes, and discounts in stores.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
   }
  ],
  "knowledge": [
@@ -20063,6 +20108,45 @@
     "interuro",
     "ubuke",
     "ibiganiro"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_9f2b84e3",
+   "category": "math",
+   "title_rw": "Imibare y'ibanze n'ibyagabanya",
+   "title_en": "Prime Numbers and Factoring",
+   "summary_rw": "Umubare w'ibanze ni umubare wose uruta rimwe ugabanywa gusa na rimwe n'ubwayo. Ibyagabanya ni imibare ishobora kugabanya undi mubare nta yisigaje. Buri mubare ugizwe n'imibare y'ibanze.",
+   "summary_en": "A prime number is a whole number greater than one that can only be divided by one and itself. Factors are numbers that divide evenly into another number. Every composite number is made of prime factors.",
+   "keywords": [
+    "imibare",
+    "yibanze",
+    "prime",
+    "numbers",
+    "factoring",
+    "ibyagabanya",
+    "math"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_8aa59ed6",
+   "category": "math",
+   "title_rw": "Ibarura ry'Ijanisha",
+   "title_en": "Percentage Calculations",
+   "summary_rw": "Ijanisha ni uburyo bwo kwerekana umubare nk'igice cy'ijana. Bikoreshwa mu buzima bwa buri munsi mu kubara inyungu, imisoro, ndetse no kugabanya ibiciro mu maduka.",
+   "summary_en": "A percentage is a way of expressing a number as a fraction of 100. It is commonly used in everyday life to calculate profits, taxes, and discounts in stores.",
+   "keywords": [
+    "ijanisha",
+    "percentage",
+    "imibare",
+    "math",
+    "imisoro",
+    "tax",
+    "inyungu",
+    "profit"
    ],
    "auto": true,
    "taught": "2026-12-02"
