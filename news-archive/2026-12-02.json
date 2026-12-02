@@ -1,7 +1,67 @@
 {
  "day": "2026-12-02",
- "count": 92,
+ "count": 96,
  "articles": [
+  {
+   "id": "crawl_1mya7n2",
+   "title": "Michael Sheen to play King Henry VIII in new drama series",
+   "summary": "Sheen is known for playing real-life roles, from Andrew Mountbatten-Windsor to ex-PM Tony Blair.",
+   "link": "https://www.bbc.co.uk/news/articles/cvkg5990k5w5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cvkg5990k5w5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T18:01:27.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/624a/live/2cdf91c0-ee5b-11f1-b874-cd6f22e3a956.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/624a/live/2cdf91c0-ee5b-11f1-b874-cd6f22e3a956.jpg",
+   "title_en": "Michael Sheen to play King Henry VIII in new drama series",
+   "summary_en": "Sheen is known for playing real-life roles, from Andrew Mountbatten-Windsor to ex-PM Tony Blair.",
+   "share_id": "MN202612_1mya7n2343w"
+  },
+  {
+   "id": "crawl_1d4lpl9",
+   "title": "How Sir Michael Caine had the last laugh with his film flops",
+   "summary": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+   "link": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T17:59:37.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "How Sir Michael Caine had the last laugh with his film flops",
+   "summary_en": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+   "share_id": "MN202612_1d4lpl9em23"
+  },
+  {
+   "id": "crawl_1a70w4o",
+   "title": "Trump condemns decision to strip John Wayne's name from California airport",
+   "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T17:59:24.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
+   "title_en": "Trump condemns decision to strip John Wayne's name from California airport",
+   "summary_en": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+   "share_id": "MN202612_1a70w4otsli"
+  },
   {
    "id": "crawl_1bjjw1g",
    "title": "Egypt’s Salma Tammam crowned Africa’s Business Heroes 2026 champion",
@@ -261,6 +321,26 @@
    "title_en": "Two children and police officer killed by man in New Jersey",
    "summary_en": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
    "share_id": "MN202612_d1kqvzdnct"
+  },
+  {
+   "id": "crawl_p8h5zu",
+   "title": "Ex-top civil servant to chair review of BBC coverage of Israeli-Palestinian conflict",
+   "summary": "The review is part of a series of regular thematic reviews carried out to monitor editorial standards at the BBC.",
+   "link": "https://www.bbc.co.uk/news/articles/cj20qg3n0y72o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cj20qg3n0y72o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T15:46:46.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c711/live/2c9a1590-e97f-11f1-bb43-d1b6102e3b60.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c711/live/2c9a1590-e97f-11f1-bb43-d1b6102e3b60.jpg",
+   "title_en": "Ex-top civil servant to chair review of BBC coverage of Israeli-Palestinian conflict",
+   "summary_en": "The review is part of a series of regular thematic reviews carried out to monitor editorial standards at the BBC.",
+   "share_id": "MN202612_p8h5zua2go"
   },
   {
    "id": "crawl_bf3n45",
@@ -1887,5 +1967,5 @@
    "share_id": "MN202612_e2lacih9q8"
   }
  ],
- "updated": "2026-12-02T17:48:36.441Z"
+ "updated": "2026-12-02T18:22:28.522Z"
 }
