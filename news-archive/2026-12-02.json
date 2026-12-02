@@ -1,7 +1,27 @@
 {
  "day": "2026-12-02",
- "count": 5,
+ "count": 6,
  "articles": [
+  {
+   "id": "crawl_wvrucw",
+   "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+   "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+   "link": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T02:37:27.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e55/live/30f0c5f0-ede7-11f1-8f7f-9f802976b4bc.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e55/live/30f0c5f0-ede7-11f1-8f7f-9f802976b4bc.jpg",
+   "title_en": "'Gnarly' storm causes flash flooding and rescues across southern California",
+   "summary_en": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+   "share_id": "MN202612_wvrucwkqtq"
+  },
   {
    "id": "crawl_cdb5vv",
    "title": "Thousands of one-year-olds invited for flu vaccine across England",
@@ -103,5 +123,5 @@
    "share_id": "MN202612_e2lacih9q8"
   }
  ],
- "updated": "2026-12-02T01:36:06.691Z"
+ "updated": "2026-12-02T03:00:05.334Z"
 }
