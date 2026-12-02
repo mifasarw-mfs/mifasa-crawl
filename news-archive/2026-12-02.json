@@ -1,7 +1,150 @@
 {
  "day": "2026-12-02",
- "count": 64,
+ "count": 71,
  "articles": [
+  {
+   "id": "crawl_1mk1ajc",
+   "title": "BNR irakora ibishoboka ngo abaherwe bo ku isi baze kubitsa muri banki zo mu Rwanda",
+   "summary": "Guverineri wa Banki Nkuru y’u Rwanda Soraya Hakuziyaremye yabwiye Inteko Ishinga Amategeko ko u Rwanda rukiri kuzuza ibisabwa kugira ngo abantu n’ibigo bifite amafaranga menshi bemera kuza kubitsa (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/bnr-irakora-ibishoboka-ngo-abaherwe-bo-ku-isi-baze-kubitsa-muri-banki-zo-mu-rwanda",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/bnr-irakora-ibishoboka-ngo-abaherwe-bo-ku-isi-baze-kubitsa-muri-banki-zo-mu-rwanda",
+   "date": "2026-12-02T13:26:32.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Jean de la Croix Tabaro"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/55270394709_ea5e54b1c6_c.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/55270394709_ea5e54b1c6_c.jpg",
+   "title_rw": "BNR irakora ibishoboka ngo abaherwe bo ku isi baze kubitsa muri banki zo mu Rwanda",
+   "summary_rw": "Guverineri wa Banki Nkuru y’u Rwanda Soraya Hakuziyaremye yabwiye Inteko Ishinga Amategeko ko u Rwanda rukiri kuzuza ibisabwa kugira ngo abantu n’ibigo bifite amafaranga menshi bemera kuza kubitsa (…)",
+   "share_id": "MN202612_1mk1ajc96eu"
+  },
+  {
+   "id": "crawl_jqlp1v",
+   "title": "Avoidable deaths continue in 'overwhelmed' NHS Grampian hospitals, MSPs told",
+   "summary": "While MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.",
+   "link": "https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T13:21:32.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ec0/live/417a5490-ee4b-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ec0/live/417a5490-ee4b-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Avoidable deaths continue in 'overwhelmed' NHS Grampian hospitals, MSPs told",
+   "summary_en": "While MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.",
+   "share_id": "MN202612_jqlp1velip"
+  },
+  {
+   "id": "crawl_2w0npb",
+   "title": "Where will Warren Buffett's billions go?",
+   "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T13:11:25.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg",
+   "title_en": "Where will Warren Buffett's billions go?",
+   "summary_en": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+   "share_id": "MN202612_2w0npbxm59"
+  },
+  {
+   "id": "crawl_1c2miab",
+   "title": "Universal Credit back online six days after cyber attack hit DWP",
+   "summary": "Millions of people lost access to online services following the cyber attack.",
+   "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T13:10:16.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1be0/live/10be76d0-ee53-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1be0/live/10be76d0-ee53-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Universal Credit back online six days after cyber attack hit DWP",
+   "summary_en": "Millions of people lost access to online services following the cyber attack.",
+   "share_id": "MN202612_1c2miabfer5"
+  },
+  {
+   "id": "crawl_1lsjq08",
+   "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+   "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T12:59:18.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61e0/live/633b8b00-ee35-11f1-9d3a-1beaa81e5006.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61e0/live/633b8b00-ee35-11f1-9d3a-1beaa81e5006.jpg",
+   "title_en": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+   "summary_en": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
+   "share_id": "MN202612_1lsjq08cmh2"
+  },
+  {
+   "id": "crawl_129pumi",
+   "title": "Why a campaign for children to pray at dawn is dividing Algeria",
+   "summary": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
+   "link": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T12:19:47.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ebb/live/c15d7080-ee40-11f1-95b3-bff07e36c896.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ebb/live/c15d7080-ee40-11f1-95b3-bff07e36c896.jpg",
+   "title_en": "Why a campaign for children to pray at dawn is dividing Algeria",
+   "summary_en": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
+   "share_id": "MN202612_129pumiir3c"
+  },
+  {
+   "id": "crawl_w5ocqa",
+   "title": "American dream: The growing MLS influence in the Championship",
+   "summary": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T12:03:09.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7b1/live/e8390760-edae-11f1-8bdf-df569e9474f5.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7b1/live/e8390760-edae-11f1-8bdf-df569e9474f5.jpg",
+   "title_en": "American dream: The growing MLS influence in the Championship",
+   "summary_en": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
+   "share_id": "MN202612_w5ocqaga4w"
+  },
   {
    "id": "crawl_lwxapl",
    "title": "Jose Chameleone yapfuye yari umuntu ki?",
@@ -1324,5 +1467,5 @@
    "share_id": "MN202612_e2lacih9q8"
   }
  ],
- "updated": "2026-12-02T11:56:29.314Z"
+ "updated": "2026-12-02T13:46:55.969Z"
 }
