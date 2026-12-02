@@ -465,6 +465,26 @@
   },
   {
    "duration_estimate": "unknown",
+   "category": "Open Movies",
+   "tags": [
+    "blender",
+    "animation",
+    "creative commons"
+   ],
+   "url": "https://archive.org/details/Glass_201703",
+   "title": "Glass",
+   "description": "Two amateur art critics meet in a gallery and argue passionately about the pieces they see, until finally they find a piece on which they can agree...",
+   "date": "2017-03-05",
+   "channel": "Blender Open Movies",
+   "channel_url": "https://archive.org/details/Glass_201703",
+   "license": "CC BY 3.0",
+   "thumb": "https://archive.org/services/img/Glass_201703",
+   "credit": "Blender Foundation",
+   "handle": "Blender Open Movies",
+   "source": "crawl"
+  },
+  {
+   "duration_estimate": "unknown",
    "category": "Rwanda",
    "tags": [
     "rwanda",
