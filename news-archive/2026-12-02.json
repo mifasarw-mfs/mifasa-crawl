@@ -1,7 +1,67 @@
 {
  "day": "2026-12-02",
- "count": 2,
+ "count": 5,
  "articles": [
+  {
+   "id": "crawl_cdb5vv",
+   "title": "Thousands of one-year-olds invited for flu vaccine across England",
+   "summary": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T01:24:37.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9019/live/92c40600-ed76-11f1-85fa-2f5ea19ff05f.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9019/live/92c40600-ed76-11f1-85fa-2f5ea19ff05f.jpg",
+   "title_en": "Thousands of one-year-olds invited for flu vaccine across England",
+   "summary_en": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
+   "share_id": "MN202612_cdb5vv42cp"
+  },
+  {
+   "id": "crawl_cy0b4x",
+   "title": "England's waste mountains are growing. Why are they so hard to stop?",
+   "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+   "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T01:19:35.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1549/live/94577880-eccc-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1549/live/94577880-eccc-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "England's waste mountains are growing. Why are they so hard to stop?",
+   "summary_en": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+   "share_id": "MN202612_cy0b4xt7lr"
+  },
+  {
+   "id": "crawl_gz3jmu",
+   "title": "Could hackers take control of your car?",
+   "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T00:49:42.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Could hackers take control of your car?",
+   "summary_en": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "share_id": "MN202612_gz3jmuwg3o"
+  },
   {
    "id": "crawl_1gor5r2",
    "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
@@ -43,5 +103,5 @@
    "share_id": "MN202612_e2lacih9q8"
   }
  ],
- "updated": "2026-12-02T00:38:37.001Z"
+ "updated": "2026-12-02T01:36:06.691Z"
 }
