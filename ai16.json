@@ -10926,6 +10926,78 @@
    ],
    "auto": true,
    "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_070e9e87_q",
+   "label_rw": "Interuro zifitanye isano mu Kinyarwanda",
+   "label_en": "Relative clauses in Kinyarwanda",
+   "patterns_en": [
+    "What are relative clauses in Kinyarwanda?",
+    "How do relative clauses function in Kinyarwanda?",
+    "How do verbs change in Kinyarwanda relative clauses?"
+   ],
+   "patterns_rw": [
+    "Ni iki interuro zifitanye isano mu Kinyarwanda?",
+    "Interuro zifitanye isano zikora zite?",
+    "Ni gute inshinga zihinduka mu nteruro zifitanye isano?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Kinyarwanda, interuro zifitanye isano zikoresha uburyo bw'ibinyazina cyangwa inshinga zihinduye kugira ngo zisobanure izina. Ibi bituma icyungo cyangwa interuro ntoya yomatirwa ku ntego nyamukuru y'interuro.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In Kinyarwanda, relative clauses typically use specific agreement prefixes or modified verb forms to qualify a noun. This structure allows a secondary clause to modify the main subject or object.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_5021a8ec_q",
+   "label_rw": "Uburyo bwo gusaba cyangwa gutanga inama mu Kinyarwanda",
+   "label_en": "Subjunctive mood in Kinyarwanda",
+   "patterns_en": [
+    "When is the subjunctive mood used?",
+    "Which letter do subjunctive verb forms usually end with?",
+    "What is the difference between indicative and subjunctive verbs?"
+   ],
+   "patterns_rw": [
+    "Uburyo bwo gusaba cyangwa gutanga inama bukoreshwa ryari?",
+    "Imigeregi y'uburyo bwo gusaba irangira n'iyihe nyuguti?",
+    "Ni iki gitandukanya uburyo busanzwe n'uburyo bwo gusaba?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Uburyo bwo gusaba cyangwa gutanga inama mu Kinyarwanda bukoreshwa mugihe umuntu ashaka gusaba undi gukora ikintu runaka cyangwa gutanga inama. Iyi migango ikunze kurangira n'inyuguti ya 'e'.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The subjunctive mood in Kinyarwanda is used when someone wants to request another person to do something or to give advice. These verb forms usually end with the vowel 'e'.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_648e7380_q",
+   "label_rw": "Interuro zishingiye ku bintu runaka mu Kinyarwanda",
+   "label_en": "Kinyarwanda Conditional Sentences",
+   "patterns_en": [
+    "What words are typically used at the beginning of conditional sentences in Kinyarwanda?",
+    "What do conditional sentences indicate in Kinyarwanda?",
+    "Are niba and iyo used interchangeably in Kinyarwanda grammar?"
+   ],
+   "patterns_rw": [
+    "Ni ayahe magambo akoreshwa mu ntangiriro z'interuro zishingiye ku bintu runaka mu Kinyarwanda?",
+    "Interuro zishingiye ku bintu runaka zerekana iki?",
+    "Ese niba na iyo bikoreshwa kimwe mu Kinyarwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Kinyarwanda, interuro zishingiye ku bintu runaka zikoresha amagambo nka niba cyangwa iyo kugira ngo zigaragase ko ibikorwa bimwe biterwa n'ibindi. Ibi bisobanura ko igikorwa kimwe gishobora kuba cyangwa kitaba bitewe n'uko ikindi gikorwa cyagenze cyangwa kizasohora.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In Kinyarwanda, conditional sentences usually use words like niba or iyo to show that certain actions depend on others. This means one event may or may not happen depending on the condition of another event.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
   }
  ],
  "knowledge": [
@@ -19934,6 +20006,63 @@
     "safety",
     "forest",
     "hiking"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_070e9e87",
+   "category": "language",
+   "title_rw": "Interuro zifitanye isano mu Kinyarwanda",
+   "title_en": "Relative clauses in Kinyarwanda",
+   "summary_rw": "Mu Kinyarwanda, interuro zifitanye isano zikoresha uburyo bw'ibinyazina cyangwa inshinga zihinduye kugira ngo zisobanure izina. Ibi bituma icyungo cyangwa interuro ntoya yomatirwa ku ntego nyamukuru y'interuro.",
+   "summary_en": "In Kinyarwanda, relative clauses typically use specific agreement prefixes or modified verb forms to qualify a noun. This structure allows a secondary clause to modify the main subject or object.",
+   "keywords": [
+    "inyuma",
+    "interuro",
+    "kinyarwanda",
+    "grammar",
+    "clause",
+    "syntax",
+    "ururimi"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_5021a8ec",
+   "category": "language",
+   "title_rw": "Uburyo bwo gusaba cyangwa gutanga inama mu Kinyarwanda",
+   "title_en": "Subjunctive mood in Kinyarwanda",
+   "summary_rw": "Uburyo bwo gusaba cyangwa gutanga inama mu Kinyarwanda bukoreshwa mugihe umuntu ashaka gusaba undi gukora ikintu runaka cyangwa gutanga inama. Iyi migango ikunze kurangira n'inyuguti ya 'e'.",
+   "summary_en": "The subjunctive mood in Kinyarwanda is used when someone wants to request another person to do something or to give advice. These verb forms usually end with the vowel 'e'.",
+   "keywords": [
+    "kinyarwanda",
+    "grammar",
+    "uburyo",
+    "gusaba",
+    "inama",
+    "language",
+    "verbs"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_648e7380",
+   "category": "language",
+   "title_rw": "Interuro zishingiye ku bintu runaka mu Kinyarwanda",
+   "title_en": "Kinyarwanda Conditional Sentences",
+   "summary_rw": "Mu Kinyarwanda, interuro zishingiye ku bintu runaka zikoresha amagambo nka niba cyangwa iyo kugira ngo zigaragase ko ibikorwa bimwe biterwa n'ibindi. Ibi bisobanura ko igikorwa kimwe gishobora kuba cyangwa kitaba bitewe n'uko ikindi gikorwa cyagenze cyangwa kizasohora.",
+   "summary_en": "In Kinyarwanda, conditional sentences usually use words like niba or iyo to show that certain actions depend on others. This means one event may or may not happen depending on the condition of another event.",
+   "keywords": [
+    "kinyarwanda",
+    "grammar",
+    "language",
+    "conditional",
+    "interuro",
+    "ubuke",
+    "ibiganiro"
    ],
    "auto": true,
    "taught": "2026-12-02"
