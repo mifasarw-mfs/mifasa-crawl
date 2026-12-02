@@ -10806,6 +10806,126 @@
    ],
    "auto": true,
    "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_e4d0556d_q",
+   "label_rw": "Guhungira ahantu hatekanye mu gihe inzu irashya",
+   "label_en": "Escaping a burning building safely",
+   "patterns_en": [
+    "What should you do during a building fire?",
+    "Should you use an elevator during a fire?",
+    "Why must you stay low in heavy smoke?"
+   ],
+   "patterns_rw": [
+    "Wakora iki inzu nirashya?",
+    "Ese wakoresha elevator mu gihe cy'inkongi?",
+    "Kuki ugomba kunama mu gihe cy'umwotsi mwinshi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu gihe inzu irashya, ugomba gusohoka vuba. Kunama hasi bituma wirinda umwotsi mwinshi ushobora kubuza guhumeka. Kora ku rugi mbere yo kurufungura kugira ngo umenye niba rushyushye. Ntugakoreshe elevator mu gihe cy'inkongi y'umuriro.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "When a building is on fire, you must exit quickly. Staying low to the floor helps avoid heavy smoke that can block breathing. Touch the door before opening it to check if it is hot. Do not use elevators during a fire.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_8a723695_q",
+   "label_rw": "Kumenya ibimera n'imyinya bifite uburozi",
+   "label_en": "Identifying poisonous plants and mushrooms",
+   "patterns_en": [
+    "How can you identify poisonous mushrooms?",
+    "Should you eat wild plants without knowing them?",
+    "What should you do if you ingest plant poison?"
+   ],
+   "patterns_rw": [
+    "Ni gute wamenya imyinya ifite uburozi?",
+    "Ese wajya uryagaho ibimera byo mu gasozi?",
+    "Ni iki wakora uramutse uriye uburozi bw'ibimera?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda hari ibimera n'imyinya ishobora kuba ifite uburozi. Ntuzigere uryagaho utabizi neza. Kugirango wirinde ibyago, ntukenewe gufata ibyo udasobanukiwe. Imyinya imwe n'imwe n'ibiti byo mu gasozi bishobora gutera ubumara bukomeye. Amategeko y'ibanze ni ukwirinda kurya ibyo utazi neza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "There are various plants and mushrooms that can be poisonous. You should never consume wild plants or mushrooms unless you are certain they are safe. Some species found in the wild can cause severe poisoning. The primary safety rule is to avoid eating anything unfamiliar.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_d8e98eaa_q",
+   "label_rw": "Amabwiriza y'umutekano yo gukoresha lift na escalateur mu ru",
+   "label_en": "Safety guidelines for using public elevators and escalators",
+   "patterns_en": [
+    "What should you do if an elevator stops while you are inside?",
+    "What should you watch out for on an escalator?",
+    "Is it appropriate to use an elevator during a fire?"
+   ],
+   "patterns_rw": [
+    "Wakora iki igihe lift ihagaraye igihe urimo?",
+    "Ni iki wakwitondera kuri escalateur?",
+    "Ese bikwiriye gukoresha lift mu gihe cy'inkongi y'umuriro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu gihe ukoresha lift cyangwa escalateur, jya witondera kwinjira no gusohoka neza. Kanda buto yagenewe guhagarika igihe habaye ikibazo. Fata ku rukuta rwa escalateur kandi wirinde kwicara cyangwa kwirukira kuri yo. Ntuzigere ukoresha lift igihe habaye inkongi y'umuriro.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "When using an elevator or escalator, pay attention while entering and exiting. Press the emergency stop button if an issue occurs. Hold the escalator handrail and avoid sitting or running on it. Never use elevators during a fire.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_017427e9_q",
+   "label_rw": "Kwikingira uburozi bwa monoxyde de carbone mu rugo",
+   "label_en": "Preventing carbon monoxide poisoning at home",
+   "patterns_en": [
+    "What is carbon monoxide?",
+    "How can we prevent carbon monoxide poisoning?",
+    "Where does this dangerous gas usually accumulate?"
+   ],
+   "patterns_rw": [
+    "Monoxyde de carbone ni iki?",
+    "Twakumira gute uburozi bwa monoxyde de carbone?",
+    "Ni he hantu hateje akaga hihishemo uyu mwuka?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Monoxyde de carbone ni umwuka utabona kandi utagira umunya cyangwa uburyohe ushobora kwica. Shira ibikoresho bitanga uyu mwuka hanze cyangwa mu bice bifite umuyaga uhagije. shyiraho utuma umenya ko uyu mwuka uhari mu nzu yawe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Carbon monoxide is an invisible, odorless, and tasteless gas that can be fatal. Appliances that produce this gas should be used outdoors or in well-ventilated areas. Install detectors in your home to alert you if this gas is present.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_6c3ad44d_q",
+   "label_rw": "Umutekano mu mashyamba",
+   "label_en": "Forest safety orientation",
+   "patterns_en": [
+    "What should you do if you meet wild animals in the forest?",
+    "What equipment should you carry when hiking mountains?",
+    "Why is it important to stay on designated trails?"
+   ],
+   "patterns_rw": [
+    "Ni iki wakora uhuye n'inyamaswa mu ishyamba?",
+    "Ni ibihe bikoresho bitwara mu gihe cyo kuzamuka imisozi?",
+    "Kuki ari ngombwa kugendera mu nzira zemewe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gutemberera mu mashyamba bisaba kwitegura neza. Ugomba kugendera mu nzira zemewe, ukitwaza amazi n'ibikoresho by'ibanze by'ubutabazi. Mu gihe wahura n'inyamaswa z'agasozi, ntuzegere kandi ugomba gutega amatwi amabwiriza y'abayobozi b'ubukerarugendo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Hiking in forests requires proper preparation. You should stay on designated trails, carry water, and bring basic emergency supplies. If you encounter wild animals, keep a safe distance and always follow the instructions of tourism guides.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
   }
  ],
  "knowledge": [
@@ -19715,6 +19835,105 @@
     "water",
     "board",
     "spring"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_e4d0556d",
+   "category": "safety",
+   "title_rw": "Guhungira ahantu hatekanye mu gihe inzu irashya",
+   "title_en": "Escaping a burning building safely",
+   "summary_rw": "Mu gihe inzu irashya, ugomba gusohoka vuba. Kunama hasi bituma wirinda umwotsi mwinshi ushobora kubuza guhumeka. Kora ku rugi mbere yo kurufungura kugira ngo umenye niba rushyushye. Ntugakoreshe elevator mu gihe cy'inkongi y'umuriro.",
+   "summary_en": "When a building is on fire, you must exit quickly. Staying low to the floor helps avoid heavy smoke that can block breathing. Touch the door before opening it to check if it is hot. Do not use elevators during a fire.",
+   "keywords": [
+    "inkongi",
+    "umuriro",
+    "umwotsi",
+    "ubutabazi",
+    "fire",
+    "smoke",
+    "safety",
+    "escape"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_8a723695",
+   "category": "safety",
+   "title_rw": "Kumenya ibimera n'imyinya bifite uburozi",
+   "title_en": "Identifying poisonous plants and mushrooms",
+   "summary_rw": "Mu Rwanda hari ibimera n'imyinya ishobora kuba ifite uburozi. Ntuzigere uryagaho utabizi neza. Kugirango wirinde ibyago, ntukenewe gufata ibyo udasobanukiwe. Imyinya imwe n'imwe n'ibiti byo mu gasozi bishobora gutera ubumara bukomeye. Amategeko y'ibanze ni ukwirinda kurya ibyo utazi neza.",
+   "summary_en": "There are various plants and mushrooms that can be poisonous. You should never consume wild plants or mushrooms unless you are certain they are safe. Some species found in the wild can cause severe poisoning. The primary safety rule is to avoid eating anything unfamiliar.",
+   "keywords": [
+    "uburozi",
+    "ibimera",
+    "imyinya",
+    "umutekano",
+    "poison",
+    "plants",
+    "mushrooms",
+    "safety"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_d8e98eaa",
+   "category": "safety",
+   "title_rw": "Amabwiriza y'umutekano yo gukoresha lift na escalateur mu ruhame",
+   "title_en": "Safety guidelines for using public elevators and escalators",
+   "summary_rw": "Mu gihe ukoresha lift cyangwa escalateur, jya witondera kwinjira no gusohoka neza. Kanda buto yagenewe guhagarika igihe habaye ikibazo. Fata ku rukuta rwa escalateur kandi wirinde kwicara cyangwa kwirukira kuri yo. Ntuzigere ukoresha lift igihe habaye inkongi y'umuriro.",
+   "summary_en": "When using an elevator or escalator, pay attention while entering and exiting. Press the emergency stop button if an issue occurs. Hold the escalator handrail and avoid sitting or running on it. Never use elevators during a fire.",
+   "keywords": [
+    "lift",
+    "escalateur",
+    "umutekano",
+    "safety",
+    "elevator",
+    "escalator",
+    "amabwiriza"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_017427e9",
+   "category": "safety",
+   "title_rw": "Kwikingira uburozi bwa monoxyde de carbone mu rugo",
+   "title_en": "Preventing carbon monoxide poisoning at home",
+   "summary_rw": "Monoxyde de carbone ni umwuka utabona kandi utagira umunya cyangwa uburyohe ushobora kwica. Shira ibikoresho bitanga uyu mwuka hanze cyangwa mu bice bifite umuyaga uhagije. shyiraho utuma umenya ko uyu mwuka uhari mu nzu yawe.",
+   "summary_en": "Carbon monoxide is an invisible, odorless, and tasteless gas that can be fatal. Appliances that produce this gas should be used outdoors or in well-ventilated areas. Install detectors in your home to alert you if this gas is present.",
+   "keywords": [
+    "carbon monoxide",
+    "monoxyde de carbone",
+    "uburozi",
+    "poisoning",
+    "umutekano",
+    "safety",
+    "urugo",
+    "home"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_6c3ad44d",
+   "category": "safety",
+   "title_rw": "Umutekano mu mashyamba",
+   "title_en": "Forest safety orientation",
+   "summary_rw": "Gutemberera mu mashyamba bisaba kwitegura neza. Ugomba kugendera mu nzira zemewe, ukitwaza amazi n'ibikoresho by'ibanze by'ubutabazi. Mu gihe wahura n'inyamaswa z'agasozi, ntuzegere kandi ugomba gutega amatwi amabwiriza y'abayobozi b'ubukerarugendo.",
+   "summary_en": "Hiking in forests requires proper preparation. You should stay on designated trails, carry water, and bring basic emergency supplies. If you encounter wild animals, keep a safe distance and always follow the instructions of tourism guides.",
+   "keywords": [
+    "umutekano",
+    "amashyamba",
+    "gutembera",
+    "inzira",
+    "inyamaswa",
+    "safety",
+    "forest",
+    "hiking"
    ],
    "auto": true,
    "taught": "2026-12-02"
