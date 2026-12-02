@@ -1,7 +1,116 @@
 {
  "day": "2026-12-02",
- "count": 9,
+ "count": 14,
  "articles": [
+  {
+   "id": "crawl_12boma0",
+   "title": "Ugandan music legend Jose Chameleone dies aged 47",
+   "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T04:54:21.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e669/live/8e9b2f80-ee08-11f1-a271-4d11f05b1d44.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e669/live/8e9b2f80-ee08-11f1-a271-4d11f05b1d44.jpg",
+   "title_en": "Ugandan music legend Jose Chameleone dies aged 47",
+   "summary_en": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+   "share_id": "MN202612_12boma0hiqu"
+  },
+  {
+   "id": "crawl_1ijxrxi",
+   "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+   "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T04:45:43.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
+   "title_en": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+   "summary_en": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+   "share_id": "MN202612_1ijxrxiqoec"
+  },
+  {
+   "id": "crawl_1n5fh9b",
+   "title": "U Rwanda na Sudani byiyemeje gusangira ubunararibonye mu butwererane bwa gisirikare",
+   "summary": "Intumwa ziturutse muri Minisiteri y’Ingabo ya Repubulika ya Sudani, ziyobowe na Maj Gen Abubaker Abudigin Fagiry, Umuyobozi w’Inama Nkuru ishinzwe Umutekano w’Igihugu, zasuye Icyicaro gikuru cya (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/u-rwanda-na-sudani-byiyemeje-gusangira-ubunararibonye-mu-butwererane-bwa-gisirikare",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/u-rwanda-na-sudani-byiyemeje-gusangira-ubunararibonye-mu-butwererane-bwa-gisirikare",
+   "date": "2026-12-02T04:29:08.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-01_at_21.21_31.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-01_at_21.21_31.jpg",
+   "title_rw": "U Rwanda na Sudani byiyemeje gusangira ubunararibonye mu butwererane bwa gisirikare",
+   "summary_rw": "Intumwa ziturutse muri Minisiteri y’Ingabo ya Repubulika ya Sudani, ziyobowe na Maj Gen Abubaker Abudigin Fagiry, Umuyobozi w’Inama Nkuru ishinzwe Umutekano w’Igihugu, zasuye Icyicaro gikuru cya (…)",
+   "share_id": "MN202612_1n5fh9bl4hp"
+  },
+  {
+   "id": "crawl_ffr8x2",
+   "title": "Umuti wa Lenacapavir wakurinda SIDA ariko indwara zandurira mu mibonano mpuzabitsina ziracyategereje",
+   "summary": "Minisiteri y’Ubuzima iributsa abantu bose kuzirikana ko guhabwa umuti urinda SIDA bidakuraho kuba umuntu ashobora kwandura izindi ndwara zandurira mu mibonano mpuzabitsina. Ibi bitangajwe nyuma (…)",
+   "link": "https://www.kigalitoday.com/Inkuru-Zicukumbuye/Umuti-wa-Lenacapavir-wakurinda-SIDA-ariko-indwara-zandurira-mu-mibonano-mpuzabitsina-ziracyategereje",
+   "url": "https://www.kigalitoday.com/Inkuru-Zicukumbuye/Umuti-wa-Lenacapavir-wakurinda-SIDA-ariko-indwara-zandurira-mu-mibonano-mpuzabitsina-ziracyategereje",
+   "date": "2026-12-02T04:15:52.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Inkuru Zicukumbuye",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-01_at_18.02_04.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-01_at_18.02_04.jpg",
+   "title_rw": "Umuti wa Lenacapavir wakurinda SIDA ariko indwara zandurira mu mibonano mpuzabitsina ziracyategereje",
+   "summary_rw": "Minisiteri y’Ubuzima iributsa abantu bose kuzirikana ko guhabwa umuti urinda SIDA bidakuraho kuba umuntu ashobora kwandura izindi ndwara zandurira mu mibonano mpuzabitsina. Ibi bitangajwe nyuma (…)",
+   "share_id": "MN202612_ffr8x2dmx0"
+  },
+  {
+   "id": "crawl_1bvzlxy",
+   "title": "Mu rugamba rwo kurandura SIDA nta wugomba guhezwa - Madamu Jeannette Kagame",
+   "summary": "Madamu Jeannette Kagame yashimangiye ko urugamba rwo kurandura SIDA nta warutsinda hatabayeho guha buri wese amahirwe angana yo kubona serivisi zo kwirinda ubwandu bwa virusi itera SIDA, (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/mu-rugamba-rwo-kurandura-sida-nta-wugomba-guhezwa-madamu-jeannette-kagame",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/mu-rugamba-rwo-kurandura-sida-nta-wugomba-guhezwa-madamu-jeannette-kagame",
+   "date": "2026-12-02T04:06:38.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-02_06_05_24-555-6_jpg_1024_681_.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-02_06_05_24-555-6_jpg_1024_681_.png",
+   "title_rw": "Mu rugamba rwo kurandura SIDA nta wugomba guhezwa - Madamu Jeannette Kagame",
+   "summary_rw": "Madamu Jeannette Kagame yashimangiye ko urugamba rwo kurandura SIDA nta warutsinda hatabayeho guha buri wese amahirwe angana yo kubona serivisi zo kwirinda ubwandu bwa virusi itera SIDA, (…)",
+   "share_id": "MN202612_1bvzlxy75mc"
+  },
   {
    "id": "crawl_1qrci22",
    "title": "Warren Buffett, umushoramari ukomeye w'Umunyamerika wari utunze za miliyari, yapfuye ku myaka 96",
@@ -189,5 +298,5 @@
    "share_id": "MN202612_e2lacih9q8"
   }
  ],
- "updated": "2026-12-02T04:06:49.934Z"
+ "updated": "2026-12-02T05:00:43.090Z"
 }
