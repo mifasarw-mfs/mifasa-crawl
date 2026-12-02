@@ -1,7 +1,275 @@
 {
  "day": "2026-12-02",
- "count": 33,
+ "count": 46,
  "articles": [
+  {
+   "id": "crawl_1yzgovr",
+   "title": "Jose Chameleone dies at 47 hours after promoting farewell concert",
+   "summary": "Ugandan music star Jose Chameleone died on December 1, hours after appearing in public to promote a concert marking his 25 years in music. The singer, whose real name was Joseph Mayanja, was 47. He was taken to St Francis Hospital Nsambya in Kampala after a medical emergency and died later that day, The Associated […] The post Jose Chameleone dies at 47 hours after promoting farewell concert…",
+   "link": "https://taarifa.rw/2026/12/02/jose-chameleone-dies-at-47-hours-after-promoting-farewell-concert/",
+   "url": "https://taarifa.rw/2026/12/02/jose-chameleone-dies-at-47-hours-after-promoting-farewell-concert/",
+   "date": "2026-12-02T09:14:42.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Music & Celebrities",
+    "National"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG_8810.jpeg?fit=1024%2C688&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG_8810.jpeg?fit=1024%2C688&ssl=1",
+   "title_en": "Jose Chameleone dies at 47 hours after promoting farewell concert",
+   "summary_en": "Ugandan music star Jose Chameleone died on December 1, hours after appearing in public to promote a concert marking his 25 years in music. The singer, whose real name was Joseph Mayanja, was 47. He was taken to St Francis Hospital Nsambya in Kampala after a medical emergency and died later that day, The Associated […] The post Jose Chameleone dies at 47 hours after promoting farewell concert…",
+   "share_id": "MN202612_1yzgovruwb9"
+  },
+  {
+   "id": "crawl_75o3x3",
+   "title": "Senateri Evode arasaba ko abashoferi badakora impanuka bagabanyirizwa ikiguzi cy'ubwishingizi",
+   "summary": "Senateri Uwizeyimana Evode arasaba ko hashyirwaho uburyo bwo kugabanyiriza ikiguzi cy’ubwishingizi bw’ibinyabiziga abashoferi bamara igihe kirekire batagize impanuka, kugira ngo umuntu utwara (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/senateri-evode-arasaba-ko-abashoferi-badakora-impanuka-bagabanyirizwa-ikiguzi-cy-ubwishingizi",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/senateri-evode-arasaba-ko-abashoferi-badakora-impanuka-bagabanyirizwa-ikiguzi-cy-ubwishingizi",
+   "date": "2026-12-02T09:13:37.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ernestine Musanabera"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-02_11_09_27-images_678_452_.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-02_11_09_27-images_678_452_.png",
+   "title_rw": "Senateri Evode arasaba ko abashoferi badakora impanuka bagabanyirizwa ikiguzi cy'ubwishingizi",
+   "summary_rw": "Senateri Uwizeyimana Evode arasaba ko hashyirwaho uburyo bwo kugabanyiriza ikiguzi cy’ubwishingizi bw’ibinyabiziga abashoferi bamara igihe kirekire batagize impanuka, kugira ngo umuntu utwara (…)",
+   "share_id": "MN202612_75o3x3ahx1"
+  },
+  {
+   "id": "crawl_he7rnt",
+   "title": "National Trust launches 'radical' river restoration",
+   "summary": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate.",
+   "link": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T08:29:02.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98c3/live/b5fa6e20-ed9e-11f1-b42b-bf3e2a1d8570.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98c3/live/b5fa6e20-ed9e-11f1-b42b-bf3e2a1d8570.png",
+   "title_en": "National Trust launches 'radical' river restoration",
+   "summary_en": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate.",
+   "share_id": "MN202612_he7rnt0o4n"
+  },
+  {
+   "id": "crawl_d65nci",
+   "title": "RDC: Igisirikare kivuga ko ibintu bikiri mu minwe, mu gihe intambara zasubiriye gukara",
+   "summary": "FARDC ivuga ko yafashe ingingo zo gukingira abasivire mu turere dutandukanye harimwo Luberizi, Sange, Mutarule, Bwegera na Minembwe.",
+   "link": "https://www.bbc.com/gahuza/articles/c5m2l1w7ld1mo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c5m2l1w7ld1mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T08:28:42.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e43/live/718fb7f0-ee29-11f1-91b4-2768c76e3792.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e43/live/718fb7f0-ee29-11f1-91b4-2768c76e3792.jpg",
+   "title_rw": "RDC: Igisirikare kivuga ko ibintu bikiri mu minwe, mu gihe intambara zasubiriye gukara",
+   "summary_rw": "FARDC ivuga ko yafashe ingingo zo gukingira abasivire mu turere dutandukanye harimwo Luberizi, Sange, Mutarule, Bwegera na Minembwe.",
+   "share_id": "MN202612_d65nciyjtc"
+  },
+  {
+   "id": "crawl_1luwh8m",
+   "title": "Chinese cuisine gains Unesco cultural heritage status",
+   "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
+   "link": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T08:23:26.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg",
+   "title_en": "Chinese cuisine gains Unesco cultural heritage status",
+   "summary_en": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
+   "share_id": "MN202612_1luwh8mpdpg"
+  },
+  {
+   "id": "crawl_1q0jiem",
+   "title": "'Every cap gets better' - O'Sullivan equals Republic of Ireland record",
+   "summary": "Republic of Ireland midfielder Denise O'Sullivan reflects on equalling Emma Byrne's record of 134 caps against Poland in the first leg of the Women's World Cup play-off.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T08:07:20.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6879/live/c70fd4c0-edd0-11f1-a750-ab88967d5025.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6879/live/c70fd4c0-edd0-11f1-a750-ab88967d5025.jpg",
+   "title_en": "'Every cap gets better' - O'Sullivan equals Republic of Ireland record",
+   "summary_en": "Republic of Ireland midfielder Denise O'Sullivan reflects on equalling Emma Byrne's record of 134 caps against Poland in the first leg of the Women's World Cup play-off.",
+   "share_id": "MN202612_1q0jiembft8"
+  },
+  {
+   "id": "crawl_ikgbfb",
+   "title": "I took a Snapchat of her - two minutes later Ebony was gone",
+   "summary": "Ebony Morrice collapsed and died while at a concert with her mother after suffering a sudden cardiac arrest, just two days before her 18th birthday.",
+   "link": "https://www.bbc.co.uk/news/videos/ckge3xxyvl75o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/ckge3xxyvl75o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T07:53:56.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e7f/live/1428cbc0-ee23-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e7f/live/1428cbc0-ee23-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "I took a Snapchat of her - two minutes later Ebony was gone",
+   "summary_en": "Ebony Morrice collapsed and died while at a concert with her mother after suffering a sudden cardiac arrest, just two days before her 18th birthday.",
+   "share_id": "MN202612_ikgbfbcyid"
+  },
+  {
+   "id": "crawl_1w4ohd0",
+   "title": "Jacqueline Wilson among Radio 4's festive Today editors",
+   "summary": "Other hosts include astronaut Dr Rosemary Coogan and fashion magazine editor Edward Enninful.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy8l3dwz4do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy8l3dwz4do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T07:48:55.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f142/live/0ec70a50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f142/live/0ec70a50-eda8-11f1-8bcf-db2bf2d90500.jpg",
+   "title_en": "Jacqueline Wilson among Radio 4's festive Today editors",
+   "summary_en": "Other hosts include astronaut Dr Rosemary Coogan and fashion magazine editor Edward Enninful.",
+   "share_id": "MN202612_1w4ohd0hdtu"
+  },
+  {
+   "id": "crawl_1v6cdxi",
+   "title": "Bruce Melodie yateguje ibitaramo bizazenguruka imijyi itanu y'u Rwanda",
+   "summary": "Umuhanzi Itahiwacu Bruce Melodie yatangaje ko agiye gutangira urugendo rushya rw’ibitaramo yise ‘Munyakazi County Tour’, bizazenguruka mu Mijyi itanu itandukanye yo mu Rwanda. Uyu muhanzi uzwi (…)",
+   "link": "https://www.kigalitoday.com/imyidagaduro/muzika/article/bruce-melodie-yateguje-ibitaramo-bizazenguruka-imijyi-itanu-y-u-rwanda",
+   "url": "https://www.kigalitoday.com/imyidagaduro/muzika/article/bruce-melodie-yateguje-ibitaramo-bizazenguruka-imijyi-itanu-y-u-rwanda",
+   "date": "2026-12-02T07:43:37.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Muzika",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-02_at_09.07_57.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-02_at_09.07_57.jpg",
+   "title_rw": "Bruce Melodie yateguje ibitaramo bizazenguruka imijyi itanu y'u Rwanda",
+   "summary_rw": "Umuhanzi Itahiwacu Bruce Melodie yatangaje ko agiye gutangira urugendo rushya rw’ibitaramo yise ‘Munyakazi County Tour’, bizazenguruka mu Mijyi itanu itandukanye yo mu Rwanda. Uyu muhanzi uzwi (…)",
+   "share_id": "MN202612_1v6cdxi6vc4"
+  },
+  {
+   "id": "crawl_16hxqju",
+   "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+   "summary": "The man said he targeted the woman so that he would receive the death penalty.",
+   "link": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T07:19:41.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg",
+   "title_en": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+   "summary_en": "The man said he targeted the woman so that he would receive the death penalty.",
+   "share_id": "MN202612_16hxqjuqn0o"
+  },
+  {
+   "id": "crawl_1qh8d34",
+   "title": "Public advised to get vaccinated after flu and Covid surge",
+   "summary": "Latest figures show a sharp increase in flu and Covid hospital admissions across Northern Ireland.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg5rm2rqy63o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rm2rqy63o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T07:15:40.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0c2/live/0d1ac140-eda5-11f1-b42b-bf3e2a1d8570.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0c2/live/0d1ac140-eda5-11f1-b42b-bf3e2a1d8570.jpg",
+   "title_en": "Public advised to get vaccinated after flu and Covid surge",
+   "summary_en": "Latest figures show a sharp increase in flu and Covid hospital admissions across Northern Ireland.",
+   "share_id": "MN202612_1qh8d3419jy"
+  },
+  {
+   "id": "crawl_8ele86",
+   "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+   "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T07:15:18.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg",
+   "title_en": "Institute unsure AI-assisted mathematician can claim $1m prize",
+   "summary_en": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+   "share_id": "MN202612_8ele86eap0"
+  },
+  {
+   "id": "crawl_e1a8ou",
+   "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
+   "summary": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T07:11:04.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a43c/live/afffa750-edef-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a43c/live/afffa750-edef-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Lack of cutting edge proves costly for 'surprised' Scotland",
+   "summary_en": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
+   "share_id": "MN202612_e1a8ou682k"
+  },
   {
    "id": "crawl_1pu4nyw",
    "title": "Warren Buffett wari mu baherwe ba mbere ku Isi yitabye Imana",
@@ -682,5 +950,5 @@
    "share_id": "MN202612_e2lacih9q8"
   }
  ],
- "updated": "2026-12-02T07:11:10.588Z"
+ "updated": "2026-12-02T09:24:30.556Z"
 }
