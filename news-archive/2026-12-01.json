@@ -1,6 +1,6 @@
 {
  "day": "2026-12-01",
- "count": 111,
+ "count": 113,
  "articles": [
   {
    "id": "crawl_876yuv",
@@ -181,6 +181,26 @@
    "title_en": "Scotland beaten by Sweden in World Cup play-off first leg",
    "summary_en": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
    "share_id": "MN202612_1v77prtzu1j"
+  },
+  {
+   "id": "crawl_yhr0m1",
+   "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+   "summary": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+   "link": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T21:40:26.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6e1/live/e4ae9330-edd1-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6e1/live/e4ae9330-edd1-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+   "summary_en": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+   "share_id": "MN202612_yhr0m1jlpz"
   },
   {
    "id": "crawl_10xfl8b",
@@ -381,6 +401,26 @@
    "title_en": "Watch: Storm brings torrential rain and flash flooding to southern California",
    "summary_en": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
    "share_id": "MN202612_q7q65emt8g"
+  },
+  {
+   "id": "crawl_ux0gvg",
+   "title": "Real Housewives star on her mews house 'for guests' and going viral",
+   "summary": "TV personality Karen Loderick-Peace says she wasn't aware she had become a social media hit until her daughter told her.",
+   "link": "https://www.bbc.co.uk/news/videos/cq1j690kr7reo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cq1j690kr7reo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T19:44:55.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4943/live/b61a9190-eda4-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4943/live/b61a9190-eda4-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Real Housewives star on her mews house 'for guests' and going viral",
+   "summary_en": "TV personality Karen Loderick-Peace says she wasn't aware she had become a social media hit until her daughter told her.",
+   "share_id": "MN202612_ux0gvgx3yi"
   },
   {
    "id": "crawl_wy36j4",
@@ -2251,5 +2291,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-02T06:37:16.060Z"
+ "updated": "2026-12-02T07:11:10.593Z"
 }
