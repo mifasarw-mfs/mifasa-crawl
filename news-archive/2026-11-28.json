@@ -1,6 +1,6 @@
 {
  "day": "2026-11-28",
- "count": 89,
+ "count": 90,
  "articles": [
   {
    "id": "crawl_1mo08qx",
@@ -124,6 +124,26 @@
    "title_en": "'No present quite like a book,' says Queen Camilla in open letter to nation",
    "summary_en": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
    "share_id": "MN202611_49cyoc5v56"
+  },
+  {
+   "id": "crawl_d894d6",
+   "title": "Has global jihadism failed, or is it simply changing shape?",
+   "summary": "Jihadist groups appear to be focusing on local issues rather than global terror. Does it signify a real change?",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T21:38:05.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae31/live/2d66b8d0-e8d9-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae31/live/2d66b8d0-e8d9-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Has global jihadism failed, or is it simply changing shape?",
+   "summary_en": "Jihadist groups appear to be focusing on local issues rather than global terror. Does it signify a real change?",
+   "share_id": "MN202611_d894d620u0"
   },
   {
    "id": "crawl_mb9c32",
@@ -1813,5 +1833,5 @@
    "share_id": "MN202611_1yioyz2hvfw"
   }
  ],
- "updated": "2026-11-29T19:44:17.812Z"
+ "updated": "2026-12-02T11:56:29.316Z"
 }

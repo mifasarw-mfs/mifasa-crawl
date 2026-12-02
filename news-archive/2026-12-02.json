@@ -1,7 +1,50 @@
 {
  "day": "2026-12-02",
- "count": 61,
+ "count": 64,
  "articles": [
+  {
+   "id": "crawl_lwxapl",
+   "title": "Jose Chameleone yapfuye yari umuntu ki?",
+   "summary": "Abakunzi biwe bariko bibuka urugendo rw'umuziki n'ibikorwa vyiwe vyahinduye isura y'umuziki wa Uganda n'iya Afrika y'Ubuseruko, vyanateye intege abaririmvyi benshi.",
+   "link": "https://www.bbc.com/gahuza/articles/c6vg2rr49ge2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c6vg2rr49ge2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T11:46:13.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6de9/live/e69a30c0-ee38-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6de9/live/e69a30c0-ee38-11f1-a094-5fdc692f3e33.jpg",
+   "title_rw": "Jose Chameleone yapfuye yari umuntu ki?",
+   "summary_rw": "Abakunzi biwe bariko bibuka urugendo rw'umuziki n'ibikorwa vyiwe vyahinduye isura y'umuziki wa Uganda n'iya Afrika y'Ubuseruko, vyanateye intege abaririmvyi benshi.",
+   "share_id": "MN202612_lwxaplq76f"
+  },
+  {
+   "id": "crawl_165nn7t",
+   "title": "Hari abo tutemerera kugenda kare - Guverineri wa BNR asobanura ikiruhuko cy'izabukuru ku myaka 55",
+   "summary": "Guverineri wa Banki Nkuru y’u Rwanda (BNR), Soraya Hakuziyaremye, yasobanuye ko gahunda yo kujya mu kiruhuko cy’izabukuru ku myaka 55 ku bakozi b’iyo banki igamije gutegura abazabasimbura, kugira (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/Hari-abo-tutemerera-kugenda-kare-Guverineri-wa-BNR-asobanura-ikiruhuko-cy-izabukuru-ku-myaka-55",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/Hari-abo-tutemerera-kugenda-kare-Guverineri-wa-BNR-asobanura-ikiruhuko-cy-izabukuru-ku-myaka-55",
+   "date": "2026-12-02T11:45:23.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ernestine Musanabera"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-02_13_35_12-images_739_415_.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-02_13_35_12-images_739_415_.png",
+   "title_rw": "Hari abo tutemerera kugenda kare - Guverineri wa BNR asobanura ikiruhuko cy'izabukuru ku myaka 55",
+   "summary_rw": "Guverineri wa Banki Nkuru y’u Rwanda (BNR), Soraya Hakuziyaremye, yasobanuye ko gahunda yo kujya mu kiruhuko cy’izabukuru ku myaka 55 ku bakozi b’iyo banki igamije gutegura abazabasimbura, kugira (…)",
+   "share_id": "MN202612_165nn7tdnhj"
+  },
   {
    "id": "crawl_5uptgo",
    "title": "Northampton sack boss Hogg after poor start",
@@ -21,6 +64,26 @@
    "title_en": "Northampton sack boss Hogg after poor start",
    "summary_en": "Northampton Town sack manager Chris Hogg after a poor start to the season leaves the Cobblers near the League Two relegation zone.",
    "share_id": "MN202612_5uptgolsue"
+  },
+  {
+   "id": "crawl_o2bqyj",
+   "title": "Boy, 10, removed from stadium over alleged racial abuse",
+   "summary": "Police are investigating the allegation during Grimsby Town's match against Colchester City.",
+   "link": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T11:38:08.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1830/live/73ca6280-ee25-11f1-91b4-2768c76e3792.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1830/live/73ca6280-ee25-11f1-91b4-2768c76e3792.png",
+   "title_en": "Boy, 10, removed from stadium over alleged racial abuse",
+   "summary_en": "Police are investigating the allegation during Grimsby Town's match against Colchester City.",
+   "share_id": "MN202612_o2bqyj4nfd"
   },
   {
    "id": "crawl_12ku5i8",
@@ -1261,5 +1324,5 @@
    "share_id": "MN202612_e2lacih9q8"
   }
  ],
- "updated": "2026-12-02T11:44:06.896Z"
+ "updated": "2026-12-02T11:56:29.314Z"
 }
