@@ -11043,6 +11043,78 @@
    ],
    "auto": true,
    "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_be971874_q",
+   "label_rw": "Urugo rw'inyamaswa mu Rwanda",
+   "label_en": "Wildlife Corridors in Rwanda",
+   "patterns_en": [
+    "What are wildlife corridors in Rwanda?",
+    "Why is protecting wildlife corridors important?",
+    "How do wildlife corridors connect parks in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Inzira z'inyamaswa ni izihe mu Rwanda?",
+    "Kuki kubungabunga inzira z'inyamaswa ari ingenzi?",
+    "Ni gute pariki zihuza mu Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "U Rwanda rufite gahunda zo kumenya no kubungabunga inzira z'inyamaswa kugira ngo zibashe kwimuka hagati ya pariki zitandukanye. Ibi bifasha mu kongera ubuzima bw'urusobe rw'ibinyabuzima no kugabanya ubushyamirana hagati y'abaturage n'inyamaswa.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Rwanda establishes and protects wildlife corridors to allow animals to move safely between different national parks. These corridors help preserve biodiversity and reduce human-wildlife conflict by preventing animals from straying into populated areas.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_46977ba8_q",
+   "label_rw": "Isuku n'isukura mu cyaro",
+   "label_en": "Rural Sanitation and Hygiene",
+   "patterns_en": [
+    "What causes poor sanitation in rural areas?",
+    "How can we prevent hygiene-related diseases?",
+    "Why is handwashing important?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera isuku nke mu cyaro?",
+    "Twakumira gute indwara ziterwa n'umwanda?",
+    "Kuki isuku y'intoki ari ingenzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Isuku n'isukura mu cyaro bigira uruhare runini mu buzima bw'abaturage. Kubaka ubwiherero bwujuje ibyangombwa no gukaraba intoki n'isabune bifasha mu kwwirinda indwara ziterwa n'umwanda nka ruhungumwana.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Rural sanitation and hygiene play a major role in community health. Building proper latrines and washing hands with soap help prevent hygiene-related diseases like diarrhea.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_95b31a9f_q",
+   "label_rw": "Kurinda inkengero z'inzuzi",
+   "label_en": "Protection of River Banks",
+   "patterns_en": [
+    "Why is river bank protection important?",
+    "What do regulations require for river banks in Rwanda?",
+    "What methods are used to protect river banks?"
+   ],
+   "patterns_rw": [
+    "Niuki kurinda inkengero z'inzuzi bikomeye?",
+    "Ni iki giteganywa n'amategeko ku nkengero z'inzuzi mu Rwanda?",
+    "Ni ubuhe buryo bukoreshwa mu kurinda inkengero z'inzuzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kurinda inkengero z'inzuzi bifasha gukumira isuri no kurengera ibidukikije. Mu Rwanda, amategeko ateganya ko hagomba guterwa ibiti n'ibyatsi mu ntera yagenwe ku nkengero z'inzuzi kugira ngo amazi atangirika n'ubutaka bukomeze kuba bwiza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Protecting river banks helps prevent soil erosion and preserves the environment. In Rwanda, regulations require planting trees and grass within a specified distance along river banks to prevent water pollution and maintain soil stability.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
   }
  ],
  "knowledge": [
@@ -20147,6 +20219,66 @@
     "tax",
     "inyungu",
     "profit"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_be971874",
+   "category": "environment",
+   "title_rw": "Urugo rw'inyamaswa mu Rwanda",
+   "title_en": "Wildlife Corridors in Rwanda",
+   "summary_rw": "U Rwanda rufite gahunda zo kumenya no kubungabunga inzira z'inyamaswa kugira ngo zibashe kwimuka hagati ya pariki zitandukanye. Ibi bifasha mu kongera ubuzima bw'urusobe rw'ibinyabuzima no kugabanya ubushyamirana hagati y'abaturage n'inyamaswa.",
+   "summary_en": "Rwanda establishes and protects wildlife corridors to allow animals to move safely between different national parks. These corridors help preserve biodiversity and reduce human-wildlife conflict by preventing animals from straying into populated areas.",
+   "keywords": [
+    "inyamaswa",
+    "rwanda",
+    "pariki",
+    "ibidukikije",
+    "wildlife",
+    "corridors",
+    "conservation",
+    "biodiversity"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_46977ba8",
+   "category": "environment",
+   "title_rw": "Isuku n'isukura mu cyaro",
+   "title_en": "Rural Sanitation and Hygiene",
+   "summary_rw": "Isuku n'isukura mu cyaro bigira uruhare runini mu buzima bw'abaturage. Kubaka ubwiherero bwujuje ibyangombwa no gukaraba intoki n'isabune bifasha mu kwwirinda indwara ziterwa n'umwanda nka ruhungumwana.",
+   "summary_en": "Rural sanitation and hygiene play a major role in community health. Building proper latrines and washing hands with soap help prevent hygiene-related diseases like diarrhea.",
+   "keywords": [
+    "isuku",
+    "ubwiherero",
+    "cyaro",
+    "indwara",
+    "sanitation",
+    "hygiene",
+    "rural",
+    "health"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_95b31a9f",
+   "category": "environment",
+   "title_rw": "Kurinda inkengero z'inzuzi",
+   "title_en": "Protection of River Banks",
+   "summary_rw": "Kurinda inkengero z'inzuzi bifasha gukumira isuri no kurengera ibidukikije. Mu Rwanda, amategeko ateganya ko hagomba guterwa ibiti n'ibyatsi mu ntera yagenwe ku nkengero z'inzuzi kugira ngo amazi atangirika n'ubutaka bukomeze kuba bwiza.",
+   "summary_en": "Protecting river banks helps prevent soil erosion and preserves the environment. In Rwanda, regulations require planting trees and grass within a specified distance along river banks to prevent water pollution and maintain soil stability.",
+   "keywords": [
+    "inkengero",
+    "inzuzi",
+    "isuri",
+    "ibidukikije",
+    "rwanda",
+    "river",
+    "banks",
+    "erosion"
    ],
    "auto": true,
    "taught": "2026-12-02"
