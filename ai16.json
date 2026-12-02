@@ -11115,6 +11115,126 @@
    ],
    "auto": true,
    "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_3e3c58db_q",
+   "label_rw": "Ubumenyi bw'Imari ku Rubyiruko",
+   "label_en": "Financial Literacy for Young Adults",
+   "patterns_en": [
+    "What is financial literacy for young adults?",
+    "How can young people start saving money?",
+    "Why is managing debt important?"
+   ],
+   "patterns_rw": [
+    "Ni iki gisobanuro cy'ubumenyi bw'imari ku rubyiruko?",
+    "Ni gute urubyiruko rwatangira kwizigama?",
+    "Kuki gucunga inguzanyo ari ngombwa?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubumenyi bw'imari bufasha urubyiruko gufata ibyemezo byiza ku mafaranga yabo. Bitangira no kwizigama no gucunga inguzanyo neza. Ibi bituma bagera ku ntego zabo z'ejo hazaza kandi bakirinda imyenda myinshi idakenewe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial literacy helps young adults make smart choices with their money. It usually starts with saving and managing debt responsibly. This empowers them to reach future goals and avoid unnecessary financial stress.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_a0750b8b_q",
+   "label_rw": "Gusobanukirwa Uburiganya n'Amayeri y'Amafaranga",
+   "label_en": "Understanding Financial Fraud and Scams",
+   "patterns_en": [
+    "What are common tactics used in financial fraud?",
+    "How can you prevent online financial scams?",
+    "What should you do if you encounter financial fraud?"
+   ],
+   "patterns_rw": [
+    "Ni ayahe mayeri akoreshwa mu buriganya bw'amafaranga?",
+    "Wakumira ute uburiganya bwo kuri interineti?",
+    "Wakora iki wahura n'uburiganya bw'amafaranga?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Uburiganya mu by'amafaranga ni uburyo bwo gushuka abantu kugira ngo batakaze amafaranga yabo. Abajura bakoresha amayeri menshi harimo ubutumwa bugufi bw'ibinyoma, guhamagara babeshya cyangwa gushyira amakuru yabo kuri interineti. Ugomba kwitonda ntutanze umubare w'ibanga cyangwa amakuru y'ibanga ya banki ku bantu utazi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial fraud involves deceptive practices designed to trick individuals into losing their money. Scammers typically use tactics such as fraudulent text messages, deceptive phone calls, or phishing websites to steal personal data. People should remain cautious and never share confidential banking passwords or personal information with unknown individuals.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_27831836_q",
+   "label_rw": "Gufata Ibyemezo by'Imari mu Mishinga y'Abashakanye",
+   "label_en": "Financial Decision Making in Marriage",
+   "patterns_en": [
+    "How do married couples make financial decisions?",
+    "Should married couples have a joint bank account?",
+    "Why is budgeting together important in marriage?"
+   ],
+   "patterns_rw": [
+    "Ni gute abashakanye bafata ibyemezo by'imari?",
+    "Ese abashakanye bagomba kugira konti ihuriweho?",
+    "Gufatira hamwe ingengo y'imari bifasha iki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Abashakanye bafata ibyemezo by'imari binyuze mu biganiro no guhuza intego. Gufatira hamwe ingengo y'imari bifasha mu kugabanya amakimbirane. Gushyiraho konti ihuriweho cyangwa kugira umutungo utandukanye biteramo amasezerano yabo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Married couples usually make financial decisions through open communication and shared goals. Budgeting together helps reduce conflicts over money. Choosing joint accounts or separate finances typically depends on mutual agreements.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_810f6250_q",
+   "label_rw": "Gusobanukirwa Ishoramari ry'Inyungu z'Imigabane",
+   "label_en": "Understanding Dividend Investing",
+   "patterns_en": [
+    "What are dividends?",
+    "How can someone start dividend investing?",
+    "What are the benefits of dividend investing?"
+   ],
+   "patterns_rw": [
+    "Inyungu z'imigabane ni iki?",
+    "Ni gute umuntu ashobora gushora imari mu migabane itanga inyungu?",
+    "Ni izihe nyungu z'ishoramari ry'imigabane?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ishoramari ry'inyungu z'imigabane ni uburyo abashoramari bagura imigabane mu bigo bitanga igice cy'inyungu zabyo buri gihe. Ibi biha abashoramari amafaranga yinjira buri gihe ndetse n'amahirwe yo kwagura imari yabo mu gihe cy'igihe kirekire.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Dividend investing is a strategy where investors buy shares in companies that regularly distribute a portion of their earnings. This typically provides investors with a steady stream of income alongside potential long-term capital growth.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_1650552b_q",
+   "label_rw": "Ubwishingizi bw'Ubuzima",
+   "label_en": "Health Insurance",
+   "patterns_en": [
+    "What is the purpose of health insurance?",
+    "Which health insurance scheme is most common in Rwanda?",
+    "Why is medical financial planning important?"
+   ],
+   "patterns_rw": [
+    "Ubwishingizi bw'ubuzima bufasha iki?",
+    "Ni ubuhe bwishingizi bw'ubuzima buzwi cyane mu Rwanda?",
+    "Kuki guteganya imari y'ubuvuzi ari ngombwa?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubwishingizi bw'ubuzima bufasha abantu kwishyura amafaranga y'ubuvuzi no kugabanya ingaruka z'amafaranga menshi atangwa mu gihe cy'uburwayi. Mu Rwanda, Mutuelle de santé ni uburyo bwiza bufasha abaturage benshi kubona ubuvuzi buhendutse.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Health insurance helps individuals pay for medical expenses and reduces the financial burden of healthcare costs. In Rwanda, Community Based Health Insurance, known as Mutuelle de santé, helps many citizens access affordable medical care.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
   }
  ],
  "knowledge": [
@@ -20279,6 +20399,106 @@
     "river",
     "banks",
     "erosion"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_3e3c58db",
+   "category": "finance",
+   "title_rw": "Ubumenyi bw'Imari ku Rubyiruko",
+   "title_en": "Financial Literacy for Young Adults",
+   "summary_rw": "Ubumenyi bw'imari bufasha urubyiruko gufata ibyemezo byiza ku mafaranga yabo. Bitangira no kwizigama no gucunga inguzanyo neza. Ibi bituma bagera ku ntego zabo z'ejo hazaza kandi bakirinda imyenda myinshi idakenewe.",
+   "summary_en": "Financial literacy helps young adults make smart choices with their money. It usually starts with saving and managing debt responsibly. This empowers them to reach future goals and avoid unnecessary financial stress.",
+   "keywords": [
+    "ubumenyi bw'imari",
+    "financial literacy",
+    "kwizigama",
+    "saving",
+    "inguzanyo",
+    "debt",
+    "urubyiruko",
+    "youth"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_a0750b8b",
+   "category": "finance",
+   "title_rw": "Gusobanukirwa Uburiganya n'Amayeri y'Amafaranga",
+   "title_en": "Understanding Financial Fraud and Scams",
+   "summary_rw": "Uburiganya mu by'amafaranga ni uburyo bwo gushuka abantu kugira ngo batakaze amafaranga yabo. Abajura bakoresha amayeri menshi harimo ubutumwa bugufi bw'ibinyoma, guhamagara babeshya cyangwa gushyira amakuru yabo kuri interineti. Ugomba kwitonda ntutanze umubare w'ibanga cyangwa amakuru y'ibanga ya banki ku bantu utazi.",
+   "summary_en": "Financial fraud involves deceptive practices designed to trick individuals into losing their money. Scammers typically use tactics such as fraudulent text messages, deceptive phone calls, or phishing websites to steal personal data. People should remain cautious and never share confidential banking passwords or personal information with unknown individuals.",
+   "keywords": [
+    "uburiganya",
+    "amafaranga",
+    "amayeri",
+    "banki",
+    "fraud",
+    "scams",
+    "money",
+    "security"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_27831836",
+   "category": "finance",
+   "title_rw": "Gufata Ibyemezo by'Imari mu Mishinga y'Abashakanye",
+   "title_en": "Financial Decision Making in Marriage",
+   "summary_rw": "Abashakanye bafata ibyemezo by'imari binyuze mu biganiro no guhuza intego. Gufatira hamwe ingengo y'imari bifasha mu kugabanya amakimbirane. Gushyiraho konti ihuriweho cyangwa kugira umutungo utandukanye biteramo amasezerano yabo.",
+   "summary_en": "Married couples usually make financial decisions through open communication and shared goals. Budgeting together helps reduce conflicts over money. Choosing joint accounts or separate finances typically depends on mutual agreements.",
+   "keywords": [
+    "imari",
+    "finance",
+    "abashakanye",
+    "marriage",
+    "ingengo y'imari",
+    "budget",
+    "ubukungu",
+    "wealth"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_810f6250",
+   "category": "finance",
+   "title_rw": "Gusobanukirwa Ishoramari ry'Inyungu z'Imigabane",
+   "title_en": "Understanding Dividend Investing",
+   "summary_rw": "Ishoramari ry'inyungu z'imigabane ni uburyo abashoramari bagura imigabane mu bigo bitanga igice cy'inyungu zabyo buri gihe. Ibi biha abashoramari amafaranga yinjira buri gihe ndetse n'amahirwe yo kwagura imari yabo mu gihe cy'igihe kirekire.",
+   "summary_en": "Dividend investing is a strategy where investors buy shares in companies that regularly distribute a portion of their earnings. This typically provides investors with a steady stream of income alongside potential long-term capital growth.",
+   "keywords": [
+    "imigabane",
+    "shares",
+    "inyungu",
+    "dividends",
+    "ishoramari",
+    "investing",
+    "amafaranga",
+    "income"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_1650552b",
+   "category": "finance",
+   "title_rw": "Ubwishingizi bw'Ubuzima",
+   "title_en": "Health Insurance",
+   "summary_rw": "Ubwishingizi bw'ubuzima bufasha abantu kwishyura amafaranga y'ubuvuzi no kugabanya ingaruka z'amafaranga menshi atangwa mu gihe cy'uburwayi. Mu Rwanda, Mutuelle de santé ni uburyo bwiza bufasha abaturage benshi kubona ubuvuzi buhendutse.",
+   "summary_en": "Health insurance helps individuals pay for medical expenses and reduces the financial burden of healthcare costs. In Rwanda, Community Based Health Insurance, known as Mutuelle de santé, helps many citizens access affordable medical care.",
+   "keywords": [
+    "ubwishingizi",
+    "ubuzima",
+    "ubuvuzi",
+    "amafaranga",
+    "rwanda",
+    "health",
+    "insurance",
+    "medical"
    ],
    "auto": true,
    "taught": "2026-12-02"
