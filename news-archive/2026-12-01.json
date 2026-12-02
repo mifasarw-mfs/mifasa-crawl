@@ -1,7 +1,27 @@
 {
  "day": "2026-12-01",
- "count": 107,
+ "count": 108,
  "articles": [
+  {
+   "id": "crawl_876yuv",
+   "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+   "summary": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T23:44:40.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6db3/live/7e4f8f40-eddb-11f1-88eb-472c1e180078.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6db3/live/7e4f8f40-eddb-11f1-88eb-472c1e180078.jpg",
+   "title_en": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+   "summary_en": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
+   "share_id": "MN202612_876yuv2y8l"
+  },
   {
    "id": "crawl_1j7hlf1",
    "title": "Lampard praises 'invaluable' match-winner Thomas-Asante",
@@ -2171,5 +2191,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-01T23:34:39.228Z"
+ "updated": "2026-12-02T00:38:37.004Z"
 }
