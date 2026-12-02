@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-02T05:00:43.126Z",
- "total": 3561,
+ "updated": "2026-12-02T06:37:16.089Z",
+ "total": 3578,
  "days": [
   {
    "day": "2026-12-02",
    "file": "news-archive/2026-12-02.json",
-   "count": 14
+   "count": 28
   },
   {
    "day": "2026-12-01",
    "file": "news-archive/2026-12-01.json",
-   "count": 108
+   "count": 111
   },
   {
    "day": "2026-11-30",

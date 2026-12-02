@@ -1,7 +1,167 @@
 {
  "day": "2026-12-02",
- "count": 14,
+ "count": 28,
  "articles": [
+  {
+   "id": "crawl_10ipyre",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2vz178n8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c5vg2vz178n8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T06:31:34.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "summary_en": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "share_id": "MN202612_10ipyrehw60"
+  },
+  {
+   "id": "crawl_1h6c8y5",
+   "title": "Tanzania: Father and priest sentenced to death over murder of girl with albinism",
+   "summary": "The girl was abducted from her home in the northern Kagera region and later found dead.",
+   "link": "https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T06:30:48.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a58b/live/4962ff50-ee13-11f1-a9a8-412f2227814f.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a58b/live/4962ff50-ee13-11f1-a9a8-412f2227814f.jpg",
+   "title_en": "Tanzania: Father and priest sentenced to death over murder of girl with albinism",
+   "summary_en": "The girl was abducted from her home in the northern Kagera region and later found dead.",
+   "share_id": "MN202612_1h6c8y555ez"
+  },
+  {
+   "id": "crawl_1ftbtji",
+   "title": "Staying in London for 53 days - do Arsenal have a title advantage?",
+   "summary": "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T06:15:58.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25c8/live/ab927d20-ecc6-11f1-b324-798a232d0975.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25c8/live/ab927d20-ecc6-11f1-b324-798a232d0975.jpg",
+   "title_en": "Staying in London for 53 days - do Arsenal have a title advantage?",
+   "summary_en": "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January.",
+   "share_id": "MN202612_1ftbtji3qy4"
+  },
+  {
+   "id": "crawl_11dgtdk",
+   "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+   "summary": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T06:10:11.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/5eea2e30-ecb4-11f1-8c26-c73f200610dd.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/5eea2e30-ecb4-11f1-8c26-c73f200610dd.jpg",
+   "title_en": "Did Man City make a mistake in selling Trafford to Leeds?",
+   "summary_en": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
+   "share_id": "MN202612_11dgtdk8qs6"
+  },
+  {
+   "id": "crawl_ybgga8",
+   "title": "Children prioritised for new hearts after NHS transplant policy criticised",
+   "summary": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
+   "link": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T06:02:03.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cbb/live/b8bc5070-eda2-11f1-b42b-bf3e2a1d8570.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cbb/live/b8bc5070-eda2-11f1-b42b-bf3e2a1d8570.jpg",
+   "title_en": "Children prioritised for new hearts after NHS transplant policy criticised",
+   "summary_en": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
+   "share_id": "MN202612_ybgga89cr2"
+  },
+  {
+   "id": "crawl_ycbk8w",
+   "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+   "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T05:55:50.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2d8/live/c6c3f480-ee19-11f1-83d7-ad6ae28802fd.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2d8/live/c6c3f480-ee19-11f1-83d7-ad6ae28802fd.jpg",
+   "title_en": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+   "summary_en": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+   "share_id": "MN202612_ycbk8w4gpq"
+  },
+  {
+   "id": "crawl_11rcl7z",
+   "title": "Kabila avuga ko yategetse FRN kurwana ku turere igenzura mu gihe imirwano yakajije umurego mu burasirazuba bwa RDC",
+   "summary": "Kabila yabivuze mu gihe amakuru avuga ko imirwano yakajije umurego mu bice bimwe byo mu ntara ya Kivu y'Epfo.",
+   "link": "https://www.bbc.com/gahuza/articles/cq782vnerkemo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cq782vnerkemo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T05:20:11.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d356/live/b55363d0-ee0e-11f1-831e-014b0474a092.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d356/live/b55363d0-ee0e-11f1-831e-014b0474a092.jpg",
+   "title_rw": "Kabila avuga ko yategetse FRN kurwana ku turere igenzura mu gihe imirwano yakajije umurego mu burasirazuba bwa RDC",
+   "summary_rw": "Kabila yabivuze mu gihe amakuru avuga ko imirwano yakajije umurego mu bice bimwe byo mu ntara ya Kivu y'Epfo.",
+   "share_id": "MN202612_11rcl7z5hot"
+  },
+  {
+   "id": "crawl_1hv1en",
+   "title": "North Korea and China pledged closer ties in Kim's first state visit",
+   "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T05:04:02.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
+   "title_en": "North Korea and China pledged closer ties in Kim's first state visit",
+   "summary_en": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+   "share_id": "MN202612_1hv1enrzul"
+  },
   {
    "id": "crawl_12boma0",
    "title": "Ugandan music legend Jose Chameleone dies aged 47",
@@ -21,6 +181,26 @@
    "title_en": "Ugandan music legend Jose Chameleone dies aged 47",
    "summary_en": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
    "share_id": "MN202612_12boma0hiqu"
+  },
+  {
+   "id": "crawl_1kmrt0y",
+   "title": "Watch: How Warren Buffett became a billionaire through investing",
+   "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+   "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T04:49:26.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e1a/live/1bd32770-ee0b-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e1a/live/1bd32770-ee0b-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Watch: How Warren Buffett became a billionaire through investing",
+   "summary_en": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+   "share_id": "MN202612_1kmrt0yke4w"
   },
   {
    "id": "crawl_1ijxrxi",
@@ -64,6 +244,26 @@
    "title_rw": "U Rwanda na Sudani byiyemeje gusangira ubunararibonye mu butwererane bwa gisirikare",
    "summary_rw": "Intumwa ziturutse muri Minisiteri y’Ingabo ya Repubulika ya Sudani, ziyobowe na Maj Gen Abubaker Abudigin Fagiry, Umuyobozi w’Inama Nkuru ishinzwe Umutekano w’Igihugu, zasuye Icyicaro gikuru cya (…)",
    "share_id": "MN202612_1n5fh9bl4hp"
+  },
+  {
+   "id": "crawl_1gherjb",
+   "title": "China tested a new space-based weapon, Pentagon says",
+   "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+   "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T04:17:13.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
+   "title_en": "China tested a new space-based weapon, Pentagon says",
+   "summary_en": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+   "share_id": "MN202612_1gherjb7o05"
   },
   {
    "id": "crawl_ffr8x2",
@@ -178,6 +378,26 @@
    "share_id": "MN202612_1cu5o1uc49s"
   },
   {
+   "id": "crawl_zrxx2k",
+   "title": "California officials vote to strip John Wayne's name from airport",
+   "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+   "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T02:40:16.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f27/live/db61ec70-edd9-11f1-88eb-472c1e180078.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f27/live/db61ec70-edd9-11f1-88eb-472c1e180078.jpg",
+   "title_en": "California officials vote to strip John Wayne's name from airport",
+   "summary_en": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+   "share_id": "MN202612_zrxx2kqtje"
+  },
+  {
    "id": "crawl_wvrucw",
    "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
    "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
@@ -196,6 +416,26 @@
    "title_en": "'Gnarly' storm causes flash flooding and rescues across southern California",
    "summary_en": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
    "share_id": "MN202612_wvrucwkqtq"
+  },
+  {
+   "id": "crawl_1uu92h",
+   "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+   "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+   "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T01:54:24.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+   "summary_en": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+   "share_id": "MN202612_1uu92hqw5j"
   },
   {
    "id": "crawl_cdb5vv",
@@ -238,6 +478,26 @@
    "share_id": "MN202612_cy0b4xt7lr"
   },
   {
+   "id": "crawl_1t3y75f",
+   "title": "India wants a bigger parliament – but who wins, who loses?",
+   "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+   "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T01:15:13.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f59b/live/7b1275d0-ed50-11f1-9331-5f10f19f68d9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f59b/live/7b1275d0-ed50-11f1-9331-5f10f19f68d9.jpg",
+   "title_en": "India wants a bigger parliament – but who wins, who loses?",
+   "summary_en": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+   "share_id": "MN202612_1t3y75fr3m9"
+  },
+  {
    "id": "crawl_gz3jmu",
    "title": "Could hackers take control of your car?",
    "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
@@ -256,6 +516,26 @@
    "title_en": "Could hackers take control of your car?",
    "summary_en": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
    "share_id": "MN202612_gz3jmuwg3o"
+  },
+  {
+   "id": "crawl_1e5b6uh",
+   "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+   "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+   "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T00:23:36.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg",
+   "title_en": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+   "summary_en": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+   "share_id": "MN202612_1e5b6uh43bb"
   },
   {
    "id": "crawl_1gor5r2",
@@ -298,5 +578,5 @@
    "share_id": "MN202612_e2lacih9q8"
   }
  ],
- "updated": "2026-12-02T05:00:43.090Z"
+ "updated": "2026-12-02T06:37:16.058Z"
 }

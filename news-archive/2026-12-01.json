@@ -1,6 +1,6 @@
 {
  "day": "2026-12-01",
- "count": 108,
+ "count": 111,
  "articles": [
   {
    "id": "crawl_876yuv",
@@ -161,6 +161,26 @@
    "title_en": "Mass trial of more than 560 alleged gang members begins in El Salvador",
    "summary_en": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
    "share_id": "MN202612_9guod4nkty"
+  },
+  {
+   "id": "crawl_1v77prt",
+   "title": "Scotland beaten by Sweden in World Cup play-off first leg",
+   "summary": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
+   "link": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T22:21:46.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47c8/live/5cac2ac0-edd5-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47c8/live/5cac2ac0-edd5-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Scotland beaten by Sweden in World Cup play-off first leg",
+   "summary_en": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
+   "share_id": "MN202612_1v77prtzu1j"
   },
   {
    "id": "crawl_10xfl8b",
@@ -363,6 +383,26 @@
    "share_id": "MN202612_q7q65emt8g"
   },
   {
+   "id": "crawl_wy36j4",
+   "title": "Trump given ‘magnificent’ rug with his face on it",
+   "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+   "link": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T19:43:01.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5be1/live/5d9bf5e0-edbd-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5be1/live/5d9bf5e0-edbd-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Trump given ‘magnificent’ rug with his face on it",
+   "summary_en": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+   "share_id": "MN202612_wy36j4vrn2"
+  },
+  {
    "id": "crawl_xykqa3",
    "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
    "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
@@ -421,6 +461,26 @@
    "title_en": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
    "summary_en": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
    "share_id": "MN202612_krgl6b9hn5"
+  },
+  {
+   "id": "crawl_ikbvd0",
+   "title": "Inside a West Bank church set on fire by Israeli extremists",
+   "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+   "link": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T19:05:05.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e75a/live/dc885490-ed98-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e75a/live/dc885490-ed98-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Inside a West Bank church set on fire by Israeli extremists",
+   "summary_en": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+   "share_id": "MN202612_ikbvd08ig2"
   },
   {
    "id": "crawl_18q1ec2",
@@ -2191,5 +2251,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-02T00:38:37.004Z"
+ "updated": "2026-12-02T06:37:16.060Z"
 }
