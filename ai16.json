@@ -10782,6 +10782,30 @@
    ],
    "auto": true,
    "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_8ff0546a_q",
+   "label_rw": "Gusimbukira mu mazi n'icyapa gihindagurika",
+   "label_en": "Diving board spring and acrobatic entry",
+   "patterns_en": [
+    "What creates momentum on a diving board?",
+    "How does a diver enter the water cleanly?",
+    "What acrobatic movements are performed in the air?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera umuvuduko ku kibaho cyo gusimbukira mu mazi?",
+    "Ni gute umusimbuknyi yinjira mu mazi neza?",
+    "Ni ubuhe buryo bukoreshwa mu kirere mbere yo kwinjira mu mazi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gusimbukira mu mazi ku kibaho gihindagurika bisaba gukoresha imbaraga z'umubiri kugira ngo umusimbuknyi abone umuvuduko wohejuru. Iyo ageze mu kirere, akora ibikorwa by'ubugeni mbere yo kwinjira mu mazi nta binyabiri cyangwa amazi menshi atewe hejuru.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Springboard diving requires using body strength to generate upward momentum from the flexible board. While in the air, the diver performs acrobatic movements before entering the water cleanly with minimal splash.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
   }
  ],
  "knowledge": [
@@ -19674,6 +19698,26 @@
    ],
    "auto": true,
    "taught": "2026-12-01"
+  },
+  {
+   "id": "ai16_8ff0546a",
+   "category": "sports",
+   "title_rw": "Gusimbukira mu mazi n'icyapa gihindagurika",
+   "title_en": "Diving board spring and acrobatic entry",
+   "summary_rw": "Gusimbukira mu mazi ku kibaho gihindagurika bisaba gukoresha imbaraga z'umubiri kugira ngo umusimbuknyi abone umuvuduko wohejuru. Iyo ageze mu kirere, akora ibikorwa by'ubugeni mbere yo kwinjira mu mazi nta binyabiri cyangwa amazi menshi atewe hejuru.",
+   "summary_en": "Springboard diving requires using body strength to generate upward momentum from the flexible board. While in the air, the diver performs acrobatic movements before entering the water cleanly with minimal splash.",
+   "keywords": [
+    "gusimbukira",
+    "amazi",
+    "kibaho",
+    "ubugeni",
+    "diving",
+    "water",
+    "board",
+    "spring"
+   ],
+   "auto": true,
+   "taught": "2026-12-02"
   }
  ]
 }
