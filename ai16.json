@@ -11235,6 +11235,78 @@
    ],
    "auto": true,
    "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_e8bdb877_q",
+   "label_rw": "Umuco w'ubuhuzi n'umuziro mu Rwanda",
+   "label_en": "Rwandan smithing traditions and taboos",
+   "patterns_en": [
+    "What was the role of blacksmithing in historical Rwanda?",
+    "What taboos were associated with traditional smithing?",
+    "What tools did traditional Rwandan blacksmiths use?"
+   ],
+   "patterns_rw": [
+    "Ubuhuzi bwari bufite akahe kamaro mu Rwanda rwo hambere?",
+    "Ni izihe miziro yari izwi mu gikorwa cyo gucura?",
+    "Abanyabuhuzi bakoreshaga ibihe bikoresho?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Abanyabuhuzi mu Rwanda rwo hambere bagize uruhare rukomeye mu gukora ibikoresho by'ubuhinzi n'intwaro. Hari imigenzo n'umuziro byashingirwaga ku gihe cyo gucura, harimo kwirinda abantu bamwe kugera aho bcurera kugira ngo badatoba umurimo. Ibyo byerekana ukuntu ubuforoma bwari bufite agaciro n'ubumwe mu mico ya kera.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional blacksmiths in Rwanda played a key role in producing agricultural tools and weapons. Smithing practices often involved specific taboos and rituals, such as restricting certain people from entering the forge to protect the work. This highlights the cultural significance and specialized nature of metalworking in historical Rwanda.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_3f63a68b_q",
+   "label_rw": "Ubutanga bw'ubwubatsi bw'ibiraro bya kera mu Rwanda",
+   "label_en": "Traditional Rwandan bridge-building techniques",
+   "patterns_en": [
+    "What materials were used to build traditional bridges in Rwanda?",
+    "What was the purpose of traditional bridges?",
+    "How were historical bridges constructed in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni ibiki byifashishwaga mu kubaka ibiraro bya kera mu Rwanda?",
+    "Ese ibiraro bya kera byafashaga mu ki?",
+    "Ni iki cyaranze ubutanga bw'ubwubatsi bwa kera?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Abanyarwanda bo hambere bakoreshaga ibiti n'imigozi mu kubaka ibiraro byambukaga imigezi mito n'ibyondo. Ibi bikoresho kamere byafashaga abantu n'amatungo kwambuka neza mu buzima bw'iminsi yose.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Historically, Rwandans used local timber and vines to construct bridges across small rivers and marshlands. These natural materials helped people and livestock cross safely during daily activities.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_c251b185_q",
+   "label_rw": "Abapfumu mu Rwanda rwa kera",
+   "label_en": "Traditional diviners and spiritual specialists in Rwanda",
+   "patterns_en": [
+    "What was the role of diviners in traditional Rwanda?",
+    "What did traditional healers use for treatments?",
+    "How were spiritual specialists viewed in society?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyakorwaga n'abapfumu mu Rwanda rwa kera?",
+    "Ese abavuzi b'gakondo bakoreshaga iki mu kuvura?",
+    "Uruhare rw'abapfumu rwari ruhagaze gute mu muryango?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwa kera, abapfumu n'abavuzi b'gakondo bari bafite uruhare rukomeye mu muryango. Batanga inama, bagasobanura ibibazo bikomeye, kandi bakavura indwara bakoresheje ibimera n'imigenzo. Abantu babagana bashaka ubufasha n'uburinzi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwandan society, diviners and spiritual specialists played an important role. They provided guidance, interpreted significant life events, and treated illnesses using local plants and rituals. People often consulted them for assistance and protection.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
   }
  ],
  "knowledge": [
@@ -20502,6 +20574,66 @@
    ],
    "auto": true,
    "taught": "2026-12-02"
+  },
+  {
+   "id": "ai16_e8bdb877",
+   "category": "rwanda",
+   "title_rw": "Umuco w'ubuhuzi n'umuziro mu Rwanda",
+   "title_en": "Rwandan smithing traditions and taboos",
+   "summary_rw": "Abanyabuhuzi mu Rwanda rwo hambere bagize uruhare rukomeye mu gukora ibikoresho by'ubuhinzi n'intwaro. Hari imigenzo n'umuziro byashingirwaga ku gihe cyo gucura, harimo kwirinda abantu bamwe kugera aho bcurera kugira ngo badatoba umurimo. Ibyo byerekana ukuntu ubuforoma bwari bufite agaciro n'ubumwe mu mico ya kera.",
+   "summary_en": "Traditional blacksmiths in Rwanda played a key role in producing agricultural tools and weapons. Smithing practices often involved specific taboos and rituals, such as restricting certain people from entering the forge to protect the work. This highlights the cultural significance and specialized nature of metalworking in historical Rwanda.",
+   "keywords": [
+    "ubuhuzi",
+    "blacksmithing",
+    "umuco",
+    "culture",
+    "umuziro",
+    "taboos",
+    "rwanda",
+    "meta"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_3f63a68b",
+   "category": "rwanda",
+   "title_rw": "Ubutanga bw'ubwubatsi bw'ibiraro bya kera mu Rwanda",
+   "title_en": "Traditional Rwandan bridge-building techniques",
+   "summary_rw": "Abanyarwanda bo hambere bakoreshaga ibiti n'imigozi mu kubaka ibiraro byambukaga imigezi mito n'ibyondo. Ibi bikoresho kamere byafashaga abantu n'amatungo kwambuka neza mu buzima bw'iminsi yose.",
+   "summary_en": "Historically, Rwandans used local timber and vines to construct bridges across small rivers and marshlands. These natural materials helped people and livestock cross safely during daily activities.",
+   "keywords": [
+    "ibiraro",
+    "ubwubatsi",
+    "amateka",
+    "u_rwanda",
+    "bridges",
+    "construction",
+    "history",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_c251b185",
+   "category": "rwanda",
+   "title_rw": "Abapfumu mu Rwanda rwa kera",
+   "title_en": "Traditional diviners and spiritual specialists in Rwanda",
+   "summary_rw": "Mu Rwanda rwa kera, abapfumu n'abavuzi b'gakondo bari bafite uruhare rukomeye mu muryango. Batanga inama, bagasobanura ibibazo bikomeye, kandi bakavura indwara bakoresheje ibimera n'imigenzo. Abantu babagana bashaka ubufasha n'uburinzi.",
+   "summary_en": "In traditional Rwandan society, diviners and spiritual specialists played an important role. They provided guidance, interpreted significant life events, and treated illnesses using local plants and rituals. People often consulted them for assistance and protection.",
+   "keywords": [
+    "ubuvuzi",
+    "gakondo",
+    "abapfumu",
+    "umuco",
+    "rwanda",
+    "diviners",
+    "medicine",
+    "culture"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
   }
  ]
 }
