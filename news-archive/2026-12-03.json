@@ -1,7 +1,27 @@
 {
  "day": "2026-12-03",
- "count": 50,
+ "count": 51,
  "articles": [
+  {
+   "id": "crawl_12rf0ip",
+   "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+   "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T10:41:17.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg",
+   "title_en": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+   "summary_en": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+   "share_id": "MN202612_12rf0ip7wzj"
+  },
   {
    "id": "crawl_4v4t3h",
    "title": "Early flu surge sees record number of NHS patients in hospital",
@@ -1024,5 +1044,5 @@
    "share_id": "MN202612_5n06pjt36d"
   }
  ],
- "updated": "2026-12-03T11:01:38.927Z"
+ "updated": "2026-12-03T11:10:19.371Z"
 }
