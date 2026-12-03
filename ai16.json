@@ -11307,6 +11307,102 @@
    ],
    "auto": true,
    "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_46895df3_q",
+   "label_rw": "Urwego rw'Imyororokere",
+   "label_en": "Reproductive System",
+   "patterns_en": [
+    "What is the role of the reproductive system?",
+    "What are the main components of the reproductive system?",
+    "How does the reproductive system function?"
+   ],
+   "patterns_rw": [
+    "Urwego rw'imyororokere rufite akahe kamaro?",
+    "Ni izihe nzego zigize urwego rw'imyororokere?",
+    "Ni gute urwego rw'imyororokere rufasha mu kororoka?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Urwego rw'imyororokere ni urwego rw'ibyungo mu mubiri rufasha mu kororoka no mu ituburwa ry'ubuzima. Rufasha mu kwongera urubyaro no gukomeza ubwoko binyuze mu guhuza intanga. Ibyungo bigizwe n'iby'abagabo n'iby'abagore bikora ku buryo bwuzuzanya.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The reproductive system is a biological system made up of organs that work together to produce offspring. It enables reproduction through the combination of genetic material. The system comprises male and female components that function complementarily.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_9df7ce46_q",
+   "label_rw": "Imiterere ya Atike",
+   "label_en": "Atomic Structure",
+   "patterns_en": [
+    "What is an atom made of?",
+    "What is inside the atomic nucleus?",
+    "How do electrons move around the nucleus?"
+   ],
+   "patterns_rw": [
+    "Atike igizwe n'iki?",
+    "Nucleus ya atike irimo iki?",
+    "Elektroni zikorate muri atike?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Atike igizwe n'uduce duto cyane. Harimo protons na neutrons mu kigo cyayo cyitwa nucleus. Electrons zizenguruka nucleus ku buryo bwihuta cyane.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "An atom is made of very small particles. It contains protons and neutrons in its center called the nucleus. Electrons orbit the nucleus very quickly.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_d405a253_q",
+   "label_rw": "Ubufatanye mu Binyabuzima",
+   "label_en": "Symbiosis in Ecosystems",
+   "patterns_en": [
+    "What is symbiosis in ecosystems?",
+    "What are the main types of symbiotic relationships?",
+    "How does mutualism work in nature?"
+   ],
+   "patterns_rw": [
+    "Ubufatanye mu binyabuzima ni iki?",
+    "Ni ayahe bwoko bw'ingenzi bwa symbiosis?",
+    "Mutualisme ni iki mu binyabuzima?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubufatanye ni umubano wihariye hagati y'ubwoko butandukanye bw'ibinyabuzima. Hari ubwoko butatu bukuru bw'ubu bufatanye: mutualisme aho byombi bungukira hamwe, commensalisme aho kimwe kibona inyungu ikindi ntacyo cyahuye nacyo cyangwa ngo cyangirike, na parasitisme aho kimwe kibona inyungu ariko kikagirira nabi ikindi. Ubu bufatanye bufasha ibidukikije gukomeza kubaho neza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Symbiosis is a close ecological relationship between different biological species. There are three main types of symbiotic relationships: mutualism where both species benefit, commensalism where one benefits while the other is unaffected, and parasitism where one benefits at the expense of the other. These interactions help maintain balance in ecosystems.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_64a464b4_q",
+   "label_rw": "Uruyongoyongo rw'Amashanyarazi n'Urumuri",
+   "label_en": "Electromagnetic Spectrum",
+   "patterns_en": [
+    "What is the electromagnetic spectrum?",
+    "What is the speed of electromagnetic radiation?",
+    "What types of radiation are included?"
+   ],
+   "patterns_rw": [
+    "Uruyongoyongo rw'amashanyarazi ni iki?",
+    "Ni uwuhe muvuduko w'imirasire y'amashanyarazi?",
+    "Ni ubuhe bwoko bw'imirasire burimo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Uruyongoyongo rw'amashanyarazi n'urumuri rugizwe n'ubwoko bwose bw'imirasire. Harimo imirasire ya gamma, X, ultraviolet, urumuri rumenyerewe, infrared, na za radio. Imirasire yose igenda mu kirere ku muvuduko umwe w'umucyo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The electromagnetic spectrum is the range of all types of electromagnetic radiation. It includes gamma rays, X-rays, ultraviolet, visible light, infrared, and radio waves. All these waves travel through space at the speed of light.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
   }
  ],
  "knowledge": [
@@ -20631,6 +20727,84 @@
     "diviners",
     "medicine",
     "culture"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_46895df3",
+   "category": "science",
+   "title_rw": "Urwego rw'Imyororokere",
+   "title_en": "Reproductive System",
+   "summary_rw": "Urwego rw'imyororokere ni urwego rw'ibyungo mu mubiri rufasha mu kororoka no mu ituburwa ry'ubuzima. Rufasha mu kwongera urubyaro no gukomeza ubwoko binyuze mu guhuza intanga. Ibyungo bigizwe n'iby'abagabo n'iby'abagore bikora ku buryo bwuzuzanya.",
+   "summary_en": "The reproductive system is a biological system made up of organs that work together to produce offspring. It enables reproduction through the combination of genetic material. The system comprises male and female components that function complementarily.",
+   "keywords": [
+    "imyororokere",
+    "reproductive",
+    "system",
+    "urwego",
+    "ubuzima",
+    "biology",
+    "ubyaro"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_9df7ce46",
+   "category": "science",
+   "title_rw": "Imiterere ya Atike",
+   "title_en": "Atomic Structure",
+   "summary_rw": "Atike igizwe n'uduce duto cyane. Harimo protons na neutrons mu kigo cyayo cyitwa nucleus. Electrons zizenguruka nucleus ku buryo bwihuta cyane.",
+   "summary_en": "An atom is made of very small particles. It contains protons and neutrons in its center called the nucleus. Electrons orbit the nucleus very quickly.",
+   "keywords": [
+    "atike",
+    "atom",
+    "nucleus",
+    "protons",
+    "electrons",
+    "science",
+    "ubumenyi",
+    "physics"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_d405a253",
+   "category": "science",
+   "title_rw": "Ubufatanye mu Binyabuzima",
+   "title_en": "Symbiosis in Ecosystems",
+   "summary_rw": "Ubufatanye ni umubano wihariye hagati y'ubwoko butandukanye bw'ibinyabuzima. Hari ubwoko butatu bukuru bw'ubu bufatanye: mutualisme aho byombi bungukira hamwe, commensalisme aho kimwe kibona inyungu ikindi ntacyo cyahuye nacyo cyangwa ngo cyangirike, na parasitisme aho kimwe kibona inyungu ariko kikagirira nabi ikindi. Ubu bufatanye bufasha ibidukikije gukomeza kubaho neza.",
+   "summary_en": "Symbiosis is a close ecological relationship between different biological species. There are three main types of symbiotic relationships: mutualism where both species benefit, commensalism where one benefits while the other is unaffected, and parasitism where one benefits at the expense of the other. These interactions help maintain balance in ecosystems.",
+   "keywords": [
+    "ubufatanye",
+    "symbiosis",
+    "ecosystems",
+    "mutualisme",
+    "parasitisme",
+    "ibidukikije",
+    "nature"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_64a464b4",
+   "category": "science",
+   "title_rw": "Uruyongoyongo rw'Amashanyarazi n'Urumuri",
+   "title_en": "Electromagnetic Spectrum",
+   "summary_rw": "Uruyongoyongo rw'amashanyarazi n'urumuri rugizwe n'ubwoko bwose bw'imirasire. Harimo imirasire ya gamma, X, ultraviolet, urumuri rumenyerewe, infrared, na za radio. Imirasire yose igenda mu kirere ku muvuduko umwe w'umucyo.",
+   "summary_en": "The electromagnetic spectrum is the range of all types of electromagnetic radiation. It includes gamma rays, X-rays, ultraviolet, visible light, infrared, and radio waves. All these waves travel through space at the speed of light.",
+   "keywords": [
+    "urumuri",
+    "light",
+    "imirasire",
+    "radiation",
+    "amashanyarazi",
+    "spectrum",
+    "ubumenyi",
+    "science"
    ],
    "auto": true,
    "taught": "2026-12-03"
