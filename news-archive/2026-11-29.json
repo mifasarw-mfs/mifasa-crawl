@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "count": 93,
+ "count": 94,
  "articles": [
   {
    "id": "crawl_oc4dxv",
@@ -947,6 +947,26 @@
    "share_id": "MN202611_1mpwla29wrc"
   },
   {
+   "id": "crawl_1xklkxe",
+   "title": "Why solo dining is a rising self-care trend",
+   "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T14:37:52.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png",
+   "title_en": "Why solo dining is a rising self-care trend",
+   "summary_en": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+   "share_id": "MN202611_1xklkxeehe8"
+  },
+  {
    "id": "crawl_clfgsc",
    "title": "Doha: Perezida Kagame yagiranye ibiganiro n'umuyobozi w'ikirenga wa Qatar",
    "summary": "Perezida Paul Kagame, yabonanye ndetse agirana ibiganiro n’Umuyobozi w’Ikirenga, Amir wa Qatar Sheikh Tamim bin Hamad Al Thani, bigamije kurebera hamwe uko umubano n’ubufatanye hagati y’ibihugu (…)",
@@ -1883,5 +1903,5 @@
    "share_id": "MN202611_6xfu5q8qmk"
   }
  ],
- "updated": "2026-11-30T11:32:39.342Z"
+ "updated": "2026-12-03T11:01:38.930Z"
 }
