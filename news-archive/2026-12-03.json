@@ -1,7 +1,27 @@
 {
  "day": "2026-12-03",
- "count": 61,
+ "count": 63,
  "articles": [
+  {
+   "id": "crawl_1gramnp",
+   "title": "How Genk goalkeepers became envy of Europe",
+   "summary": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T13:16:31.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9db7/live/e2119430-ee60-11f1-b48a-a788ca38e8ae.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9db7/live/e2119430-ee60-11f1-b48a-a788ca38e8ae.jpg",
+   "title_en": "How Genk goalkeepers became envy of Europe",
+   "summary_en": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
+   "share_id": "MN202612_1gramnp2k2b"
+  },
   {
    "id": "crawl_1icp2uk",
    "title": "Electricity grid operator boss resigns as government backs change in leadership",
@@ -103,6 +123,26 @@
    "title_en": "All Roads Lead to Serena as Equity Bank Unveils EMMA, Its Big Bet on Rwanda’s Digital Economy",
    "summary_en": "Kigali Serena Hotel will this Thursday evening host one of the most anticipated financial technology events of the year as Equity Bank Rwanda officially introduces EMMA, a digital financial platform designed to transform how Rwandans transact, manage their money and conduct business. Equity Group Managing Director and CEO Dr. James Mwangi is expected to grace […] The post All Roads Lead to Serena…",
    "share_id": "MN202612_194c8r0aeay"
+  },
+  {
+   "id": "crawl_1dyky7a",
+   "title": "Cardiff boss sickened by racist abuse of Cabango",
+   "summary": "Cardiff City head coach Brian Barry-Murphy condemns racist abuse of Swansea City defender Ben Cabango following Sunday's south Wales derby.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T12:38:07.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c437/live/4a216510-ef0a-11f1-bd44-5519a705eaf5.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c437/live/4a216510-ef0a-11f1-bd44-5519a705eaf5.jpg",
+   "title_en": "Cardiff boss sickened by racist abuse of Cabango",
+   "summary_en": "Cardiff City head coach Brian Barry-Murphy condemns racist abuse of Swansea City defender Ben Cabango following Sunday's south Wales derby.",
+   "share_id": "MN202612_1dyky7acvlw"
   },
   {
    "id": "crawl_oe5o61",
@@ -1247,5 +1287,5 @@
    "share_id": "MN202612_5n06pjt36d"
   }
  ],
- "updated": "2026-12-03T13:19:37.895Z"
+ "updated": "2026-12-03T13:24:44.031Z"
 }
