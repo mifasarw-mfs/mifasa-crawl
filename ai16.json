@@ -11547,6 +11547,78 @@
    ],
    "auto": true,
    "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_28358758_q",
+   "label_rw": "Gucunga ibyago mu bucuruzi",
+   "label_en": "Risk management in business",
+   "patterns_en": [
+    "What is risk management in business?",
+    "How do companies handle potential risks?",
+    "Why is risk management important?"
+   ],
+   "patterns_rw": [
+    "Gucunga ibyago bisobanura iki mu bucuruzi?",
+    "Ni gute ibigo byitwara imbere y'ibyago?",
+    "Kuki gucunga ibyago ari ingenzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gucunga ibyago ni uburyo bwo kumenya, gusuzuma no kugabanya ingaruka mbi zishobora kugera ku bucuruzi. Bituma ibigo byitegura ibihe bitaborohye bigashaka n'amahirwe yo kwiteza imbere.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Risk management is the process of identifying, assessing, and controlling threats to an organization's capital and earnings. It helps businesses prepare for uncertainties and protect their assets.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_b8a4fa88_q",
+   "label_rw": "Ingamba zo kwagura ubucuruzi",
+   "label_en": "Business expansion strategies",
+   "patterns_en": [
+    "What are business expansion strategies?",
+    "How does a new market help a business?",
+    "Why is product improvement important?"
+   ],
+   "patterns_rw": [
+    "Ni izihe ngamba zo kwagura ubucuruzi?",
+    "Ese isoko rishya rifasha rite ubucuruzi?",
+    "Kuki guteza imbere ibicuruzwa ari ingenzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kwagura ubucuruzi bisaba ingamba zitandukanye. Izo ngamba zirimo kwinjira ku masoko mashya, kuzamura ubwiza bw'ibicuruzwa cyangwa serivisi, no guhuza n'andi masosiyete. Ibi bifasha abacuruzi kongera inyungu no kugera ku bakiriya benshi batandukanye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Expanding a business involves various strategies. These strategies typically include entering new markets, improving products or services, and merging with other companies. Such approaches generally help business owners increase profits and reach a wider customer base.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_33bc757c_q",
+   "label_rw": "Inguzanyo z'ubucuruzi n'amafaranga ategerejwe kwishyurwa",
+   "label_en": "Trade credit and accounts receivable",
+   "patterns_en": [
+    "What is trade credit?",
+    "What are accounts receivable?",
+    "How does trade credit help business?"
+   ],
+   "patterns_rw": [
+    "Inguzanyo z'ubucuruzi ni iki?",
+    "Amafaranga ategerejwe kwishyurwa asobanura iki?",
+    "Ni gute inguzanyo z'ubucuruzi zifasha ubucuruzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Inguzanyo z'ubucuruzi ni igihe umucuruzi aha umukiriya ibicuruzwa akishyura nyuma. Amafaranga ategerejwe kwishyurwa ni umutungo werekana amafaranga abakiriya babereye isosiyete. Ibi bifasha mu korohereza ubucuruzi no kongera abakiriya.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Trade credit occurs when a business allows a customer to receive goods and pay later. Accounts receivable represent the money owed by customers to the company. These practices generally help facilitate business transactions and attract more customers.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
   }
  ],
  "knowledge": [
@@ -21068,6 +21140,66 @@
     "internet",
     "ikoranabuhanga",
     "technology"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_28358758",
+   "category": "business",
+   "title_rw": "Gucunga ibyago mu bucuruzi",
+   "title_en": "Risk management in business",
+   "summary_rw": "Gucunga ibyago ni uburyo bwo kumenya, gusuzuma no kugabanya ingaruka mbi zishobora kugera ku bucuruzi. Bituma ibigo byitegura ibihe bitaborohye bigashaka n'amahirwe yo kwiteza imbere.",
+   "summary_en": "Risk management is the process of identifying, assessing, and controlling threats to an organization's capital and earnings. It helps businesses prepare for uncertainties and protect their assets.",
+   "keywords": [
+    "ibyago",
+    "ubucuruzi",
+    "ingamba",
+    "gucunga",
+    "risk",
+    "business",
+    "management",
+    "strategy"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_b8a4fa88",
+   "category": "business",
+   "title_rw": "Ingamba zo kwagura ubucuruzi",
+   "title_en": "Business expansion strategies",
+   "summary_rw": "Kwagura ubucuruzi bisaba ingamba zitandukanye. Izo ngamba zirimo kwinjira ku masoko mashya, kuzamura ubwiza bw'ibicuruzwa cyangwa serivisi, no guhuza n'andi masosiyete. Ibi bifasha abacuruzi kongera inyungu no kugera ku bakiriya benshi batandukanye.",
+   "summary_en": "Expanding a business involves various strategies. These strategies typically include entering new markets, improving products or services, and merging with other companies. Such approaches generally help business owners increase profits and reach a wider customer base.",
+   "keywords": [
+    "ubucuruzi",
+    "business",
+    "kwagura",
+    "expansion",
+    "isoko",
+    "market",
+    "inyungu",
+    "profit"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_33bc757c",
+   "category": "business",
+   "title_rw": "Inguzanyo z'ubucuruzi n'amafaranga ategerejwe kwishyurwa",
+   "title_en": "Trade credit and accounts receivable",
+   "summary_rw": "Inguzanyo z'ubucuruzi ni igihe umucuruzi aha umukiriya ibicuruzwa akishyura nyuma. Amafaranga ategerejwe kwishyurwa ni umutungo werekana amafaranga abakiriya babereye isosiyete. Ibi bifasha mu korohereza ubucuruzi no kongera abakiriya.",
+   "summary_en": "Trade credit occurs when a business allows a customer to receive goods and pay later. Accounts receivable represent the money owed by customers to the company. These practices generally help facilitate business transactions and attract more customers.",
+   "keywords": [
+    "ubucuruzi",
+    "inguzanyo",
+    "amafaranga",
+    "umukiriya",
+    "trade",
+    "credit",
+    "receivable",
+    "business"
    ],
    "auto": true,
    "taught": "2026-12-03"
