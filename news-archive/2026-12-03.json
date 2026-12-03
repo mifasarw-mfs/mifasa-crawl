@@ -1,7 +1,47 @@
 {
  "day": "2026-12-03",
- "count": 12,
+ "count": 14,
  "articles": [
+  {
+   "id": "crawl_1udtjvm",
+   "title": "Got the winter itch? Here's why - and how to treat it",
+   "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to treat it.",
+   "link": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T00:57:45.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2482/live/56f85260-e75f-11f1-b407-33329b1ec67a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2482/live/56f85260-e75f-11f1-b407-33329b1ec67a.jpg",
+   "title_en": "Got the winter itch? Here's why - and how to treat it",
+   "summary_en": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to treat it.",
+   "share_id": "MN202612_1udtjvmmgcg"
+  },
+  {
+   "id": "crawl_1vq56ry",
+   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+   "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T00:52:38.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
+   "title_en": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "summary_en": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+   "share_id": "MN202612_1vq56ryy38s"
+  },
   {
    "id": "crawl_mq2ghv",
    "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
@@ -243,5 +283,5 @@
    "share_id": "MN202612_5n06pjt36d"
   }
  ],
- "updated": "2026-12-03T00:47:35.003Z"
+ "updated": "2026-12-03T01:25:28.003Z"
 }
