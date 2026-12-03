@@ -11619,6 +11619,28 @@
    ],
    "auto": true,
    "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_a3c51787_q",
+   "label_rw": "Ubutayu bwa Sahara na Kalahari",
+   "label_en": "The Sahara and Kalahari Deserts",
+   "patterns_en": [
+    "What is the difference between Sahara and Kalahari?",
+    "What is the landscape of the Kalahari desert like?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitandukanya Sahara na Kalahari?",
+    "Ubutayu bwa Kalahari bufite bumeze gute?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Sahara ni ubutayu bunini cyane bushyushye mu majyaruguru y'Afurika. Kalahari ni ubutayu buri mu majyepfo y'Afurika bufite ubutaka bw'umusenyi utukura n'ubwatsi buke. Ibi byombi ni bimwe mu bitayu bikomeye ku isi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Sahara is a very large hot desert in northern Africa. The Kalahari is a desert in southern Africa with red sandy soil and some vegetation. Both are major deserts on the earth.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
   }
  ],
  "knowledge": [
@@ -21200,6 +21222,26 @@
     "credit",
     "receivable",
     "business"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_a3c51787",
+   "category": "world",
+   "title_rw": "Ubutayu bwa Sahara na Kalahari",
+   "title_en": "The Sahara and Kalahari Deserts",
+   "summary_rw": "Sahara ni ubutayu bunini cyane bushyushye mu majyaruguru y'Afurika. Kalahari ni ubutayu buri mu majyepfo y'Afurika bufite ubutaka bw'umusenyi utukura n'ubwatsi buke. Ibi byombi ni bimwe mu bitayu bikomeye ku isi.",
+   "summary_en": "The Sahara is a very large hot desert in northern Africa. The Kalahari is a desert in southern Africa with red sandy soil and some vegetation. Both are major deserts on the earth.",
+   "keywords": [
+    "sahara",
+    "kalahari",
+    "ubutayu",
+    "desert",
+    "afurika",
+    "africa",
+    "umusenyi",
+    "sand"
    ],
    "auto": true,
    "taught": "2026-12-03"
