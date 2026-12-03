@@ -11475,6 +11475,78 @@
    ],
    "auto": true,
    "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_7433033d_q",
+   "label_rw": "Abakusanya n'abasobanuzi b'indimi za mudasobwa",
+   "label_en": "Compiler and interpreter basics",
+   "patterns_en": [
+    "What is a compiler?",
+    "How does an interpreter work?",
+    "What is the difference between a compiler and an interpreter?"
+   ],
+   "patterns_rw": [
+    "Compiler ni iki muri mudasobwa?",
+    "Interpreter ikora ite?",
+    "Itandukakano riri hagati ya compiler na interpreter ni irihe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Compiler ihindura code yose y'uburyo bwa mudasobwa mu rurimi rwa mashine mbere yuko ikora. Interpreter isobanura kandi igakora buri murongo wa code umwe umwe mu gihe nyacyo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A compiler translates the entire source code into machine code before execution. An interpreter translates and executes source code line by line in real time.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_fdf923ea_q",
+   "label_rw": "Imbonerahamwe y'amategeko yo gushakisha no gutunganya inyugu",
+   "label_en": "Regular expressions in text processing",
+   "patterns_en": [
+    "What are regular expressions in computer science?",
+    "How are they used in text processing?",
+    "Why are they important for data validation?"
+   ],
+   "patterns_rw": [
+    "Regular expressions ni iki muri mudasiga?",
+    "Zikoreshwa mu ki mu gutunganya inyuguti?",
+    "Ese zifasha zite mu kugenzura amakuru?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Regular expressions ni uburyo bukoreshwa mu bumenyi bwa mudasiga kugira ngo bashakishe cyangwa bahindure inyuguti muri elegitoroniki. Zifasha mu kugenzura niba amakuru yinjijwe afite imiterere ikwiye. Ni igikoresho cy'ingenzi mu gutunganya inyuguti no gusesengura amakuru.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Regular expressions are a sequence of characters that define a search pattern in computer science. They are typically used for string searching and manipulation tasks. They help validate if input data matches a required format during text processing.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_0dd9e1db_q",
+   "label_rw": "Aderesi za IPv4 na IPv6",
+   "label_en": "IPv4 and IPv6 Addressing",
+   "patterns_en": [
+    "What is an IPv4 address?",
+    "Why was IPv6 introduced?",
+    "What is the difference between IPv4 and IPv6?"
+   ],
+   "patterns_rw": [
+    "Aderesi ya IPv4 ni iki?",
+    "Kuki IPv6 yashyizweho?",
+    "Itandukakuri riri hagati ya IPv4 na IPv6 ni irihe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Aderesi ya IPv4 ni nimero y'ibice bine ikoreshwa mu kumenyekanisha ibikoresho kuri interineti. Kubera ko aderesi za IPv4 zigiye gushira, hatwoye IPv6 ikoresha nimero ndende cyane. IPv6 itanga aderesi nyinshi cyane zihaza ibikoresho byose byo ku isi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "An IPv4 address is a numeric identifier used to connect devices on the internet. Because IPv4 addresses are running out, IPv6 was developed using much longer numbers. IPv6 provides a vast number of addresses to support all devices globally.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
   }
  ],
  "knowledge": [
@@ -20937,6 +21009,65 @@
     "health",
     "inda",
     "stomach"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_7433033d",
+   "category": "technology",
+   "title_rw": "Abakusanya n'abasobanuzi b'indimi za mudasobwa",
+   "title_en": "Compiler and interpreter basics",
+   "summary_rw": "Compiler ihindura code yose y'uburyo bwa mudasobwa mu rurimi rwa mashine mbere yuko ikora. Interpreter isobanura kandi igakora buri murongo wa code umwe umwe mu gihe nyacyo.",
+   "summary_en": "A compiler translates the entire source code into machine code before execution. An interpreter translates and executes source code line by line in real time.",
+   "keywords": [
+    "compiler",
+    "interpreter",
+    "code",
+    "mudasobwa",
+    "software",
+    "programming",
+    "gahunda"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_fdf923ea",
+   "category": "technology",
+   "title_rw": "Imbonerahamwe y'amategeko yo gushakisha no gutunganya inyuguti",
+   "title_en": "Regular expressions in text processing",
+   "summary_rw": "Regular expressions ni uburyo bukoreshwa mu bumenyi bwa mudasiga kugira ngo bashakishe cyangwa bahindure inyuguti muri elegitoroniki. Zifasha mu kugenzura niba amakuru yinjijwe afite imiterere ikwiye. Ni igikoresho cy'ingenzi mu gutunganya inyuguti no gusesengura amakuru.",
+   "summary_en": "Regular expressions are a sequence of characters that define a search pattern in computer science. They are typically used for string searching and manipulation tasks. They help validate if input data matches a required format during text processing.",
+   "keywords": [
+    "regular expressions",
+    "imyandikire",
+    "mudasiga",
+    "gushakisha",
+    "gutunganya",
+    "inyuguti",
+    "amakuru",
+    "programming"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_0dd9e1db",
+   "category": "technology",
+   "title_rw": "Aderesi za IPv4 na IPv6",
+   "title_en": "IPv4 and IPv6 Addressing",
+   "summary_rw": "Aderesi ya IPv4 ni nimero y'ibice bine ikoreshwa mu kumenyekanisha ibikoresho kuri interineti. Kubera ko aderesi za IPv4 zigiye gushira, hatwoye IPv6 ikoresha nimero ndende cyane. IPv6 itanga aderesi nyinshi cyane zihaza ibikoresho byose byo ku isi.",
+   "summary_en": "An IPv4 address is a numeric identifier used to connect devices on the internet. Because IPv4 addresses are running out, IPv6 was developed using much longer numbers. IPv6 provides a vast number of addresses to support all devices globally.",
+   "keywords": [
+    "ipv4",
+    "ipv6",
+    "aderesi",
+    "address",
+    "interineti",
+    "internet",
+    "ikoranabuhanga",
+    "technology"
    ],
    "auto": true,
    "taught": "2026-12-03"
