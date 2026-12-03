@@ -1,7 +1,147 @@
 {
  "day": "2026-12-03",
- "count": 81,
+ "count": 88,
  "articles": [
+  {
+   "id": "crawl_4rqsal",
+   "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+   "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
+   "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T17:17:29.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dadc/live/09f11720-ef3b-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dadc/live/09f11720-ef3b-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+   "summary_en": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
+   "share_id": "MN202612_4rqsalnfdn"
+  },
+  {
+   "id": "crawl_66x3vk",
+   "title": "Nurses on action short of strike- but what does that mean?",
+   "summary": "Nurses in Northern Ireland have begun continuous action short of strike, including working to rule, as part of a dispute about pay.",
+   "link": "https://www.bbc.co.uk/news/videos/ckgj3w8qy819o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/ckgj3w8qy819o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T17:15:29.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a3e/live/d331d290-ef3c-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a3e/live/d331d290-ef3c-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Nurses on action short of strike- but what does that mean?",
+   "summary_en": "Nurses in Northern Ireland have begun continuous action short of strike, including working to rule, as part of a dispute about pay.",
+   "share_id": "MN202612_66x3vktqym"
+  },
+  {
+   "id": "crawl_11yo7gx",
+   "title": "Flu in five charts: How bad could it get this winter?",
+   "summary": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
+   "link": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T17:04:54.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa15/live/9f63de30-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa15/live/9f63de30-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
+   "title_en": "Flu in five charts: How bad could it get this winter?",
+   "summary_en": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
+   "share_id": "MN202612_11yo7gxh3xr"
+  },
+  {
+   "id": "crawl_gi9c3e",
+   "title": "What we know about the Senegal migrant boat tragedy",
+   "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+   "link": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T16:26:47.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc10/live/336f42e0-ef39-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc10/live/336f42e0-ef39-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "What we know about the Senegal migrant boat tragedy",
+   "summary_en": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+   "share_id": "MN202612_gi9c3e5z6g"
+  },
+  {
+   "id": "crawl_18i06gx",
+   "title": "New Swansea boss offers Williams coaching role",
+   "summary": "New Swansea City head coach Freyr Alexandersson has held talks with ex-interim boss Ashley Williams to join his staff.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T16:14:38.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff73/live/61dee6b0-ef31-11f1-a094-5fdc692f3e33.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff73/live/61dee6b0-ef31-11f1-a094-5fdc692f3e33.png",
+   "title_en": "New Swansea boss offers Williams coaching role",
+   "summary_en": "New Swansea City head coach Freyr Alexandersson has held talks with ex-interim boss Ashley Williams to join his staff.",
+   "share_id": "MN202612_18i06gxs3vj"
+  },
+  {
+   "id": "crawl_peb7hl",
+   "title": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
+   "summary": "\"My chapter at BBC Weather will soon draw to a close,\" the long-serving presenter posted on Instagram.",
+   "link": "https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T16:14:27.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2607/live/6d57dbf0-ef2c-11f1-9997-39ed46de714d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2607/live/6d57dbf0-ef2c-11f1-9997-39ed46de714d.jpg",
+   "title_en": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
+   "summary_en": "\"My chapter at BBC Weather will soon draw to a close,\" the long-serving presenter posted on Instagram.",
+   "share_id": "MN202612_peb7hl43yf"
+  },
+  {
+   "id": "crawl_196ssjx",
+   "title": "Are Hull City changing Premier League football?",
+   "summary": "Rick & Lloyd talk Hull City with former player Curtis Davies & presenter James Allcott.",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0035lwy?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035lwy?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T16:00:00.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pr8mb9.png",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pr8mb9.png",
+   "title_en": "Are Hull City changing Premier League football?",
+   "summary_en": "Rick & Lloyd talk Hull City with former player Curtis Davies & presenter James Allcott.",
+   "share_id": "MN202612_196ssjxrc8b"
+  },
   {
    "id": "crawl_fz52mh",
    "title": "From plastic pitch to PSG - Askou's transformational year",
@@ -1657,5 +1797,5 @@
    "share_id": "MN202612_5n06pjt36d"
   }
  ],
- "updated": "2026-12-03T15:55:34.304Z"
+ "updated": "2026-12-03T17:50:19.486Z"
 }
