@@ -1,7 +1,47 @@
 {
  "day": "2026-12-03",
- "count": 34,
+ "count": 36,
  "articles": [
+  {
+   "id": "crawl_efvk8i",
+   "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+   "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T08:40:03.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6811/live/042fd820-eee2-11f1-a0b9-812e845d8664.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6811/live/042fd820-eee2-11f1-a0b9-812e845d8664.jpg",
+   "title_en": "Botswana investigates deaths of over 40 elephants after water pump failure",
+   "summary_en": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+   "share_id": "MN202612_efvk8iogpc"
+  },
+  {
+   "id": "crawl_g88mi5",
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T08:15:21.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/589f/live/b980d010-eeee-11f1-943d-5d73e9e65b0c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/589f/live/b980d010-eeee-11f1-943d-5d73e9e65b0c.jpg",
+   "title_en": "Tech companies issue urgent call for advanced security over AI threat",
+   "summary_en": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+   "share_id": "MN202612_g88mi51iyz"
+  },
   {
    "id": "crawl_10epaqk",
    "title": "Rayon Sports yatsinze Mukura VS ifata umwanya wa kabiri by'agateganyo",
@@ -700,5 +740,5 @@
    "share_id": "MN202612_5n06pjt36d"
   }
  ],
- "updated": "2026-12-03T08:08:58.784Z"
+ "updated": "2026-12-03T08:41:26.795Z"
 }
