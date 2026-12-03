@@ -11403,6 +11403,78 @@
    ],
    "auto": true,
    "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_0a3e40c6_q",
+   "label_rw": "Gucunga ububabare bw'umugongo wo hepfo",
+   "label_en": "Managing lower back pain",
+   "patterns_en": [
+    "What causes lower back pain?",
+    "How can you help someone with back pain?",
+    "When should you see a doctor for back pain?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera ububabare bw'umugongo wo hepfo?",
+    "Wafasha ute umuntu ufite ububabare bw'umugongo?",
+    "Ni ryari wagana umuganga kubera ububabare bw'umugongo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ububabare bw'umugongo wo hepfo bushobora guterwa no kwicara igihe kirekire cyangwa guterura ibintu biremereye. Gukora imyitozo ngororamubiri yoroshye no kwirinda kwicara nabi bifasha kugabanya ubu bubabare. Niba ububabare bukomeje cyangwa bwiyongera, ni byiza kugisha inama umuganga kugira ngo amenye icyabiteye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Lower back pain can be caused by prolonged sitting or lifting heavy objects. Doing light physical exercises and avoiding poor sitting posture helps reduce this pain. If the pain persists or worsens, it is advisable to consult a healthcare professional to determine the underlying cause.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_96f0ac3f_q",
+   "label_rw": "Akamaro ko kurambura imitsi buri munsi",
+   "label_en": "Importance of stretching daily",
+   "patterns_en": [
+    "What are the benefits of daily stretching?",
+    "How does stretching help blood circulation?",
+    "Does stretching every day reduce muscle tension?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera akamaro ko kurambura imitsi?",
+    "Kurambura imitsi bifasha bite amaraso?",
+    "Ese kurambura imitsi buri munsi bigabanya umunaniro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kurambura imitsi buri munsi bifasha umubiri kugira ubuzima bwiza. Bizamura imbaraga zo kwisanzura, bigafasha amaraso gutembera neza, kandi bikagabanya umunaniro mu mitsi. Bituma kandi umuntu akora ibikorwa bye bya buri munsi adafite ububabare.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Stretching daily helps the body maintain good health. It improves flexibility, promotes better blood circulation, and reduces muscle tension. It also enables a person to perform daily activities without pain.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_f02a2862_q",
+   "label_rw": "Gucunga ikirunguriro n'ububabare bwo mu gatuza",
+   "label_en": "Managing acid reflux and heartburn",
+   "patterns_en": [
+    "What causes heartburn?",
+    "How can you manage acid reflux?",
+    "Do spicy foods worsen heartburn?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera ikirunguriro?",
+    "Wacunga ute ikirunguriro?",
+    "Ese kurya ibiribwa birimo urusenda byongera ikirunguriro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ikirunguriro ni ububabare bwo mu gatuza butezwa n'uko aside yo mu nda yigarura ikazamuka mu ruhuro. Bishobora koroha mu kwirinda kurya ibiribwa birimo amavuta menshi cyangwa urusenda, no kutaryama ako kanya nyuma yo kurya. Kunywa amazi no gufata imiti igabanya aside bifasha mu kugabanya ubwo bubabare.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Heartburn is a burning pain in the chest usually caused by stomach acid flowing back up into the esophagus. Symptoms can often be reduced by avoiding fatty or spicy foods and not lying down immediately after eating. Drinking water and taking antacids can also help relieve the discomfort.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
   }
  ],
  "knowledge": [
@@ -20805,6 +20877,66 @@
     "spectrum",
     "ubumenyi",
     "science"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_0a3e40c6",
+   "category": "health",
+   "title_rw": "Gucunga ububabare bw'umugongo wo hepfo",
+   "title_en": "Managing lower back pain",
+   "summary_rw": "Ububabare bw'umugongo wo hepfo bushobora guterwa no kwicara igihe kirekire cyangwa guterura ibintu biremereye. Gukora imyitozo ngororamubiri yoroshye no kwirinda kwicara nabi bifasha kugabanya ubu bubabare. Niba ububabare bukomeje cyangwa bwiyongera, ni byiza kugisha inama umuganga kugira ngo amenye icyabiteye.",
+   "summary_en": "Lower back pain can be caused by prolonged sitting or lifting heavy objects. Doing light physical exercises and avoiding poor sitting posture helps reduce this pain. If the pain persists or worsens, it is advisable to consult a healthcare professional to determine the underlying cause.",
+   "keywords": [
+    "umugongo",
+    "ububabare",
+    "imyitozo",
+    "ubuzima",
+    "back",
+    "pain",
+    "health",
+    "exercise"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_96f0ac3f",
+   "category": "health",
+   "title_rw": "Akamaro ko kurambura imitsi buri munsi",
+   "title_en": "Importance of stretching daily",
+   "summary_rw": "Kurambura imitsi buri munsi bifasha umubiri kugira ubuzima bwiza. Bizamura imbaraga zo kwisanzura, bigafasha amaraso gutembera neza, kandi bikagabanya umunaniro mu mitsi. Bituma kandi umuntu akora ibikorwa bye bya buri munsi adafite ububabare.",
+   "summary_en": "Stretching daily helps the body maintain good health. It improves flexibility, promotes better blood circulation, and reduces muscle tension. It also enables a person to perform daily activities without pain.",
+   "keywords": [
+    "imitsi",
+    "stretching",
+    "ubuzima",
+    "health",
+    "umunaniro",
+    "flexibility",
+    "amaraso",
+    "circulation"
+   ],
+   "auto": true,
+   "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_f02a2862",
+   "category": "health",
+   "title_rw": "Gucunga ikirunguriro n'ububabare bwo mu gatuza",
+   "title_en": "Managing acid reflux and heartburn",
+   "summary_rw": "Ikirunguriro ni ububabare bwo mu gatuza butezwa n'uko aside yo mu nda yigarura ikazamuka mu ruhuro. Bishobora koroha mu kwirinda kurya ibiribwa birimo amavuta menshi cyangwa urusenda, no kutaryama ako kanya nyuma yo kurya. Kunywa amazi no gufata imiti igabanya aside bifasha mu kugabanya ubwo bubabare.",
+   "summary_en": "Heartburn is a burning pain in the chest usually caused by stomach acid flowing back up into the esophagus. Symptoms can often be reduced by avoiding fatty or spicy foods and not lying down immediately after eating. Drinking water and taking antacids can also help relieve the discomfort.",
+   "keywords": [
+    "ikirunguriro",
+    "heartburn",
+    "aside",
+    "acid",
+    "ubuzima",
+    "health",
+    "inda",
+    "stomach"
    ],
    "auto": true,
    "taught": "2026-12-03"
