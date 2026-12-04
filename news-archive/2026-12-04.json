@@ -1,7 +1,1034 @@
 {
  "day": "2026-12-04",
- "count": 40,
+ "count": 92,
  "articles": [
+  {
+   "id": "crawl_p8231k",
+   "title": "Reform deputy calls for transparency after zoo award",
+   "summary": "He is calling for information on the grant approval process and a potential conflict of interest.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T17:37:23.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3ea/live/19238650-f004-11f1-9c9e-5f99ba2fa060.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3ea/live/19238650-f004-11f1-9c9e-5f99ba2fa060.jpg",
+   "title_en": "Reform deputy calls for transparency after zoo award",
+   "summary_en": "He is calling for information on the grant approval process and a potential conflict of interest.",
+   "share_id": "MN202612_p8231kuzie"
+  },
+  {
+   "id": "crawl_vvjs5k",
+   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+   "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T17:30:48.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
+   "title_en": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "summary_en": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+   "share_id": "MN202612_vvjs5kcome"
+  },
+  {
+   "id": "crawl_15ify0o",
+   "title": "Chris Hemsworth charged at by man at Avengers event",
+   "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T17:17:58.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0af/live/ddecb8d0-f004-11f1-9c9e-5f99ba2fa060.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0af/live/ddecb8d0-f004-11f1-9c9e-5f99ba2fa060.jpg",
+   "title_en": "Chris Hemsworth charged at by man at Avengers event",
+   "summary_en": "Australian police have charged a 27-year-old with causing public nuisance.",
+   "share_id": "MN202612_15ify0o8uhi"
+  },
+  {
+   "id": "crawl_1q1havb",
+   "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
+   "summary": "BBC Scotland will broadcast live television coverage of Brechin City v Dundee and Greenock Morton v Aberdeen in the fourth round of the Scottish Cup.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T17:10:22.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9b6/live/46820ea0-f004-11f1-99b6-a35a62fa4264.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9b6/live/46820ea0-f004-11f1-99b6-a35a62fa4264.png",
+   "title_en": "BBC to show Dundee & Aberdeen Scottish Cup ties",
+   "summary_en": "BBC Scotland will broadcast live television coverage of Brechin City v Dundee and Greenock Morton v Aberdeen in the fourth round of the Scottish Cup.",
+   "share_id": "MN202612_1q1havb989x"
+  },
+  {
+   "id": "crawl_1k4pyrk",
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T17:01:21.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+   "title_en": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "summary_en": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+   "share_id": "MN202612_1k4pyrkiv8e"
+  },
+  {
+   "id": "crawl_1tvwd9k",
+   "title": "Rwanda’s digital payments reach 341% of GDP as 84% of users face fraud attempts",
+   "summary": "The value of electronic payments in Rwanda reached the equivalent of 341% of GDP in the first half of 2026, up from 78.2% six years earlier, National Bank of Rwanda Governor Soraya Hakuziyaremye said. She made the remarks at Equity Bank Rwanda’s launch of EMMA, its mobile financial services platform, in Kigali on December 3. […] The post Rwanda’s digital payments reach 341% of GDP as 84% of users…",
+   "link": "https://taarifa.rw/2026/12/04/rwandas-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-attempts/",
+   "url": "https://taarifa.rw/2026/12/04/rwandas-digital-payments-reach-341-of-gdp-as-84-of-users-face-fraud-attempts/",
+   "date": "2026-12-04T16:53:35.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Business"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/3C89BD1F-E2E3-494C-BD1A-1164652295F0.jpeg?fit=1637%2C2048&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/3C89BD1F-E2E3-494C-BD1A-1164652295F0.jpeg?fit=1637%2C2048&ssl=1",
+   "title_en": "Rwanda’s digital payments reach 341% of GDP as 84% of users face fraud attempts",
+   "summary_en": "The value of electronic payments in Rwanda reached the equivalent of 341% of GDP in the first half of 2026, up from 78.2% six years earlier, National Bank of Rwanda Governor Soraya Hakuziyaremye said. She made the remarks at Equity Bank Rwanda’s launch of EMMA, its mobile financial services platform, in Kigali on December 3. […] The post Rwanda’s digital payments reach 341% of GDP as 84% of users…",
+   "share_id": "MN202612_1tvwd9kd0na"
+  },
+  {
+   "id": "crawl_1v6zci0",
+   "title": "GB News loses legal challenge over £100,000 Ofcom fine",
+   "summary": "A judge rejects its effort to argue it did not breach the broadcasting code with a show featuring just Rishi Sunak.",
+   "link": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T16:48:06.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f2/live/8393d750-effb-11f1-9413-21c989950c18.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f2/live/8393d750-effb-11f1-9413-21c989950c18.jpg",
+   "title_en": "GB News loses legal challenge over £100,000 Ofcom fine",
+   "summary_en": "A judge rejects its effort to argue it did not breach the broadcasting code with a show featuring just Rishi Sunak.",
+   "share_id": "MN202612_1v6zci0s8yu"
+  },
+  {
+   "id": "crawl_12ex1tq",
+   "title": "No Italian scorer in Serie A - a quirk or a warning?",
+   "summary": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T16:26:00.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1012/live/91d121e0-efe4-11f1-aa70-5520e578d71a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1012/live/91d121e0-efe4-11f1-aa70-5520e578d71a.jpg",
+   "title_en": "No Italian scorer in Serie A - a quirk or a warning?",
+   "summary_en": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?",
+   "share_id": "MN202612_12ex1tqoz8c"
+  },
+  {
+   "id": "crawl_1n6oa7k",
+   "title": "Wales ready to deliver in World Cup play-off",
+   "summary": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T16:19:28.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a91f/live/bb01ded0-efbf-11f1-a716-1bf9cf1a0445.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a91f/live/bb01ded0-efbf-11f1-a716-1bf9cf1a0445.jpg",
+   "title_en": "Wales ready to deliver in World Cup play-off",
+   "summary_en": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history.",
+   "share_id": "MN202612_1n6oa7kg7m6"
+  },
+  {
+   "id": "crawl_1afvpk1",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T16:09:39.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+   "title_en": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "summary_en": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "share_id": "MN202612_1afvpk1om0v"
+  },
+  {
+   "id": "crawl_n67cc8",
+   "title": "How deadly riots in Indonesia's Papua region unfolded",
+   "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+   "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T16:00:32.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg",
+   "title_en": "How deadly riots in Indonesia's Papua region unfolded",
+   "summary_en": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+   "share_id": "MN202612_n67cc83zfa"
+  },
+  {
+   "id": "crawl_1magmid",
+   "title": "'No plans' to loan out teenager Dowman - Arteta",
+   "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T16:00:12.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg",
+   "title_en": "'No plans' to loan out teenager Dowman - Arteta",
+   "summary_en": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
+   "share_id": "MN202612_1magmid8jwz"
+  },
+  {
+   "id": "crawl_taxl5r",
+   "title": "ASA International Rwanda na Polisi y'u Rwanda bafatanyije kongerera abakozi ubumenyi mu kwirinda inkongi no guhangana n'ibiza",
+   "summary": "Mu rwego rwo kurushaho kurinda ubuzima bw’abantu n’imitungo, Ikigo cy’Imari ASA International Rwanda Plc, ku bufatanye n’Ishami rya Polisi y’u Rwanda rishinzwe kuzimya inkongi no gutabara, (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/asa-international-rwanda-na-polisi-y-u-rwanda-bafatanyije-kongerera-abakozi-ubumenyi-mu-kwirinda-inkongi-no-guhangana-n",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/asa-international-rwanda-na-polisi-y-u-rwanda-bafatanyije-kongerera-abakozi-ubumenyi-mu-kwirinda-inkongi-no-guhangana-n",
+   "date": "2026-12-04T15:39:25.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-04_at_12.47_02_3_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-04_at_12.47_02_3_.jpg",
+   "title_rw": "ASA International Rwanda na Polisi y'u Rwanda bafatanyije kongerera abakozi ubumenyi mu kwirinda inkongi no guhangana n'ibiza",
+   "summary_rw": "Mu rwego rwo kurushaho kurinda ubuzima bw’abantu n’imitungo, Ikigo cy’Imari ASA International Rwanda Plc, ku bufatanye n’Ishami rya Polisi y’u Rwanda rishinzwe kuzimya inkongi no gutabara, (…)",
+   "share_id": "MN202612_taxl5r8m65"
+  },
+  {
+   "id": "crawl_1170knv",
+   "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+   "summary": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T15:37:59.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55e/live/7cca6490-eff9-11f1-9413-21c989950c18.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55e/live/7cca6490-eff9-11f1-9413-21c989950c18.jpg",
+   "title_en": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+   "summary_en": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
+   "share_id": "MN202612_1170knvsi2h"
+  },
+  {
+   "id": "crawl_dvm06",
+   "title": "How Brighton-style data helped Swans hire new boss",
+   "summary": "Who is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T15:26:14.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/406a/live/4071a5f0-eff2-11f1-94e8-f5fc2bd6120d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/406a/live/4071a5f0-eff2-11f1-94e8-f5fc2bd6120d.jpg",
+   "title_en": "How Brighton-style data helped Swans hire new boss",
+   "summary_en": "Who is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him.",
+   "share_id": "MN202612_dvm06rldw"
+  },
+  {
+   "id": "crawl_xsjrjq",
+   "title": "NI 'heading in the right direction' - McGinn",
+   "summary": "The memories of Euro 2016 will be difficult for Northern Ireland to top, but Niall McGinn believes there could be plenty more special moments coming up.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T15:25:24.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ec3/live/2e2d8280-eff0-11f1-94e8-f5fc2bd6120d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ec3/live/2e2d8280-eff0-11f1-94e8-f5fc2bd6120d.jpg",
+   "title_en": "NI 'heading in the right direction' - McGinn",
+   "summary_en": "The memories of Euro 2016 will be difficult for Northern Ireland to top, but Niall McGinn believes there could be plenty more special moments coming up.",
+   "share_id": "MN202612_xsjrjqboyc"
+  },
+  {
+   "id": "crawl_1w4gxuc",
+   "title": "Leicester 'still need healing' after struggles - Martin",
+   "summary": "Leicester City manager Russell Martin says the one-time Premier League title winners are \"still healing\" in League One after back-to-back relegations.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5g8z0yy9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5g8z0yy9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T15:16:36.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6297/live/51d60e30-efe8-11f1-94e8-f5fc2bd6120d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6297/live/51d60e30-efe8-11f1-94e8-f5fc2bd6120d.jpg",
+   "title_en": "Leicester 'still need healing' after struggles - Martin",
+   "summary_en": "Leicester City manager Russell Martin says the one-time Premier League title winners are \"still healing\" in League One after back-to-back relegations.",
+   "share_id": "MN202612_1w4gxuc8v8y"
+  },
+  {
+   "id": "crawl_1ihujcg",
+   "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
+   "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T15:14:51.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d607/live/d955d820-efef-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d607/live/d955d820-efef-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Fernandes needs to show calmness and manners with officials - Pochettino",
+   "summary_en": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+   "share_id": "MN202612_1ihujcgmgr2"
+  },
+  {
+   "id": "crawl_4xnsrs",
+   "title": "Equity Bank Rwanda Assets Top Rwf1.4 Trillion as Profitability Rises 10%",
+   "summary": "Equity Bank Rwanda says it is regaining momentum after fraud incidents and cybersecurity concerns earlier this year. As 2026 draws to a close, the bank reports a 10 per cent rise in profitability, deposits of about Rwf1.2 trillion and assets exceeding Rwf1.4 trillion. In an exclusive interview with Taarifa Rwanda following the launch of its […] The post Equity Bank Rwanda Assets Top Rwf1.4…",
+   "link": "https://taarifa.rw/2026/12/04/equity-bank-rwanda-assets-top-rwf1-4-trillion-as-profitability-rises-10/",
+   "url": "https://taarifa.rw/2026/12/04/equity-bank-rwanda-assets-top-rwf1-4-trillion-as-profitability-rises-10/",
+   "date": "2026-12-04T15:03:57.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Business"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/7E87F970-0BCA-458F-A93C-56C4AFEE8F60.jpeg?fit=2048%2C1461&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/7E87F970-0BCA-458F-A93C-56C4AFEE8F60.jpeg?fit=2048%2C1461&ssl=1",
+   "title_en": "Equity Bank Rwanda Assets Top Rwf1.4 Trillion as Profitability Rises 10%",
+   "summary_en": "Equity Bank Rwanda says it is regaining momentum after fraud incidents and cybersecurity concerns earlier this year. As 2026 draws to a close, the bank reports a 10 per cent rise in profitability, deposits of about Rwf1.2 trillion and assets exceeding Rwf1.4 trillion. In an exclusive interview with Taarifa Rwanda following the launch of its […] The post Equity Bank Rwanda Assets Top Rwf1.4…",
+   "share_id": "MN202612_4xnsrs98na"
+  },
+  {
+   "id": "crawl_uvdi6e",
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "summary": "Economists had expected the economy to add 90,000 in the month.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:59:42.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+   "title_en": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "summary_en": "Economists had expected the economy to add 90,000 in the month.",
+   "share_id": "MN202612_uvdi6e6en8"
+  },
+  {
+   "id": "crawl_1nbx667",
+   "title": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
+   "summary": "Are Bournemouth players the wise investment in your FPL team this weekend? BBC Sport FPL expert Heisenberg considers the dilemmas for gameweek 14.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:58:17.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/d3f22f90-eff0-11f1-94e8-f5fc2bd6120d.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/d3f22f90-eff0-11f1-94e8-f5fc2bd6120d.png",
+   "title_en": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
+   "summary_en": "Are Bournemouth players the wise investment in your FPL team this weekend? BBC Sport FPL expert Heisenberg considers the dilemmas for gameweek 14.",
+   "share_id": "MN202612_1nbx667p3kt"
+  },
+  {
+   "id": "crawl_1qoz2gw",
+   "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+   "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+   "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:55:25.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+   "summary_en": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+   "share_id": "MN202612_1qoz2gwryxq"
+  },
+  {
+   "id": "crawl_1qynzc8",
+   "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+   "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
+   "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:52:51.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Two people and dog rescued from fast moving floodwaters in Arizona",
+   "summary_en": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
+   "share_id": "MN202612_1qynzc8gkg6"
+  },
+  {
+   "id": "crawl_1mj9nrk",
+   "title": "Umwaka uraheze amasezerano ya Washington asinywe ariko nta kiravamwo, Congo n'Urwanda bitana ba mwana",
+   "summary": "Impande zompi zibandanya zagirizanya kutubahiriza inshingano zazo ziri muri ayo masezerano.",
+   "link": "https://www.bbc.com/gahuza/articles/cjg46e9nr5l1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cjg46e9nr5l1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:49:20.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c8fd/live/3b56ff30-eff1-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c8fd/live/3b56ff30-eff1-11f1-a094-5fdc692f3e33.jpg",
+   "title_rw": "Umwaka uraheze amasezerano ya Washington asinywe ariko nta kiravamwo, Congo n'Urwanda bitana ba mwana",
+   "summary_rw": "Impande zompi zibandanya zagirizanya kutubahiriza inshingano zazo ziri muri ayo masezerano.",
+   "share_id": "MN202612_1mj9nrk2k8e"
+  },
+  {
+   "id": "crawl_1lx709a",
+   "title": "Umubare w'urubyiruko rwo muri Afurika rwifuza kujya mu Bushinwa ukomeje kwiyongera",
+   "summary": "Ubushinwa buragenda bukundwa cane n’urwaruka rwa Afurika rwipfuza kwiga canke gukora mu mahanga, rukaba rugiye kunganya n’Uburayi bw'iburengerazuba.",
+   "link": "https://www.bbc.com/gahuza/articles/cmkg5l6nd7rxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cmkg5l6nd7rxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:24:47.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg",
+   "title_rw": "Umubare w'urubyiruko rwo muri Afurika rwifuza kujya mu Bushinwa ukomeje kwiyongera",
+   "summary_rw": "Ubushinwa buragenda bukundwa cane n’urwaruka rwa Afurika rwipfuza kwiga canke gukora mu mahanga, rukaba rugiye kunganya n’Uburayi bw'iburengerazuba.",
+   "share_id": "MN202612_1lx709azwq4"
+  },
+  {
+   "id": "crawl_aw25uu",
+   "title": "Kagame Challenges Local Leaders to Break Cycle of Poor Service Delivery",
+   "summary": "President Paul Kagame has challenged newly elected local government leaders to abandon a culture of repeated failures and raise the standards of service delivery, saying lasting progress must begin with personal accountability and the ambition to do better. “You should be able to look at your own shortcomings, recognize your weaknesses, and say to yourself: […] The post Kagame Challenges Local…",
+   "link": "https://taarifa.rw/2026/12/04/kagame-challenges-local-leaders-to-break-cycle-of-poor-service-delivery/",
+   "url": "https://taarifa.rw/2026/12/04/kagame-challenges-local-leaders-to-break-cycle-of-poor-service-delivery/",
+   "date": "2026-12-04T14:10:06.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "National"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.24.27.jpeg?fit=720%2C515&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.24.27.jpeg?fit=720%2C515&ssl=1",
+   "title_en": "Kagame Challenges Local Leaders to Break Cycle of Poor Service Delivery",
+   "summary_en": "President Paul Kagame has challenged newly elected local government leaders to abandon a culture of repeated failures and raise the standards of service delivery, saying lasting progress must begin with personal accountability and the ambition to do better. “You should be able to look at your own shortcomings, recognize your weaknesses, and say to yourself: […] The post Kagame Challenges Local…",
+   "share_id": "MN202612_aw25uunlqc"
+  },
+  {
+   "id": "crawl_niqgzn",
+   "title": "Second US judge blocks Trump's plan to build giant arch",
+   "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+   "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:05:34.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e12/live/3a464990-b4f8-11f1-947c-4906c0564be0.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e12/live/3a464990-b4f8-11f1-947c-4906c0564be0.jpg",
+   "title_en": "Second US judge blocks Trump's plan to build giant arch",
+   "summary_en": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+   "share_id": "MN202612_niqgznjdgh"
+  },
+  {
+   "id": "crawl_1s0zz79",
+   "title": "England unthinkable without 150-cap Bronze",
+   "summary": "Lucy Bronze is in line to make her 150th appearance for her country as England look to confirm their place in the 2027 Women's World Cup on Saturday.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T13:37:14.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ea/live/c737db50-efe2-11f1-aa70-5520e578d71a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ea/live/c737db50-efe2-11f1-aa70-5520e578d71a.jpg",
+   "title_en": "England unthinkable without 150-cap Bronze",
+   "summary_en": "Lucy Bronze is in line to make her 150th appearance for her country as England look to confirm their place in the 2027 Women's World Cup on Saturday.",
+   "share_id": "MN202612_1s0zz79rwlv"
+  },
+  {
+   "id": "crawl_1cx80sr",
+   "title": "Remains of another 21 infants found at former mother-and-baby home",
+   "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T13:37:02.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6df/live/b7e4dd00-efe3-11f1-aa70-5520e578d71a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6df/live/b7e4dd00-efe3-11f1-aa70-5520e578d71a.jpg",
+   "title_en": "Remains of another 21 infants found at former mother-and-baby home",
+   "summary_en": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+   "share_id": "MN202612_1cx80sr0x9l"
+  },
+  {
+   "id": "crawl_1oawtxg",
+   "title": "What to expect in three-way Scottish title race this weekend",
+   "summary": "Kris Doolan's debut as Kilmarnock caretaker, Celtic's in-form Camilo Duran and Hearts danger man Claudio Braga are in the spotlight this weekend.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3vg2n1p5725o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3vg2n1p5725o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T13:33:18.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/24ee/live/01719510-efeb-11f1-99a1-253766e7ad8b.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/24ee/live/01719510-efeb-11f1-99a1-253766e7ad8b.png",
+   "title_en": "What to expect in three-way Scottish title race this weekend",
+   "summary_en": "Kris Doolan's debut as Kilmarnock caretaker, Celtic's in-form Camilo Duran and Hearts danger man Claudio Braga are in the spotlight this weekend.",
+   "share_id": "MN202612_1oawtxgorc2"
+  },
+  {
+   "id": "crawl_1f46jas",
+   "title": "Equity Bank Rwanda Launches Digital Banking Platform EMMA",
+   "summary": "KIGALI – Equity Bank Rwanda has officially launched a digital banking platform that brings together a range of banking services under one system called EMMA (Equity Mobile Money Africa), accessible… The post Equity Bank Rwanda Launches Digital Banking Platform EMMA appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/equity-bank-rwanda-launches-digital-banking-platform-emma/",
+   "url": "https://www.ktpress.rw/2026/12/equity-bank-rwanda-launches-digital-banking-platform-emma/",
+   "date": "2026-12-04T13:31:53.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Companies",
+    "latestnews"
+   ],
+   "title_en": "Equity Bank Rwanda Launches Digital Banking Platform EMMA",
+   "summary_en": "KIGALI – Equity Bank Rwanda has officially launched a digital banking platform that brings together a range of banking services under one system called EMMA (Equity Mobile Money Africa), accessible… The post Equity Bank Rwanda Launches Digital Banking Platform EMMA appeared first on KT PRESS .",
+   "share_id": "MN202612_1f46jasygpe"
+  },
+  {
+   "id": "crawl_1tuunkk",
+   "title": "Wall Street to launch all-night share trading",
+   "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+   "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T13:26:00.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
+   "title_en": "Wall Street to launch all-night share trading",
+   "summary_en": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+   "share_id": "MN202612_1tuunkknk1e"
+  },
+  {
+   "id": "crawl_1b88oui",
+   "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+   "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T13:17:20.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+   "title_en": "Tech giants agree to 10 rules for AI development after meeting with the King",
+   "summary_en": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+   "share_id": "MN202612_1b88oui1lbc"
+  },
+  {
+   "id": "crawl_wj0vb2",
+   "title": "FRN Rebels Setup Assembly Points for Rwandan Refugees, FDLR to be Repatriated",
+   "summary": "The Front for the Refoundation of the Nation (FRN) has established two assembly points in eastern Democratic Republic of Congo (DRC) for Rwandan refugees wishing to return home and members… The post FRN Rebels Setup Assembly Points for Rwandan Refugees, FDLR to be Repatriated appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/frn-rebels-setup-assembly-points-for-rwandan-refugees-fdlr-to-be-repatriated/",
+   "url": "https://www.ktpress.rw/2026/12/frn-rebels-setup-assembly-points-for-rwandan-refugees-fdlr-to-be-repatriated/",
+   "date": "2026-12-04T13:09:25.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "International",
+    "big-story"
+   ],
+   "title_en": "FRN Rebels Setup Assembly Points for Rwandan Refugees, FDLR to be Repatriated",
+   "summary_en": "The Front for the Refoundation of the Nation (FRN) has established two assembly points in eastern Democratic Republic of Congo (DRC) for Rwandan refugees wishing to return home and members… The post FRN Rebels Setup Assembly Points for Rwandan Refugees, FDLR to be Repatriated appeared first on KT PRESS .",
+   "share_id": "MN202612_wj0vb278gs"
+  },
+  {
+   "id": "crawl_i2h1f0",
+   "title": "Can Trees Build Wealth? How Smallholders Are Driving Rwanda’s Agroforestry Transformation",
+   "summary": "When you look across the country, discussions about the future of our agrifood system often focus on immediate seasonal needs such as rainfall timing, seed availability, and improving crop yields.… The post Can Trees Build Wealth? How Smallholders Are Driving Rwanda’s Agroforestry Transformation appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/can-trees-build-wealth-how-smallholders-are-driving-rwandas-agroforestry-transformation/",
+   "url": "https://www.ktpress.rw/2026/12/can-trees-build-wealth-how-smallholders-are-driving-rwandas-agroforestry-transformation/",
+   "date": "2026-12-04T13:07:51.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Voices"
+   ],
+   "title_en": "Can Trees Build Wealth? How Smallholders Are Driving Rwanda’s Agroforestry Transformation",
+   "summary_en": "When you look across the country, discussions about the future of our agrifood system often focus on immediate seasonal needs such as rainfall timing, seed availability, and improving crop yields.… The post Can Trees Build Wealth? How Smallholders Are Driving Rwanda’s Agroforestry Transformation appeared first on KT PRESS .",
+   "share_id": "MN202612_i2h1f0lfwq"
+  },
+  {
+   "id": "crawl_xo76lj",
+   "title": "BNR irasaba amabanki kongera inguzanyo no kurinda abakiriya uburiganya bukorerwa kuri murandasi",
+   "summary": "Guverineri wa Banki Nkuru y’u Rwanda (BNR), Soraya Hakuziyaremye, yavuze ko nubwo Abanyarwanda bageze ku rwego rushimishije mu bakoresha serivisi z’imari, ariko hakiri icyuho mu kuzikoresha mu (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/bnr-irasaba-amabanki-kongera-inguzanyo-no-kurinda-abakiriya-uburiganya-bukorerwa-kuri-murandasi",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/bnr-irasaba-amabanki-kongera-inguzanyo-no-kurinda-abakiriya-uburiganya-bukorerwa-kuri-murandasi",
+   "date": "2026-12-04T13:01:35.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-04_at_11.30_55.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-04_at_11.30_55.jpg",
+   "title_rw": "BNR irasaba amabanki kongera inguzanyo no kurinda abakiriya uburiganya bukorerwa kuri murandasi",
+   "summary_rw": "Guverineri wa Banki Nkuru y’u Rwanda (BNR), Soraya Hakuziyaremye, yavuze ko nubwo Abanyarwanda bageze ku rwego rushimishije mu bakoresha serivisi z’imari, ariko hakiri icyuho mu kuzikoresha mu (…)",
+   "share_id": "MN202612_xo76ljudxh"
+  },
+  {
+   "id": "crawl_1gy44xt",
+   "title": "Ex-BBC presenter and 'utter gentleman' dies at 87",
+   "summary": "Keith Skues was part of a pioneering generation of pirate radio DJs, his former boss says.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d71zggz55po?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71zggz55po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T12:52:58.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a936/live/2782b630-ef3c-11f1-8877-c55f6d31b950.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a936/live/2782b630-ef3c-11f1-8877-c55f6d31b950.jpg",
+   "title_en": "Ex-BBC presenter and 'utter gentleman' dies at 87",
+   "summary_en": "Keith Skues was part of a pioneering generation of pirate radio DJs, his former boss says.",
+   "share_id": "MN202612_1gy44xtx1en"
+  },
+  {
+   "id": "crawl_162rdii",
+   "title": "Designer Sir Paul Smith pledges estate to foundation",
+   "summary": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+   "link": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T12:37:44.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/4e610cb0-efdd-11f1-a14b-41252eb5a417.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/4e610cb0-efdd-11f1-a14b-41252eb5a417.jpg",
+   "title_en": "Designer Sir Paul Smith pledges estate to foundation",
+   "summary_en": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+   "share_id": "MN202612_162rdiik9zc"
+  },
+  {
+   "id": "crawl_1jrq0d9",
+   "title": "Hunger of young squad key to Rangers' success - McInnes",
+   "summary": "Manager Derek McInnes believes the hunger in his young squad has propelled Rangers to their 16-match unbeaten run.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e0nwn9ypo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e0nwn9ypo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T12:21:17.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60e5/live/a6cd7360-efd9-11f1-a14b-41252eb5a417.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60e5/live/a6cd7360-efd9-11f1-a14b-41252eb5a417.jpg",
+   "title_en": "Hunger of young squad key to Rangers' success - McInnes",
+   "summary_en": "Manager Derek McInnes believes the hunger in his young squad has propelled Rangers to their 16-match unbeaten run.",
+   "share_id": "MN202612_1jrq0d9hxrv"
+  },
+  {
+   "id": "crawl_12p97by",
+   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T12:17:21.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
+   "title_en": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "summary_en": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "share_id": "MN202612_12p97by23ss"
+  },
+  {
+   "id": "crawl_13masce",
+   "title": "Celine Dion announces first UK concerts in eight years",
+   "summary": "The Canadian superstar recently made an acclaimed comeback after health problems.",
+   "link": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T12:01:14.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85e6/live/d06bde40-f00c-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85e6/live/d06bde40-f00c-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Celine Dion announces first UK concerts in eight years",
+   "summary_en": "The Canadian superstar recently made an acclaimed comeback after health problems.",
+   "share_id": "MN202612_13masce3ot8"
+  },
+  {
+   "id": "crawl_1ilbtnk",
+   "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+   "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T11:44:26.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/841e/live/48028b60-efc8-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/841e/live/48028b60-efc8-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+   "summary_en": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
+   "share_id": "MN202612_1ilbtnk4q4e"
+  },
+  {
+   "id": "crawl_2w6pk9",
+   "title": "Two WSL players apologise for racist language",
+   "summary": "WSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using racist language in historic social media comments.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T11:39:33.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b5/live/23a299c0-efd4-11f1-a094-5fdc692f3e33.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b5/live/23a299c0-efd4-11f1-a094-5fdc692f3e33.png",
+   "title_en": "Two WSL players apologise for racist language",
+   "summary_en": "WSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using racist language in historic social media comments.",
+   "share_id": "MN202612_2w6pk92oxz"
+  },
+  {
+   "id": "crawl_szp7ta",
+   "title": "'I can't go home', Nepal flood survivor recalls",
+   "summary": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
+   "link": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T11:37:49.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28f6/live/286950f0-efd1-11f1-99b6-a35a62fa4264.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28f6/live/286950f0-efd1-11f1-99b6-a35a62fa4264.png",
+   "title_en": "'I can't go home', Nepal flood survivor recalls",
+   "summary_en": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
+   "share_id": "MN202612_szp7taluwc"
+  },
+  {
+   "id": "crawl_1y60mfb",
+   "title": "Dolphin sightings hit record levels off west coast of Scotland",
+   "summary": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides.",
+   "link": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T11:36:23.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba29/live/315c4880-efd5-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba29/live/315c4880-efd5-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Dolphin sightings hit record levels off west coast of Scotland",
+   "summary_en": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides.",
+   "share_id": "MN202612_1y60mfbt7j9"
+  },
+  {
+   "id": "crawl_zaj8ys",
+   "title": "Bronze set to hit 150 - but who has most England Women caps?",
+   "summary": "Our Ask Me Anything team look at who has made the most appearances for the England Women's football team.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T11:34:05.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b894/live/3ad60b00-efd3-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b894/live/3ad60b00-efd3-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Bronze set to hit 150 - but who has most England Women caps?",
+   "summary_en": "Our Ask Me Anything team look at who has made the most appearances for the England Women's football team.",
+   "share_id": "MN202612_zaj8ys6hxe"
+  },
+  {
+   "id": "crawl_wzyump",
+   "title": "Game companies told to do more to protect children from loot boxes",
+   "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T10:31:29.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe1d/live/7b10b630-efc3-11f1-a716-1bf9cf1a0445.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe1d/live/7b10b630-efc3-11f1-a716-1bf9cf1a0445.jpg",
+   "title_en": "Game companies told to do more to protect children from loot boxes",
+   "summary_en": "The government says agreements with game companies are not working, but stops short of legislation.",
+   "share_id": "MN202612_wzyumprr3j"
+  },
+  {
+   "id": "crawl_1ofvnsu",
+   "title": "'A big blow' - how do West Ham replace Bowen?",
+   "summary": "BBC Sport takes a look at the numbers behind Jarrod Bowen's influence on West Ham and assesses the options for head coach Scott Parker during his absence.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e5pzyxjdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e5pzyxjdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T10:18:11.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c8/live/c3b9e600-ee5f-11f1-b48a-a788ca38e8ae.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c8/live/c3b9e600-ee5f-11f1-b48a-a788ca38e8ae.jpg",
+   "title_en": "'A big blow' - how do West Ham replace Bowen?",
+   "summary_en": "BBC Sport takes a look at the numbers behind Jarrod Bowen's influence on West Ham and assesses the options for head coach Scott Parker during his absence.",
+   "share_id": "MN202612_1ofvnsunl7g"
+  },
+  {
+   "id": "crawl_19ll19p",
+   "title": "Hospital doors destroyed when car ploughed into them still broken 3 years on",
+   "summary": "A car crashed through the main entrance to the hospital in 2023 but the revolving door still has not been replaced.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnw27k2yzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnw27k2yzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T10:01:02.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e7/live/29784330-efc1-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e7/live/29784330-efc1-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Hospital doors destroyed when car ploughed into them still broken 3 years on",
+   "summary_en": "A car crashed through the main entrance to the hospital in 2023 but the revolving door still has not been replaced.",
+   "share_id": "MN202612_19ll19pdxqj"
+  },
+  {
+   "id": "crawl_i9mril",
+   "title": "National Trust buys block of land on Jurassic Coast",
+   "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T09:58:48.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a18/live/1fe68580-efbb-11f1-a716-1bf9cf1a0445.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a18/live/1fe68580-efbb-11f1-a716-1bf9cf1a0445.jpg",
+   "title_en": "National Trust buys block of land on Jurassic Coast",
+   "summary_en": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
+   "share_id": "MN202612_i9mrilfnzf"
+  },
+  {
+   "id": "crawl_1h22qek",
+   "title": "Pellow has World Cup dream after Zimbabwe stint",
+   "summary": "Camborne's former Exeter coach Ricky Pellow hopes he can help Zimbabwe at next year's Rugby World Cup.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck4gnv8jzgeno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck4gnv8jzgeno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T09:51:14.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8514/live/272fc7e0-efc3-11f1-a716-1bf9cf1a0445.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8514/live/272fc7e0-efc3-11f1-a716-1bf9cf1a0445.jpg",
+   "title_en": "Pellow has World Cup dream after Zimbabwe stint",
+   "summary_en": "Camborne's former Exeter coach Ricky Pellow hopes he can help Zimbabwe at next year's Rugby World Cup.",
+   "share_id": "MN202612_1h22qekrcqy"
+  },
   {
    "id": "crawl_19mdf03",
    "title": "Young Africans increasingly keen to study and work in China, report shows",
@@ -815,7 +1842,27 @@
    "title_en": "How raising cows taught city kids about their food",
    "summary_en": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
    "share_id": "MN202612_9f5hpc3xn"
+  },
+  {
+   "id": "crawl_5v6cbk",
+   "title": "South Africa v Bangladesh - second ODI scorecard",
+   "summary": "Latest scorecard from the second one-day international between South Africa and Bangladesh in Gqeberha.",
+   "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237003?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237003?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T00:00:00.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5a/live/77ea42f0-ecd0-11f1-a094-5fdc692f3e33.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5a/live/77ea42f0-ecd0-11f1-a094-5fdc692f3e33.png",
+   "title_en": "South Africa v Bangladesh - second ODI scorecard",
+   "summary_en": "Latest scorecard from the second one-day international between South Africa and Bangladesh in Gqeberha.",
+   "share_id": "MN202612_5v6cbkpe66"
   }
  ],
- "updated": "2026-12-04T09:59:53.619Z"
+ "updated": "2026-12-04T18:17:32.691Z"
 }
