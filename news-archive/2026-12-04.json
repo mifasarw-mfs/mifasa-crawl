@@ -1,7 +1,27 @@
 {
  "day": "2026-12-04",
- "count": 39,
+ "count": 40,
  "articles": [
+  {
+   "id": "crawl_19mdf03",
+   "title": "Young Africans increasingly keen to study and work in China, report shows",
+   "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+   "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T09:28:32.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg",
+   "title_en": "Young Africans increasingly keen to study and work in China, report shows",
+   "summary_en": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+   "share_id": "MN202612_19mdf036bgx"
+  },
   {
    "id": "crawl_q0tv17",
    "title": "Ethiopie yashigikiye imigambi igamije gutuma umushikiranganji wa mbere Abiy Ahmed aba umukuru w’igihugu",
@@ -797,5 +817,5 @@
    "share_id": "MN202612_9f5hpc3xn"
   }
  ],
- "updated": "2026-12-04T09:28:44.510Z"
+ "updated": "2026-12-04T09:59:53.619Z"
 }
