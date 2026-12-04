@@ -1,5 +1,51 @@
 [
  {
+  "id": "crawl_1yvzuya",
+  "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+  "summary": "Trump's former national security adviser is sentenced to six months in prison.",
+  "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+  "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-04T18:42:06.000Z",
+  "source": "BBC World",
+  "category": "world",
+  "lang": "en",
+  "keywords": [
+   "BBC World",
+   "world"
+  ],
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a73f/live/10945470-f012-11f1-b798-c3540079c0bd.jpg",
+  "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a73f/live/10945470-f012-11f1-b798-c3540079c0bd.jpg",
+  "title_en": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+  "summary_en": "Trump's former national security adviser is sentenced to six months in prison.",
+  "share_id": "MN202612_1yvzuyasrf4"
+ },
+ {
+  "id": "crawl_hobdas",
+  "title": "Biteye ubwoba burya nawe ubonye amafaranga menshi waba Umugome,Uko amafaranga ahindura ibitekerezo",
+  "summary": "A simple psychological thought experiment reveals an unsettling truth about human nature: human behavior and decision-making are heavily shaped by context, environment, and consequences. the dark psychology of the ultra-wealthy, why extreme money physically changes how the human brain functions, and why the behavior of billionaires might actually be an inevitable part of human biology.",
+  "link": "https://www.youtube.com/watch?v=MKeFzdLhPQI",
+  "url": "https://www.youtube.com/watch?v=MKeFzdLhPQI",
+  "date": "2026-12-04T18:22:05.000Z",
+  "source": "Rocky Entertainment YouTube",
+  "category": "entertainment",
+  "lang": "rw",
+  "keywords": [
+   "Rocky Entertainment YouTube",
+   "entertainment",
+   "video"
+  ],
+  "video": {
+   "provider": "youtube",
+   "id": "MKeFzdLhPQI"
+  },
+  "type": "video",
+  "image": "https://i2.ytimg.com/vi/MKeFzdLhPQI/hqdefault.jpg",
+  "thumbnail": "https://i2.ytimg.com/vi/MKeFzdLhPQI/hqdefault.jpg",
+  "title_rw": "Biteye ubwoba burya nawe ubonye amafaranga menshi waba Umugome,Uko amafaranga ahindura ibitekerezo",
+  "summary_rw": "A simple psychological thought experiment reveals an unsettling truth about human nature: human behavior and decision-making are heavily shaped by context, environment, and consequences. the dark psychology of the ultra-wealthy, why extreme money physically changes how the human brain functions, and why the behavior of billionaires might actually be an inevitable part of human biology.",
+  "share_id": "MN202612_hobdasbi42"
+ },
+ {
   "id": "crawl_p8231k",
   "title": "Reform deputy calls for transparency after zoo award",
   "summary": "He is calling for information on the grant approval process and a potential conflict of interest.",
@@ -554,12 +600,12 @@
   "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-04T14:52:51.000Z",
-  "source": "BBC World",
-  "category": "world",
+  "source": "BBC Science",
+  "category": "science",
   "lang": "en",
   "keywords": [
-   "BBC World",
-   "world"
+   "BBC Science",
+   "science"
   ],
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
@@ -6410,6 +6456,33 @@
   "title_en": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
   "summary_en": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
   "share_id": "MN202612_1ufr3b2jzrw"
+ },
+ {
+  "id": "crawl_1y86hn",
+  "title": "We lost our GRANDPA!",
+  "summary": "",
+  "link": "https://www.youtube.com/watch?v=VNrS1lhh3XE",
+  "url": "https://www.youtube.com/watch?v=VNrS1lhh3XE",
+  "date": "2026-12-02T13:44:38.000Z",
+  "source": "YouTube Trending Kenya",
+  "category": "entertainment",
+  "lang": "en",
+  "keywords": [
+   "YouTube Trending Kenya",
+   "entertainment",
+   "trending",
+   "video"
+  ],
+  "video": {
+   "provider": "youtube",
+   "id": "VNrS1lhh3XE"
+  },
+  "type": "video",
+  "image": "https://i.ytimg.com/vi/VNrS1lhh3XE/hqdefault.jpg",
+  "thumbnail": "https://i.ytimg.com/vi/VNrS1lhh3XE/hqdefault.jpg",
+  "title_en": "We lost our GRANDPA!",
+  "summary_en": "",
+  "share_id": "MN202612_1y86hn8bax"
  },
  {
   "id": "crawl_1huolby",
@@ -16882,65 +16955,5 @@
   "title_en": "From jeers to European dreams - how Farke transformed Leeds",
   "summary_en": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
   "share_id": "MN202611_y0htnv9r2h"
- },
- {
-  "id": "crawl_1cpvpkb",
-  "title": "Sky still the limit for Wrexham - Parkin",
-  "summary": "Departing assistant manager Steve Parkin believes the sky is the limit for Wrexham as he leaves the Championship club following 292 matches in the dugout.",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cx7v21l9mgpzo?at_medium=RSS&at_campaign=rss",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cx7v21l9mgpzo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-28T18:11:38.000Z",
-  "source": "BBC Football",
-  "category": "sports",
-  "lang": "en",
-  "keywords": [
-   "BBC Football",
-   "sports"
-  ],
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25cf/live/719725e0-eb53-11f1-9cf7-135cfa88f02c.jpg",
-  "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25cf/live/719725e0-eb53-11f1-9cf7-135cfa88f02c.jpg",
-  "title_en": "Sky still the limit for Wrexham - Parkin",
-  "summary_en": "Departing assistant manager Steve Parkin believes the sky is the limit for Wrexham as he leaves the Championship club following 292 matches in the dugout.",
-  "share_id": "MN202611_1cpvpkbnmyx"
- },
- {
-  "id": "crawl_151lrv5",
-  "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
-  "summary": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance.",
-  "link": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-28T17:49:50.000Z",
-  "source": "BBC Football",
-  "category": "sports",
-  "lang": "en",
-  "keywords": [
-   "BBC Football",
-   "sports"
-  ],
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e04/live/15310b10-eb51-11f1-99a1-253766e7ad8b.jpg",
-  "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e04/live/15310b10-eb51-11f1-99a1-253766e7ad8b.jpg",
-  "title_en": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
-  "summary_en": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance.",
-  "share_id": "MN202611_151lrv5z3cf"
- },
- {
-  "id": "crawl_1glazvq",
-  "title": "Lampard credits high-flying Leeds after 3-0 loss",
-  "summary": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play.",
-  "link": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-11-28T17:45:10.000Z",
-  "source": "BBC Football",
-  "category": "sports",
-  "lang": "en",
-  "keywords": [
-   "BBC Football",
-   "sports"
-  ],
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fe0/live/e7a72d00-eb50-11f1-a094-5fdc692f3e33.jpg",
-  "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fe0/live/e7a72d00-eb50-11f1-a094-5fdc692f3e33.jpg",
-  "title_en": "Lampard credits high-flying Leeds after 3-0 loss",
-  "summary_en": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play.",
-  "share_id": "MN202611_1glazvqobd0"
  }
 ]
