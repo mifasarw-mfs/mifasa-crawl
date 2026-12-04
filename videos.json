@@ -898,6 +898,38 @@
   },
   {
    "duration_estimate": "unknown",
+   "category": "Amashusho",
+   "tags": [
+    "tiv15"
+   ],
+   "url": "https://youtu.be/4XgmU2emM6Y",
+   "title": "amajwi 💔YO gukora imibonano",
+   "description": "",
+   "date": "2025-01-29",
+   "channel": "TIV 15",
+   "channel_url": "https://www.youtube.com/channel/UCJCZIdqAi2_cUvLX5mTrd9g",
+   "license": "YouTube (embed)",
+   "handle": "tiv15",
+   "source": "crawl"
+  },
+  {
+   "duration_estimate": "unknown",
+   "category": "Amashusho",
+   "tags": [
+    "tiv15"
+   ],
+   "url": "https://youtu.be/y3fKVO1PXf0",
+   "title": "TIV8 Live Stream",
+   "description": "",
+   "date": "2025-03-16",
+   "channel": "TIV 15",
+   "channel_url": "https://www.youtube.com/channel/UCJCZIdqAi2_cUvLX5mTrd9g",
+   "license": "YouTube (embed)",
+   "handle": "tiv15",
+   "source": "crawl"
+  },
+  {
+   "duration_estimate": "unknown",
    "category": "MIFASA",
    "tags": [
     "mifasa",
@@ -1894,6 +1926,38 @@
    "channel_url": "https://www.youtube.com/channel/UCoHW_xXfJD5fVbvh19xEHPA",
    "license": "YouTube (embed)",
    "handle": "ibangaryurukundo",
+   "source": "crawl"
+  },
+  {
+   "duration_estimate": "unknown",
+   "category": "Amashusho",
+   "tags": [
+    "tiv15"
+   ],
+   "url": "https://youtu.be/WUT3Eql6FMg",
+   "title": "umva andi majwi basambana mucyumba",
+   "description": "umva andi majwi basambana mucyumba",
+   "date": "2026-06-16",
+   "channel": "TIV 15",
+   "channel_url": "https://www.youtube.com/channel/UCJCZIdqAi2_cUvLX5mTrd9g",
+   "license": "YouTube (embed)",
+   "handle": "tiv15",
+   "source": "crawl"
+  },
+  {
+   "duration_estimate": "unknown",
+   "category": "Amashusho",
+   "tags": [
+    "tiv15"
+   ],
+   "url": "https://youtu.be/qRe3ZQ83-6A",
+   "title": "UMVA AMAJWI y’IGITUBA CYARYOHEWE N’IMBORO",
+   "description": "UMVA AMAJWI y’IGITUBA CYARYOHEWE N’IMBORO",
+   "date": "2026-06-19",
+   "channel": "TIV 15",
+   "channel_url": "https://www.youtube.com/channel/UCJCZIdqAi2_cUvLX5mTrd9g",
+   "license": "YouTube (embed)",
+   "handle": "tiv15",
    "source": "crawl"
   },
   {
