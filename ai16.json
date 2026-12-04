@@ -11641,6 +11641,54 @@
    ],
    "auto": true,
    "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_f9817e14_q",
+   "label_rw": "Ububoshyi bw'Agaseke",
+   "label_en": "Traditional Rwandan Basket Weaving and Agaseke",
+   "patterns_en": [
+    "What does Agaseke symbolize in Rwandan culture?",
+    "What materials are used to make Agaseke baskets?",
+    "Who traditionally weaves Agaseke in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Agaseke gasobanura iki mu muco nyarwanda?",
+    "Agaseke gakorerwa iki mu buzima busanzwe?",
+    "Ni bande bakora agaseke cyane?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Agaseke ni agatebo gakorerwa mu Rwanda kaboshywe n'abagore bifashishije ubwatsi n'umuzigo. Ifite umuryango cyangwa igice cyo hejuru gipfukira akazu kayo. Agaseke gasobanura amahoro n'ubwiyunge. Kera kakahabwaga abageni cyangwa abashyitsi b'icyubahiro nk'ikimenyetso cy'urukundo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Agaseke is a traditional Rwandan coiled basket woven by women using natural fibers and sweetgrass. It typically features a conical lid. Agaseke symbolizes peace, reconciliation, and hospitality. Historically, these baskets were given to brides or respected guests as a sign of love and high regard.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-04"
+  },
+  {
+   "id": "ai16_98651aba_q",
+   "label_rw": "Ikigega",
+   "label_en": "Rwandan Granary",
+   "patterns_en": [
+    "What materials are used to build an ikigega?",
+    "What was the purpose of the granary?",
+    "How did traditional storage help Rwandan communities?"
+   ],
+   "patterns_rw": [
+    "Ikigega cyubakwa mu biki?",
+    "Ese ikigega cyakoreshwaga mu ki?",
+    "Ni iki cyari kigamijwe mu kubika imyaka mu kigega?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ikigega ni ububiko bwa kinyarwanda bwubakwa mu migano n'ibyatsi. Cyakoreshwaga mu kubika no kurinda imyaka n'ibinyampeke. Cyari gifite agaciro kanini mu mibereho y'Abanyarwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "An ikigega is a traditional Rwandan storage structure built from bamboo and grass. It was used to store and protect crops and grains. It played an important role in Rwandan livelihood.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-04"
   }
  ],
  "knowledge": [
@@ -21245,6 +21293,46 @@
    ],
    "auto": true,
    "taught": "2026-12-03"
+  },
+  {
+   "id": "ai16_f9817e14",
+   "category": "culture",
+   "title_rw": "Ububoshyi bw'Agaseke",
+   "title_en": "Traditional Rwandan Basket Weaving and Agaseke",
+   "summary_rw": "Agaseke ni agatebo gakorerwa mu Rwanda kaboshywe n'abagore bifashishije ubwatsi n'umuzigo. Ifite umuryango cyangwa igice cyo hejuru gipfukira akazu kayo. Agaseke gasobanura amahoro n'ubwiyunge. Kera kakahabwaga abageni cyangwa abashyitsi b'icyubahiro nk'ikimenyetso cy'urukundo.",
+   "summary_en": "Agaseke is a traditional Rwandan coiled basket woven by women using natural fibers and sweetgrass. It typically features a conical lid. Agaseke symbolizes peace, reconciliation, and hospitality. Historically, these baskets were given to brides or respected guests as a sign of love and high regard.",
+   "keywords": [
+    "agaseke",
+    "ububoshyi",
+    "umuco",
+    "u rwanda",
+    "amahoro",
+    "basket",
+    "weaving",
+    "culture"
+   ],
+   "auto": true,
+   "taught": "2026-12-04"
+  },
+  {
+   "id": "ai16_98651aba",
+   "category": "culture",
+   "title_rw": "Ikigega",
+   "title_en": "Rwandan Granary",
+   "summary_rw": "Ikigega ni ububiko bwa kinyarwanda bwubakwa mu migano n'ibyatsi. Cyakoreshwaga mu kubika no kurinda imyaka n'ibinyampeke. Cyari gifite agaciro kanini mu mibereho y'Abanyarwanda.",
+   "summary_en": "An ikigega is a traditional Rwandan storage structure built from bamboo and grass. It was used to store and protect crops and grains. It played an important role in Rwandan livelihood.",
+   "keywords": [
+    "ikigega",
+    "ububiko",
+    "imyaka",
+    "umuco",
+    "granary",
+    "storage",
+    "crops",
+    "culture"
+   ],
+   "auto": true,
+   "taught": "2026-12-04"
   }
  ]
 }
