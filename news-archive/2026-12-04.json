@@ -1,6 +1,6 @@
 {
  "day": "2026-12-04",
- "count": 121,
+ "count": 122,
  "articles": [
   {
    "id": "crawl_myifls",
@@ -336,6 +336,26 @@
    "title_rw": "Kuki Abayahudi n'Abayisilamu bahuriza ku kutarya ingurube?",
    "summary_rw": "Iyo urebye amateka y’amadini akomeye ku Isi, usanga idini rya Kiyahudi n’iry’Abayisilamu afite byinshi atandukaniyeho uhereye ku myemerere, imihango n’uburyo basenga. Icyakora, mu bijyanye (…)",
    "share_id": "MN202612_1c9s62akcsw"
+  },
+  {
+   "id": "crawl_15spigp",
+   "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+   "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+   "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T20:03:12.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138a/live/c34ae4b0-f019-11f1-9198-bb1a645c2481.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138a/live/c34ae4b0-f019-11f1-9198-bb1a645c2481.jpg",
+   "title_en": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+   "summary_en": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+   "share_id": "MN202612_15spigpiexj"
   },
   {
    "id": "crawl_gpcecr",
@@ -2486,5 +2506,5 @@
    "share_id": "MN202612_5v6cbkpe66"
   }
  ],
- "updated": "2026-12-05T09:25:59.564Z"
+ "updated": "2026-12-05T18:18:04.899Z"
 }
