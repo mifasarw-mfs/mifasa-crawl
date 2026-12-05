@@ -1,0 +1,27 @@
+{
+ "day": "2026-12-05",
+ "count": 1,
+ "articles": [
+  {
+   "id": "crawl_1c99k6u",
+   "title": "Tech Now",
+   "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T01:00:00.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0prgqkm.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0prgqkm.jpg",
+   "title_en": "Tech Now",
+   "summary_en": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+   "share_id": "MN202612_1c99k6u83v8"
+  }
+ ],
+ "updated": "2026-12-05T01:11:07.391Z"
+}
