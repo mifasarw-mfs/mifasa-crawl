@@ -11905,6 +11905,53 @@
    ],
    "auto": true,
    "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_e110eb33_q",
+   "label_rw": "Ubutayu Bukuru ku Isi",
+   "label_en": "Major Deserts of the World",
+   "patterns_en": [
+    "What is the largest desert in the world?",
+    "What is a desert?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe butayu bunini kurusha ubundi ku isi?",
+    "Ubutayu bwa Sahara buherereyehe?",
+    "Ubutayu ni iki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubutayu ni ubutaka bwumye cyane kandi bwakira imvura nkeya cyane buri mwaka. Ubutayu bwa Sahara muri Afurika ni bwo butayu bwumye bunini kurusha ubundi ku isi. Antarctica n’Ubutayu bwa Gobi na bwo ni bumwe mu butayu bunini bw'isi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A desert is a very dry area that receives very little rainfall each year. The Sahara Desert in Africa is the largest hot desert in the world. Antarctica and the Gobi Desert are also among the major deserts of the world.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_e9d75dc4_q",
+   "label_rw": "Inzuzi Zikomeye ku Isi",
+   "label_en": "Major Rivers of the World",
+   "patterns_en": [
+    "What is the longest river in the world?",
+    "Where is the Amazon River located?",
+    "Why are major rivers important?"
+   ],
+   "patterns_rw": [
+    "Ni uruhe ruzi rurerure cyane ku isi?",
+    "Uruzi rwa Amazon ruherereye he?",
+    "Inzuzi zifite akamaro ki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Inzuzi zikomeye ku isi zirimo Nile, Amazon na Yangtze. Uruzi rwa Nile ni rwo rurerure cyane ku isi. Uruzi rwa Amazon rufite amazi menshi cyane kurusha izindi zose. Izi nzuzi zitanga amazi yo kuhira n'amashanyarazi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Major rivers of the world include the Nile, Amazon, and Yangtze. The Nile is usually considered the longest river on Earth. The Amazon carries the largest volume of water. These rivers provide essential water for irrigation and hydroelectric power generation.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
   }
  ],
  "knowledge": [
@@ -21724,6 +21771,46 @@
     "mudasoboka",
     "protocol",
     "porotokole"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_e110eb33",
+   "category": "world",
+   "title_rw": "Ubutayu Bukuru ku Isi",
+   "title_en": "Major Deserts of the World",
+   "summary_rw": "Ubutayu ni ubutaka bwumye cyane kandi bwakira imvura nkeya cyane buri mwaka. Ubutayu bwa Sahara muri Afurika ni bwo butayu bwumye bunini kurusha ubundi ku isi. Antarctica n’Ubutayu bwa Gobi na bwo ni bumwe mu butayu bunini bw'isi.",
+   "summary_en": "A desert is a very dry area that receives very little rainfall each year. The Sahara Desert in Africa is the largest hot desert in the world. Antarctica and the Gobi Desert are also among the major deserts of the world.",
+   "keywords": [
+    "ubutayu",
+    "sahara",
+    "antarctica",
+    "imvura",
+    "desert",
+    "africa",
+    "world",
+    "dry"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_e9d75dc4",
+   "category": "world",
+   "title_rw": "Inzuzi Zikomeye ku Isi",
+   "title_en": "Major Rivers of the World",
+   "summary_rw": "Inzuzi zikomeye ku isi zirimo Nile, Amazon na Yangtze. Uruzi rwa Nile ni rwo rurerure cyane ku isi. Uruzi rwa Amazon rufite amazi menshi cyane kurusha izindi zose. Izi nzuzi zitanga amazi yo kuhira n'amashanyarazi.",
+   "summary_en": "Major rivers of the world include the Nile, Amazon, and Yangtze. The Nile is usually considered the longest river on Earth. The Amazon carries the largest volume of water. These rivers provide essential water for irrigation and hydroelectric power generation.",
+   "keywords": [
+    "uruzi",
+    "river",
+    "nile",
+    "amazon",
+    "amazi",
+    "water",
+    "isi",
+    "world"
    ],
    "auto": true,
    "taught": "2026-12-05"
