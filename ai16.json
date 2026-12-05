@@ -11689,6 +11689,102 @@
    ],
    "auto": true,
    "taught": "2026-12-04"
+  },
+  {
+   "id": "ai16_3c631fbe_q",
+   "label_rw": "Gukuramo amarange mu bimera mu Rwanda rwo hambere",
+   "label_en": "Traditional Rwandan dye extraction from plants",
+   "patterns_en": [
+    "What colors were extracted from plants in traditional Rwanda?",
+    "What plant parts were used to extract dyes?",
+    "What was the importance of these natural dyes in art?"
+   ],
+   "patterns_rw": [
+    "Ni ayahe mabara aboneka mu bimera byo mu Rwanda rwo hambere?",
+    "Ni iki cyakoreshwaga mu gukuramo amarange mu Rwanda?",
+    "Ese ubu buryo bwari bufite akahe kamaro mu buhanzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Abanyarwanda bo hambere bakoreshaga ibimera bitandukanye kugira ngo babone amarange yo gusiga ku bidage, ibiseke, cyangwa imyenda. Bakoreshaga amababi, imizi, n'igikonko cy'ibiti runaka. Ibi byatumaga babona amabara y'umukara, umutuku n'umuhondo. Ubu buryo bw'umwimerere bwagaragaraga mu buhanzi bwo kuboha no gushushanya.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Historically, Rwandans used various plants to extract dyes for decorating baskets, pottery, or textiles. They utilized leaves, roots, and tree barks to obtain natural colors like black, red, and yellow. This traditional method was essential in indigenous arts such as basketry and decoration.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_a0f449f0_q",
+   "label_rw": "Umuco wo kuboha imigozi mu Rwanda",
+   "label_en": "Traditional rope-making in Rwanda",
+   "patterns_en": [
+    "What were traditional ropes made of?",
+    "What materials were used for rope-making?",
+    "What tasks were ropes used for?"
+   ],
+   "patterns_rw": [
+    "Imigozi ya kera yari ikozwe mu ki?",
+    "Ni iki cyakoreshwaga mu kuboha imigozi?",
+    "Imigozi yafashaga mu yihe mirimo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abantu babohaga imigozi bakoresheje ibiti n'ibyatsi bitandukanye. Iyi migozi yakoreshwaga mu kubaka amazu, guhamba imizigo no mu mirimo y'ubuhinzi. Byari ubumenyi bw'ingenzi bufasha mu buzima bwa buri munsi no mu mibereho y'abaturage.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, people made ropes using various local plants and tree barks. These ropes were commonly used for constructing houses, tying loads, and in agricultural activities. This essential knowledge supported daily life and community survival.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_aef710b0_q",
+   "label_rw": "Ubwubatsi bw'ibigega n'ububiko bw'imyaka mu Rwanda rwo hambe",
+   "label_en": "Traditional Rwandan granary construction and grain storage",
+   "patterns_en": [
+    "How were traditional granaries constructed in ancient Rwanda?",
+    "What was the purpose of placing granaries on elevated pillars?",
+    "What materials were used to build traditional grain storage structures?"
+   ],
+   "patterns_rw": [
+    "Ni gute ibigega by'imyaka byubakwaga mu Rwanda rwo hambere?",
+    "Ni iki cyari kigamijwe mu gushyira ibigega ku nkingi?",
+    "Ni izihe nkoresho zifashishwaga mu kubaka ibigega by'imyaka?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abaturage bubakaga ibigega by'imyaka bimeze nk'ubutara cyangwa se ibigega by'ibyondo n'ibiti kugira ngo barinde umusaruro ubuhehere n'ibimonyo. Ibi bigega byashyirwaga ku nkingi zidasanzwe kugira ngo imbeba zitagera ku myaka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, people built granaries resembling small huts or structures made of clay and wood to protect harvests from moisture and pests. These granaries were usually placed on elevated wooden pillars to prevent rodents from reaching the stored grains.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_423498c4_q",
+   "label_rw": "Ubwubatsi bw'ingo n'inzitiro mu Rwanda rwo hambere",
+   "label_en": "Traditional Rwandan homestead fortification and fencing",
+   "patterns_en": [
+    "What materials were used to fence homesteads in traditional Rwanda?",
+    "What were the main purposes of traditional homestead construction?",
+    "What did the fencing of homesteads protect against?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyakoreshwaga mu kuzitira ingo mu Rwanda rwo hambere?",
+    "Ni izihe ntego zari ziteganijwe mu kubaka ingo za kera?",
+    "Mbese ubwubatsi bw'ingo bwarindaga iki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, ingo z'abaturage zari zizitiriwe inkuta z'ibiti n'ibyatsi kugira ngo zirindwe abanzi n'inyamaswa z'inkazi. Ibi bikoresho byakoreshwaga byavanwaga mu bidukikije. Ubwubatsi bw'urugo bwari bufite akamaro k'umutekano n'isuku.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, homesteads were usually enclosed with wooden fences and grass walls to protect against enemies and wild animals. The materials used were gathered locally from the surrounding environment. Homestead construction served important security and hygiene purposes.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
   }
  ],
  "knowledge": [
@@ -21333,6 +21429,86 @@
    ],
    "auto": true,
    "taught": "2026-12-04"
+  },
+  {
+   "id": "ai16_3c631fbe",
+   "category": "rwanda",
+   "title_rw": "Gukuramo amarange mu bimera mu Rwanda rwo hambere",
+   "title_en": "Traditional Rwandan dye extraction from plants",
+   "summary_rw": "Abanyarwanda bo hambere bakoreshaga ibimera bitandukanye kugira ngo babone amarange yo gusiga ku bidage, ibiseke, cyangwa imyenda. Bakoreshaga amababi, imizi, n'igikonko cy'ibiti runaka. Ibi byatumaga babona amabara y'umukara, umutuku n'umuhondo. Ubu buryo bw'umwimerere bwagaragaraga mu buhanzi bwo kuboha no gushushanya.",
+   "summary_en": "Historically, Rwandans used various plants to extract dyes for decorating baskets, pottery, or textiles. They utilized leaves, roots, and tree barks to obtain natural colors like black, red, and yellow. This traditional method was essential in indigenous arts such as basketry and decoration.",
+   "keywords": [
+    "amarange",
+    "ibimera",
+    "umuco",
+    "ubuhanzi",
+    "dyes",
+    "plants",
+    "culture",
+    "art"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_a0f449f0",
+   "category": "rwanda",
+   "title_rw": "Umuco wo kuboha imigozi mu Rwanda",
+   "title_en": "Traditional rope-making in Rwanda",
+   "summary_rw": "Mu Rwanda rwo hambere, abantu babohaga imigozi bakoresheje ibiti n'ibyatsi bitandukanye. Iyi migozi yakoreshwaga mu kubaka amazu, guhamba imizigo no mu mirimo y'ubuhinzi. Byari ubumenyi bw'ingenzi bufasha mu buzima bwa buri munsi no mu mibereho y'abaturage.",
+   "summary_en": "In traditional Rwanda, people made ropes using various local plants and tree barks. These ropes were commonly used for constructing houses, tying loads, and in agricultural activities. This essential knowledge supported daily life and community survival.",
+   "keywords": [
+    "imigozi",
+    "ropes",
+    "umuco",
+    "culture",
+    "ubumenyi",
+    "knowledge",
+    "rwanda",
+    "rw'hambere"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_aef710b0",
+   "category": "rwanda",
+   "title_rw": "Ubwubatsi bw'ibigega n'ububiko bw'imyaka mu Rwanda rwo hambere",
+   "title_en": "Traditional Rwandan granary construction and grain storage",
+   "summary_rw": "Mu Rwanda rwo hambere, abaturage bubakaga ibigega by'imyaka bimeze nk'ubutara cyangwa se ibigega by'ibyondo n'ibiti kugira ngo barinde umusaruro ubuhehere n'ibimonyo. Ibi bigega byashyirwaga ku nkingi zidasanzwe kugira ngo imbeba zitagera ku myaka.",
+   "summary_en": "In traditional Rwanda, people built granaries resembling small huts or structures made of clay and wood to protect harvests from moisture and pests. These granaries were usually placed on elevated wooden pillars to prevent rodents from reaching the stored grains.",
+   "keywords": [
+    "ikigega",
+    "ububiko",
+    "imyaka",
+    "umusaruro",
+    "granary",
+    "storage",
+    "harvest",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_423498c4",
+   "category": "rwanda",
+   "title_rw": "Ubwubatsi bw'ingo n'inzitiro mu Rwanda rwo hambere",
+   "title_en": "Traditional Rwandan homestead fortification and fencing",
+   "summary_rw": "Mu Rwanda rwo hambere, ingo z'abaturage zari zizitiriwe inkuta z'ibiti n'ibyatsi kugira ngo zirindwe abanzi n'inyamaswa z'inkazi. Ibi bikoresho byakoreshwaga byavanwaga mu bidukikije. Ubwubatsi bw'urugo bwari bufite akamaro k'umutekano n'isuku.",
+   "summary_en": "In traditional Rwanda, homesteads were usually enclosed with wooden fences and grass walls to protect against enemies and wild animals. The materials used were gathered locally from the surrounding environment. Homestead construction served important security and hygiene purposes.",
+   "keywords": [
+    "urugo",
+    "inzitiro",
+    "umutekano",
+    "amateka",
+    "homestead",
+    "fencing",
+    "security",
+    "history"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
   }
  ]
 }
