@@ -11785,6 +11785,126 @@
    ],
    "auto": true,
    "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_6df2907a_q",
+   "label_rw": "Imiterere y'Insinga za Mudasobwa",
+   "label_en": "Network Topologies",
+   "patterns_en": [
+    "What is a network topology?",
+    "What are the most common types of network topologies?",
+    "How do different network topologies compare to each other?"
+   ],
+   "patterns_rw": [
+    "Imiterere y'insinga za mudasobwa ni iki?",
+    "Ni ayahe moko y'imiterere ya resezo azwi cyane?",
+    "Buri bwoko bw'imiterere ya resezo butandukanira he n'ubundi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imiterere y'insinga za mudasobwa yerekana uburyo mudasobwa ziteranye cyangwa zihuza muri resezo. Hariho amoko atandukanye nka star, bus, na ring. Buri bwoko bufite uburyo bukoramo, ubukomeze, n'ibiza byabwo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Network topology refers to how devices and cables are arranged in a computer network. Common types include star, bus, and ring topologies. Each layout has its own method of functioning, reliability, and specific costs.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_16d8f045_q",
+   "label_rw": "ASCII n'Amakode y'Inyuguti",
+   "label_en": "ASCII and Character Encoding",
+   "patterns_en": [
+    "What does ASCII stand for?",
+    "How do computers use ASCII?",
+    "Why are character encodings important?"
+   ],
+   "patterns_rw": [
+    "ASCII bisobanura iki?",
+    "Ni gute mudasaswa zikoresha ASCII?",
+    "Kuki amakode y'inyuguti ari ingenzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "ASCII ni uburyo bukoreshwa na mudasaswa kugira ngo zihindure inyuguti n'ibimenyetso mu mibare. Buri nyuguti ihura n'umubare wihariye. Ibi bifasha mudasaswa kumvikana no kubika amakuru. Ubundi buryo bwinshi bwaje nyuma bukoresha ASCII n'izindi ndimi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "ASCII is a standard character encoding system used by computers to represent text as numbers. Each letter or symbol corresponds to a specific numerical value. This helps computers store and process text data. Many modern encoding systems are built to be compatible with ASCII.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_a14d44bb_q",
+   "label_rw": "Gutunganya Ububiko bw'Amakuru",
+   "label_en": "Relational Database Normalization",
+   "patterns_en": [
+    "What is the purpose of database normalization?",
+    "How does database normalization improve efficiency?",
+    "Why are tables used in relational databases?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma gutunganya ububiko bw'amakuru bikenerwa?",
+    "Gutunganya ububiko bw'amakuru bifasha mu ki?",
+    "Ni gute amakuru ategurwa muri database?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gutunganya ububiko bw'amakuru bwa Relational ni uburyo bwo gutunganya amakuru mu byiciro byitwa tables kugira ngo wirinde gusubiramo amakuru no kunonosora imikorere. Ibi bifasha mu kubungabunga ubuziranenge bw'amakuru mu buryo bwizewe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Relational database normalization is the process of organizing data into tables to reduce redundancy and improve data integrity. This helps maintain data consistency efficiently.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_ce9ead16_q",
+   "label_rw": "Porogaramufatizo ya BIOS na UEFI",
+   "label_en": "BIOS and UEFI Firmware",
+   "patterns_en": [
+    "What is BIOS and UEFI?",
+    "What are the advantages of UEFI over BIOS?",
+    "When does UEFI firmware run?"
+   ],
+   "patterns_rw": [
+    "BIOS na UEFI ni iki?",
+    "Ni iki cyiza hagati ya BIOS na UEFI?",
+    "Porogaramufatizo ya UEFI ikora ryari?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "BIOS na UEFI ni porogaramufatizo zifatizo zitangiza mudasandwa mbere yuko sisitemu y'imikorere itangira. UEFI ni ubwoko bushya bwihuta kandi bufite umutekano uruta uwa BIOS ya kera. Zombi zigenzura ibikoresho by'imbere nka RAM na disiki ikomeye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "BIOS and UEFI are essential firmware types that initialize a computer before the operating system starts. UEFI is a newer standard that is faster and more secure than legacy BIOS. Both check internal hardware components like RAM and hard drives during boot.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_4b29a321_q",
+   "label_rw": "Porotokole yo gutanga Aderesi za IP mu buryo bwikora",
+   "label_en": "Dynamic Host Configuration Protocol",
+   "patterns_en": [
+    "What does DHCP stand for?",
+    "How does the DHCP protocol work?",
+    "Why is DHCP important for a network?"
+   ],
+   "patterns_rw": [
+    "DHCP bisobanura iki?",
+    "Porotokole ya DHCP ikora ite?",
+    "Kuki DHCP ari ingenzi kuri neteworki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "DHCP ni porotokole ikoreshwa kuri interineti kugira ngo iha mudasoboka n'ibindi bikoresho aderesi za IP mu buryo bwikora. Ifasha ibikoresho guhuza na neteworki bitabaye ngombwa ko umuntu ayishyiramo n'intoki.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "DHCP is a network protocol that automatically assigns IP addresses and other network configuration parameters to devices. It allows devices to communicate on a network without manual setup.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
   }
  ],
  "knowledge": [
@@ -21506,6 +21626,104 @@
     "fencing",
     "security",
     "history"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_6df2907a",
+   "category": "technology",
+   "title_rw": "Imiterere y'Insinga za Mudasobwa",
+   "title_en": "Network Topologies",
+   "summary_rw": "Imiterere y'insinga za mudasobwa yerekana uburyo mudasobwa ziteranye cyangwa zihuza muri resezo. Hariho amoko atandukanye nka star, bus, na ring. Buri bwoko bufite uburyo bukoramo, ubukomeze, n'ibiza byabwo.",
+   "summary_en": "Network topology refers to how devices and cables are arranged in a computer network. Common types include star, bus, and ring topologies. Each layout has its own method of functioning, reliability, and specific costs.",
+   "keywords": [
+    "network",
+    "topology",
+    "resezo",
+    "mudasobwa",
+    "star",
+    "bus",
+    "ring",
+    "insinga"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_16d8f045",
+   "category": "technology",
+   "title_rw": "ASCII n'Amakode y'Inyuguti",
+   "title_en": "ASCII and Character Encoding",
+   "summary_rw": "ASCII ni uburyo bukoreshwa na mudasaswa kugira ngo zihindure inyuguti n'ibimenyetso mu mibare. Buri nyuguti ihura n'umubare wihariye. Ibi bifasha mudasaswa kumvikana no kubika amakuru. Ubundi buryo bwinshi bwaje nyuma bukoresha ASCII n'izindi ndimi.",
+   "summary_en": "ASCII is a standard character encoding system used by computers to represent text as numbers. Each letter or symbol corresponds to a specific numerical value. This helps computers store and process text data. Many modern encoding systems are built to be compatible with ASCII.",
+   "keywords": [
+    "ascii",
+    "amakode",
+    "inyuguti",
+    "mudasaswa",
+    "encoding",
+    "characters",
+    "computers",
+    "text"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_a14d44bb",
+   "category": "technology",
+   "title_rw": "Gutunganya Ububiko bw'Amakuru",
+   "title_en": "Relational Database Normalization",
+   "summary_rw": "Gutunganya ububiko bw'amakuru bwa Relational ni uburyo bwo gutunganya amakuru mu byiciro byitwa tables kugira ngo wirinde gusubiramo amakuru no kunonosora imikorere. Ibi bifasha mu kubungabunga ubuziranenge bw'amakuru mu buryo bwizewe.",
+   "summary_en": "Relational database normalization is the process of organizing data into tables to reduce redundancy and improve data integrity. This helps maintain data consistency efficiently.",
+   "keywords": [
+    "database",
+    "ububiko",
+    "amakuru",
+    "normalization",
+    "gutunganya",
+    "tables",
+    "ibyiciro",
+    "technology"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_ce9ead16",
+   "category": "technology",
+   "title_rw": "Porogaramufatizo ya BIOS na UEFI",
+   "title_en": "BIOS and UEFI Firmware",
+   "summary_rw": "BIOS na UEFI ni porogaramufatizo zifatizo zitangiza mudasandwa mbere yuko sisitemu y'imikorere itangira. UEFI ni ubwoko bushya bwihuta kandi bufite umutekano uruta uwa BIOS ya kera. Zombi zigenzura ibikoresho by'imbere nka RAM na disiki ikomeye.",
+   "summary_en": "BIOS and UEFI are essential firmware types that initialize a computer before the operating system starts. UEFI is a newer standard that is faster and more secure than legacy BIOS. Both check internal hardware components like RAM and hard drives during boot.",
+   "keywords": [
+    "bios",
+    "uefi",
+    "porogaramufatizo",
+    "firmware",
+    "mudasandwa",
+    "computer",
+    "ubutasi"
+   ],
+   "auto": true,
+   "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_4b29a321",
+   "category": "technology",
+   "title_rw": "Porotokole yo gutanga Aderesi za IP mu buryo bwikora",
+   "title_en": "Dynamic Host Configuration Protocol",
+   "summary_rw": "DHCP ni porotokole ikoreshwa kuri interineti kugira ngo iha mudasoboka n'ibindi bikoresho aderesi za IP mu buryo bwikora. Ifasha ibikoresho guhuza na neteworki bitabaye ngombwa ko umuntu ayishyiramo n'intoki.",
+   "summary_en": "DHCP is a network protocol that automatically assigns IP addresses and other network configuration parameters to devices. It allows devices to communicate on a network without manual setup.",
+   "keywords": [
+    "dhcp",
+    "ip address",
+    "network",
+    "interineti",
+    "mudasoboka",
+    "protocol",
+    "porotokole"
    ],
    "auto": true,
    "taught": "2026-12-05"
