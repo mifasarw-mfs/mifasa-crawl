@@ -1,6 +1,6 @@
 {
  "day": "2026-12-01",
- "count": 113,
+ "count": 114,
  "articles": [
   {
    "id": "crawl_876yuv",
@@ -342,6 +342,26 @@
    "title_en": "Tech Life",
    "summary_en": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
    "share_id": "MN202612_jz7zlqz998"
+  },
+  {
+   "id": "crawl_drub6j",
+   "title": "Tech Life",
+   "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_americas?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_americas?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T20:30:00.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg",
+   "title_en": "Tech Life",
+   "summary_en": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+   "share_id": "MN202612_drub6jkl15"
   },
   {
    "id": "crawl_xyx8ds",
@@ -2291,5 +2311,5 @@
    "share_id": "MN202612_k2wrvjftq5"
   }
  ],
- "updated": "2026-12-02T07:11:10.593Z"
+ "updated": "2026-12-05T09:29:00.359Z"
 }
