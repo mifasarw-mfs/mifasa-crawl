@@ -1,6 +1,6 @@
 {
  "day": "2026-12-04",
- "count": 118,
+ "count": 121,
  "articles": [
   {
    "id": "crawl_myifls",
@@ -41,6 +41,26 @@
    "title_en": "Bradford beat seventh-tier Wimborne to book third-round spot",
    "summary_en": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
    "share_id": "MN202612_1kenp6m10nw"
+  },
+  {
+   "id": "crawl_az7cv9",
+   "title": "Why are Cubans scavenging for goods on a beach?",
+   "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+   "link": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T23:00:13.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b773/live/34928b50-f038-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b773/live/34928b50-f038-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Why are Cubans scavenging for goods on a beach?",
+   "summary_en": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+   "share_id": "MN202612_az7cv93zyb"
   },
   {
    "id": "crawl_1vm7ryk",
@@ -1065,6 +1085,26 @@
    "share_id": "MN202612_1lx709azwq4"
   },
   {
+   "id": "crawl_noau9v",
+   "title": "What we know about deadly accident at Russian nuclear centre",
+   "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+   "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:19:25.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "What we know about deadly accident at Russian nuclear centre",
+   "summary_en": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+   "share_id": "MN202612_noau9v7hcx"
+  },
+  {
    "id": "crawl_aw25uu",
    "title": "Kagame Challenges Local Leaders to Break Cycle of Poor Service Delivery",
    "summary": "President Paul Kagame has challenged newly elected local government leaders to abandon a culture of repeated failures and raise the standards of service delivery, saying lasting progress must begin with personal accountability and the ambition to do better. “You should be able to look at your own shortcomings, recognize your weaknesses, and say to yourself: […] The post Kagame Challenges Local…",
@@ -1892,6 +1932,30 @@
    "share_id": "MN202612_pfhhvbaec5"
   },
   {
+   "id": "crawl_19jthf3",
+   "title": "Inkomoko y'imisatsi y'imikorano (peruke) yambarwa n'abacamanza",
+   "summary": "Peruke z’umweru zambarwa n’abacamanza mu rukiko, zadutse mu kinyejana cya 17 mu Bwongereza n’u Bufaransa, aho yari ikimenyetso cy’ububasha, ubuhanga n’icyubahiro mu nkiko. ​Mbere y’uko iba (…)",
+   "link": "https://www.kigalitoday.com/agaseke-ka-weekend/ni-impamo-da/article/inkomoko-y-imisatsi-y-imikorano-peruke-yambarwa-n-abacamanza",
+   "url": "https://www.kigalitoday.com/agaseke-ka-weekend/ni-impamo-da/article/inkomoko-y-imisatsi-y-imikorano-peruke-yambarwa-n-abacamanza",
+   "date": "2026-12-04T07:06:00.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Ni Impamo da!",
+    "Gasana Marcellin",
+    "AKW-043",
+    "AKW-043-MAIN"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-01_at_07.12_54_2_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-01_at_07.12_54_2_.jpg",
+   "title_rw": "Inkomoko y'imisatsi y'imikorano (peruke) yambarwa n'abacamanza",
+   "summary_rw": "Peruke z’umweru zambarwa n’abacamanza mu rukiko, zadutse mu kinyejana cya 17 mu Bwongereza n’u Bufaransa, aho yari ikimenyetso cy’ububasha, ubuhanga n’icyubahiro mu nkiko. ​Mbere y’uko iba (…)",
+   "share_id": "MN202612_19jthf36qod"
+  },
+  {
    "id": "crawl_1eehe1h",
    "title": "Equity Bank Rwanda Launches Emma App Offering Free Transactions and Access to Loans",
    "summary": "Equity Bank Rwanda has officially launched Emma, a new digital account that allows customers to send and receive money, pay for goods and access loans through their mobile phones without transaction charges. The platform is designed to simplify everyday banking while using customers’ account activity to help determine their eligibility for credit. EMMA can be […] The post Equity Bank Rwanda…",
@@ -2422,5 +2486,5 @@
    "share_id": "MN202612_5v6cbkpe66"
   }
  ],
- "updated": "2026-12-05T01:11:07.392Z"
+ "updated": "2026-12-05T09:25:59.564Z"
 }
