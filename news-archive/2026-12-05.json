@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "count": 88,
+ "count": 89,
  "articles": [
   {
    "id": "crawl_1ho8eoa",
@@ -361,6 +361,26 @@
    "title_en": "Chesterfield ease past Cheltenham to progress in the FA Cup",
    "summary_en": "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town.",
    "share_id": "MN202612_omuxb088sa"
+  },
+  {
+   "id": "crawl_17lda8n",
+   "title": "13 goals, stunning comeback & late drama - a Loco game in Highlands",
+   "summary": "The Highland League delivers a thriller for the ages as Inverurie Locos hit back from 5-1 down to win a 13-goal thriller with Forres Mechanics.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T21:06:23.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ef37/live/51e695d0-f0e1-11f1-9e7a-2f3e6e7f1688.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ef37/live/51e695d0-f0e1-11f1-9e7a-2f3e6e7f1688.jpg",
+   "title_en": "13 goals, stunning comeback & late drama - a Loco game in Highlands",
+   "summary_en": "The Highland League delivers a thriller for the ages as Inverurie Locos hit back from 5-1 down to win a 13-goal thriller with Forres Mechanics.",
+   "share_id": "MN202612_17lda8n57n9"
   },
   {
    "id": "crawl_vmsc8g",
@@ -1777,5 +1797,5 @@
    "share_id": "MN202612_13qxir2qf7w"
   }
  ],
- "updated": "2026-12-06T00:13:26.801Z"
+ "updated": "2026-12-06T07:58:13.005Z"
 }
