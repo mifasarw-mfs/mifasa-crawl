@@ -11952,6 +11952,78 @@
    ],
    "auto": true,
    "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_125df49b_q",
+   "label_rw": "Amategeko y'umukino wa Curling n'ingamba zo ku rubura",
+   "label_en": "Curling rules and ice sheet strategy",
+   "patterns_en": [
+    "What is the house in curling?",
+    "How do players guide the stone on the ice?",
+    "What is the main objective of curling?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyitwa inzu muri curling?",
+    "Ni gute abakinnyi bayobora ibuye ku rubura?",
+    "Intego nyamukuru y'umukino wa curling ni iyihe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Curling ni umukino wo ku rubura aho amatsiki abiri yohereza amabuye aremereye mu ntego yitwa inzu. Abakinnyi bakoreraho isuku kugira ngo bagorore inzira y'ibuye. Ingamba zishingiye ku kumenya aho watera ibuye n'uburyo bwo kubuza abo muhanganye amanota.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Curling is an ice sport where two teams slide heavy stones toward a target called the house. Players sweep the ice to adjust the stone's path and speed. Strategy involves precise placement and guarding to block opponents from scoring.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_e22d5cf7_q",
+   "label_rw": "Ibikoresho by'amagare y'imisozi n'umutekano",
+   "label_en": "Mountain biking gear and trail safety",
+   "patterns_en": [
+    "What is essential gear for mountain biking?",
+    "How can a rider stay safe on mountain trails?",
+    "How does someone prevent accidents while biking?"
+   ],
+   "patterns_rw": [
+    "Ni ibihe bikoresho by'ingenzi mu kugendesha igare ry'imisozi?",
+    "Ni iki cyatuma umunyonzi agira umutekano mu nzira y'imisozi?",
+    "Ni gute umuntu yirinda impanuka igihe ari kuigare?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gukoresha igare ry'imisozi bisaba kwambara ingofero irinda umutwe n'ibindi bikoresho by'ubwirinzi. Mu nzira, abanyonzi bagomba kwitonda, kwakira abandi bakoresha inzira, no gutwara bitewe n'ubushobozi bwabo kugira ngo birindeimpanuka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Mountain biking requires wearing a helmet and protective gear. On the trail, riders should remain cautious, yield to other trail users, and ride within their ability to prevent accidents.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_983401b7_q",
+   "label_rw": "Ibikoresho byo kunyerera ku rubura",
+   "label_en": "Snowboarding equipment",
+   "patterns_en": [
+    "What equipment is needed for snowboarding?",
+    "How do riders maintain balance on snow?",
+    "Where is snowboarding usually practiced?"
+   ],
+   "patterns_rw": [
+    "Ni ibikoresho ki bikenewe mu kunyerera ku rubura?",
+    "Ni gute umukinnyi agumana uburinganire ku rubura?",
+    "Ese kunyerera ku rubura bikorerwa he?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kunyerera ku rubura bisaba urubaho rwa snowboard n'inkweto zihariye. Abakinnyi bagomba kugumana uburinganire kugira ngo bagende neza ku manza z'imisozi ifite urubura.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Snowboarding requires a snowboard and specialized boots. Riders must maintain balance to move smoothly down snow-covered mountain slopes.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
   }
  ],
  "knowledge": [
@@ -21814,6 +21886,66 @@
    ],
    "auto": true,
    "taught": "2026-12-05"
+  },
+  {
+   "id": "ai16_125df49b",
+   "category": "sports",
+   "title_rw": "Amategeko y'umukino wa Curling n'ingamba zo ku rubura",
+   "title_en": "Curling rules and ice sheet strategy",
+   "summary_rw": "Curling ni umukino wo ku rubura aho amatsiki abiri yohereza amabuye aremereye mu ntego yitwa inzu. Abakinnyi bakoreraho isuku kugira ngo bagorore inzira y'ibuye. Ingamba zishingiye ku kumenya aho watera ibuye n'uburyo bwo kubuza abo muhanganye amanota.",
+   "summary_en": "Curling is an ice sport where two teams slide heavy stones toward a target called the house. Players sweep the ice to adjust the stone's path and speed. Strategy involves precise placement and guarding to block opponents from scoring.",
+   "keywords": [
+    "curling",
+    "urubura",
+    "ibuye",
+    "intego",
+    "ice",
+    "stone",
+    "strategy",
+    "amasiganwa"
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_e22d5cf7",
+   "category": "sports",
+   "title_rw": "Ibikoresho by'amagare y'imisozi n'umutekano",
+   "title_en": "Mountain biking gear and trail safety",
+   "summary_rw": "Gukoresha igare ry'imisozi bisaba kwambara ingofero irinda umutwe n'ibindi bikoresho by'ubwirinzi. Mu nzira, abanyonzi bagomba kwitonda, kwakira abandi bakoresha inzira, no gutwara bitewe n'ubushobozi bwabo kugira ngo birindeimpanuka.",
+   "summary_en": "Mountain biking requires wearing a helmet and protective gear. On the trail, riders should remain cautious, yield to other trail users, and ride within their ability to prevent accidents.",
+   "keywords": [
+    "igare",
+    "imisozi",
+    "ingofero",
+    "umutekano",
+    "bike",
+    "mountain",
+    "helmet",
+    "safety"
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_983401b7",
+   "category": "sports",
+   "title_rw": "Ibikoresho byo kunyerera ku rubura",
+   "title_en": "Snowboarding equipment",
+   "summary_rw": "Kunyerera ku rubura bisaba urubaho rwa snowboard n'inkweto zihariye. Abakinnyi bagomba kugumana uburinganire kugira ngo bagende neza ku manza z'imisozi ifite urubura.",
+   "summary_en": "Snowboarding requires a snowboard and specialized boots. Riders must maintain balance to move smoothly down snow-covered mountain slopes.",
+   "keywords": [
+    "urubura",
+    "snowboard",
+    "uburinganire",
+    "imisozi",
+    "inkweto",
+    "snow",
+    "balance",
+    "sports"
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
   }
  ]
 }
