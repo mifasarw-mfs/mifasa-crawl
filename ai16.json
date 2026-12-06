@@ -12024,6 +12024,102 @@
    ],
    "auto": true,
    "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_32559908_q",
+   "label_rw": "Polinomike muri Matematika",
+   "label_en": "Polynomials in Mathematics",
+   "patterns_en": [
+    "What is a polynomial in mathematics?",
+    "How are polynomials added together?",
+    "What determines the degree of a polynomial?"
+   ],
+   "patterns_rw": [
+    "Ni iki kitwa polinomike muri siyansi?",
+    "Ni gute hateranywa polinomike?",
+    "Polinomike zigira izihe ndangagaciro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Polinomike ni imibare igizwe n'ibipimo n'imibare yegeranyijwe hifashishijwe guteranya, gukuramo no kugwiza. Ibigize polinomike bitwa ingingo. Igipimo cyayo kinini ni cyo kigaragaza ireme ryayo. Polinomike zikoreshwa cyane mu bumenyi bwa siyansi no mu mibare.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A polynomial is a mathematical expression consisting of variables and coefficients, combined using addition, subtraction, and multiplication. The parts of a polynomial are called terms. Its highest degree determines its overall order. Polynomials are widely used in various fields of science and mathematics.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_f31f1a34_q",
+   "label_rw": "Urukurikirane n'Imikarago",
+   "label_en": "Sequences and Series",
+   "patterns_en": [
+    "What is a sequence?",
+    "How does a series differ from a sequence?",
+    "How are these concepts used in math?"
+   ],
+   "patterns_rw": [
+    "Urukurikirane ni iki?",
+    "Imikarago itandukaniye ite n'urukurikirane?",
+    "Ese imibare ikoreshwa ite mu murikarago?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Urukurikirane ni urutonde rw'imibare ikurikira gahunda runaka. Umukarago ni umuteranyo w'ibice bigize urukurikirane. Izi nyigisho zifashishwa mu mibare mu gusesengura ubwiyongere n'imibare itagira iherezo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A sequence is an ordered list of numbers following a specific pattern. A series is usually the sum of the terms in a sequence. These mathematical concepts are used to analyze growth patterns and infinite sums.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_d1ed70cd_q",
+   "label_rw": "Intangiriro ya Trigonometrie",
+   "label_en": "Introduction to Trigonometry",
+   "patterns_en": [
+    "What is trigonometry?",
+    "What are the main functions used in trigonometry?",
+    "What does trigonometry study?"
+   ],
+   "patterns_rw": [
+    "Trigonometrie ni iki?",
+    "Ni izihe mibare y'ingenzi ikoreshwa muri trigonometrie?",
+    "Trigonometrie yiga ku ki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Trigonometrie ni ishami rya matemáticas ryiga ku ihuriro ry'inguni n'impande z'amasano. Cyane cyane yibanda ku masano y'impande z'urukiramende. Imibare y'ingenzi ikoreshwa irimo sine, cosine na tangent.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Trigonometry is a branch of mathematics that studies relationships between side lengths and angles of triangles. It focuses primarily on right-angled triangles. Key functions used include sine, cosine, and tangent.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_2966a876_q",
+   "label_rw": "Imbibi muri Kalkulusu",
+   "label_en": "Limits in Calculus",
+   "patterns_en": [
+    "What is a limit in mathematics?",
+    "Why are limits used in calculus?",
+    "Can limits be calculated easily?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyo kwitonderwa ku bibi?",
+    "Imbibi zikoreshwa iki muri kalkulusu?",
+    "Ese imbibi zishobora kubarwa?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imbibi zifasha kumenya uko indangagaciro y'imibare yitwara iyo impinduragaciro yegereje ikintu runaka. Ni yo shingiro rya Kalkulusu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Limits describe the behavior of a function's output as the input approaches a specific value. They form the foundation of calculus.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
   }
  ],
  "knowledge": [
@@ -21943,6 +22039,83 @@
     "snow",
     "balance",
     "sports"
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_32559908",
+   "category": "math",
+   "title_rw": "Polinomike muri Matematika",
+   "title_en": "Polynomials in Mathematics",
+   "summary_rw": "Polinomike ni imibare igizwe n'ibipimo n'imibare yegeranyijwe hifashishijwe guteranya, gukuramo no kugwiza. Ibigize polinomike bitwa ingingo. Igipimo cyayo kinini ni cyo kigaragaza ireme ryayo. Polinomike zikoreshwa cyane mu bumenyi bwa siyansi no mu mibare.",
+   "summary_en": "A polynomial is a mathematical expression consisting of variables and coefficients, combined using addition, subtraction, and multiplication. The parts of a polynomial are called terms. Its highest degree determines its overall order. Polynomials are widely used in various fields of science and mathematics.",
+   "keywords": [
+    "polinomike",
+    "polynomial",
+    "imibare",
+    "math",
+    "ingingo",
+    "terms",
+    "igipimo",
+    "degree"
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_f31f1a34",
+   "category": "math",
+   "title_rw": "Urukurikirane n'Imikarago",
+   "title_en": "Sequences and Series",
+   "summary_rw": "Urukurikirane ni urutonde rw'imibare ikurikira gahunda runaka. Umukarago ni umuteranyo w'ibice bigize urukurikirane. Izi nyigisho zifashishwa mu mibare mu gusesengura ubwiyongere n'imibare itagira iherezo.",
+   "summary_en": "A sequence is an ordered list of numbers following a specific pattern. A series is usually the sum of the terms in a sequence. These mathematical concepts are used to analyze growth patterns and infinite sums.",
+   "keywords": [
+    "urukurikirane",
+    "sequence",
+    "imikarago",
+    "series",
+    "imibare",
+    "math",
+    "gahunda"
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_d1ed70cd",
+   "category": "math",
+   "title_rw": "Intangiriro ya Trigonometrie",
+   "title_en": "Introduction to Trigonometry",
+   "summary_rw": "Trigonometrie ni ishami rya matemáticas ryiga ku ihuriro ry'inguni n'impande z'amasano. Cyane cyane yibanda ku masano y'impande z'urukiramende. Imibare y'ingenzi ikoreshwa irimo sine, cosine na tangent.",
+   "summary_en": "Trigonometry is a branch of mathematics that studies relationships between side lengths and angles of triangles. It focuses primarily on right-angled triangles. Key functions used include sine, cosine, and tangent.",
+   "keywords": [
+    "trigonometry",
+    "trigonometrie",
+    "math",
+    "ibiharuro",
+    "angle",
+    "inguni",
+    "triangle",
+    "amasano"
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_2966a876",
+   "category": "math",
+   "title_rw": "Imbibi muri Kalkulusu",
+   "title_en": "Limits in Calculus",
+   "summary_rw": "Imbibi zifasha kumenya uko indangagaciro y'imibare yitwara iyo impinduragaciro yegereje ikintu runaka. Ni yo shingiro rya Kalkulusu.",
+   "summary_en": "Limits describe the behavior of a function's output as the input approaches a specific value. They form the foundation of calculus.",
+   "keywords": [
+    "imbibi",
+    "limits",
+    "kalkulusu",
+    "calculus",
+    "imibare",
+    "math"
    ],
    "auto": true,
    "taught": "2026-12-06"
