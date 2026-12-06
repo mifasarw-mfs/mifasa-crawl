@@ -12120,6 +12120,78 @@
    ],
    "auto": true,
    "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_d1dae521_q",
+   "label_rw": "Ububaji n'ishushanya ry'imbaho mu Rwanda",
+   "label_en": "Traditional Rwandan Woodcarving and Carpentry",
+   "patterns_en": [
+    "What wooden items were made in traditional Rwanda?",
+    "What was the purpose of traditional woodworking in Rwanda?",
+    "How did artisans select wood for their crafts?"
+   ],
+   "patterns_rw": [
+    "Ni ibihe bikoresho byakorwaga mu mbaho mu Rwanda rwo hambere?",
+    "Ni iki cyari kigamijwe mu bubaji bwa gakondo mu Rwanda?",
+    "Ni gute ababaji batoranyaga ibiti byo gukoresha?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ububaji mu Rwanda rwo hambere bwari ubugeni bukomeye bwifashishwaga mu gukora ibikoresho byo mu rugo nk'intebe, imbehe n'ingoma. Ababaji b'abahanga bakoreshaga ibiti byatoranyijwe neza bagakora ibintu bifite akamaro kanini ndetse n'ubwiza bushingiye ku muco nyarwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional woodcarving and carpentry in ancient Rwanda were important crafts used to make household items such as stools, wooden bowls, and drums. Skilled artisans carefully selected local wood to create functional objects deeply rooted in Rwandan culture.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_dd16deb6_q",
+   "label_rw": "Uburyo bwa Kinyarwanda bwo Kuresha Amafi",
+   "label_en": "Rwandan Traditional Fishing Methods",
+   "patterns_en": [
+    "What were the traditional methods of fishing in Rwanda?",
+    "What tools were used for fishing in the past?",
+    "How important was fishing to ancient Rwandan communities?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bwa kera bwo kuresha amafi mu Rwanda?",
+    "Ni ibikoresho iki byakoreshwaga mu kuresha amafi?",
+    "Ese kuresha amafi byari bifitiye akahe kamaro umuryango?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Abanyarwanda bo hambere bakoreshaga uburyo bwihariye mu kuresha amafi mu biyaga n'inzuzi. Bakoreshaga ubwato bw'ibiti, insinga zikoze mu ruhu cyangwa ibiti by'imigozi, n'imisire yagenewe gufata amafi manini n'mato. Ibi bikoresho byari bifitiye akamaro kadasanzwe imiryango yatuye hafi y'amazi mu kubona amafunguro.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Historically, Rwandans used specific methods to catch fish in lakes and rivers. They used wooden boats, lines made from natural fibers, and various traps designed to catch different types of fish. These techniques were essential for providing food to communities living near water bodies.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_b2c75518_q",
+   "label_rw": "Gutunganya impu n'uburyo bwo kuzikoramo ibikoresho",
+   "label_en": "Traditional Rwandan Leatherworking and Hide Preparation",
+   "patterns_en": [
+    "What materials were used to prepare hides in traditional Rwanda?",
+    "What kind of items were made from leather?",
+    "What was the significance of cattle hides in Rwandan culture?"
+   ],
+   "patterns_rw": [
+    "Ni ibiki byifashishwaga mu gutunganya impu mu Rwanda rwo hambere?",
+    "Ni ibihe bikoresho byakorwaga mu mpu?",
+    "Uruhu rw'inka rwari rufite akahe kamaro mu mico nyarwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, gutunganya impu byari umwuga ukomeye wakoreshwaga mu gukora imyenda, ibirago, n'ibindi bikoresho by'ingenzi. Impu z'inka cyangwa izindi nyamaswa zabanzaga gushishwa, zigakandwa, zikamya ku zuba, maze zigakorwamo ibikoresho by'uruhu bifite akamaro kanini mu buzima bwa buri munsi no mu bwami.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, hide preparation was an important craft used to make clothing, mats, and other essential items. Cattle or other animal skins were scraped, treated, dried in the sun, and then crafted into leather goods that played a major role in daily life and royal culture.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
   }
  ],
  "knowledge": [
@@ -22116,6 +22188,65 @@
     "calculus",
     "imibare",
     "math"
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_d1dae521",
+   "category": "culture",
+   "title_rw": "Ububaji n'ishushanya ry'imbaho mu Rwanda",
+   "title_en": "Traditional Rwandan Woodcarving and Carpentry",
+   "summary_rw": "Ububaji mu Rwanda rwo hambere bwari ubugeni bukomeye bwifashishwaga mu gukora ibikoresho byo mu rugo nk'intebe, imbehe n'ingoma. Ababaji b'abahanga bakoreshaga ibiti byatoranyijwe neza bagakora ibintu bifite akamaro kanini ndetse n'ubwiza bushingiye ku muco nyarwanda.",
+   "summary_en": "Traditional woodcarving and carpentry in ancient Rwanda were important crafts used to make household items such as stools, wooden bowls, and drums. Skilled artisans carefully selected local wood to create functional objects deeply rooted in Rwandan culture.",
+   "keywords": [
+    "ububaji",
+    "woodcarving",
+    "umuco",
+    "culture",
+    "ubugeni",
+    "crafts",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_dd16deb6",
+   "category": "culture",
+   "title_rw": "Uburyo bwa Kinyarwanda bwo Kuresha Amafi",
+   "title_en": "Rwandan Traditional Fishing Methods",
+   "summary_rw": "Abanyarwanda bo hambere bakoreshaga uburyo bwihariye mu kuresha amafi mu biyaga n'inzuzi. Bakoreshaga ubwato bw'ibiti, insinga zikoze mu ruhu cyangwa ibiti by'imigozi, n'imisire yagenewe gufata amafi manini n'mato. Ibi bikoresho byari bifitiye akamaro kadasanzwe imiryango yatuye hafi y'amazi mu kubona amafunguro.",
+   "summary_en": "Historically, Rwandans used specific methods to catch fish in lakes and rivers. They used wooden boats, lines made from natural fibers, and various traps designed to catch different types of fish. These techniques were essential for providing food to communities living near water bodies.",
+   "keywords": [
+    "amafi",
+    "ubwato",
+    "kuresha",
+    "umuco",
+    "amazi",
+    "fish",
+    "fishing",
+    "culture"
+   ],
+   "auto": true,
+   "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_b2c75518",
+   "category": "culture",
+   "title_rw": "Gutunganya impu n'uburyo bwo kuzikoramo ibikoresho",
+   "title_en": "Traditional Rwandan Leatherworking and Hide Preparation",
+   "summary_rw": "Mu Rwanda rwo hambere, gutunganya impu byari umwuga ukomeye wakoreshwaga mu gukora imyenda, ibirago, n'ibindi bikoresho by'ingenzi. Impu z'inka cyangwa izindi nyamaswa zabanzaga gushishwa, zigakandwa, zikamya ku zuba, maze zigakorwamo ibikoresho by'uruhu bifite akamaro kanini mu buzima bwa buri munsi no mu bwami.",
+   "summary_en": "In traditional Rwanda, hide preparation was an important craft used to make clothing, mats, and other essential items. Cattle or other animal skins were scraped, treated, dried in the sun, and then crafted into leather goods that played a major role in daily life and royal culture.",
+   "keywords": [
+    "impu",
+    "uruhu",
+    "umuco",
+    "ubugeni",
+    "rwanda",
+    "leather",
+    "culture",
+    "crafts"
    ],
    "auto": true,
    "taught": "2026-12-06"
