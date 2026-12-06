@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "count": 89,
+ "count": 90,
  "articles": [
   {
    "id": "crawl_1ho8eoa",
@@ -81,6 +81,26 @@
    "title_en": "'No other team has our spirit' - Andrews on Man City draw",
    "summary_en": "Brentford manager Keith Andrews believes his side showed a \"never say die\" attitude after a late equaliser earned them a point at home against Manchester City.",
    "share_id": "MN202612_otflalswrv"
+  },
+  {
+   "id": "crawl_y5skor",
+   "title": "The Pakistani dramas winning fans in India – despite the divide",
+   "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+   "link": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T23:02:49.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/213e/live/a73c4f80-ef91-11f1-8334-f50350eb67fe.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/213e/live/a73c4f80-ef91-11f1-8334-f50350eb67fe.png",
+   "title_en": "The Pakistani dramas winning fans in India – despite the divide",
+   "summary_en": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+   "share_id": "MN202612_y5skorlh5l"
   },
   {
    "id": "crawl_1d2aw2",
@@ -1797,5 +1817,5 @@
    "share_id": "MN202612_13qxir2qf7w"
   }
  ],
- "updated": "2026-12-06T07:58:13.005Z"
+ "updated": "2026-12-06T16:32:21.421Z"
 }
