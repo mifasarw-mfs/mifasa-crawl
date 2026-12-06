@@ -1,7 +1,27 @@
 {
  "day": "2026-12-06",
- "count": 39,
+ "count": 42,
  "articles": [
+  {
+   "id": "crawl_8fq40i",
+   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T16:08:49.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4233/live/053047a0-f194-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4233/live/053047a0-f194-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "summary_en": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+   "share_id": "MN202612_8fq40ij0hc"
+  },
   {
    "id": "crawl_42cqq9",
    "title": "FRN Rebels Push Government Troops Out Of Bitale, South Kivu",
@@ -102,6 +122,26 @@
    "title_en": "All you need to know about 2027 Women's World Cup",
    "summary_en": "Our Ask Me Anything team take a look at everything you need to know for the 2027 Women's World Cup.",
    "share_id": "MN202612_86uc16lmyw"
+  },
+  {
+   "id": "crawl_l5iu5d",
+   "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+   "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+   "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T14:08:35.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+   "summary_en": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+   "share_id": "MN202612_l5iu5dbqm7"
   },
   {
    "id": "crawl_8xdb9z",
@@ -242,6 +282,26 @@
    "title_en": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
    "summary_en": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
    "share_id": "MN202612_yrfi8p8epj"
+  },
+  {
+   "id": "crawl_q0vrd3",
+   "title": "British runner 'stable' after Colombia crash",
+   "summary": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+   "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T10:48:06.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "British runner 'stable' after Colombia crash",
+   "summary_en": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+   "share_id": "MN202612_q0vrd3ontx"
   },
   {
    "id": "crawl_l3wpdy",
@@ -795,5 +855,5 @@
    "share_id": "MN202612_aqz9ins5zh"
   }
  ],
- "updated": "2026-12-06T16:32:21.420Z"
+ "updated": "2026-12-06T16:50:39.815Z"
 }
