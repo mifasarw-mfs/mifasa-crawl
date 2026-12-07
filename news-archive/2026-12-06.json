@@ -1,6 +1,6 @@
 {
  "day": "2026-12-06",
- "count": 81,
+ "count": 83,
  "articles": [
   {
    "id": "crawl_3th72k",
@@ -1110,6 +1110,26 @@
    "share_id": "MN202612_l3wpdynz1g"
   },
   {
+   "id": "crawl_xtlm96",
+   "title": "Tongue ruled out of South Africa tour",
+   "summary": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T10:00:36.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b42d/live/47d42410-f157-11f1-bd3b-e523f043f3c5.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b42d/live/47d42410-f157-11f1-bd3b-e523f043f3c5.jpg",
+   "title_en": "Tongue ruled out of South Africa tour",
+   "summary_en": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
+   "share_id": "MN202612_xtlm968v7s"
+  },
+  {
    "id": "crawl_106trfg",
    "title": "Gideon Moi Building Strategic Diplomatic Muscle",
    "summary": "Gideon Moi the leader of one of Kenya’s oldest political party, Kenya African National Union (KANU) is quietly strategising on building a diplomatic muscle as he looks forward to reviving political influence. On the sidelines of the 2026 International Democracy Union Forum in Washington, DC, Moi held discussions with UK Conservative Party International Secretary Priti […] The post Gideon Moi…",
@@ -1129,6 +1149,26 @@
    "title_en": "Gideon Moi Building Strategic Diplomatic Muscle",
    "summary_en": "Gideon Moi the leader of one of Kenya’s oldest political party, Kenya African National Union (KANU) is quietly strategising on building a diplomatic muscle as he looks forward to reviving political influence. On the sidelines of the 2026 International Democracy Union Forum in Washington, DC, Moi held discussions with UK Conservative Party International Secretary Priti […] The post Gideon Moi…",
    "share_id": "MN202612_106trfgpxoa"
+  },
+  {
+   "id": "crawl_1ilqg5t",
+   "title": "Who has qualified for 2027 Women's World Cup?",
+   "summary": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T09:32:50.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2300/live/aa4095e0-f0f1-11f1-a065-f15d1b0c867b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2300/live/aa4095e0-f0f1-11f1-a065-f15d1b0c867b.jpg",
+   "title_en": "Who has qualified for 2027 Women's World Cup?",
+   "summary_en": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
+   "share_id": "MN202612_1ilqg5tidkf"
   },
   {
    "id": "crawl_1hq9j90",
@@ -1640,5 +1680,5 @@
    "share_id": "MN202612_aqz9ins5zh"
   }
  ],
- "updated": "2026-12-07T03:52:46.664Z"
+ "updated": "2026-12-07T14:19:54.935Z"
 }

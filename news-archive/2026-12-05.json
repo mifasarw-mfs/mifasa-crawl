@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "count": 90,
+ "count": 92,
  "articles": [
   {
    "id": "crawl_1ho8eoa",
@@ -141,6 +141,26 @@
    "title_en": "Chaos, confusion and a game that nearly didn't happen",
    "summary_en": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
    "share_id": "MN202612_w4rjwpjhbb"
+  },
+  {
+   "id": "crawl_1kjp3ju",
+   "title": "Stand-in Kopylov beats Adesanya with two days' notice",
+   "summary": "Roman Kopylov beats former middleweight champion Israel Adesanya after two days' notice by unanimous decision at UFC Saudi Arabia.",
+   "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cq99ejkkm1y9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cq99ejkkm1y9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T22:48:44.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/461d/live/a6badb70-f0fa-11f1-b7f6-516d1600dd8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/461d/live/a6badb70-f0fa-11f1-b7f6-516d1600dd8b.jpg",
+   "title_en": "Stand-in Kopylov beats Adesanya with two days' notice",
+   "summary_en": "Roman Kopylov beats former middleweight champion Israel Adesanya after two days' notice by unanimous decision at UFC Saudi Arabia.",
+   "share_id": "MN202612_1kjp3ju7qmw"
   },
   {
    "id": "crawl_umf76i",
@@ -1114,6 +1134,29 @@
    "share_id": "MN202612_1hgfxxkt8h2"
   },
   {
+   "id": "crawl_flg698",
+   "title": "Abashoferi babiri bafashaga OMS mu kurwanya Ebola muri RDC bishwe barashwe",
+   "summary": "Abashoferi babiri bakoraga mu bikorwa byo gutwara ibikoresho byifashishwaga n’Ishami ry’Umuryango w’Abibumbye ryita ku Buzima (OMS/WHO) mu guhangana n’icyorezo cya Ebola muri Repubulika Iharanira (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/abashoferi-babiri-bafashaga-oms-mu-kurwanya-ebola-muri-rdc-bishwe-barashwe",
+   "url": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/abashoferi-babiri-bafashaga-oms-mu-kurwanya-ebola-muri-rdc-bishwe-barashwe",
+   "date": "2026-12-05T11:54:00.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu mahanga",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-06_at_12.32_13.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-06_at_12.32_13.jpg",
+   "title_rw": "Abashoferi babiri bafashaga OMS mu kurwanya Ebola muri RDC bishwe barashwe",
+   "summary_rw": "Abashoferi babiri bakoraga mu bikorwa byo gutwara ibikoresho byifashishwaga n’Ishami ry’Umuryango w’Abibumbye ryita ku Buzima (OMS/WHO) mu guhangana n’icyorezo cya Ebola muri Repubulika Iharanira (…)",
+   "share_id": "MN202612_flg698m5je"
+  },
+  {
    "id": "crawl_1mfj2ra",
    "title": "Burn extends Newcastle deal until summer of 2028",
    "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
@@ -1817,5 +1860,5 @@
    "share_id": "MN202612_13qxir2qf7w"
   }
  ],
- "updated": "2026-12-06T16:32:21.421Z"
+ "updated": "2026-12-07T14:19:54.937Z"
 }
