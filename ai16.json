@@ -12192,6 +12192,30 @@
    ],
    "auto": true,
    "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_21438a2b_q",
+   "label_rw": "Imiterere y'urugo rwa Kinyarwanda rwa kera",
+   "label_en": "Traditional Rwandan homestead layout",
+   "patterns_en": [
+    "How was a traditional Rwandan homestead structured?",
+    "Where was the cattle kraal located in the traditional homestead?",
+    "What was used to enclose the traditional homestead?"
+   ],
+   "patterns_rw": [
+    "Urugo rwa kinyarwanda rwari ruteye rute?",
+    "Ni hehe hantu inka zashyirwaga mu rugo rwa kera?",
+    "Ni iki cyakoreshwaga mu gukomeza urugo rwa kera?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwa kera, urugo rwubatswe mu buryo bw'umuzingi. Ahagati habaga ikigo cy'inka. Amazu y'abantu n'ububiko byari bikikije aho inka ziba. Urugo rwari ruzengurutse n'urugo rw'ibiti cyangwa ibihuru kugira ngo rurinzwe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, homesteads were usually built in a circular pattern. The cattle kraal was located in the center. Human dwellings and storage huts surrounded the livestock area. The entire compound was enclosed by a fence made of wood or bushes for protection.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-07"
   }
  ],
  "knowledge": [
@@ -22250,6 +22274,26 @@
    ],
    "auto": true,
    "taught": "2026-12-06"
+  },
+  {
+   "id": "ai16_21438a2b",
+   "category": "rwanda",
+   "title_rw": "Imiterere y'urugo rwa Kinyarwanda rwa kera",
+   "title_en": "Traditional Rwandan homestead layout",
+   "summary_rw": "Mu Rwanda rwa kera, urugo rwubatswe mu buryo bw'umuzingi. Ahagati habaga ikigo cy'inka. Amazu y'abantu n'ububiko byari bikikije aho inka ziba. Urugo rwari ruzengurutse n'urugo rw'ibiti cyangwa ibihuru kugira ngo rurinzwe.",
+   "summary_en": "In traditional Rwanda, homesteads were usually built in a circular pattern. The cattle kraal was located in the center. Human dwellings and storage huts surrounded the livestock area. The entire compound was enclosed by a fence made of wood or bushes for protection.",
+   "keywords": [
+    "urugo",
+    "homestead",
+    "inka",
+    "cattle",
+    "umuco",
+    "culture",
+    "amateka",
+    "history"
+   ],
+   "auto": true,
+   "taught": "2026-12-07"
   }
  ]
 }
