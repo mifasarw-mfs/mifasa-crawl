@@ -1,7 +1,27 @@
 {
  "day": "2026-12-07",
- "count": 14,
+ "count": 15,
  "articles": [
+  {
+   "id": "crawl_2n3hkd",
+   "title": "Eisenkot avuga ko yiteguriye gushinga reta nshasha ya Israel",
+   "summary": "Gadi Eisenkot, umukuru w'abatavuga rumwe na reta muri Israel, avuga ko yiteguriye gushinga reta nshasha, intambwe imwegereza gusubirira Benjamin Netanyahu mu mabanga y'umushikiranganji wa mbere.",
+   "link": "https://www.bbc.co.uk/gahuza/live/c6jeq4l001jxt?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/gahuza/live/c6jeq4l001jxt?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T04:24:45.112Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be64/live/d0118450-f1f0-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be64/live/d0118450-f1f0-11f1-a094-5fdc692f3e33.jpg",
+   "title_rw": "Eisenkot avuga ko yiteguriye gushinga reta nshasha ya Israel",
+   "summary_rw": "Gadi Eisenkot, umukuru w'abatavuga rumwe na reta muri Israel, avuga ko yiteguriye gushinga reta nshasha, intambwe imwegereza gusubirira Benjamin Netanyahu mu mabanga y'umushikiranganji wa mbere.",
+   "share_id": "MN202612_2n3hkd04nf"
+  },
   {
    "id": "crawl_vbsrnn",
    "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
@@ -283,5 +303,5 @@
    "share_id": "MN202612_1rebmtpkwbv"
   }
  ],
- "updated": "2026-12-07T03:52:46.663Z"
+ "updated": "2026-12-07T04:26:05.403Z"
 }
