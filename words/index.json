@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-07T15:58:01.534Z",
+ "updated": "2026-12-08T04:48:30.153Z",
  "letters": {
   "a": {
-   "words": 1015,
+   "words": 1017,
    "defined": 210
   },
   "b": {
-   "words": 1102,
+   "words": 1121,
    "defined": 149
   },
   "c": {
-   "words": 897,
+   "words": 902,
    "defined": 282
   },
   "d": {
-   "words": 561,
+   "words": 567,
    "defined": 190
   },
   "e": {
-   "words": 446,
+   "words": 452,
    "defined": 149
   },
   "f": {
-   "words": 468,
+   "words": 472,
    "defined": 192
   },
   "g": {
-   "words": 446,
+   "words": 448,
    "defined": 76
   },
   "h": {
-   "words": 386,
+   "words": 388,
    "defined": 125
   },
   "i": {
-   "words": 949,
+   "words": 961,
    "defined": 102
   },
   "j": {
-   "words": 102,
+   "words": 104,
    "defined": 19
   },
   "k": {
-   "words": 407,
+   "words": 408,
    "defined": 22
   },
   "l": {
-   "words": 309,
+   "words": 310,
    "defined": 116
   },
   "m": {
-   "words": 638,
+   "words": 641,
    "defined": 140
   },
   "n": {
-   "words": 328,
+   "words": 333,
    "defined": 49
   },
   "o": {
-   "words": 208,
+   "words": 212,
    "defined": 70
   },
   "p": {
-   "words": 670,
+   "words": 673,
    "defined": 226
   },
   "q": {
@@ -70,19 +70,19 @@
    "defined": 11
   },
   "r": {
-   "words": 811,
+   "words": 820,
    "defined": 192
   },
   "s": {
-   "words": 1011,
+   "words": 1021,
    "defined": 312
   },
   "t": {
-   "words": 528,
+   "words": 532,
    "defined": 120
   },
   "u": {
-   "words": 557,
+   "words": 562,
    "defined": 26
   },
   "v": {
@@ -90,7 +90,7 @@
    "defined": 35
   },
   "w": {
-   "words": 337,
+   "words": 341,
    "defined": 74
   },
   "x": {
@@ -98,14 +98,14 @@
    "defined": 0
   },
   "y": {
-   "words": 333,
+   "words": 337,
    "defined": 12
   },
   "z": {
-   "words": 121,
+   "words": 124,
    "defined": 3
   }
  },
- "total": 12814,
+ "total": 12930,
  "defined": 2902
 }
