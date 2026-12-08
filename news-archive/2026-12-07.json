@@ -1,6 +1,6 @@
 {
  "day": "2026-12-07",
- "count": 100,
+ "count": 104,
  "articles": [
   {
    "id": "crawl_x95ol2",
@@ -41,6 +41,26 @@
    "title_en": "VAR dominates narrative in cup final dress rehearsal",
    "summary_en": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
    "share_id": "MN202612_iifkw57iar"
+  },
+  {
+   "id": "crawl_1v2dyol",
+   "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
+   "summary": "Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the \"black carpet\".",
+   "link": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T23:30:17.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dee5/live/ed5463b0-f28c-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dee5/live/ed5463b0-f28c-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
+   "summary_en": "Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the \"black carpet\".",
+   "share_id": "MN202612_1v2dyol6v5f"
   },
   {
    "id": "crawl_jj5q45",
@@ -183,6 +203,26 @@
    "share_id": "MN202612_1avq4tpj1aj"
   },
   {
+   "id": "crawl_1eprkwp",
+   "title": "West Indies legend Walsh appointed Zimbabwe coach",
+   "summary": "Zimbabwe appoint West Indies legend Courtney Walsh as head coach of their men's national team.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T22:21:01.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6eff/live/35867950-f28a-11f1-8165-b54a730d8d42.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6eff/live/35867950-f28a-11f1-8165-b54a730d8d42.png",
+   "title_en": "West Indies legend Walsh appointed Zimbabwe coach",
+   "summary_en": "Zimbabwe appoint West Indies legend Courtney Walsh as head coach of their men's national team.",
+   "share_id": "MN202612_1eprkwpetvb"
+  },
+  {
    "id": "crawl_pgul9x",
    "title": "Ubuhamya bukomeye! Richard Ngendahayo yavuze uko Yesu yamwiyeretse",
    "summary": "Ubuhamya bukomeye! Richard Ngendahayo yavuze uko Yesu yamwiyeretse",
@@ -265,6 +305,26 @@
    "title_en": "Football Daily",
    "summary_en": "Joe Hart, Andros Townsend, Rory Smith & Alistair Bruce Ball reflect on the weekend.",
    "share_id": "MN202612_gi8tad1xsz"
+  },
+  {
+   "id": "crawl_jmne41",
+   "title": "Snubs and surprises from this year's Golden Globe nominations",
+   "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
+   "link": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T21:19:41.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07e9/live/524ee6e0-f289-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07e9/live/524ee6e0-f289-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Snubs and surprises from this year's Golden Globe nominations",
+   "summary_en": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
+   "share_id": "MN202612_jmne41k173"
   },
   {
    "id": "crawl_kk4ygw",
@@ -460,6 +520,26 @@
    "title_rw": "Minisitiri ushinzwe Ibikorwa by'Ubutabazi, yakiriye Ambasaderi w'u Bufaransa mu Rwanda",
    "summary_rw": "Minisitiri ushinzwe ibikorwa by’Ubutabazi mu Rwanda (MINEMA), Maj. Gen. (Rtd) Albert Murasira, yakiriye Ambasaderi w’u Bufaransa mu Rwanda, Aurélie Royet-Gounin, wamusuye mu rwego rwo kugira ngo (…)",
    "share_id": "MN202612_9gx461ll13"
+  },
+  {
+   "id": "crawl_rydffc",
+   "title": "Israel is on the verge of a new government. What next?",
+   "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T19:41:02.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f751/live/f4e601e0-f261-11f1-96a0-edd3735fea89.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f751/live/f4e601e0-f261-11f1-96a0-edd3735fea89.jpg",
+   "title_en": "Israel is on the verge of a new government. What next?",
+   "summary_en": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+   "share_id": "MN202612_rydffc6bw6"
   },
   {
    "id": "crawl_n1pbzd",
@@ -2048,5 +2128,5 @@
    "share_id": "MN202612_1qojyqpyym7"
   }
  ],
- "updated": "2026-12-08T03:39:53.280Z"
+ "updated": "2026-12-08T14:54:42.452Z"
 }

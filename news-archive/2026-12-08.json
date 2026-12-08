@@ -1,7 +1,862 @@
 {
  "day": "2026-12-08",
- "count": 8,
+ "count": 54,
  "articles": [
+  {
+   "id": "crawl_1ebs1yv",
+   "title": "Lauren Laverne to step down as Desert Island Discs host",
+   "summary": "After eight years as presenter, she is due to host her last edition on 20 December.",
+   "link": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T14:49:39.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82a7/live/7e7ff800-f313-11f1-88b9-059a8c8889e3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82a7/live/7e7ff800-f313-11f1-88b9-059a8c8889e3.jpg",
+   "title_en": "Lauren Laverne to step down as Desert Island Discs host",
+   "summary_en": "After eight years as presenter, she is due to host her last edition on 20 December.",
+   "share_id": "MN202612_1ebs1yvkyfp"
+  },
+  {
+   "id": "crawl_c8bg4v",
+   "title": "TRNSMT organisers axe Scotland's biggest music festival",
+   "summary": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
+   "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T14:34:49.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75ea/live/b78e35a0-f311-11f1-88b9-059a8c8889e3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75ea/live/b78e35a0-f311-11f1-88b9-059a8c8889e3.jpg",
+   "title_en": "TRNSMT organisers axe Scotland's biggest music festival",
+   "summary_en": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
+   "share_id": "MN202612_c8bg4v4clp"
+  },
+  {
+   "id": "crawl_nlz9gb",
+   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T14:10:15.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "summary_en": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
+   "share_id": "MN202612_nlz9gbs5x5"
+  },
+  {
+   "id": "crawl_1u5u146",
+   "title": "Far right takes power in German state for first time since World War Two",
+   "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T13:44:12.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a558/live/8bf7bcc0-f309-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a558/live/8bf7bcc0-f309-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Far right takes power in German state for first time since World War Two",
+   "summary_en": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+   "share_id": "MN202612_1u5u146mxl0"
+  },
+  {
+   "id": "crawl_1sit8nu",
+   "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+   "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T13:37:16.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg",
+   "title_en": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+   "summary_en": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+   "share_id": "MN202612_1sit8num54o"
+  },
+  {
+   "id": "crawl_2q85q5",
+   "title": "Kenya: Urukiko rwatesheje agaciro amasezerano ya Amerika mu by'ubuzima",
+   "summary": "Aya masezerano yasinywe hagati ya Kenya na Leta Zunze Ubumwe za Amerika mu mwaka ushize, aho Kenya yabaye igihugu cya mbere cyinjijwe muri gahunda y'ubuzima ya Perezida Donald Trump izwi nka \"America First\", nyuma y'iseswa ry'ikigo USAID.",
+   "link": "https://www.bbc.com/gahuza/articles/ck7924127eqgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/ck7924127eqgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T13:35:29.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46ad/live/4a88dc80-f307-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46ad/live/4a88dc80-f307-11f1-a094-5fdc692f3e33.jpg",
+   "title_rw": "Kenya: Urukiko rwatesheje agaciro amasezerano ya Amerika mu by'ubuzima",
+   "summary_rw": "Aya masezerano yasinywe hagati ya Kenya na Leta Zunze Ubumwe za Amerika mu mwaka ushize, aho Kenya yabaye igihugu cya mbere cyinjijwe muri gahunda y'ubuzima ya Perezida Donald Trump izwi nka \"America First\", nyuma y'iseswa ry'ikigo USAID.",
+   "share_id": "MN202612_2q85q55463"
+  },
+  {
+   "id": "crawl_bwbhj4",
+   "title": "Man Utd fan group rules out protest before Leipzig game",
+   "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T13:07:35.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg",
+   "title_en": "Man Utd fan group rules out protest before Leipzig game",
+   "summary_en": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+   "share_id": "MN202612_bwbhj47gwu"
+  },
+  {
+   "id": "crawl_176i3tg",
+   "title": "Ikoti rya Michael Jackson ryagurishijwe asaga Miliyari 19 Frw mu cyamunara",
+   "summary": "Ikoti ry’uruhu ry’ibara ritukura n’umukara umuririmbyi w’icyamamare Michael Jackson yambaye mu mashusho y’indirimbo ye yamenyekanye nka \"Thriller\", ryagurishijwe miliyoni 13.3 z’amadolari ya (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/ikoti-rya-michael-jackson-ryagurishijwe-asaga-miliyari-19-frw-mu-cyamunara",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/ikoti-rya-michael-jackson-ryagurishijwe-asaga-miliyari-19-frw-mu-cyamunara",
+   "date": "2026-12-08T12:59:53.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-08_at_14.44_09_1_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-08_at_14.44_09_1_.jpg",
+   "title_rw": "Ikoti rya Michael Jackson ryagurishijwe asaga Miliyari 19 Frw mu cyamunara",
+   "summary_rw": "Ikoti ry’uruhu ry’ibara ritukura n’umukara umuririmbyi w’icyamamare Michael Jackson yambaye mu mashusho y’indirimbo ye yamenyekanye nka \"Thriller\", ryagurishijwe miliyoni 13.3 z’amadolari ya (…)",
+   "share_id": "MN202612_176i3tgvd2q"
+  },
+  {
+   "id": "crawl_1yl3u1f",
+   "title": "Football's hidden climate costs - could clubs go out of business?",
+   "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T12:54:30.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0dcc/live/b237d190-f264-11f1-96a0-edd3735fea89.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0dcc/live/b237d190-f264-11f1-96a0-edd3735fea89.jpg",
+   "title_en": "Football's hidden climate costs - could clubs go out of business?",
+   "summary_en": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
+   "share_id": "MN202612_1yl3u1fvrg1"
+  },
+  {
+   "id": "crawl_nwkoj8",
+   "title": "Tories pledge to scrap stamp duty on shares for most companies",
+   "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T12:40:14.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg",
+   "title_en": "Tories pledge to scrap stamp duty on shares for most companies",
+   "summary_en": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+   "share_id": "MN202612_nwkoj8dl02"
+  },
+  {
+   "id": "crawl_fasghq",
+   "title": "Household levy being considered for BBC funding, minister confirms",
+   "summary": "The culture secretary says the only funding options ruled out were \"full-scale commercialisation\" or through general taxation.",
+   "link": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T12:39:40.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95f4/live/f5ff5880-f30e-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95f4/live/f5ff5880-f30e-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Household levy being considered for BBC funding, minister confirms",
+   "summary_en": "The culture secretary says the only funding options ruled out were \"full-scale commercialisation\" or through general taxation.",
+   "share_id": "MN202612_fasghqlcyk"
+  },
+  {
+   "id": "crawl_1forgrp",
+   "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+   "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+   "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T12:34:08.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+   "title_en": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+   "summary_en": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+   "share_id": "MN202612_1forgrpkd8j"
+  },
+  {
+   "id": "crawl_1ryz6rb",
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T12:18:11.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+   "title_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "summary_en": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+   "share_id": "MN202612_1ryz6rbs385"
+  },
+  {
+   "id": "crawl_142qe93",
+   "title": "Ruhamyambuga Paul wayoboye Rayon Sports yitabye Imana",
+   "summary": "Ruhamyambuga Paul, umwe mu bayobozi bagize amateka y’ikipe ya Rayon Sports, yitabye Imana azize uburwayi, inkuru ibabaje ku muryango we, inshuti ze ndetse n’abakunzi b’iyi kipe izwi nka Gikundiro. (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/ruhamyambuga-paul-wayoboye-rayon-sports-yitabye-imana",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/ruhamyambuga-paul-wayoboye-rayon-sports-yitabye-imana",
+   "date": "2026-12-08T12:09:12.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-08_at_09.38_17_1_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-08_at_09.38_17_1_.jpg",
+   "title_rw": "Ruhamyambuga Paul wayoboye Rayon Sports yitabye Imana",
+   "summary_rw": "Ruhamyambuga Paul, umwe mu bayobozi bagize amateka y’ikipe ya Rayon Sports, yitabye Imana azize uburwayi, inkuru ibabaje ku muryango we, inshuti ze ndetse n’abakunzi b’iyi kipe izwi nka Gikundiro. (…)",
+   "share_id": "MN202612_142qe9371mt"
+  },
+  {
+   "id": "crawl_1fwjn8g",
+   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+   "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T11:35:44.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
+   "title_en": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+   "summary_en": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+   "share_id": "MN202612_1fwjn8gcjpa"
+  },
+  {
+   "id": "crawl_152d17j",
+   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T11:15:45.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
+   "title_en": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "summary_en": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+   "share_id": "MN202612_152d17j5xod"
+  },
+  {
+   "id": "crawl_1d9ccms",
+   "title": "India to release bulk whisky held in trade tariff row",
+   "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T11:13:22.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
+   "title_en": "India to release bulk whisky held in trade tariff row",
+   "summary_en": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+   "share_id": "MN202612_1d9ccms593m"
+  },
+  {
+   "id": "crawl_lslopk",
+   "title": "'Serious concerns' over drone factory expansion plans",
+   "summary": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T11:07:32.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0840/live/60810de0-f272-11f1-bd79-bb64d71299ee.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0840/live/60810de0-f272-11f1-bd79-bb64d71299ee.jpg",
+   "title_en": "'Serious concerns' over drone factory expansion plans",
+   "summary_en": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
+   "share_id": "MN202612_lslopkel6e"
+  },
+  {
+   "id": "crawl_zfct6d",
+   "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+   "summary": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T11:01:45.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f516/live/32c85180-ece9-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f516/live/32c85180-ece9-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+   "summary_en": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
+   "share_id": "MN202612_zfct6d4qkz"
+  },
+  {
+   "id": "crawl_a5r66m",
+   "title": "Farmer developed gangrene and died after 'unacceptable' treatment delay",
+   "summary": "\"Unacceptable\" delays meant it took days for Richard Japheth to be transferred to a specialist centre.",
+   "link": "https://www.bbc.co.uk/news/articles/c699e5j19k55o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c699e5j19k55o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T10:56:09.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b65d/live/2935f4e0-f2f4-11f1-9540-23dedee026a3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b65d/live/2935f4e0-f2f4-11f1-9540-23dedee026a3.jpg",
+   "title_en": "Farmer developed gangrene and died after 'unacceptable' treatment delay",
+   "summary_en": "\"Unacceptable\" delays meant it took days for Richard Japheth to be transferred to a specialist centre.",
+   "share_id": "MN202612_a5r66mk2ng"
+  },
+  {
+   "id": "crawl_1io5tw0",
+   "title": "Northampton name ex-York boss Maynard as manager",
+   "summary": "Northampton Town appoint former York City boss Stuart Maynard as their new manager.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmx2rvle5nvgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx2rvle5nvgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T10:48:43.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af4b/live/4cabb100-f24d-11f1-9dd6-fbf6818d6ef3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af4b/live/4cabb100-f24d-11f1-9dd6-fbf6818d6ef3.jpg",
+   "title_en": "Northampton name ex-York boss Maynard as manager",
+   "summary_en": "Northampton Town appoint former York City boss Stuart Maynard as their new manager.",
+   "share_id": "MN202612_1io5tw0xram"
+  },
+  {
+   "id": "crawl_dx3jeu",
+   "title": "Ikoranabuhanga rishingiye ku byogajuru rigiye gufasha u Rwanda kunoza kuhira imyaka",
+   "summary": "Ikigo cy’u Rwanda gishinzwe iby’isanzure (Rwanda Space Agency) ku bufatanye n’Ikigo cy’Abafaransa gishinzwe iterambere (AFD), kuri uyu wa Kabiri tariki 08 Ukuboza 2026, cyamuritse ndetse no (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/ikoranabuhanga-rishingiye-ku-byogajuru-rigiye-gufasha-u-rwanda-kunoza-kuhira-imyaka",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/ikoranabuhanga-rishingiye-ku-byogajuru-rigiye-gufasha-u-rwanda-kunoza-kuhira-imyaka",
+   "date": "2026-12-08T10:48:15.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-08_at_11.36_50.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-08_at_11.36_50.jpg",
+   "title_rw": "Ikoranabuhanga rishingiye ku byogajuru rigiye gufasha u Rwanda kunoza kuhira imyaka",
+   "summary_rw": "Ikigo cy’u Rwanda gishinzwe iby’isanzure (Rwanda Space Agency) ku bufatanye n’Ikigo cy’Abafaransa gishinzwe iterambere (AFD), kuri uyu wa Kabiri tariki 08 Ukuboza 2026, cyamuritse ndetse no (…)",
+   "share_id": "MN202612_dx3jeud8mc"
+  },
+  {
+   "id": "crawl_10htn2z",
+   "title": "Muhanga: Abaturage barasabwa guhindura imyumvire ku kamaro ka siporo",
+   "summary": "Umuyobozi w’Akarere ka Muhanga Niyonshuti Gerald, arasaba abatuye Akarere muri rusange, guhindura imyumvire bakajya bitabira siporo, kuko ari urukingo rw’indwara zitandura. Yabitangarije mu (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/Muhanga-Abaturage-barasabwa-guhindura-imyumvire-ku-kamaro-ka-siporo",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/Muhanga-Abaturage-barasabwa-guhindura-imyumvire-ku-kamaro-ka-siporo",
+   "date": "2026-12-08T10:32:14.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ephrem Murindabigwi"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-08_at_14.22_08_1_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-08_at_14.22_08_1_.jpg",
+   "title_rw": "Muhanga: Abaturage barasabwa guhindura imyumvire ku kamaro ka siporo",
+   "summary_rw": "Umuyobozi w’Akarere ka Muhanga Niyonshuti Gerald, arasaba abatuye Akarere muri rusange, guhindura imyumvire bakajya bitabira siporo, kuko ari urukingo rw’indwara zitandura. Yabitangarije mu (…)",
+   "share_id": "MN202612_10htn2zwo3d"
+  },
+  {
+   "id": "crawl_pm0bwj",
+   "title": "Tracking Rwanda’s AirForce Superiority Ambitions",
+   "summary": "Rwanda has for decades been building it’s AirForce capabilities to modern standards gradually attracting interest and widespread recognition. Lt. Gen. JJ Mupenzi Rwanda’s Air Force Chief of Staff is currently at the 16th China International Aviation and Aerospace Exhibition in Zhuhai. The Rwandan AirForce Chief met his Chinese counterpart, Gen Wang Gang on the sidelines […] The post Tracking…",
+   "link": "https://taarifa.rw/2026/12/08/tracking-rwandas-air-force-superiority-ambitions/",
+   "url": "https://taarifa.rw/2026/12/08/tracking-rwandas-air-force-superiority-ambitions/",
+   "date": "2026-12-08T10:14:50.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "National"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261208-115248.jpg?fit=720%2C509&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261208-115248.jpg?fit=720%2C509&ssl=1",
+   "title_en": "Tracking Rwanda’s AirForce Superiority Ambitions",
+   "summary_en": "Rwanda has for decades been building it’s AirForce capabilities to modern standards gradually attracting interest and widespread recognition. Lt. Gen. JJ Mupenzi Rwanda’s Air Force Chief of Staff is currently at the 16th China International Aviation and Aerospace Exhibition in Zhuhai. The Rwandan AirForce Chief met his Chinese counterpart, Gen Wang Gang on the sidelines […] The post Tracking…",
+   "share_id": "MN202612_pm0bwjt8dd"
+  },
+  {
+   "id": "crawl_2iltoz",
+   "title": "How to follow the Champions League on the BBC",
+   "summary": "The Champions League returns this week, and you can listen to commentary and watch highlights of the best of the action on the BBC.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5yw79e4zgdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c5yw79e4zgdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T09:51:36.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/291a/live/f0a04d80-aac6-11f1-8881-75c1b8a858c8.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/291a/live/f0a04d80-aac6-11f1-8881-75c1b8a858c8.jpg",
+   "title_en": "How to follow the Champions League on the BBC",
+   "summary_en": "The Champions League returns this week, and you can listen to commentary and watch highlights of the best of the action on the BBC.",
+   "share_id": "MN202612_2iltozd4mp"
+  },
+  {
+   "id": "crawl_1vqqoe5",
+   "title": "DRC’s New Diplomatic Doctrine Seeks a “Strong Congo”",
+   "summary": "For the first time, the Democratic Republic of Congo has unveiled it’s diplomatic doctrine providing a reference document defining its foreign policy. The ambitious foreign policy seeks to project what President Felix Tshisekedi describes as a “Strong Congo”. Tshisekedi said during the 13th Diplomatic Conference to that he is dropping a Congo wanted for it’s […] The post DRC’s New Diplomatic…",
+   "link": "https://taarifa.rw/2026/12/08/drcs-new-diplomatic-doctrine-seeks-a-strong-congo/",
+   "url": "https://taarifa.rw/2026/12/08/drcs-new-diplomatic-doctrine-seeks-a-strong-congo/",
+   "date": "2026-12-08T09:47:32.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "DRC Special Edition"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261208-114522.jpg?fit=720%2C441&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261208-114522.jpg?fit=720%2C441&ssl=1",
+   "title_en": "DRC’s New Diplomatic Doctrine Seeks a “Strong Congo”",
+   "summary_en": "For the first time, the Democratic Republic of Congo has unveiled it’s diplomatic doctrine providing a reference document defining its foreign policy. The ambitious foreign policy seeks to project what President Felix Tshisekedi describes as a “Strong Congo”. Tshisekedi said during the 13th Diplomatic Conference to that he is dropping a Congo wanted for it’s […] The post DRC’s New Diplomatic…",
+   "share_id": "MN202612_1vqqoe5chsr"
+  },
+  {
+   "id": "crawl_75dmao",
+   "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+   "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+   "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T09:21:13.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2da/live/39ac9400-f2e5-11f1-9540-23dedee026a3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2da/live/39ac9400-f2e5-11f1-9540-23dedee026a3.jpg",
+   "title_en": "Kenya court declares $2.5bn US health deal unconstitutional",
+   "summary_en": "The court found the Kenyan government in breach of public participation and data protection rules.",
+   "share_id": "MN202612_75dmao6iri"
+  },
+  {
+   "id": "crawl_uoplym",
+   "title": "Tshisekedi Briefs Newly Appointed War Commanders",
+   "summary": "President Felix Tshisekedi of Democratic Republic of Congo seriously wants victory especially in preventing the fall to FRN rebels of Strategically located Uvira City of south Kivu. Details emerging from Palais de la Nation, in Kinshasa indicate that the Commander in chief summoned the newly appointed war Generals to his office on Monday for briefing […] The post Tshisekedi Briefs Newly Appointed…",
+   "link": "https://taarifa.rw/2026/12/08/tshisekedi-briefs-newly-appointed-war-commanders/",
+   "url": "https://taarifa.rw/2026/12/08/tshisekedi-briefs-newly-appointed-war-commanders/",
+   "date": "2026-12-08T09:09:06.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "DRC Special Edition"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261208-105328.jpg?fit=720%2C394&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261208-105328.jpg?fit=720%2C394&ssl=1",
+   "title_en": "Tshisekedi Briefs Newly Appointed War Commanders",
+   "summary_en": "President Felix Tshisekedi of Democratic Republic of Congo seriously wants victory especially in preventing the fall to FRN rebels of Strategically located Uvira City of south Kivu. Details emerging from Palais de la Nation, in Kinshasa indicate that the Commander in chief summoned the newly appointed war Generals to his office on Monday for briefing […] The post Tshisekedi Briefs Newly Appointed…",
+   "share_id": "MN202612_uoplymiifg"
+  },
+  {
+   "id": "crawl_dgxxjr",
+   "title": "NewJeans to return as duo after bruising battle with record label",
+   "summary": "Only two of the original five members will release a new album as NewJeans, the record label Ador said.",
+   "link": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T09:07:06.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0bd/live/3b3ae710-f2e3-11f1-9540-23dedee026a3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0bd/live/3b3ae710-f2e3-11f1-9540-23dedee026a3.jpg",
+   "title_en": "NewJeans to return as duo after bruising battle with record label",
+   "summary_en": "Only two of the original five members will release a new album as NewJeans, the record label Ador said.",
+   "share_id": "MN202612_dgxxjrqu0l"
+  },
+  {
+   "id": "crawl_19o4kqn",
+   "title": "Watch: Rangers go top by beating Hibs amid controversy",
+   "summary": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
+   "link": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T09:04:50.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138e/live/5bc25ba0-f2e6-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138e/live/5bc25ba0-f2e6-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "Watch: Rangers go top by beating Hibs amid controversy",
+   "summary_en": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
+   "share_id": "MN202612_19o4kqnwp0d"
+  },
+  {
+   "id": "crawl_13ckhg0",
+   "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
+   "summary": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T08:59:42.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee8d/live/b85a6c20-ef28-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee8d/live/b85a6c20-ef28-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
+   "summary_en": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
+   "share_id": "MN202612_13ckhg0ceum"
+  },
+  {
+   "id": "crawl_ji98ub",
+   "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+   "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+   "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T08:53:27.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8372/live/f92c34c0-eef8-11f1-a5b4-fff2d6983830.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8372/live/f92c34c0-eef8-11f1-a5b4-fff2d6983830.jpg",
+   "title_en": "We earn $290,000 - how our seesaw marriage has helped our careers",
+   "summary_en": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+   "share_id": "MN202612_ji98ub25b5"
+  },
+  {
+   "id": "crawl_l7nstz",
+   "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
+   "summary": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T08:46:12.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/8b0222e0-f2ed-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/8b0222e0-f2ed-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Is Rodri Barca's missing piece of Champions League jigsaw?",
+   "summary_en": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
+   "share_id": "MN202612_l7nstzfq8l"
+  },
+  {
+   "id": "crawl_17bham",
+   "title": "MPs approve £450m towards Universal UK construction",
+   "summary": "The money will go to the developers once the Bedfordshire theme park opens, the government says.",
+   "link": "https://www.bbc.co.uk/news/articles/cm98xr4gp332o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm98xr4gp332o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T08:40:27.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fb9/live/62f9b2b0-486a-11f0-9f24-97c88ed29f15.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fb9/live/62f9b2b0-486a-11f0-9f24-97c88ed29f15.jpg",
+   "title_en": "MPs approve £450m towards Universal UK construction",
+   "summary_en": "The money will go to the developers once the Bedfordshire theme park opens, the government says.",
+   "share_id": "MN202612_17bham8fqk"
+  },
+  {
+   "id": "crawl_13m9f2a",
+   "title": "Speed merchant Mbaye only getting started at Villa",
+   "summary": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T08:22:28.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7085/live/26e8fa10-f264-11f1-96a0-edd3735fea89.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7085/live/26e8fa10-f264-11f1-96a0-edd3735fea89.jpg",
+   "title_en": "Speed merchant Mbaye only getting started at Villa",
+   "summary_en": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?",
+   "share_id": "MN202612_13m9f2a1cgw"
+  },
+  {
+   "id": "crawl_15hnaxm",
+   "title": "Arsenal midfielder Rice commits to new long-term contract",
+   "summary": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T08:11:06.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0326/live/81362550-f279-11f1-afc8-1fa1277e7603.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0326/live/81362550-f279-11f1-afc8-1fa1277e7603.jpg",
+   "title_en": "Arsenal midfielder Rice commits to new long-term contract",
+   "summary_en": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
+   "share_id": "MN202612_15hnaxmf8c8"
+  },
+  {
+   "id": "crawl_oothyt",
+   "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+   "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T08:09:19.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d3f/live/61945760-f2da-11f1-8a46-a7ae3d829d66.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d3f/live/61945760-f2da-11f1-8a46-a7ae3d829d66.jpg",
+   "title_en": "Zimbabwe brings home remains of 12 ancestors from UK",
+   "summary_en": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+   "share_id": "MN202612_oothytmefn"
+  },
+  {
+   "id": "crawl_a7ppuq",
+   "title": "Messi considering future 'year by year'",
+   "summary": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\".",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T07:22:25.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6292/live/2deef6a0-f2d4-11f1-ab99-9f04c3706548.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6292/live/2deef6a0-f2d4-11f1-ab99-9f04c3706548.jpg",
+   "title_en": "Messi considering future 'year by year'",
+   "summary_en": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\".",
+   "share_id": "MN202612_a7ppuqlp8g"
+  },
+  {
+   "id": "crawl_znuqdn",
+   "title": "Pochettino's attacking tactics need time but early signs impressive",
+   "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T06:50:32.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5beb/live/b45d6f80-f24a-11f1-9dd6-fbf6818d6ef3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5beb/live/b45d6f80-f24a-11f1-9dd6-fbf6818d6ef3.jpg",
+   "title_en": "Pochettino's attacking tactics need time but early signs impressive",
+   "summary_en": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
+   "share_id": "MN202612_znuqdnmns9"
+  },
+  {
+   "id": "crawl_18oia8n",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T06:35:17.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "summary_en": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "share_id": "MN202612_18oia8na7n9"
+  },
+  {
+   "id": "crawl_gt8df1",
+   "title": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
+   "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including a successful appearance on I'm a Celebrity... Get Me Out of Here!",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T06:21:47.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75a2/live/bb2326d0-f24e-11f1-ab47-41c52e61b6df.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75a2/live/bb2326d0-f24e-11f1-ab47-41c52e61b6df.jpg",
+   "title_en": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
+   "summary_en": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including a successful appearance on I'm a Celebrity... Get Me Out of Here!",
+   "share_id": "MN202612_gt8df10atn"
+  },
+  {
+   "id": "crawl_i1eoyp",
+   "title": "Two years after Assad, optimism gives way to realism in Syria",
+   "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T05:53:15.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Two years after Assad, optimism gives way to realism in Syria",
+   "summary_en": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+   "share_id": "MN202612_i1eoyp7lfj"
+  },
   {
    "id": "crawl_3rv2v9",
    "title": "Abbas Araghchi ati: Irani iriteguriye ibiganiro ariko kandi iriteguriye n'intambara",
@@ -42,6 +897,26 @@
    "title_en": "France Slips Into Technical Recession as 0.5% Growth Target Comes Under Pressure",
    "summary_en": "France, the eurozone’s second-largest economy, has slipped into a technical recession after GDP contracted for a second consecutive quarter, putting the government’s 0.5% growth target for 2026 in doubt. The economy contracted by 0.2% in the third quarter, following a 0.2% decline in the first quarter and stagnation in the second quarter, according to France’s […] The post France Slips Into…",
    "share_id": "MN202612_1p9faj267qk"
+  },
+  {
+   "id": "crawl_b9lv0h",
+   "title": "North Koreans told to use app to donate for warships",
+   "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T04:19:33.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+   "title_en": "North Koreans told to use app to donate for warships",
+   "summary_en": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+   "share_id": "MN202612_b9lv0herhb"
   },
   {
    "id": "crawl_vttef",
@@ -87,6 +962,26 @@
    "share_id": "MN202612_e1oekkhb1e"
   },
   {
+   "id": "crawl_zhabd1",
+   "title": "Indigenous deaths in custody jump to record level in Australia",
+   "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+   "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T02:28:45.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5404/live/12f746b0-f2af-11f1-b68f-dbee3135a29e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5404/live/12f746b0-f2af-11f1-b68f-dbee3135a29e.jpg",
+   "title_en": "Indigenous deaths in custody jump to record level in Australia",
+   "summary_en": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+   "share_id": "MN202612_zhabd137tv"
+  },
+  {
    "id": "crawl_1uad4bs",
    "title": "Moment French billionaire is slapped in the face as he arrives at court",
    "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
@@ -127,6 +1022,26 @@
    "share_id": "MN202612_16nyf6hghdj"
   },
   {
+   "id": "crawl_jtf2ev",
+   "title": "More than 10,000 homes built on flood-risk land this year",
+   "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+   "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T01:30:12.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b067/live/d2fd7650-f214-11f1-aa37-a9310bdd8731.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b067/live/d2fd7650-f214-11f1-aa37-a9310bdd8731.png",
+   "title_en": "More than 10,000 homes built on flood-risk land this year",
+   "summary_en": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+   "share_id": "MN202612_jtf2ev7yvp"
+  },
+  {
    "id": "crawl_11lu9g6",
    "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
    "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
@@ -145,6 +1060,26 @@
    "title_en": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
    "summary_en": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
    "share_id": "MN202612_11lu9g6n5x0"
+  },
+  {
+   "id": "crawl_1wst5m3",
+   "title": "How Selena Gomez fell in love with London while filming Only Murders",
+   "summary": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
+   "link": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T01:05:23.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dda7/live/f7930430-f287-11f1-8165-b54a730d8d42.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dda7/live/f7930430-f287-11f1-8165-b54a730d8d42.jpg",
+   "title_en": "How Selena Gomez fell in love with London while filming Only Murders",
+   "summary_en": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
+   "share_id": "MN202612_1wst5m3m22x"
   },
   {
    "id": "crawl_1sm190i",
@@ -167,5 +1102,5 @@
    "share_id": "MN202612_1sm190iu5hc"
   }
  ],
- "updated": "2026-12-08T04:47:33.320Z"
+ "updated": "2026-12-08T14:54:42.451Z"
 }
