@@ -12216,6 +12216,54 @@
    ],
    "auto": true,
    "taught": "2026-12-07"
+  },
+  {
+   "id": "ai16_11999a49_q",
+   "label_rw": "Uburyo bwa Kera bwo Gucukura Umunyu mu Rwanda",
+   "label_en": "Traditional Salt Extraction Methods in Rwanda",
+   "patterns_en": [
+    "What methods were used to extract salt in ancient Rwanda?",
+    "What was traditional salt used for?",
+    "Where was traditional salt obtained from?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bwakoreshwaga mu gukura umunyu mu Rwanda rwo hambere?",
+    "Ese umunyu wa gakondo wakoreshwaga mu ki?",
+    "Ni hehe hakurwaga uyu munyu wa gakondo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abaturage bakoreshaga uburyo bwa gakondo bwo gukura umunyu mu bitaka bifite umunyu cyangwa mu migezi ifite uyu mutungo kamere. Bagombaga kuyunguruza amazi n'umukungugu, bagaca mu nzira yo kubiza kugira ngo babone umunyu wo kurya cyangwa wo guha amatungo. Ubu buryo bwari bufite akamaro kadasanzwe mu mibereho y'abaturage ba mbere.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In ancient Rwanda, people used traditional methods to extract salt from saline soils or mineral-rich water sources. They typically filtered the salted earth or water and boiled the resulting liquid to obtain salt for human consumption and livestock. This method played an essential role in the daily lives of early communities.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-08"
+  },
+  {
+   "id": "ai16_06f296e4_q",
+   "label_rw": "Umuco wo Guhinga Ibitoki mu Rwanda",
+   "label_en": "Traditional Rwandan Banana Farming and Management",
+   "patterns_en": [
+    "Why is banana farming important in Rwanda?",
+    "What methods are used to manage banana plantations?",
+    "What are bananas used for in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma igihingwa cy'ibitoki ari ingenzi mu Rwanda?",
+    "Ni ubuhe buryo bukoreshwa mu kubungabunga imirima y'ibitoki?",
+    "Ese ibitoki bikoreshwa mu ki mu Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ibitoki ni kimwe mu bihingwa by'ingenzi mu Rwanda. Bisaba ubwitonzi mu kubungabunga ubutaka, gukora ibisate, no gusukura imirima hakurweho amababi yumye. Abahinzi bakoresha uburyo gakondo kugira ngo basarure umusaruro mwiza wo kurya no gukora inzoga.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Banana farming is a major agricultural practice in Rwanda. It requires careful soil management, pruning, and clearing dry leaves from the fields. Farmers usually use traditional methods to ensure good yields for food and local beverage production.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-08"
   }
  ],
  "knowledge": [
@@ -22294,6 +22342,46 @@
    ],
    "auto": true,
    "taught": "2026-12-07"
+  },
+  {
+   "id": "ai16_11999a49",
+   "category": "culture",
+   "title_rw": "Uburyo bwa Kera bwo Gucukura Umunyu mu Rwanda",
+   "title_en": "Traditional Salt Extraction Methods in Rwanda",
+   "summary_rw": "Mu Rwanda rwo hambere, abaturage bakoreshaga uburyo bwa gakondo bwo gukura umunyu mu bitaka bifite umunyu cyangwa mu migezi ifite uyu mutungo kamere. Bagombaga kuyunguruza amazi n'umukungugu, bagaca mu nzira yo kubiza kugira ngo babone umunyu wo kurya cyangwa wo guha amatungo. Ubu buryo bwari bufite akamaro kadasanzwe mu mibereho y'abaturage ba mbere.",
+   "summary_en": "In ancient Rwanda, people used traditional methods to extract salt from saline soils or mineral-rich water sources. They typically filtered the salted earth or water and boiled the resulting liquid to obtain salt for human consumption and livestock. This method played an essential role in the daily lives of early communities.",
+   "keywords": [
+    "umunyu",
+    "salt",
+    "gakondo",
+    "traditional",
+    "uburyo",
+    "methods",
+    "rwanda",
+    "ubuzima"
+   ],
+   "auto": true,
+   "taught": "2026-12-08"
+  },
+  {
+   "id": "ai16_06f296e4",
+   "category": "culture",
+   "title_rw": "Umuco wo Guhinga Ibitoki mu Rwanda",
+   "title_en": "Traditional Rwandan Banana Farming and Management",
+   "summary_rw": "Ibitoki ni kimwe mu bihingwa by'ingenzi mu Rwanda. Bisaba ubwitonzi mu kubungabunga ubutaka, gukora ibisate, no gusukura imirima hakurweho amababi yumye. Abahinzi bakoresha uburyo gakondo kugira ngo basarure umusaruro mwiza wo kurya no gukora inzoga.",
+   "summary_en": "Banana farming is a major agricultural practice in Rwanda. It requires careful soil management, pruning, and clearing dry leaves from the fields. Farmers usually use traditional methods to ensure good yields for food and local beverage production.",
+   "keywords": [
+    "ibitoki",
+    "ubuhinzi",
+    "u rwanda",
+    "umuco",
+    "bananas",
+    "farming",
+    "rwanda",
+    "culture"
+   ],
+   "auto": true,
+   "taught": "2026-12-08"
   }
  ]
 }
