@@ -12336,6 +12336,30 @@
    ],
    "auto": true,
    "taught": "2026-12-09"
+  },
+  {
+   "id": "ai16_eab2f22e_q",
+   "label_rw": "Ikibaya Kinini cy'Urusisiro",
+   "label_en": "The Great Rift Valley",
+   "patterns_en": [
+    "Where is the Great Rift Valley located?",
+    "What are the main features of the Great Rift Valley?",
+    "Are there lakes found in the Great Rift Valley?"
+   ],
+   "patterns_rw": [
+    "Ikibaya Kinini cy'Urusisiro giherereye he?",
+    "Ni iki kiranga Ikibaya Kinini cy'Urusisiro?",
+    "Ese muri iki kibaya haboneka ibiyaga?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ikibaya Kinini cy'Urusisiro ni igice kinini cy'ubutaka cyasatse kigacikamo kabiri kuva mu Burasirazuba bwa Afurika kugera muri Aziya y'Iburengerazuba. Iki kibaya gifite ibiyaga byinshi n'imisozi miremire. Gikungahaye ku binyabuzima bitandukanye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Great Rift Valley is a massive geological depression that extends from East Africa to Western Asia. This region contains numerous deep lakes and high mountains. It features a diverse range of wildlife and ecosystems.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-09"
   }
  ],
  "knowledge": [
@@ -22510,6 +22534,26 @@
     "force",
     "umuvuduko",
     "speed"
+   ],
+   "auto": true,
+   "taught": "2026-12-09"
+  },
+  {
+   "id": "ai16_eab2f22e",
+   "category": "world",
+   "title_rw": "Ikibaya Kinini cy'Urusisiro",
+   "title_en": "The Great Rift Valley",
+   "summary_rw": "Ikibaya Kinini cy'Urusisiro ni igice kinini cy'ubutaka cyasatse kigacikamo kabiri kuva mu Burasirazuba bwa Afurika kugera muri Aziya y'Iburengerazuba. Iki kibaya gifite ibiyaga byinshi n'imisozi miremire. Gikungahaye ku binyabuzima bitandukanye.",
+   "summary_en": "The Great Rift Valley is a massive geological depression that extends from East Africa to Western Asia. This region contains numerous deep lakes and high mountains. It features a diverse range of wildlife and ecosystems.",
+   "keywords": [
+    "ikibaya",
+    "urusisiro",
+    "afurika",
+    "ubutaka",
+    "valley",
+    "rift",
+    "africa",
+    "geology"
    ],
    "auto": true,
    "taught": "2026-12-09"
