@@ -1,7 +1,47 @@
 {
  "day": "2026-12-09",
- "count": 4,
+ "count": 6,
  "articles": [
+  {
+   "id": "crawl_1rsi1t1",
+   "title": "Anthropic restricts new Claude AI models over hacking fears",
+   "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of an AI attack.",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T01:52:49.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
+   "title_en": "Anthropic restricts new Claude AI models over hacking fears",
+   "summary_en": "Tech giants have urged organisations to beef up cyber-security measures over fears of an AI attack.",
+   "share_id": "MN202612_1rsi1t1ay9v"
+  },
+  {
+   "id": "crawl_nnrgjw",
+   "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+   "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T01:21:51.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05ee/live/cc7d2460-f32c-11f1-bdf3-0bcad70d3196.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05ee/live/cc7d2460-f32c-11f1-bdf3-0bcad70d3196.jpg",
+   "title_en": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+   "summary_en": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+   "share_id": "MN202612_nnrgjwkd0q"
+  },
   {
    "id": "crawl_taqip",
    "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
@@ -83,5 +123,5 @@
    "share_id": "MN202612_t5bbej47vd"
   }
  ],
- "updated": "2026-12-09T01:03:26.503Z"
+ "updated": "2026-12-09T02:00:29.122Z"
 }
