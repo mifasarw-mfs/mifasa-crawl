@@ -1,6 +1,6 @@
 {
  "day": "2026-12-08",
- "count": 83,
+ "count": 86,
  "articles": [
   {
    "id": "crawl_d03rfw",
@@ -145,6 +145,26 @@
    "share_id": "MN202612_zpz08qrwpk"
   },
   {
+   "id": "crawl_10pywvu",
+   "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
+   "summary": "The musician was not home at the time of the blaze, according to his representatives.",
+   "link": "https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T22:02:35.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e24/live/0096e110-f34f-11f1-8968-a1a462b8c8fa.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e24/live/0096e110-f34f-11f1-8968-a1a462b8c8fa.jpg",
+   "title_en": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
+   "summary_en": "The musician was not home at the time of the blaze, according to his representatives.",
+   "share_id": "MN202612_10pywvurtco"
+  },
+  {
    "id": "crawl_1lvvhe2",
    "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
    "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
@@ -183,6 +203,26 @@
    "title_en": "Tech Life",
    "summary_en": "AI is helping to provide essential government services to the people of Ukraine.",
    "share_id": "MN202612_i5zghxsl0j"
+  },
+  {
+   "id": "crawl_xqax5g",
+   "title": "Carse in contention for Test return in South Africa",
+   "summary": "England fast bowler Brydon Carse is in contention for a recall to the Test squad for the series against South Africa, says head coach Stephen Fleming.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T20:23:12.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970a/live/b44a10e0-f342-11f1-85b3-b3e77eab7443.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970a/live/b44a10e0-f342-11f1-85b3-b3e77eab7443.jpg",
+   "title_en": "Carse in contention for Test return in South Africa",
+   "summary_en": "England fast bowler Brydon Carse is in contention for a recall to the Test squad for the series against South Africa, says head coach Stephen Fleming.",
+   "share_id": "MN202612_xqax5gy642"
   },
   {
    "id": "crawl_1d037tz",
@@ -323,6 +363,26 @@
    "title_en": "Social media ban will be 'emergency brake' for online harm to children, government says",
    "summary_en": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
    "share_id": "MN202612_1ooxk4iqglc"
+  },
+  {
+   "id": "crawl_o2vbzu",
+   "title": "'Athletes should compete even if their country is at war' - Coventry",
+   "summary": "International Olympic Committee president Kirsty Coventry says \"athletes should not be punished\" with bans even if their countries are at war.",
+   "link": "https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T16:58:49.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7dc/live/fdc76a00-f325-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7dc/live/fdc76a00-f325-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "'Athletes should compete even if their country is at war' - Coventry",
+   "summary_en": "International Olympic Committee president Kirsty Coventry says \"athletes should not be punished\" with bans even if their countries are at war.",
+   "share_id": "MN202612_o2vbzun9eg"
   },
   {
    "id": "crawl_7wcv52",
@@ -1691,5 +1751,5 @@
    "share_id": "MN202612_1sm190iu5hc"
   }
  ],
- "updated": "2026-12-09T01:03:26.504Z"
+ "updated": "2026-12-09T12:37:53.805Z"
 }
