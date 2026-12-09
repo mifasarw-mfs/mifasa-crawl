@@ -12264,6 +12264,78 @@
    ],
    "auto": true,
    "taught": "2026-12-08"
+  },
+  {
+   "id": "ai16_942b8e05_q",
+   "label_rw": "Inzego z'Ikirere",
+   "label_en": "Layers of the Atmosphere",
+   "patterns_en": [
+    "What are the layers of Earth's atmosphere?",
+    "Which layer of the atmosphere contains weather phenomena?",
+    "How many main layers does the atmosphere have?"
+   ],
+   "patterns_rw": [
+    "Ni izihe nzego zigize ikirere cy'isi?",
+    "Ni uruhe rwego rw'ikirere rubonekamo ibikorwa by'ikirere n'imvura?",
+    "Ni izihe nzego eshanu z'ingenzi z'ikirere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ikirere cy'isi kigizwe n'inzego eshanu z'ingenzi: troposphere, stratosphere, mesosphere, thermosphere, na exosphere. Buri nzego igira ubushyuhe n'imiterere yihariye. Troposphere ni yo nzego y'ibanze aho ikirere cy'isi kibera kandi ari ho habera ibintu byose by'ikirere nk'imvura n'umuyaga.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Earth's atmosphere is divided into five main layers: the troposphere, stratosphere, mesosphere, thermosphere, and exosphere. Each layer has unique temperature characteristics and density. The troposphere is the lowest layer where weather phenomena typically occur.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-09"
+  },
+  {
+   "id": "ai16_1744db96_q",
+   "label_rw": "Enzayimu mu Mubiri",
+   "label_en": "Enzymes in the Body",
+   "patterns_en": [
+    "What are enzymes?",
+    "How do enzymes help in the body?",
+    "Why do enzymes speed up chemical reactions?"
+   ],
+   "patterns_rw": [
+    "Enzayimu ni iki?",
+    "Enzayimu zifasha iki mu mubiri?",
+    "Ni iki gituma enzayimu zihutisha imiti y'ubuzima?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Enzayimu ni poroteyini zifasha mu kwihutisha imiti y'ubuzima mu mubiri. Zifasha mu igogora ry'ibiribwa n'Uko umubiri uhindura ingufu. Zituma imirimo y'ingenzi ikorwa vuba mu buryo bworoshye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Enzymes are proteins that help speed up chemical reactions in the body. They assist in food digestion and energy metabolism. They ensure vital body functions happen quickly and efficiently.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-09"
+  },
+  {
+   "id": "ai16_54b1f2ce_q",
+   "label_rw": "Ubutanyike n'Umuvuduko w'Umuyaga",
+   "label_en": "Friction and Air Resistance",
+   "patterns_en": [
+    "What is friction?",
+    "How does air resistance work?",
+    "What causes heat in moving objects?"
+   ],
+   "patterns_rw": [
+    "Ubutanyike ni iki?",
+    "Umuvuduko w'umuyaga ukora ute?",
+    "Ni iki gitera ubushyuhe mu bintu bimuka?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubutanyike ni ingufu zibangamira uko ibintu bibiri bikorana byimuka bikora ku bindi. Umuvuduko w'umuyaga ni ubwoko bw'ubutanyike bubaho iyo ikintu gitambuka mu kirere. Izi ngufu zombi zitera ubushyuhe kandi zigabanya umuvuduko w'ibintu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Friction is the force that resists the relative motion of solid surfaces, fluid layers, and material elements sliding against each other. Air resistance is a type of friction that occurs when an object moves through the atmosphere. Both forces generate heat and slow down moving objects.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-09"
   }
  ],
  "knowledge": [
@@ -22382,6 +22454,65 @@
    ],
    "auto": true,
    "taught": "2026-12-08"
+  },
+  {
+   "id": "ai16_942b8e05",
+   "category": "science",
+   "title_rw": "Inzego z'Ikirere",
+   "title_en": "Layers of the Atmosphere",
+   "summary_rw": "Ikirere cy'isi kigizwe n'inzego eshanu z'ingenzi: troposphere, stratosphere, mesosphere, thermosphere, na exosphere. Buri nzego igira ubushyuhe n'imiterere yihariye. Troposphere ni yo nzego y'ibanze aho ikirere cy'isi kibera kandi ari ho habera ibintu byose by'ikirere nk'imvura n'umuyaga.",
+   "summary_en": "Earth's atmosphere is divided into five main layers: the troposphere, stratosphere, mesosphere, thermosphere, and exosphere. Each layer has unique temperature characteristics and density. The troposphere is the lowest layer where weather phenomena typically occur.",
+   "keywords": [
+    "ikirere",
+    "atmosphere",
+    "troposphere",
+    "stratosphere",
+    "ubushyuhe",
+    "layers",
+    "isi"
+   ],
+   "auto": true,
+   "taught": "2026-12-09"
+  },
+  {
+   "id": "ai16_1744db96",
+   "category": "science",
+   "title_rw": "Enzayimu mu Mubiri",
+   "title_en": "Enzymes in the Body",
+   "summary_rw": "Enzayimu ni poroteyini zifasha mu kwihutisha imiti y'ubuzima mu mubiri. Zifasha mu igogora ry'ibiribwa n'Uko umubiri uhindura ingufu. Zituma imirimo y'ingenzi ikorwa vuba mu buryo bworoshye.",
+   "summary_en": "Enzymes are proteins that help speed up chemical reactions in the body. They assist in food digestion and energy metabolism. They ensure vital body functions happen quickly and efficiently.",
+   "keywords": [
+    "enzayimu",
+    "enzymes",
+    "poroteyini",
+    "proteins",
+    "ubuzima",
+    "metabolism",
+    "ingufu",
+    "energy"
+   ],
+   "auto": true,
+   "taught": "2026-12-09"
+  },
+  {
+   "id": "ai16_54b1f2ce",
+   "category": "science",
+   "title_rw": "Ubutanyike n'Umuvuduko w'Umuyaga",
+   "title_en": "Friction and Air Resistance",
+   "summary_rw": "Ubutanyike ni ingufu zibangamira uko ibintu bibiri bikorana byimuka bikora ku bindi. Umuvuduko w'umuyaga ni ubwoko bw'ubutanyike bubaho iyo ikintu gitambuka mu kirere. Izi ngufu zombi zitera ubushyuhe kandi zigabanya umuvuduko w'ibintu.",
+   "summary_en": "Friction is the force that resists the relative motion of solid surfaces, fluid layers, and material elements sliding against each other. Air resistance is a type of friction that occurs when an object moves through the atmosphere. Both forces generate heat and slow down moving objects.",
+   "keywords": [
+    "ubutanyike",
+    "friction",
+    "umuyaga",
+    "air",
+    "ingufu",
+    "force",
+    "umuvuduko",
+    "speed"
+   ],
+   "auto": true,
+   "taught": "2026-12-09"
   }
  ]
 }
