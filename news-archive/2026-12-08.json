@@ -1,7 +1,391 @@
 {
  "day": "2026-12-08",
- "count": 62,
+ "count": 83,
  "articles": [
+  {
+   "id": "crawl_d03rfw",
+   "title": "Football Daily",
+   "summary": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+   "link": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T23:56:00.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
+   "title_en": "Football Daily",
+   "summary_en": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+   "share_id": "MN202612_d03rfwwvyi"
+  },
+  {
+   "id": "crawl_1f6t0qx",
+   "title": "No protests, but no win - Man Utd continue with baby steps",
+   "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T23:51:39.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac37/live/fa26b740-f35f-11f1-99a1-253766e7ad8b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac37/live/fa26b740-f35f-11f1-99a1-253766e7ad8b.jpg",
+   "title_en": "No protests, but no win - Man Utd continue with baby steps",
+   "summary_en": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+   "share_id": "MN202612_1f6t0qxky5j"
+  },
+  {
+   "id": "crawl_2ojn3p",
+   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+   "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T23:21:10.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+   "summary_en": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+   "share_id": "MN202612_2ojn3pgljn"
+  },
+  {
+   "id": "crawl_s5hg3y",
+   "title": "'If you have children you'll be too busy to be in pain', endometriosis patient told",
+   "summary": "Bee Lidstone has been told an NHS hysterectomy is not an option to help treat their pain.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn0lynkqvj1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmn0lynkqvj1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T22:53:27.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf36/live/a225ad80-efea-11f1-94e8-f5fc2bd6120d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf36/live/a225ad80-efea-11f1-94e8-f5fc2bd6120d.jpg",
+   "title_en": "'If you have children you'll be too busy to be in pain', endometriosis patient told",
+   "summary_en": "Bee Lidstone has been told an NHS hysterectomy is not an option to help treat their pain.",
+   "share_id": "MN202612_s5hg3yacks"
+  },
+  {
+   "id": "crawl_1ty3qjr",
+   "title": "Greedy Wrexham take nothing for granted amid upturn",
+   "summary": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T22:48:02.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/54b8/live/494706b0-f354-11f1-8968-a1a462b8c8fa.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/54b8/live/494706b0-f354-11f1-8968-a1a462b8c8fa.jpg",
+   "title_en": "Greedy Wrexham take nothing for granted amid upturn",
+   "summary_en": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
+   "share_id": "MN202612_1ty3qjrvnyd"
+  },
+  {
+   "id": "crawl_15pziuo",
+   "title": "Keffa Tangara yafashije Police FC kubona amanota atatu imbe ya Etincelles FC",
+   "summary": "Ikipe ya Police FC yatsinze Etincelles FC igitego 1-0 mu mukino w’Umunsi wa 12 wa Shampiyona y’Icyiciro cya Mbere mu Rwanda, BK Pro League 2026/2027, ibona amanota atatu y’ingenzi, nyuma y’igitego (…)",
+   "link": "https://www.kigalitoday.com/imikino/football/article/keffa-tangara-yafashije-police-fc-kubona-amanota-atatu-imbe-ya-etincelles-fc",
+   "url": "https://www.kigalitoday.com/imikino/football/article/keffa-tangara-yafashije-police-fc-kubona-amanota-atatu-imbe-ya-etincelles-fc",
+   "date": "2026-12-08T22:24:29.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Football",
+    "Habiyaremye Japhet"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/img_3239.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/img_3239.jpg",
+   "title_rw": "Keffa Tangara yafashije Police FC kubona amanota atatu imbe ya Etincelles FC",
+   "summary_rw": "Ikipe ya Police FC yatsinze Etincelles FC igitego 1-0 mu mukino w’Umunsi wa 12 wa Shampiyona y’Icyiciro cya Mbere mu Rwanda, BK Pro League 2026/2027, ibona amanota atatu y’ingenzi, nyuma y’igitego (…)",
+   "share_id": "MN202612_15pziuo1g5q"
+  },
+  {
+   "id": "crawl_zpz08q",
+   "title": "Louise Minchin says she had toe amputations after Arctic challenge",
+   "summary": "The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.",
+   "link": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T22:15:19.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3b9/live/3c2e61a0-f34d-11f1-8968-a1a462b8c8fa.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3b9/live/3c2e61a0-f34d-11f1-8968-a1a462b8c8fa.jpg",
+   "title_en": "Louise Minchin says she had toe amputations after Arctic challenge",
+   "summary_en": "The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.",
+   "share_id": "MN202612_zpz08qrwpk"
+  },
+  {
+   "id": "crawl_1lvvhe2",
+   "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+   "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T21:06:21.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png",
+   "title_en": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+   "summary_en": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
+   "share_id": "MN202612_1lvvhe2neso"
+  },
+  {
+   "id": "crawl_i5zghx",
+   "title": "Tech Life",
+   "summary": "AI is helping to provide essential government services to the people of Ukraine.",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T21:00:00.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps64ts.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps64ts.jpg",
+   "title_en": "Tech Life",
+   "summary_en": "AI is helping to provide essential government services to the people of Ukraine.",
+   "share_id": "MN202612_i5zghxsl0j"
+  },
+  {
+   "id": "crawl_1d037tz",
+   "title": "One Dam, Thousands of Dreams: $47m Scheme in Southern Rwanda Raises Hopes of Bigger Rice Harvests",
+   "summary": "A new dam and irrigation network in Gisagara are expected to bring reliable water to 2,670 hectares of farmland, helping farmers cope with unpredictable rainfall and increase production. For ten… The post One Dam, Thousands of Dreams: $47m Scheme in Southern Rwanda Raises Hopes of Bigger Rice Harvests appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/one-dam-thousands-of-dreams-47m-scheme-in-southern-rwanda-raises-hopes-of-bigger-rice-harvests/",
+   "url": "https://www.ktpress.rw/2026/12/one-dam-thousands-of-dreams-47m-scheme-in-southern-rwanda-raises-hopes-of-bigger-rice-harvests/",
+   "date": "2026-12-08T19:25:35.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "International",
+    "big-story"
+   ],
+   "title_en": "One Dam, Thousands of Dreams: $47m Scheme in Southern Rwanda Raises Hopes of Bigger Rice Harvests",
+   "summary_en": "A new dam and irrigation network in Gisagara are expected to bring reliable water to 2,670 hectares of farmland, helping farmers cope with unpredictable rainfall and increase production. For ten… The post One Dam, Thousands of Dreams: $47m Scheme in Southern Rwanda Raises Hopes of Bigger Rice Harvests appeared first on KT PRESS .",
+   "share_id": "MN202612_1d037tz1r7p"
+  },
+  {
+   "id": "crawl_37sqb5",
+   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T19:15:56.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
+   "title_en": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "summary_en": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+   "share_id": "MN202612_37sqb5lmrz"
+  },
+  {
+   "id": "crawl_6cq9ki",
+   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T18:58:15.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+   "title_en": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "summary_en": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "share_id": "MN202612_6cq9kij61c"
+  },
+  {
+   "id": "crawl_1ir720o",
+   "title": "Keane in talks over New York City FC head coach job",
+   "summary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T18:38:32.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b9/live/d65e1e10-f333-11f1-bdf3-0bcad70d3196.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b9/live/d65e1e10-f333-11f1-bdf3-0bcad70d3196.jpg",
+   "title_en": "Keane in talks over New York City FC head coach job",
+   "summary_en": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+   "share_id": "MN202612_1ir720oyzfa"
+  },
+  {
+   "id": "crawl_zxzttr",
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T17:47:05.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "World on borrowed time with AI safety, Microsoft warns",
+   "summary_en": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+   "share_id": "MN202612_zxzttrsqal"
+  },
+  {
+   "id": "crawl_5g3pfl",
+   "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+   "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T17:18:43.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1442/live/3a6cd2c0-f311-11f1-88b9-059a8c8889e3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1442/live/3a6cd2c0-f311-11f1-88b9-059a8c8889e3.jpg",
+   "title_en": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+   "summary_en": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+   "share_id": "MN202612_5g3pflwlwf"
+  },
+  {
+   "id": "crawl_1ooxk4i",
+   "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+   "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
+   "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T17:14:28.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c42/live/2f310430-f32f-11f1-bdf3-0bcad70d3196.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c42/live/2f310430-f32f-11f1-bdf3-0bcad70d3196.jpg",
+   "title_en": "Social media ban will be 'emergency brake' for online harm to children, government says",
+   "summary_en": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
+   "share_id": "MN202612_1ooxk4iqglc"
+  },
+  {
+   "id": "crawl_7wcv52",
+   "title": "BAL 2027: Imikino ya Nile conference izakinirwa I kigali",
+   "summary": "Nyuma yo kwakira imikino ya nyuma ya 2026 y’irushanwa ngarukamwaka rihuza amakipe yabaye ayambere I wayo muri Afurika (BAL), U Rwanda ruzakira imikino y’amatsinda muri 2027. Nkuko bikubiye (…)",
+   "link": "https://www.kigalitoday.com/imikino/basketball/article/bal-2027-imikino-ya-nile-conference-izakinirwa-i-kigali",
+   "url": "https://www.kigalitoday.com/imikino/basketball/article/bal-2027-imikino-ya-nile-conference-izakinirwa-i-kigali",
+   "date": "2026-12-08T16:19:25.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Basketball",
+    "Amon B. Nuwamanya"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/img_3234.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/img_3234.jpg",
+   "title_rw": "BAL 2027: Imikino ya Nile conference izakinirwa I kigali",
+   "summary_rw": "Nyuma yo kwakira imikino ya nyuma ya 2026 y’irushanwa ngarukamwaka rihuza amakipe yabaye ayambere I wayo muri Afurika (BAL), U Rwanda ruzakira imikino y’amatsinda muri 2027. Nkuko bikubiye (…)",
+   "share_id": "MN202612_7wcv527ubo"
+  },
+  {
+   "id": "crawl_1etyoth",
+   "title": "Huge clouds of river foam 'occurred naturally'",
+   "summary": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T16:16:32.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f88e/live/9fa977f0-f321-11f1-b94d-ad6c8e568ee6.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f88e/live/9fa977f0-f321-11f1-b94d-ad6c8e568ee6.jpg",
+   "title_en": "Huge clouds of river foam 'occurred naturally'",
+   "summary_en": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
+   "share_id": "MN202612_1etyothrlab"
+  },
+  {
+   "id": "crawl_66hvi",
+   "title": "Manchester City say their defence is irrefutable - this is their argument",
+   "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T16:11:05.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg",
+   "title_en": "Manchester City say their defence is irrefutable - this is their argument",
+   "summary_en": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+   "share_id": "MN202612_66hvi2h98"
+  },
   {
    "id": "crawl_fwmuzc",
    "title": "Swindon appoint Woodman as new manager",
@@ -474,6 +858,26 @@
    "share_id": "MN202612_1fwjn8gcjpa"
   },
   {
+   "id": "crawl_fla3mk",
+   "title": "Michael Jackson's Thriller jacket sells for $13.3m at auction",
+   "summary": "The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations.",
+   "link": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T11:18:08.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9f8/live/e2bb1e70-f2f1-11f1-9540-23dedee026a3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9f8/live/e2bb1e70-f2f1-11f1-9540-23dedee026a3.jpg",
+   "title_en": "Michael Jackson's Thriller jacket sells for $13.3m at auction",
+   "summary_en": "The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations.",
+   "share_id": "MN202612_fla3mk303e"
+  },
+  {
    "id": "crawl_152d17j",
    "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
    "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
@@ -552,6 +956,26 @@
    "title_en": "'He changed everything' - the man who had Juve adopt Notts' black & white",
    "summary_en": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
    "share_id": "MN202612_zfct6d4qkz"
+  },
+  {
+   "id": "crawl_1xj89kf",
+   "title": "Premier League",
+   "summary": "We examine the 958-page judgement that reveals the details behind Man City's charges.",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0036dhq?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0036dhq?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T11:00:00.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps4bdy.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps4bdy.jpg",
+   "title_en": "Premier League",
+   "summary_en": "We examine the 958-page judgement that reveals the details behind Man City's charges.",
+   "share_id": "MN202612_1xj89kf6t8t"
   },
   {
    "id": "crawl_a5r66m",
@@ -1267,5 +1691,5 @@
    "share_id": "MN202612_1sm190iu5hc"
   }
  ],
- "updated": "2026-12-08T16:10:52.765Z"
+ "updated": "2026-12-09T01:03:26.504Z"
 }
