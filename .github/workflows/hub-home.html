@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MIFASARW Hub | Ububiko bw'inkuru</title>
+<meta name="description" content="Ububiko buhoraho bw'inkuru za MIFASARW: inkuru zose zibitswe, zishakishwa kandi zisomeka.">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1c2430;--mute:#5d6b7d;--line:#e1e5ea;--primary:#0b7a4b;--chip:#eaf5ef}
+@media (prefers-color-scheme:dark){:root{--bg:#10151b;--card:#18202a;--text:#e8edf3;--mute:#9aa8b8;--line:#263241;--primary:#43c68a;--chip:#1b2c26}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:20px 16px 8px;max-width:900px;margin:0 auto}
+h1{margin:0 0 4px;font-size:1.5rem}
+.sub{color:var(--mute);margin:0 0 12px;font-size:.95rem}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+input,select,button{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text)}
+input{flex:1 1 220px;min-width:0}
+button{cursor:pointer;background:var(--primary);color:#fff;border-color:var(--primary);font-weight:600}
+button.ghost{background:var(--card);color:var(--text);border-color:var(--line)}
+button:disabled{opacity:.5;cursor:default}
+main{max-width:900px;margin:0 auto;padding:0 16px 40px}
+.stat{color:var(--mute);font-size:.9rem;margin:6px 0 12px}
+.day{margin:22px 0 8px;font-weight:700;color:var(--primary)}
+.card{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0}
+.card img{width:96px;height:72px;object-fit:cover;border-radius:10px;flex:none;background:var(--line)}
+.card h3{margin:0 0 4px;font-size:1.02rem;line-height:1.3}
+.card a{color:inherit;text-decoration:none}
+.card p{margin:4px 0 6px;color:var(--mute);font-size:.92rem}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.8rem;color:var(--mute)}
+.chip{background:var(--chip);color:var(--primary);padding:2px 8px;border-radius:99px}
+.links a{color:var(--primary);font-weight:600;margin-right:12px;font-size:.88rem}
+.empty,.err{padding:24px;text-align:center;color:var(--mute)}
+footer{max-width:900px;margin:0 auto;padding:0 16px 30px;color:var(--mute);font-size:.85rem}
+footer a{color:var(--primary)}
+</style>
+</head>
+<body>
+<header>
+  <h1>📚 MIFASARW Hub</h1>
+  <p class="sub">Ububiko buhoraho bw'inkuru. Hano inkuru zibikwa igihe kirekire; kuzisoma neza genda kuri <a href="https://mifasarw.neocities.org/" style="color:var(--primary)">MIFASARW</a>.</p>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Shakisha inkuru (umutwe, isoko, ijambo)..." autocomplete="off">
+    <select id="cat"><option value="">Ibyiciro byose</option></select>
+  </div>
+</header>
+<main>
+  <div class="stat" id="stat">Birimo gukurura...</div>
+  <div id="list"></div>
+  <div class="bar" style="justify-content:center">
+    <button id="more" type="button" class="ghost" disabled>Erekana iminsi myinshi</button>
+    <button id="all" type="button" class="ghost" disabled>Shakisha mu minsi yose</button>
+  </div>
+</main>
+<footer>Inkuru zifite umurongo w'inkomoko. © MIFASARW — Mifasa Mizero Fabrice Samuel.</footer>
+<script>
+(function () {
+  "use strict";
+  var STEP = 7, days = [], loaded = {}, shown = 0, all = [], busy = false;
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function safe(u) { u = String(u || ""); return /^https?:\/\//i.test(u) ? u : ""; }
+  function getJSON(p) { return fetch(p, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function title(a) { return a.title_rw || a.title_en || a.title || a.name || ""; }
+  function summary(a) { return a.summary_rw || a.summary_en || a.summary || ""; }
+
+  function loadDay(d) {
+    if (loaded[d.day]) return Promise.resolve();
+    return getJSON(d.file || ("news-archive/" + d.day + ".json")).then(function (j) {
+      var arts = (j && j.articles) || [];
+      arts.forEach(function (a) { if (a && !a.video && a.type !== "video") all.push(a); });
+      loaded[d.day] = true;
+    }).catch(function () { loaded[d.day] = true; });
+  }
+  function loadMore(n) {
+    if (busy) return Promise.resolve();
+    busy = true; $("more").disabled = true;
+    var part = days.slice(shown, shown + n); shown += part.length;
+    return Promise.all(part.map(loadDay)).then(function () { busy = false; render(); });
+  }
+  function render() {
+    var q = $("q").value.trim().toLowerCase(), cat = $("cat").value;
+    var cats = {}; all.forEach(function (a) { if (a.category) cats[a.category] = 1; });
+    var sel = $("cat"), cur = sel.value, opts = '<option value="">Ibyiciro byose</option>';
+    Object.keys(cats).sort().forEach(function (c) { opts += '<option value="' + esc(c) + '">' + esc(c) + '</option>'; });
+    if (sel.innerHTML !== opts) { sel.innerHTML = opts; sel.value = cur; }
+    var list = all.filter(function (a) {
+      if (cat && a.category !== cat) return false;
+      if (!q) return true;
+      return (title(a) + " " + summary(a) + " " + (a.source || "")).toLowerCase().indexOf(q) >= 0;
+    }).sort(function (x, y) { return String(y.date || "").localeCompare(String(x.date || "")); });
+    var html = "", last = "";
+    list.slice(0, 400).forEach(function (a) {
+      var d = String(a.date || "").slice(0, 10);
+      if (d !== last) { html += '<div class="day">' + esc(d) + '</div>'; last = d; }
+      var img = safe(a.thumbnail || a.image), link = safe(a.link || a.url), id = String(a.share_id || "");
+      html += '<div class="card">' + (img ? '<img src="' + esc(img) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'">' : "") +
+        '<div><h3>' + esc(title(a)) + '</h3><p>' + esc(summary(a).slice(0, 220)) + '</p>' +
+        '<div class="meta">' + (a.category ? '<span class="chip">' + esc(a.category) + '</span>' : "") + (a.source ? '<span>' + esc(a.source) + '</span>' : "") + '</div>' +
+        '<div class="links">' + (/^[A-Za-z0-9_.-]{3,120}$/.test(id) ? '<a href="s/' + esc(id) + '.html">Soma</a>' : "") + (link ? '<a href="' + esc(link) + '" target="_blank" rel="noopener">Inkomoko ↗</a>' : "") + '</div></div></div>';
+    });
+    $("list").innerHTML = html || '<div class="empty">Nta nkuru ibonetse.</div>';
+    $("stat").textContent = list.length + " inkuru (" + shown + "/" + days.length + " iminsi yakuruwe)" + (list.length > 400 ? " — hagaragara 400 za mbere" : "");
+    $("more").disabled = shown >= days.length; $("all").disabled = shown >= days.length;
+  }
+  function loadAll() {
+    if (busy) return;
+    $("all").disabled = true; $("stat").textContent = "Birimo gukurura iminsi yose...";
+    var rest = days.slice(shown), i = 0; shown = days.length;
+    function worker() { return i >= rest.length ? Promise.resolve() : loadDay(rest[i++]).then(worker); }
+    busy = true;
+    Promise.all([worker(), worker(), worker(), worker()]).then(function () { busy = false; render(); });
+  }
+  var t; $("q").addEventListener("input", function () { clearTimeout(t); t = setTimeout(render, 150); });
+  $("cat").addEventListener("change", render);
+  $("more").addEventListener("click", function () { loadMore(STEP); });
+  $("all").addEventListener("click", loadAll);
+  getJSON("news-archive/index.json").then(function (ix) {
+    days = (ix && ix.days || []).slice().sort(function (a, b) { return a.day < b.day ? 1 : -1; });
+    if (!days.length) { $("stat").textContent = ""; $("list").innerHTML = '<div class="empty">Ububiko ntiburagera hano. Ongera ugerageze nyuma.</div>'; return; }
+    return loadMore(STEP);
+  }).catch(function () { $("stat").textContent = ""; $("list").innerHTML = '<div class="err">Ububiko ntibwabonetse. Ongera ugerageze nyuma.</div>'; });
+})();
+</script>
+</body>
+</html>

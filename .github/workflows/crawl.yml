@@ -7,6 +7,7 @@
 # Uploads to Neocities ONLY when something changed. Needs the secret NEOCITIES_API_KEY.
 # NEW: every story is also kept FOREVER in news-archive/YYYY-MM-DD.json (+ index.json), each with a permanent id (share_id "MN202611_...").
 #      crawl-news.json stays the fast 60-day window; the archive never loses anything.
+# NEW (LEARN): node crawl-learn.js lets MIFASA AI grow its own knowledge from Wikipedia every hour -> crawl-learned.json (goes to the HUB).
 # NEW (HUB): the FULL text of every story is kept in news-full/YYYY-MM-DD.json, and stories ONLY (no videos) are uploaded to
 #      https://mizeromifasa.neocities.org/ with the secret NEOCITIES_API_KEY_HUB (node upload-hub.js). Videos are never archived.
 name: mifasa-crawl
@@ -16,7 +17,7 @@ on:
     - cron: "7 * * * *"
   workflow_dispatch: {}
   push:
-    paths: ["crawl-feeds.json", "crawl-topics.json", "crawl.js", "crawl-knowledge.js", "crawl-videos.js", "notify-post.js", "make-sitemap.js", "make-story-pages.js", "make-feed.js", "upload-neocities.js", "upload-hub.js", "404.html", ".github/workflows/crawl.yml"]
+    paths: ["crawl-feeds.json", "crawl-topics.json", "crawl.js", "crawl-knowledge.js", "crawl-learn.js", "learn-seeds.json", "crawl-videos.js", "notify-post.js", "make-sitemap.js", "make-story-pages.js", "make-feed.js", "upload-neocities.js", "upload-hub.js", "hub/hub-home.html", "404.html", ".github/workflows/crawl.yml"]
 permissions:
   contents: write
 concurrency:
@@ -44,6 +45,10 @@ jobs:
       - name: Update Wikipedia knowledge
         if: steps.mode.outputs.mode != 'fast'
         run: node crawl-knowledge.js
+      - name: Learn new topics by itself (Wikipedia -> crawl-learned.json, loaded by MIFASA AI from the hub)
+        if: steps.mode.outputs.mode != 'fast'
+        continue-on-error: true
+        run: node crawl-learn.js
       - name: Get ALL videos of every YouTube channel
         if: steps.mode.outputs.mode != 'fast'
         env:
@@ -67,6 +72,7 @@ jobs:
           git add sitemap.xml feed.xml 2>/dev/null || true
           git add news-archive 2>/dev/null || true
           git add news-full 2>/dev/null || true
+          git add crawl-learned.json learn-state.json 2>/dev/null || true
           git add s 2>/dev/null || true
           git add videos 2>/dev/null || true
           if git diff --cached --quiet; then
