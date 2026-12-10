@@ -2535,7 +2535,7 @@ function mifasaAddDictionary(entries) {
 }
 async function mifasaLoadDictionary(file) {
   let total = 0;
-  for (const f of (file ? [file] : ["dictionary.json", "grammar.json", "dictionary-auto.json"])) {     // grammar.json = small words like ndi = "i am"
+  for (const f of (file ? [file] : ["dictionary.json", "grammar.json"])) {     // grammar.json = small words like ndi = "i am"
     try {
       const res = await fetchWithTimeout(f, 10000, "no-store");
       if (res.ok) total += mifasaAddDictionary(await res.json());
@@ -4582,6 +4582,7 @@ function mifasaFindLearnedAnswer(rawQuery) {
   let best = null;
   for (const item of list) {
     if (!item.approved || item.enabled === false || !item.query_norm) continue;
+    if (item.expires_at && Date.parse(item.expires_at) < Date.now()) continue;
     const score = q === item.query_norm ? 1 : mifasaTokenOverlap(q, item.query_norm);
     // Conservative matching: only exact or near-identical questions may reuse taught answers.
     if (score >= 0.94 && (!best || score > best.score)) best = { item, score };
@@ -6041,21 +6042,12 @@ async function mifasaAskAsync(message, limit) {
       }
     } catch (e) { /* fall through to the normal answer */ }
   }
-  if (raw.length >= 6 && typeof mifasaLearnLookup === "function") { try { const ex = await mifasaLearnLookup(raw, { exact: true }); if (ex) return ex; } catch (e) { /* optional */ } }      // an exact question MIFASA already knows beats a loose local match
   const r = mifasaAskApi(raw, limit);
   const noAnswer = r && !r.html && (!r.items || !r.items.length);
   const weak = r && r.html && /(nta makuru ndabona|nta bisubizo|couldn't find|no results)/i.test(r.html) && (!r.items || !r.items.length);
-  if ((noAnswer || weak) && raw.length >= 6 && typeof mifasaLearnLookup === "function") {          // what the external AI already answered once (part 295)
-    const lm = await mifasaLearnLookup(raw);
-    if (lm) return lm;
-  }
   if ((noAnswer || weak || mifasaKbFresh(raw)) && raw.length >= 6 && (typeof MIFASA_SAFETY_RE === "undefined" || !MIFASA_SAFETY_RE.test(raw))) {
     const kb = await mifasaKbAnswer(raw);          // MIFASA KB (Cloudflare D1 + Vectorize): only a strong hit; otherwise continue below
     if (kb) return kb;
-  }
-  if ((noAnswer || weak) && raw.length >= 6 && typeof mifasaHubAnswer === "function") {          // stories stored on the hub (+ their full text) come before the web
-    const hb = await mifasaHubAnswer(raw);
-    if (hb) return hb;
   }
   if ((noAnswer || weak) && raw.length >= 6) {
     const w = await mifasaWebResearch(raw);
@@ -6066,10 +6058,6 @@ async function mifasaAskAsync(message, limit) {
     }
   }
   const lowConf = !!(r && r.html && (/(Ntabwo mbyizeye 100%|not 100% sure)/i.test(r.html) || (r._viaSearch && ((r._nEff > 1 && r._cov < 0.75) || /\b(write|code|python|javascript|html|css|explain|analogy|essay|poem|story|draw|generate|translate|how do i|how to|why|what if|difference between)\b|\b(andika|sobanura|kuki|nigute|ni iki gitandukanya)\b/i.test(raw)))));   // "closest I found" = MIFASA AI has no real answer
-  if (lowConf && !noAnswer && !weak && raw.length >= 6 && typeof mifasaHubAnswer === "function") {
-    const hb2 = await mifasaHubAnswer(raw);
-    if (hb2) return hb2;
-  }
   if ((noAnswer || weak || lowConf) && raw.length >= 6) {          // free external AI, only as the last resort (needs window.MIFASA_LLM_URL)
     const l = await mifasaLlmAnswer(raw);
     if (l) return l;
@@ -7071,7 +7059,6 @@ function mifasaLlmContext(raw) {
 
 async function mifasaLlmAnswer(raw, opt) {          // opt.web = "search": force a live web search on the server
   const url = typeof window !== "undefined" && window.MIFASA_LLM_URL;
-  if (typeof mifasaLearnLookup === "function") { const mem = await mifasaLearnLookup(raw, opt); if (mem) return mem; }      // saved answers work even without a URL or quota (part 295)
   if (!url || MIFASA_LLM.busy || !mifasaLlmQuota()) return null;
   const en = (detectQueryLang(raw) || currentLang) === "en";
   MIFASA_LLM.busy = true;
@@ -7080,7 +7067,7 @@ async function mifasaLlmAnswer(raw, opt) {          // opt.web = "search": force
   try {
     const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
     const res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal,
-      body: JSON.stringify({ q: raw, q_en: (typeof mifasaLearnPivot === "function" ? mifasaLearnPivot(raw) : undefined), lang: en ? "en" : "rw", history: mifasaConvHistory(), context: ctx, web: opt && opt.web ? opt.web : undefined }) });
+      body: JSON.stringify({ q: raw, lang: en ? "en" : "rw", history: mifasaConvHistory(), context: ctx, web: opt && opt.web ? opt.web : undefined }) });
     clearTimeout(t);
     if (res.status === 429) {
       mifasaSpellFixes = [];
@@ -7089,7 +7076,7 @@ async function mifasaLlmAnswer(raw, opt) {          // opt.web = "search": force
     if (!res.ok) return null;
     const d = await res.json();
     if (!d || !d.text) return null;
-    if (!d.taught) mifasaLlmCount(); if (typeof mifasaLearnCapture === "function") mifasaLearnCapture(raw, d, { en, ctx: ctx.length > 0, opt });            // answers the owner taught (/teach) are free and do not use the daily quota
+    if (!d.taught) mifasaLlmCount();            // answers the owner taught (/teach) are free and do not use the daily quota
     const g = ctx.length > 0;
     let note = g ? (en ? "\n\n_⚠️ Based on MIFASA's own knowledge, completed by a free external AI. It may contain mistakes; double-check important facts. Your question was sent to that service._"
                          : "\n\n_⚠️ Gishingiye ku bumenyi bwa MIFASA, cyongerwaho na AI y'ubuntu yo hanze. Gishobora kwibeshya; genzura ibyingenzi. Ikibazo cyawe cyoherejwe kuri iyo serivisi._")
@@ -7196,7 +7183,6 @@ async function mifasaAskConversation(message, limit) {
   let r = null;
   const wm = /^\/(?:web|shakisha)\s+(.{3,})$/is.exec(q);                       // "/web ikibazo": search the web, then answer from what was found
   if (wm && typeof window !== "undefined" && window.MIFASA_LLM_URL && !MIFASA_SAFETY_RE.test(wm[1])) { try { r = await mifasaLlmAnswer(wm[1].trim(), { web: "search" }); } catch (e) { r = null; } }
-  if (!r && typeof mifasaGoalHandle === "function") { try { r = await mifasaGoalHandle(q); } catch (e) { r = null; } }      // long personal goal (part 290)
   if (!r && typeof window !== "undefined" && window.MIFASA_LLM_URL && q.length >= 2 && !MIFASA_SAFETY_RE.test(q) && mifasaConvIsFollowUp(q)) {
     try { r = await mifasaLlmAnswer(q); } catch (e) { r = null; }          // follow-up: the AI sees the whole conversation
   }
@@ -7371,8 +7357,9 @@ async function mifasaOwnHandle(q) {
 }
 if (typeof window !== "undefined") window.MifasaOwner = { token: mifasaOwnToken, active: () => !!mifasaOwnToken(), logout: mifasaOwnClear };
 
+
 /* ---------------------------------------------------------- */
-/* 267. HUB: MIFASARW reads its long-term story DATABASE from  */
+/* 280. HUB: MIFASARW reads its long-term story DATABASE from  */
 /* https://mizeromifasa.neocities.org/ (news-archive/*.json).  */
 /* Everything is still SHOWN on mifasarw; the hub only STORES. */
 /*  - newest HUB_DAYS days load at start (cached in IndexedDB) */
@@ -7449,7 +7436,7 @@ async function mifasaHubMore() {
 }
 if (typeof document !== "undefined" && typeof setTimeout === "function") {
   setTimeout(() => { try { mifasaHubLoad(MIFASA_HUB.days); } catch (e) {} }, 6000);                 // after the main data is ready
-  setInterval(() => { try { if (!document.hidden) { MIFASA_HUB.all.slice(0, 3).forEach(f => MIFASA_HUB.loaded.delete(f.path)); MIFASA_HUB.all = []; mifasaHubLoad(3, true).then(() => { if (typeof mifasaHubLoadAll === "function") mifasaHubLoadAll(); }); } } catch (e) {} }, 30 * 60 * 1000);   // newest 3 days refreshed; days already loaded are KEPT (the old code forgot them)   // newest 3 days every 30 min
+  setInterval(() => { try { if (!document.hidden) { MIFASA_HUB.all = []; MIFASA_HUB.loaded.clear(); mifasaHubLoad(3, true); } } catch (e) {} }, 30 * 60 * 1000);   // newest 3 days every 30 min
 }
 /* full text of one story (stored on the hub in news-full/<day>.json): MifasaAI.hubFull(article).then(text => ...) */
 async function mifasaHubFull(a) {
@@ -7467,626 +7454,186 @@ MifasaAI.hubStatus = () => ({ base: mifasaHubBase(), ok: MIFASA_HUB.ok, days: MI
 
 
 /* ---------------------------------------------------------- */
-/* 285. HUB -> AI: the AI answers from the stories STORED on   */
-/* the hub (mizeromifasa.neocities.org), including their FULL  */
-/* TEXT (news-full/<day>.json), and loads older days when the  */
-/* question needs them.                                        */
-/*  1) local search finds nothing / weak  -> load 30 older days */
-/*  2) best story from the hub -> read its full text           */
-/*  3) pick the 2-3 sentences that answer the question         */
-/*  4) answer with the source name + link (nothing invented)   */
-/* Needs part 280. If the hub is off or down, returns null and */
-/* the normal pipeline (KB -> web -> LLM) continues.           */
+/* 290. SEASON: Christmas + New Year wishes from MIFASA        */
+/*  - a small dismissible banner on the home page (10 Dec -    */
+/*    10 Jan, Kigali time), remembered per phase and year       */
+/*  - the AI adds the wish to its "Muraho / Hello" greeting     */
 /* ---------------------------------------------------------- */
-const MIFASA_HUB_AI = { fullCache: new Map(), answered: 0, lastQ: "" };
-
-/* one network call per day-file, reused for every story of that day */
-async function mifasaHubFullDay(day) {
-  if (MIFASA_HUB_AI.fullCache.has(day)) return MIFASA_HUB_AI.fullCache.get(day);
-  const j = await mifasaHubJSON("news-full/" + day + ".json", 15000);
-  const items = (j && j.items) || null;
-  if (items || MIFASA_HUB_AI.fullCache.size < 80) MIFASA_HUB_AI.fullCache.set(day, items);
-  return items;
-}
-async function mifasaHubFullText(a) {
+function mifasaSeasonInfo() {
   try {
-    const day = String((a && (a.date || a.publish)) || "").slice(0, 10);
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || !a.share_id) return "";
-    const items = await mifasaHubFullDay(day), it = items && items[a.share_id];
-    return (it && it.t) || "";
-  } catch (e) { return ""; }
-}
-
-/* the sentences of a long text that share the most words with the question (kept in reading order) */
-function mifasaHubPickSentences(text, query, max) {
-  const qt = [...new Set(tokenize(String(query || "")).filter(t => t.length > 2 && !MIFASA_STOP_WORDS.has(t)))];
-  if (!qt.length) return [];
-  const sents = splitSentences(text);
-  const scored = sents.map((s, i) => {
-    const low = s.toLowerCase();
-    let hit = 0; qt.forEach(t => { if (low.includes(t)) hit++; });
-    return { s, i, hit, score: hit / qt.length - (MIFASA_DISCLAIMER_RE.test(s) ? 1 : 0) };
-  }).filter(x => x.hit >= Math.min(2, qt.length) && x.score > 0);
-  scored.sort((a, b) => b.score - a.score || a.i - b.i);
-  return scored.slice(0, max || 3).sort((a, b) => a.i - b.i).map(x => x.s);
-}
-
-function mifasaHubStoryUrl(a) {
-  const base = mifasaHubBase();
-  return base && a && a.share_id && /^[A-Za-z0-9_.-]{3,120}$/.test(a.share_id) ? base.replace(/\/+$/, "") + "/s/" + encodeURIComponent(a.share_id) + ".html" : (a && a.link) || "";
-}
-
-/* DEEP SEARCH: the question's words are looked for INSIDE the full text of the stored stories, day after day (newest first), without
-   keeping everything in memory (one day-file at a time, the last 80 are cached). Used when the title/summary index finds nothing. */
-function mifasaHubArticleById(day, id) {
-  const list = mifasaFileArticles.get("hub:news-archive/" + day + ".json") || [];
-  for (let i = 0; i < list.length; i++) if (list[i].share_id === id) return list[i];
-  return null;
-}
-async function mifasaHubDeepSearch(q, maxDays) {
-  const qt = [...new Set(tokenize(String(q || "")).filter(t => t.length > 2 && !MIFASA_STOP_WORDS.has(t)))];
-  if (!qt.length || !MIFASA_HUB.all.length) return [];
-  const need = qt.length === 1 ? 1 : Math.max(2, Math.ceil(qt.length * 0.6)), found = [];
-  const days = MIFASA_HUB.all.map(f => f.day).slice(0, maxDays || 90);
-  await runPool(days, 4, async day => {
-    if (found.length >= 12) return;
-    const items = await mifasaHubFullDay(day);
-    if (!items) return;
-    for (const id of Object.keys(items)) {
-      const it = items[id], t = it && it.t; if (!t) continue;
-      const low = t.toLowerCase(); let hit = 0; qt.forEach(w => { if (low.includes(w)) hit++; });
-      if (hit >= need) found.push({ day, id, text: t, source: it.source || "", link: it.link || "", score: hit / qt.length });
-    }
-  });
-  return found.sort((a, b) => b.score - a.score || (a.day < b.day ? 1 : -1)).slice(0, 3);
-}
-
-async function mifasaHubAnswer(raw) {
-  try {
-    if (!mifasaHubBase() || typeof mifasaSearch !== "function") return null;
-    const q = String(raw || "").trim();
-    if (q.length < 6 || (typeof MIFASA_SAFETY_RE !== "undefined" && MIFASA_SAFETY_RE.test(q))) return null;
-    const find = () => mifasaSearch(q, 12).hits.filter(h => h && h.article && h.article._external && h.article.share_id && h.cov >= 0.5).slice(0, 3);
-    let hits = find();
-    if (!hits.length && MIFASA_HUB.all.length > MIFASA_HUB.loaded.size) {      // not found among the loaded days: load 30 older days, then look again
-      if (await mifasaHubMore()) hits = find();
-    }
-    const en = (typeof detectQueryLang === "function" ? detectQueryLang(q) : "") === "en" || (currentLang === "en" && typeof detectQueryLang !== "function");
-    const picked = [];
-    for (const h of hits) {
-      const a = h.article;
-      const text = (await mifasaHubFullText(a)) || [getSummary(a), a._body].filter(Boolean).join(". ");
-      const s = mifasaHubPickSentences(text, q, 3);
-      if (s.length) picked.push({ a, s });
-      if (picked.length >= 2) break;
-    }
-    if (!picked.length) {                                              // last local step: search the FULL TEXT of every stored day
-      const deep = await mifasaHubDeepSearch(q);
-      for (const d of deep) {
-        const s = mifasaHubPickSentences(d.text, q, 3);
-        if (!s.length) continue;
-        const known = mifasaHubArticleById(d.day, d.id);
-        const a = known || { share_id: d.id, date: d.day, source: d.source, link: d.link, title_en: d.text.replace(/\s+/g, " ").slice(0, 70) + "…", title_rw: d.text.replace(/\s+/g, " ").slice(0, 70) + "…" };
-        picked.push({ a, s });
-        if (picked.length >= 2) break;
+    const d = kigaliNow(), m = d.getMonth() + 1, day = d.getDate(), y = d.getFullYear();
+    const next = m === 12 ? y + 1 : y;
+    let phase = "";
+    if (m === 12 && day >= 10 && day <= 24) phase = "soon";
+    else if (m === 12 && (day === 25 || day === 26)) phase = "xmas";
+    else if ((m === 12 && day >= 27) || (m === 1 && day <= 10)) phase = "ny";
+    if (!phase) return null;
+    const T = {
+      soon: {
+        rw: `🎄 Noheli iregereje! MIFASA ibifurije Noheli nziza n'Umwaka Mushya muhire ${next}. Murakoze cyane ku bufatanye bwanyu no gushyigikira MIFASARW, ndetse no kuri YouTube na TikTok. Mugire amahoro, ubuzima bwiza n'ibyishimo mu miryango yanyu. 🎁`,
+        en: `🎄 Christmas is near! MIFASA wishes you a Merry Christmas and a Happy New Year ${next}. Thank you so much for your partnership and for supporting MIFASARW, and also on YouTube and TikTok. May you have peace, good health and joy with your families. 🎁`
+      },
+      xmas: {
+        rw: `🎅 Noheli nziza! MIFASA ibifurije Noheli nziza n'Umwaka Mushya muhire ${next}. Murakoze cyane ku bufatanye bwanyu no gushyigikira MIFASARW, ndetse no kuri YouTube na TikTok. Mubone amahoro, ubuzima bwiza, ibyishimo no gusabana n'abo mukunda. 🎄`,
+        en: `🎅 Merry Christmas! MIFASA wishes you a Merry Christmas and a Happy New Year ${next}. Thank you so much for your partnership and for supporting MIFASARW, and also on YouTube and TikTok. May you find peace, good health, joy and time with the people you love. 🎄`
+      },
+      ny: {
+        rw: `🎆 Umwaka Mushya muhire ${next}! MIFASA ibifurije umwaka wuzuye amahoro, ubuzima bwiza, ibyishimo n'intsinzi. Murakoze cyane ku bufatanye bwanyu no gushyigikira MIFASARW, ndetse no kuri YouTube na TikTok. Tuzakomezanya muri uyu mwaka! 🥳`,
+        en: `🎆 Happy New Year ${next}! MIFASA wishes you a year full of peace, good health, joy and success. Thank you so much for your partnership and for supporting MIFASARW, and also on YouTube and TikTok. Let's keep going together this year! 🥳`
       }
-    }
-    if (!picked.length) return null;
-    MIFASA_HUB_AI.answered++; MIFASA_HUB_AI.lastQ = q;
-    const block = p => {
-      const url = mifasaHubStoryUrl(p.a), when = String(p.a.date || p.a.publish || "").slice(0, 10);
-      return p.s.map(x => "• " + x).join("\n") + `\n📌 **${getTitle(p.a)}** (${p.a.source || "hub"}${when ? ", " + when : ""})` + (url ? `\n🔗 ${url}` : "");
     };
-    const head = en ? "💡 From the stories saved on MIFASA's news hub:" : "💡 Dore icyo nasanze mu nkuru zibitse kuri hub ya MIFASA:";
-    const text = "🤖 **MIFASA AI**\n\n" + head + "\n" + picked.map(block).join("\n\n");
-    return { items: picked.map(p => p.a), corrected: "", html: mifasaAnswerBox(text), hub: true };
-  } catch (e) { return null; }       // the hub is optional: never break the normal answer
-}
-
-/* READ EVERYTHING: after the newest 30 days, the AI keeps loading ALL older days of the archive in the background (40 days, then a 4 s pause,
-   only while the page is visible, never on "data saver"). Every day is cached on the device, so the next visit is instant.
-   window.MIFASA_HUB_MAX_DAYS = 365 limits it, window.MIFASA_HUB_ALL = false switches it off. */
-async function mifasaHubLoadAll() {
-  if (MIFASA_HUB_AI.allBusy || typeof window === "undefined" || window.MIFASA_HUB_ALL === false) return;
-  MIFASA_HUB_AI.allBusy = true;
-  const sleep = ms => new Promise(r => setTimeout(r, ms));
-  let stall = 0;
-  try {
-    while (stall < 3) {
-      if (!mifasaHubBase() || mifasaHubIsHost()) break;
-      if (typeof navigator !== "undefined" && navigator.connection && navigator.connection.saveData) break;
-      if (typeof document !== "undefined" && document.hidden) { await sleep(8000); continue; }
-      const cap = +window.MIFASA_HUB_MAX_DAYS || Infinity;
-      if (MIFASA_HUB.all.length && MIFASA_HUB.loaded.size >= Math.min(cap, MIFASA_HUB.all.length)) break;
-      const n = await mifasaHubLoad(40);
-      stall = n ? 0 : stall + 1;
-      await sleep(4000);
-    }
-  } catch (e) { /* optional */ }
-  finally { MIFASA_HUB_AI.allBusy = false; }
-}
-if (typeof document !== "undefined" && typeof setTimeout === "function") setTimeout(() => { try { mifasaHubLoadAll(); } catch (e) {} }, 25000);
-MifasaAI.hubLoadAll = mifasaHubLoadAll;
-MifasaAI.hubDeepSearch = mifasaHubDeepSearch;
-MifasaAI.hubAnswer = mifasaHubAnswer;
-MifasaAI.hubAiStatus = () => ({ answered: MIFASA_HUB_AI.answered, cachedDays: MIFASA_HUB_AI.fullCache.size, hub: MifasaAI.hubStatus() });
-
-/* ---------------------------------------------------------- */
-/* 290. GOAL MENTOR: a long personal request such as           */
-/*   "I'm a young Rwandan developer, I want to learn hacking   */
-/*    and become one of the best"                              */
-/* is first ANALYSED (who is asking, what they want, which     */
-/* field, what level they already have), the AI says what it   */
-/* understood, gives a first plan, adds related stories from   */
-/* the hub, remembers the person's goal, and asks ONE question */
-/* to start the conversation. If window.MIFASA_LLM_URL is set, */
-/* the external AI writes the personalised plan on top of that */
-/* analysis (so the local analysis is never wasted).           */
-/* Security questions are always answered as LEGAL / ETHICAL   */
-/* security (labs, CTFs, permission-based testing).            */
-/* ---------------------------------------------------------- */
-const MIFASA_GOAL = { state: null, ttl: 15 * 60 * 1000 };
-const MIFASA_GOAL_INTENT_RE = /\b(ndashaka|nifuza|nkeneye|ndifuza|umfashe|mfasha|mpa inama)\b|\bi (?:want|would like|wish|need|plan|am trying) to (?:learn|study|become|be|start|build|get|master|work)|\bhelp me (?:to )?(?:learn|become|start|build|get|plan|study)|\bhow (?:do|can|should) i (?:become|learn|start|get into)/i;
-const MIFASA_GOAL_WHO = {
-  country: [/\b(rwandans?|umunyarwanda|abanyarwanda|rwanda|kigali)\b/i, "Rwandan", "Umunyarwanda"],
-  age: [/\b(young|teen(?:ager)?|umusore|umukobwa|nkiri muto|nkiri umwana)\b|\b(1[4-9]|2[0-9]) ?(?:years?|yrs?|imyaka)\b/i, "young", "ukiri muto"],
-  role: [/\b(developers?|programmers?|coders?|software engineers?|dev)\b|\bumuteza imbere porogaramu\b/i, "developer", "developer"],
-  role2: [/\b(students?|umunyeshuri|abanyeshuri)\b/i, "student", "umunyeshuri"],
-  role3: [/\b(entrepreneur|umushoramari|founder|umucuruzi)\b/i, "entrepreneur", "umushoramari"]
-};
-const MIFASA_GOAL_LANGS = /\b(python|javascript|typescript|java|php|c\+\+|c#|golang|rust|kotlin|swift|html|css|react|node(?:\.js)?|django|flask|laravel|sql|linux|bash|networking)\b/gi;
-const MIFASA_GOAL_DOMAINS = {
-  security: {
-    re: /\b(hack(?:ing|ers?)?|cyber ?security|cybersecurity|pentest\w*|penetration test\w*|ethical hack\w*|red team|bug bounty|ctf|umutekano wa (?:interineti|murandasi|sisitemu)|gucengera muri)\b/i,
-    en: "cybersecurity (ethical hacking)", rw: "umutekano wa murandasi (ethical hacking)", newsQ: "cyber security hacking",
-    goal_en: "become one of the best ethical hackers (security professionals)", goal_rw: "kuba umwe mu ba hackers beza (ethical hacking)",
-    stages: [
-      ["Foundations: networking (TCP/IP, DNS, HTTP), the Linux command line and one scripting language (Python or Bash).", "Ibanze: network (TCP/IP, DNS, HTTP), Linux command line n'ururimi rumwe rwa scripting (Python cyangwa Bash)."],
-      ["Web security: learn the OWASP Top 10 by doing (PortSwigger Web Security Academy is free).", "Umutekano wa web: iga OWASP Top 10 ukora (PortSwigger Web Security Academy ni ubuntu)."],
-      ["Practice only in legal labs: TryHackMe, Hack The Box, OverTheWire, picoCTF or your own home lab.", "Itoze mu masomero yemewe gusa: TryHackMe, Hack The Box, OverTheWire, picoCTF cyangwa lab yawe bwite."],
-      ["Specialise in one path: web/app security, network pentesting, malware analysis or defence (blue team).", "Hitamo inzira imwe: web/app security, network pentesting, gusesengura malware cyangwa kwirinda (blue team)."],
-      ["Prove it: write-ups, CTF teams, then certifications (e.g. Security+, eJPT, later OSCP) and bug bounty, only inside a programme's allowed scope.", "Bigaragaze: andika write-ups, injira mu matsinda ya CTF, hanyuma impamyabumenyi (nka Security+, eJPT, nyuma OSCP) na bug bounty, ariko mu byo gahunda yemera gusa."],
-      ["Ethics and law: real professionals work WITH permission. Entering a system without permission is a crime.", "Imyitwarire n'amategeko: abahanga nyabo bakora BABYEMEREWE. Kwinjira muri sisitemu utabyemerewe ni icyaha."]
-    ],
-    plan30: [
-      ["Week 1: networking + Linux basics (TryHackMe intro paths).", "Icyumweru 1: network + Linux (inzira z'intangiriro za TryHackMe)."],
-      ["Week 2: Python scripts that automate tasks in your own lab (logs, file checks, simple HTTP requests).", "Icyumweru 2: Python scripts zikora imirimo muri lab yawe (logs, kugenzura dosiye, HTTP requests zoroshye)."],
-      ["Week 3: OWASP Top 10 labs on PortSwigger Academy.", "Icyumweru 3: amasomero ya OWASP Top 10 kuri PortSwigger Academy."],
-      ["Week 4: your first beginner CTF (picoCTF) and a short write-up of what you learned.", "Icyumweru 4: CTF yawe ya mbere (picoCTF) wandike na write-up ngufi y'ibyo wize."]
-    ],
-    q: ["Which languages and tools do you already use well, and do you prefer attacking (pentest) or defending (blue team)?", "Ni izihe ndimi n'ibikoresho usanzwe uzi neza, kandi ukunda gutera (pentest) cyangwa kurinda (blue team)?"],
-    ethic: "Teach ONLY legal, ethical security: labs, CTFs, own equipment, permission-based testing and authorised bug bounty. No instructions for attacking real systems or writing malware."
-  },
-  web: {
-    re: /\b(web ?dev\w*|website|front ?end|back ?end|full ?stack|react|javascript|html|css|software engineer\w*|app development|gukora (?:website|porogaramu)|porogaramu)\b/i,
-    en: "software / web development", rw: "gukora porogaramu na web", newsQ: "technology software developers",
-    goal_en: "grow as a software developer", goal_rw: "gukura nk'umuteza imbere porogaramu",
-    stages: [
-      ["Fundamentals: HTML, CSS, JavaScript, then Git.", "Ibanze: HTML, CSS, JavaScript, hanyuma Git."],
-      ["A framework (React) and one backend (Node.js or Python) with a database (SQL).", "Framework (React) na backend imwe (Node.js cyangwa Python) hamwe na database (SQL)."],
-      ["Build and deploy 3 real projects that solve Rwandan problems (payments, schools, farming, transport).", "Kubaka no gushyira kuri murandasi imishinga 3 nyayo ikemura ibibazo by'Abanyarwanda (kwishyura, amashuri, ubuhinzi, ubwikorezi)."],
-      ["Portfolio + open source contributions, then freelance or internships.", "Portfolio + gutanga umusanzu muri open source, hanyuma freelance cyangwa internship."]
-    ],
-    plan30: [
-      ["Week 1: finish a small static site and put it on GitHub.", "Icyumweru 1: zuza website ntoya uyishyire kuri GitHub."],
-      ["Week 2: JavaScript: a to-do app without a framework.", "Icyumweru 2: JavaScript: to-do app nta framework."],
-      ["Week 3: a small API with a database.", "Icyumweru 3: API ntoya ifite database."],
-      ["Week 4: connect them and deploy the project online.", "Icyumweru 4: bihuze ushyire umushinga kuri murandasi."]
-    ],
-    q: ["What have you already built, and what kind of work do you want (job, freelance or your own product)?", "Ni iki umaze kubaka, kandi ushaka akazi ki (akazi gahoraho, freelance cyangwa igicuruzwa cyawe)?"]
-  },
-  ai: {
-    re: /\b(artificial intelligence|machine learning|deep learning|data scien\w+|\bai\b|\bml\b|ubwenge buhangano)\b/i,
-    en: "AI / data science", rw: "AI / data science", newsQ: "artificial intelligence",
-    goal_en: "learn AI and data science", goal_rw: "kwiga AI na data science",
-    stages: [
-      ["Python, basic maths (statistics, linear algebra) and pandas/NumPy.", "Python, imibare y'ibanze (statistics, linear algebra) na pandas/NumPy."],
-      ["Classic machine learning with scikit-learn on small real datasets.", "Machine learning ya kera ukoresheje scikit-learn ku makuru mato nyayo."],
-      ["A project with Kinyarwanda or Rwandan data (text, farming, health).", "Umushinga ukoresha amakuru ya Kinyarwanda cyangwa y'u Rwanda (inyandiko, ubuhinzi, ubuzima)."],
-      ["Deep learning, then publish your work (GitHub, Kaggle, a short blog).", "Deep learning, hanyuma bishyire ahagaragara (GitHub, Kaggle, blog ngufi)."]
-    ],
-    plan30: [
-      ["Week 1: Python + NumPy/pandas.", "Icyumweru 1: Python + NumPy/pandas."],
-      ["Week 2: statistics basics and charts.", "Icyumweru 2: statistics y'ibanze n'ibishushanyo."],
-      ["Week 3: your first model with scikit-learn.", "Icyumweru 3: model yawe ya mbere na scikit-learn."],
-      ["Week 4: a small project and a short write-up.", "Icyumweru 4: umushinga muto n'inyandiko ngufi."]
-    ],
-    q: ["Do you already know Python and some maths, and which problem would you like your first AI project to solve?", "Usanzwe uzi Python n'imibare, kandi ni ikihe kibazo wifuza ko umushinga wawe wa mbere wa AI ukemura?"]
-  }
-};
-
-function mifasaGoalParse(raw) {
-  const q = String(raw || "").replace(/\s+/g, " ").trim();
-  if (q.length < 25 || !MIFASA_GOAL_INTENT_RE.test(q)) return null;
-  if (typeof MIFASA_SAFETY_RE !== "undefined" && MIFASA_SAFETY_RE.test(q)) return null;
-  const who = [];
-  Object.keys(MIFASA_GOAL_WHO).forEach(k => { const w = MIFASA_GOAL_WHO[k]; if (w[0].test(q)) who.push({ en: w[1], rw: w[2], k }); });
-  let dom = null;
-  for (const k of Object.keys(MIFASA_GOAL_DOMAINS)) if (MIFASA_GOAL_DOMAINS[k].re.test(q)) { dom = k; break; }
-  if (!dom && who.length < 2) return null;                         // an unclear short wish is left to the normal engine
-  const langs = [...new Set((q.match(MIFASA_GOAL_LANGS) || []).map(x => x.toLowerCase()))];
-  const top = /\b(best|top|greatest|expert|master|professional|beza|mbere|umwe mu|ntunganye|ruta)\b/i.test(q);
-  const beginner = /\b(beginner|just start\w*|new to|from scratch|ntangiye|nta cyo nzi|sinzi)\b/i.test(q);
-  return { q, who, domain: dom, langs, top, beginner, en: (typeof detectQueryLang === "function" ? detectQueryLang(q) : "") === "en" };
-}
-
-function mifasaGoalSummary(g) {
-  const d = g.domain ? MIFASA_GOAL_DOMAINS[g.domain] : null, en = g.en;
-  const person = g.who.map(x => en ? x.en : x.rw).join(en ? " " : ", ");
-  const lines = [];
-  lines.push(en ? `👤 **Who you are:** ${person || "not stated yet"}` : `👤 **Uwo uri we:** ${person || "ntabwo urabivuga"}`);
-  lines.push(en ? `🎯 **Your goal:** ${d ? d.goal_en : "(I need a bit more detail)"}${g.top ? " (at a high level)" : ""}` : `🎯 **Icyo ushaka:** ${d ? d.goal_rw : "(nkeneye ibisobanuro bike)"}${g.top ? " (ku rwego rwo hejuru)" : ""}`);
-  if (d) lines.push(en ? `📚 **Field:** ${d.en}` : `📚 **Urwego:** ${d.rw}`);
-  const lvl = g.langs.length ? (en ? `you already work with ${g.langs.join(", ")}` : `usanzwe ukoresha ${g.langs.join(", ")}`) : g.beginner ? (en ? "beginner" : "utangiye") : g.who.some(x => x.k === "role") ? (en ? "you already code, so we can skip the very basics" : "usanzwe ukora code, bityo twasimbuka ibya mbere cyane") : (en ? "not stated yet" : "ntabwo urabivuga");
-  lines.push(en ? `📈 **Your level:** ${lvl}` : `📈 **Urwego rwawe:** ${lvl}`);
-  return lines.join("\n");
-}
-
-function mifasaGoalRelatedNews(d, en) {
-  try {
-    if (!d || typeof mifasaSearch !== "function") return "";
-    const hits = mifasaSearch(d.newsQ, 10).hits.filter(h => h && h.article && h.article._external && h.cov >= 0.5).slice(0, 3);
-    if (!hits.length) return "";
-    const lines = hits.map(h => { const a = h.article, u = typeof mifasaHubStoryUrl === "function" && a._hub ? mifasaHubStoryUrl(a) : a.link; return `• ${getTitle(a)} (${a.source || ""})${u ? "\n  🔗 " + u : ""}`; });
-    return (en ? "\n\n📰 **Related stories I have stored:**\n" : "\n\n📰 **Inkuru zijyanye n'ibi mfite:**\n") + lines.join("\n");
-  } catch (e) { return ""; }
-}
-
-async function mifasaGoalHandle(raw) {
-  const q = String(raw || "").trim();
-  const st = MIFASA_GOAL.state;
-  /* 2nd turn: a short answer about the person's level, while the goal is still fresh */
-  if (st && Date.now() - st.ts < MIFASA_GOAL.ttl && !(typeof window !== "undefined" && window.MIFASA_LLM_URL)) {
-    const words = q.split(/\s+/).filter(Boolean).length, d = MIFASA_GOAL_DOMAINS[st.domain];
-    if (d && words >= 2 && words <= 30 && /(\bnzi\b|\bnkoresha\b|ntangiye|\bi know\b|\bi use\b|\bi(?:'m| am) (?:a )?(?:beginner|intermediate|advanced)|intermediate|advanced|pentest|blue team|attack|defen[cs]e|gutera|kurinda|job|freelance|akazi|product|igicuruzwa)\b|\b(python|javascript|php|java|linux|react|sql)\b/i.test(q)) {
-      const en = (typeof detectQueryLang === "function" ? detectQueryLang(q) : st.en ? "en" : "rw") === "en";
-      const langs = [...new Set((q.match(MIFASA_GOAL_LANGS) || []).map(x => x.toLowerCase()))];
-      if (langs.length) st.langs = [...new Set([...(st.langs || []), ...langs])];
-      MIFASA_GOAL.state = Object.assign(st, { ts: Date.now() });
-      const plan = d.plan30.map(x => "• " + (en ? x[0] : x[1])).join("\n");
-      const text = "🤖 **MIFASA AI**\n\n" + (en ? `Thanks, that helps. ${st.langs && st.langs.length ? "With " + st.langs.join(", ") + " you can move faster. " : ""}Here is a first 30-day plan:\n` : `Murakoze, binyunguye. ${st.langs && st.langs.length ? "Ukoresheje " + st.langs.join(", ") + " wakwihuta. " : ""}Dore gahunda y'ibanze y'iminsi 30:\n`) + plan +
-        (en ? "\n\n💬 Tell me which week feels hardest, or ask me for a project idea for this field, and we continue from there." : "\n\n💬 Mbwira icyumweru kikugora cyane, cyangwa unsabe igitekerezo cy'umushinga muri uru rwego, dukomeze.");
-      return { items: [], corrected: "", html: mifasaAnswerBox(text), goal: true };
-    }
-  }
-  const g = mifasaGoalParse(q);
-  if (!g) return null;
-  const d = g.domain ? MIFASA_GOAL_DOMAINS[g.domain] : null, en = g.en;
-  MIFASA_GOAL.state = { ts: Date.now(), domain: g.domain, en, langs: g.langs };
-  try {                                                         // remember the goal (on this device only; it is also given to the external AI as context)
-    const who = g.who.map(x => x.en).join(" ");
-    if (typeof mifasaMemAdd === "function" && d) mifasaMemAdd(`I am ${who ? "a " + who : "a learner"} and I want to ${d.goal_en}`);
-  } catch (e) {}
-  let text = "🤖 **MIFASA AI**\n\n" + (en ? "🔍 **Here is how I understood your request:**\n" : "🔍 **Dore uko nsobanukiwe ikibazo cyawe:**\n") + mifasaGoalSummary(g);
-  const llmOn = typeof window !== "undefined" && window.MIFASA_LLM_URL && typeof mifasaLlmAnswer === "function";
-  let llmHtml = "";
-  if (llmOn) {
-    const persona = g.who.map(x => x.en).join(" ") || "learner";
-    const brief = `\n\n[MIFASA mentor mode: the user is a ${persona}${g.langs.length ? " who already uses " + g.langs.join(", ") : ""}. Goal: ${d ? d.goal_en : "see the message"}. ${d && d.ethic ? d.ethic + " " : ""}Give a short personalised plan with Rwanda context, then ask ONE question about their current level and keep the conversation going.]`;
-    try { const l = await mifasaLlmAnswer(q + brief); if (l && l.html) llmHtml = l.html; } catch (e) { llmHtml = ""; }
-  }
-  if (!llmHtml) {                                               // local plan (no external AI, or it did not answer)
-    if (d) {
-      text += (en ? "\n\n🗺️ **A first roadmap:**\n" : "\n\n🗺️ **Inzira y'ibanze:**\n") + d.stages.map((s, i) => `${i + 1}. ${en ? s[0] : s[1]}`).join("\n");
-      text += mifasaGoalRelatedNews(d, en);
-      text += `\n\n💬 ${en ? d.q[0] : d.q[1]}`;
-    } else {
-      text += (en ? "\n\n💬 I understood the person, but not the field yet. Which exact skill or job do you want in the next 3 months?" : "\n\n💬 Nsobanukiwe uwo uri we, ariko sindamenya urwego. Ni uwuhe mwuga cyangwa ubumenyi ushaka mu mezi 3 ari imbere?");
-    }
-    return { items: [], corrected: "", html: mifasaAnswerBox(text), goal: true };
-  }
-  text += mifasaGoalRelatedNews(d, en);
-  return { items: [], corrected: "", html: mifasaAnswerBox(text) + llmHtml, goal: true, llm: true };
-}
-MifasaAI.goalAnalyze = mifasaGoalParse;
-MifasaAI.goalHandle = mifasaGoalHandle;
-MifasaAI.goalState = () => MIFASA_GOAL.state;
-MifasaAI.goalReset = () => { MIFASA_GOAL.state = null; };
-
-/* ---------------------------------------------------------- */
-/* 295. LEARNING LOOP: everything the external AI answers is   */
-/* kept, so MIFASA needs the external AI less every day.       */
-/*                                                             */
-/* What is stored for each answer (one record):                */
-/*   q_raw      exactly what the user typed (private data is   */
-/*              never stored, see mifasaLearnPrivate)          */
-/*   lang       rw | en                                        */
-/*   q_norm     the question after spelling fix + normalising  */
-/*   q_en/key_en the question in ENGLISH (pivot): from the     */
-/*              external AI (d.q_en), from a translator, or    */
-/*              from the dictionary (marked rough)             */
-/*   understood how the external AI understood the question    */
-/*              (d.understood_en) + MIFASA's own analysis      */
-/*   answer + answer_lang (+ answer_alt: other languages)      */
-/*   status     candidate -> verified (thumbs up) -> approved  */
-/*              (owner reviewed on the server) | rejected      */
-/* Before the external AI is called, the store is searched     */
-/* (same language OR via the English pivot), so a question     */
-/* asked once in Kinyarwanda is also answered when asked later */
-/* in English. Nothing time-sensitive (news, prices, weather),  */
-/* no follow-up and no private question is ever stored/reused. */
-/* Optional (off by default): window.MIFASA_LEARN_SYNC = true  */
-/* sends candidates to the owner's Worker (/api/learn) where   */
-/* they WAIT for the owner's approval before anyone sees them. */
-/* ---------------------------------------------------------- */
-const MIFASA_LEARN = { mem: new Map(), db: null, ready: null, tcache: new Map(), queue: new Set(), timer: 0,
-  max: 20000, ttlDays: 180, stats: { hits: 0, saved: 0, skipped: 0, synced: 0, translated: 0 } };
-const MIFASA_LEARN_PRIVATE_RE = /(password|passcode|\bpin\b|ijambo ry.ibanga|\b\d{6,}\b|(?:\+?250|\b07\d)[\s-]?\d{2}[\s-]?\d{3}|@\w+\.\w+|\bhiv\b|cancer|diagnos|suicid|\bcvv\b|card number|nimero ya konti)/i;
-const MIFASA_LEARN_STOP = new Set("the and for are was were what how why who when where which with from this that have has you your not can will nta si ni na wa ya mu cya bya iyi uyu uwo iki kuki gute ese".split(" "));
-
-function mifasaLearnBase() {
-  if (typeof window === "undefined") return "";
-  if (window.MIFASA_LEARN_URL) return String(window.MIFASA_LEARN_URL).replace(/\/+$/, "");
-  return window.MIFASA_LLM_URL ? String(window.MIFASA_LLM_URL).replace(/\/+$/, "") : "";
-}
-function mifasaLearnSync() { return typeof window !== "undefined" && window.MIFASA_LEARN_SYNC === true && !!mifasaLearnBase(); }
-function mifasaLearnId(lang, qn) {            // small stable hash (FNV-1a), the same question always gets the same id
-  let h = 2166136261; const s = lang + "|" + qn;
-  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
-  return "L" + h.toString(36) + s.length.toString(36);
-}
-function mifasaLearnQLang(q) { const l = typeof detectQueryLang === "function" ? detectQueryLang(q) : ""; return l === "en" ? "en" : l === "rw" ? "rw" : (currentLang === "en" ? "en" : "rw"); }
-function mifasaLearnNorm(q) { return mifasaNorm(brainFixQuery(String(q || ""))); }
-function mifasaLearnToks(s) { return String(s || "").split(" ").filter(t => t.length > 2 && !MIFASA_LEARN_STOP.has(t)); }
-
-/* may this question/answer be stored or reused at all? */
-function mifasaLearnEligible(raw, opt) {
-  const q = String(raw || "").trim();
-  if (q.length < 6 || q.length > 400) return false;
-  if (/\[MIFASA mentor mode/.test(q)) return false;                                   // personal goal answers depend on the person
-  if (opt && opt.web) return false;                                                    // live web search = fresh by definition
-  if (MIFASA_LEARN_PRIVATE_RE.test(q)) return false;
-  if (typeof MIFASA_SAFETY_RE !== "undefined" && MIFASA_SAFETY_RE.test(q)) return false;
-  if (typeof mifasaKbFresh === "function" && mifasaKbFresh(q)) return false;           // news, prices, weather, "today"...
-  if (typeof mifasaConvIsFollowUp === "function" && mifasaConvIsFollowUp(q)) return false;   // depends on what was said before
-  return true;
-}
-
-/* ---- storage: IndexedDB when there is one, memory otherwise ---- */
-function mifasaLearnOpen() {
-  return new Promise(res => {
-    try {
-      if (typeof indexedDB === "undefined") return res(null);
-      const r = indexedDB.open("mifasa_learn", 1);
-      r.onupgradeneeded = () => { try { r.result.createObjectStore("items", { keyPath: "id" }); } catch (e) {} };
-      r.onsuccess = () => res(r.result); r.onerror = () => res(null); r.onblocked = () => res(null);
-    } catch (e) { res(null); }
-  });
-}
-function mifasaLearnLoad() {
-  if (MIFASA_LEARN.ready) return MIFASA_LEARN.ready;
-  MIFASA_LEARN.ready = (async () => {
-    MIFASA_LEARN.db = await mifasaLearnOpen();
-    if (MIFASA_LEARN.db) {
-      await new Promise(done => {
-        try {
-          const q = MIFASA_LEARN.db.transaction("items", "readonly").objectStore("items").getAll();
-          q.onsuccess = () => { (q.result || []).forEach(r => { if (r && r.id) MIFASA_LEARN.mem.set(r.id, r); }); done(); };
-          q.onerror = () => done();
-        } catch (e) { done(); }
-      });
-    }
-    MIFASA_LEARN.site = mifasaLearnLoadStatic();     // answers from learned/ on this site + approved answers from the owner's server (no wait here)
-    return true;
-  })();
-  return MIFASA_LEARN.ready;
-}
-function mifasaLearnPut(rec) {
-  MIFASA_LEARN.mem.set(rec.id, rec);
-  try { if (MIFASA_LEARN.db) MIFASA_LEARN.db.transaction("items", "readwrite").objectStore("items").put(rec); } catch (e) {}
-}
-function mifasaLearnDel(id) {
-  MIFASA_LEARN.mem.delete(id);
-  try { if (MIFASA_LEARN.db) MIFASA_LEARN.db.transaction("items", "readwrite").objectStore("items").delete(id); } catch (e) {}
-}
-function mifasaLearnPrune() {
-  if (MIFASA_LEARN.mem.size <= MIFASA_LEARN.max) return;
-  const rank = { rejected: 0, candidate: 1, verified: 2, approved: 3 };
-  const list = [...MIFASA_LEARN.mem.values()].sort((a, b) => (rank[a.status] - rank[b.status]) || ((a.last_used || a.updated) - (b.last_used || b.updated)));
-  list.slice(0, MIFASA_LEARN.mem.size - MIFASA_LEARN.max).forEach(r => mifasaLearnDel(r.id));
-}
-/* approved answers kept on the owner's server (GET /api/learned/export), refreshed every 6 hours */
-/* answers learned every day by learn-daily.js (GitHub Actions) and published on the site itself: learned/index.json -> learned/part-000N.json.
-   No Worker needed. A part is downloaded again only when its size changed; learned/banned.json removes answers the owner banned. */
-async function mifasaLearnLoadSite() {
-  if (typeof fetch === "undefined" || typeof localStorage === "undefined") return 0;
-  const getJ = async f => { const c = new AbortController(), t = setTimeout(() => c.abort(), 12000); try { const r = await fetch(f, { signal: c.signal, cache: "no-cache", credentials: "omit" }); return r.ok ? await r.json() : null; } catch (e) { return null; } finally { clearTimeout(t); } };
-  const idx = await getJ("learned/index.json"); if (!idx || !Array.isArray(idx.parts)) return 0;
-  let seen = {}; try { seen = JSON.parse(localStorage.getItem("mifasa_learn_site_v1") || "{}") || {}; } catch (e) {}
-  if (!MIFASA_LEARN.mem.size) seen = {};                                              // browser storage was cleared: load everything again
-  let n = 0; const batch = [];
-  for (const p of idx.parts) {
-    if (!p || !/^part-\d{4}\.json$/.test(p.file) || seen[p.file] === p.count) continue;
-    const d = await getJ("learned/" + p.file); if (!d || !Array.isArray(d.items)) continue;
-    d.items.forEach(x => { if (!x || !x.id || !x.answer || MIFASA_LEARN.mem.has(x.id) && MIFASA_LEARN.mem.get(x.id).site) return;
-      const old = MIFASA_LEARN.mem.get(x.id);
-      if (old && (old.status === "approved" || old.status === "rejected") && !old.site) return;                       // the owner's own decision wins
-      const rec = Object.assign({}, old || {}, x, { status: "approved", site: true, uses: (old && old.uses) || 0, updated: Date.now() });
-      MIFASA_LEARN.mem.set(rec.id, rec); batch.push(rec); n++; });
-    seen[p.file] = p.count;
-  }
-  const ban = await getJ("learned/banned.json");
-  if (ban) { const ids = new Set(ban.ids || []), ws = new Set((ban.words || []).map(w => String(w).toLowerCase()));
-    [...MIFASA_LEARN.mem.values()].forEach(r => { if (r.site && (ids.has(r.id) || ws.has(String(r.word || "").toLowerCase()))) mifasaLearnDel(r.id); }); }
-  if (batch.length && MIFASA_LEARN.db) { try { const tx = MIFASA_LEARN.db.transaction("items", "readwrite"), st = tx.objectStore("items"); batch.forEach(r => st.put(r)); } catch (e) {} }     // ONE transaction for the whole batch
-  try { localStorage.setItem("mifasa_learn_site_v1", JSON.stringify(seen)); } catch (e) {}
-  return n;
-}
-async function mifasaLearnLoadStatic() {
-  try {
-    try { await mifasaLearnLoadSite(); } catch (e) { /* optional */ }
-    const base = mifasaLearnBase(); if (!base) return;
-    const last = +localStorage.getItem("mifasa_learn_static_ts") || 0;
-    if (Date.now() - last < 6 * 3600 * 1000) return;
-    const c = new AbortController(), t = setTimeout(() => c.abort(), 12000);
-    const r = await fetch(base + "/api/learned/export", { signal: c.signal, credentials: "omit" }); clearTimeout(t);
-    if (!r.ok) return;
-    const j = await r.json(), items = (j && j.items) || [];
-    let n = 0;
-    items.forEach(x => {
-      if (!x || !x.id || !x.answer) return;
-      const old = MIFASA_LEARN.mem.get(x.id);
-      mifasaLearnPut(Object.assign({}, old || {}, x, { status: "approved", server: true, uses: (old && old.uses) || 0, updated: Date.now() })); n++;
-    });
-    localStorage.setItem("mifasa_learn_static_ts", String(Date.now()));
-    return n;
-  } catch (e) { /* optional */ }
-}
-
-/* ---- translation chain: external AI said it -> translator API -> dictionary (rough) ---- */
-async function mifasaLearnTranslate(text, from, to) {
-  const t = String(text || "").trim();
-  if (!t || from === to) return { text: t, via: "same" };
-  const ck = from + ">" + to + ":" + t.slice(0, 500);
-  if (MIFASA_LEARN.tcache.has(ck)) return MIFASA_LEARN.tcache.get(ck);
-  let out = null;
-  const url = (typeof window !== "undefined" && window.MIFASA_TRANSLATE_URL) || (mifasaLearnBase() ? mifasaLearnBase() + "/api/translate" : "");
-  if (url && (typeof window === "undefined" || window.MIFASA_TRANSLATE !== false)) {
-    try {
-      const c = new AbortController(), tm = setTimeout(() => c.abort(), 9000);
-      const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text: t.slice(0, 6000), from, to }), signal: c.signal, credentials: "omit" });
-      clearTimeout(tm);
-      if (r.ok) { const j = await r.json(); if (j && j.text && String(j.text).trim()) { out = { text: String(j.text).trim(), via: "api" }; MIFASA_LEARN.stats.translated++; } }
-    } catch (e) { out = null; }
-  }
-  if (!out && from === "rw" && to === "en" && typeof mifasaBridgeEn === "function") {
-    const b = mifasaBridgeEn(t);
-    if (b) out = { text: b, via: "dictionary", rough: true };                      // word-for-word: good enough as a search key, never shown as a translation
-  }
-  if (out) { if (MIFASA_LEARN.tcache.size > 400) MIFASA_LEARN.tcache.clear(); MIFASA_LEARN.tcache.set(ck, out); }
-  return out;
-}
-/* the English form of a question that is already known (used by the external-AI request as q_en) */
-function mifasaLearnPivot(raw) {
-  const q = String(raw || "").trim(); if (!q) return undefined;
-  if (mifasaLearnQLang(q) === "en") return undefined;
-  const c = MIFASA_LEARN.tcache.get("rw>en:" + q.slice(0, 500));
-  return c && !c.rough ? c.text : undefined;
-}
-
-/* ---- finding a stored answer ---- */
-function mifasaLearnFind(qn, qen, lang) {
-  const A = new Set([...mifasaLearnToks(qn), ...mifasaLearnToks(qen)]);
-  if (!A.size) return null;
-  let best = null;
-  for (const r of MIFASA_LEARN.mem.values()) {
-    if (r.status === "rejected" || !r.answer) continue;
-    if (r.status !== "approved" && r.status !== "verified" && Date.now() - (r.updated || 0) > MIFASA_LEARN.ttlDays * 864e5) continue;   // unchecked answers go stale
-    let s = 0;
-    if (r.q_norm === qn && r.lang === lang) s = 1;
-    else if (qen && r.key_en && r.key_en === qen) s = 0.98;
-    else {
-      const B = new Set([...mifasaLearnToks(r.q_norm), ...mifasaLearnToks(r.key_en)]);
-      let common = 0; A.forEach(t => { if (B.has(t)) common++; });
-      if (common >= 2 && common / Math.max(A.size, B.size) >= 0.6) s = Math.max(mifasaTokenOverlap(qn, r.q_norm), qen && r.key_en ? mifasaTokenOverlap(qen, r.key_en) : 0);
-    }
-    const need = r.status === "approved" || r.status === "verified" ? 0.9 : 0.97;           // unchecked answers must match (almost) exactly
-    if (s >= need && (!best || s > best.s)) best = { r, s };
-  }
-  return best;
-}
-
-/* the very same question (after normalising) already answered and CHECKED: used BEFORE the local engine, which can match a loose, wrong page ("fall" -> inflation) */
-function mifasaLearnExactFind(qn, lang) {
-  const r = MIFASA_LEARN.mem.get(mifasaLearnId(lang, qn));
-  return r && r.answer && (r.status === "approved" || r.status === "verified") ? { r, s: 1 } : null;
-}
-async function mifasaLearnLookup(raw, opt) {
-  try {
-    if (!mifasaLearnEligible(raw, opt)) return null;
-    await mifasaLearnLoad();
-    if (!MIFASA_LEARN.mem.size && MIFASA_LEARN.site) await Promise.race([Promise.resolve(MIFASA_LEARN.site).catch(() => 0), new Promise(r => setTimeout(r, 5000))]);      // very first visit: wait (max 5s) for learned/ to arrive
-    if (!MIFASA_LEARN.mem.size) { if (mifasaLearnQLang(raw) !== "en") mifasaLearnTranslate(raw, "rw", "en"); return null; }
-    const lang = mifasaLearnQLang(raw), qn = mifasaLearnNorm(raw);
-    let qen = lang === "en" ? qn : "";
-    if (lang !== "en" && !(opt && opt.exact)) { const tr = await mifasaLearnTranslate(raw, lang, "en"); if (tr && tr.text) qen = mifasaLearnNorm(tr.text); }
-    const hit = opt && opt.exact ? mifasaLearnExactFind(qn, lang) : mifasaLearnFind(qn, qen, lang);
-    if (!hit) return null;
-    const r = hit.r, want = lang === "en" ? "en" : "rw";
-    let text = (r.answer_alt && r.answer_alt[want]) || (r.answer_lang === want ? r.answer : "");
-    let langNote = "";
-    if (!text) {                                                                       // the answer is saved in the other language: translate it (and save the translation)
-      const tr = await mifasaLearnTranslate(r.answer, r.answer_lang || "en", want);
-      if (tr && tr.text && !tr.rough) { text = tr.text; r.answer_alt = Object.assign({}, r.answer_alt, { [want]: text }); }
-      else { text = r.answer; langNote = want === "en" ? "\n\n_(This answer was saved in Kinyarwanda.)_" : "\n\n_(Iki gisubizo cyabitswe mu Cyongereza.)_"; }
-    }
-    r.uses = (r.uses || 0) + 1; r.last_used = Date.now(); mifasaLearnPut(r);
-    MIFASA_LEARN.stats.hits++;
-    const checked = r.status === "approved" || r.status === "verified";
-    const note = want === "en"
-      ? (checked ? "\n\n_📚 From MIFASA's own checked knowledge._" : "\n\n_📚 Saved from an earlier answer by a free external AI. Double-check important facts._")
-      : (checked ? "\n\n_📚 Gishingiye ku bumenyi bwa MIFASA bwamaze kugenzurwa._" : "\n\n_📚 Cyabitswe mu gisubizo cyatanzwe mbere na AI y'ubuntu yo hanze. Genzura ibyingenzi._");
-    return { items: [], corrected: "", html: mifasaAnswerBox("🤖 **MIFASA AI**\n\n" + text + langNote + note), learned: true, learnId: r.id, llm: false };
-  } catch (e) { return null; }       // the store is optional: never break answering
-}
-
-/* ---- saving what the external AI answered ---- */
-async function mifasaLearnCapture(raw, d, ctx) {
-  try {
-    const opt = ctx && ctx.opt;
-    if (!d || !d.text || d.taught || !mifasaLearnEligible(raw, opt)) { MIFASA_LEARN.stats.skipped++; return null; }
-    const ans = String(d.text).trim();
-    if (ans.length < 20 || ans.length > 6000 || MIFASA_LEARN_PRIVATE_RE.test(String(raw))) { MIFASA_LEARN.stats.skipped++; return null; }
-    await mifasaLearnLoad();
-    const lang = mifasaLearnQLang(raw), ansLang = ctx && ctx.en ? "en" : (lang === "en" ? "en" : "rw"), qn = mifasaLearnNorm(raw);
-    if (qn.length < 3) return null;
-    let qen = lang === "en" ? qn : (d.q_en ? mifasaLearnNorm(d.q_en) : "");
-    let via = d.q_en ? "external_ai" : "";
-    if (!qen && lang !== "en") { const tr = await mifasaLearnTranslate(raw, lang, "en"); if (tr && tr.text) { qen = mifasaLearnNorm(tr.text); via = tr.via; } }
-    if (lang === "en") via = "same";
-    let analysis = {};
-    try { const a = mifasaAnalyzeQuestion(raw); analysis = { qtype: a.qtype, goal: a.goal, topic: a.topic, question: !!a.looksLikeQuestion }; } catch (e) {}
-    const id = mifasaLearnId(lang, qn), now = Date.now(), old = MIFASA_LEARN.mem.get(id);
-    if (old && (old.status === "approved" || old.status === "rejected")) return old;      // the owner's decision is never overwritten by a new AI answer
-    const rec = Object.assign({}, old || {}, {
-      id, v: 1, lang, q_raw: String(raw).trim().slice(0, 400), q_norm: qn, q_en: qen, key_en: qen, q_en_via: via,
-      understood: String(d.understood_en || d.understood || "").slice(0, 400), analysis, intent: d.intent || analysis.goal || "",
-      answer: ans, answer_lang: ansLang, answer_alt: old && old.answer_lang === ansLang ? (old.answer_alt || {}) : {},
-      grounded: !!(d.web || d.kb || (ctx && ctx.ctx)), sources: Array.isArray(d.sources) ? d.sources.slice(0, 3).map(x => ({ title: String(x.title || "").slice(0, 80), url: String(x.url || "").slice(0, 200) })) : [],
-      status: old && old.status === "verified" ? "verified" : "candidate", uses: (old && old.uses) || 0, helpful: (old && old.helpful) || 0, unhelpful: (old && old.unhelpful) || 0,
-      created: (old && old.created) || now, updated: now, synced: false
-    });
-    mifasaLearnPut(rec); mifasaLearnPrune();
-    MIFASA_LEARN.stats.saved++;
-    if (mifasaLearnSync()) { MIFASA_LEARN.queue.add(id); mifasaLearnSchedule(); }
-    return rec;
+    return { phase, year: next, key: "mifasa_season_" + next + "_" + phase, rw: T[phase].rw, en: T[phase].en };
   } catch (e) { return null; }
 }
 
-/* ---- owner's server: candidates go there to WAIT for approval ---- */
-function mifasaLearnSchedule() { if (MIFASA_LEARN.timer || typeof setTimeout !== "function") return; MIFASA_LEARN.timer = setTimeout(() => { MIFASA_LEARN.timer = 0; mifasaLearnFlush(); }, 20000); }
-async function mifasaLearnFlush() {
-  if (!mifasaLearnSync()) return 0;
-  const ids = [...MIFASA_LEARN.queue].slice(0, 20), items = ids.map(i => MIFASA_LEARN.mem.get(i)).filter(r => r && r.status !== "rejected" && !r.server);
-  if (!items.length) { MIFASA_LEARN.queue.clear(); return 0; }
+function mifasaSeasonBanner() {
   try {
-    const body = items.map(r => ({ id: r.id, lang: r.lang, q_raw: r.q_raw, q_norm: r.q_norm, q_en: r.q_en, key_en: r.key_en, understood: r.understood, intent: r.intent, answer: r.answer, answer_lang: r.answer_lang, grounded: r.grounded, sources: r.sources }));
-    const res = await fetch(mifasaLearnBase() + "/api/learn", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ items: body }), credentials: "omit" });
-    if (!res.ok) return 0;
-    ids.forEach(i => { MIFASA_LEARN.queue.delete(i); const r = MIFASA_LEARN.mem.get(i); if (r) { r.synced = true; mifasaLearnPut(r); } });
-    MIFASA_LEARN.stats.synced += items.length;
-    if (MIFASA_LEARN.queue.size) mifasaLearnSchedule();
-    return items.length;
-  } catch (e) { mifasaLearnSchedule(); return 0; }
+    if (typeof document === "undefined" || !document.body || window.top !== window) return;
+    if (!/(^|\/)(index\.html)?$/i.test(location.pathname) || document.getElementById("mifasaSeason")) return;
+    const s = mifasaSeasonInfo(); if (!s) return;
+    try { if (localStorage.getItem(s.key) === "1") return; } catch (e) {}
+    const box = document.createElement("div");
+    box.id = "mifasaSeason"; box.setAttribute("role", "status");
+    box.style.cssText = "display:flex;align-items:flex-start;gap:10px;margin:8px auto;max-width:960px;padding:12px 14px;border-radius:14px;background:linear-gradient(90deg,#0b7a4b,#c0392b);color:#fff;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.18)";
+    const msg = document.createElement("div"); msg.style.flex = "1";
+    msg.textContent = currentLang === "en" ? s.en : s.rw;
+    const x = document.createElement("button");
+    x.type = "button"; x.textContent = "✕"; x.setAttribute("aria-label", currentLang === "en" ? "Close" : "Funga");
+    x.style.cssText = "background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:8px;padding:4px 10px;cursor:pointer;font-size:14px";
+    x.addEventListener("click", () => { try { localStorage.setItem(s.key, "1"); } catch (e) {} box.remove(); });
+    box.appendChild(msg); box.appendChild(x);
+    document.body.insertBefore(box, document.body.firstChild);
+  } catch (e) { /* a greeting must never break the page */ }
 }
 
-/* ---- feedback: 👍 makes an answer "verified" on this device, 👎 stops it from ever being reused ---- */
-function mifasaLearnRate(id, good) {
-  const r = MIFASA_LEARN.mem.get(id); if (!r) return { ok: false, reason: "not_found" };
-  if (good) { r.helpful = (r.helpful || 0) + 1; if (r.status === "candidate") r.status = "verified"; }
-  else { r.unhelpful = (r.unhelpful || 0) + 1; if (r.status !== "approved") r.status = "rejected"; }
-  r.updated = Date.now(); mifasaLearnPut(r);
-  try { if (mifasaLearnSync()) fetch(mifasaLearnBase() + "/api/learn/vote", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, good: !!good }), credentials: "omit" }).catch(() => {}); } catch (e) {}
-  return { ok: true, status: r.status };
-}
-
-MifasaAI.learn = {
-  stats: () => Object.assign({ stored: MIFASA_LEARN.mem.size, sync: mifasaLearnSync(), queued: MIFASA_LEARN.queue.size }, MIFASA_LEARN.stats),
-  list: () => [...MIFASA_LEARN.mem.values()].sort((a, b) => (b.updated || 0) - (a.updated || 0)),
-  export: () => JSON.stringify({ version: 1, items: [...MIFASA_LEARN.mem.values()] }, null, 1),
-  import: list => { let n = 0; (Array.isArray(list) ? list : (list && list.items) || []).forEach(x => { if (x && x.id && x.answer && x.q_norm) { mifasaLearnPut(Object.assign({ status: "candidate", updated: Date.now() }, x)); n++; } }); return n; },
-  clear: () => { [...MIFASA_LEARN.mem.keys()].forEach(mifasaLearnDel); MIFASA_LEARN.queue.clear(); return true; },
-  rate: mifasaLearnRate, lookup: mifasaLearnLookup, capture: mifasaLearnCapture, translate: mifasaLearnTranslate, flush: mifasaLearnFlush, load: mifasaLearnLoad
+const __mifasaGreetOrig = getMifasaGreeting;
+getMifasaGreeting = function (value) {
+  const r = __mifasaGreetOrig(value);
+  try {
+    if (!r || r.type !== "greeting") return r;
+    const hit = detectGreeting(value), s = mifasaSeasonInfo();
+    if (!hit || hit.id !== "hello" || !s) return r;
+    return Object.assign({}, r, { text_rw: r.text_rw + "\n\n" + s.rw, text_en: r.text_en + "\n\n" + s.en });
+  } catch (e) { return r; }
 };
-if (typeof document !== "undefined" && typeof setTimeout === "function") setTimeout(() => { try { mifasaLearnLoad(); } catch (e) {} }, 8000);
+
+if (typeof document !== "undefined") {
+  const __go = () => setTimeout(mifasaSeasonBanner, 900);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", __go); else __go();
+}
+
+/* ---------------------------------------------------------- */
+/* 295. LEARN: MIFASA AI keeps what it learned                 */
+/*  1. an answer found on the open internet (Wikipedia) is      */
+/*     kept on this device for 60 days, so next time it is      */
+/*     instant and works offline (never for "today / latest /   */
+/*     price / news" questions, never for sensitive ones)       */
+/*  2. topics the crawler learned by itself (crawl-learned.json */
+/*     on the HUB) are loaded as knowledge the AI answers from  */
+/* ---------------------------------------------------------- */
+const MIFASA_AUTO = { max: 100, days: 60 };
+
+function mifasaAutoLearn(query, r) {
+  try {
+    const q = String(query || "").trim();
+    if (!r || !Array.isArray(r.sentences) || !r.sentences.length || q.length < 6 || q.length > 200) return;
+    if (mifasaKbFresh(q) || MIFASA_SAFETY_RE.test(q)) return;
+    const qn = mifasaNorm(brainFixQuery(q)); if (!qn) return;
+    const en = currentLang === "en", text = mifasaWebAnswerText(r);
+    if (!text || text.length < 60) return;
+    let list; try { list = JSON.parse(localStorage.getItem(MIFASA_LEARNING_KEY) || "[]"); } catch (e) { list = []; }
+    if (!Array.isArray(list)) list = [];
+    const at = list.findIndex(x => x && x.query_norm === qn);
+    if (at >= 0) {
+      const prev = list[at];
+      if (prev.source !== "web_auto" || prev.enabled === false) return;       // taught by the user, or marked wrong: leave it alone
+      list.splice(at, 1);
+    }
+    list.push({
+      id: "learned_" + qn.replace(/[^a-z0-9]+/g, "_").slice(0, 48), query: q.slice(0, 500), query_norm: qn,
+      answer_rw: en ? "" : text.slice(0, 5000), answer_en: en ? text.slice(0, 5000) : "",
+      approved: true, enabled: true, helpful: 0, unhelpful: 0, updated_at: new Date().toISOString(),
+      expires_at: new Date(Date.now() + MIFASA_AUTO.days * 864e5).toISOString(), source: "web_auto"
+    });
+    let autos = list.filter(x => x && x.source === "web_auto");
+    while (autos.length > MIFASA_AUTO.max) { const old = autos.shift(); list.splice(list.indexOf(old), 1); }
+    mifasaLearningWrite(list);
+  } catch (e) { /* learning is optional */ }
+}
+const __mifasaWebResearchOrig = mifasaWebResearch;
+mifasaWebResearch = async function (query) {
+  const r = await __mifasaWebResearchOrig(query);
+  mifasaAutoLearn(query, r);
+  return r;
+};
+
+async function mifasaHubKnowledgeLoad() {
+  try {
+    if (typeof mifasaHubBase !== "function" || !mifasaHubBase() || mifasaHubIsHost()) return 0;
+    const key = "hub:crawl-learned.json", cache = await idbGetAll(), rec = cache[key];
+    let data = null;
+    if (rec && rec.data && Date.now() - rec.time < 6 * 3600 * 1000) data = rec.data;
+    else {
+      data = await mifasaHubJSON("crawl-learned.json", 30000);
+      if (Array.isArray(data) && data.length) idbSet(key, { time: Date.now(), data });
+      else data = rec && rec.data ? rec.data : null;
+    }
+    if (!Array.isArray(data) || !data.length) return 0;
+    ingestFile(key, data);
+    (mifasaFileArticles.get(key) || []).forEach(a => { a._knowledge = true; a._external = false; a._hub = true; });   // answered from, never shown as news
+    if (mifasaFileOrder.indexOf(key) < 0) mifasaFileOrder.push(key);
+    rebuildAllNews(); paintUI(false); scheduleIndexBuild();
+    return data.length;
+  } catch (e) { return 0; }
+}
+if (typeof document !== "undefined") {
+  setTimeout(() => { try { mifasaHubKnowledgeLoad(); } catch (e) {} }, 9000);
+  setInterval(() => { try { if (!document.hidden) mifasaHubKnowledgeLoad(); } catch (e) {} }, 6 * 3600 * 1000);
+}
+MifasaAI.hubKnowledge = mifasaHubKnowledgeLoad;
+MifasaAI.learnedStats = () => { const l = mifasaLearningExport(); return { total: l.length, web_auto: l.filter(x => x.source === "web_auto").length, taught: l.filter(x => x.source !== "web_auto").length }; };
+
+/* ---------------------------------------------------------- */
+/* 297. The "Toza ubwonko bwawe / Ongerera ubumenyi" button    */
+/* moves from the top of the stories to just above the footer  */
+/* (home page only). Works even if the button is created later */
+/* by another script: watched for 20 seconds.                  */
+/* ---------------------------------------------------------- */
+function mifasaMoveBrainButton() {
+  try {
+    if (typeof document === "undefined" || !document.body) return false;
+    if (!/(^|\/)(index\.html)?$/i.test(location.pathname)) return false;
+    const RE = /(toza\s+ubwonko|ubwonko\s+bwawe|ubwongerere\s+ubumenyi|ongerera\s+ubumenyi|ongera\s+ubumenyi)/i;
+    const hits = Array.prototype.slice.call(document.querySelectorAll("button, a, [role='button'], input[type='button']")).filter(el => {
+      if (el.closest("#mifasaBrainDock") || el.closest("footer, .footer, #footer")) return false;
+      const t = String(el.textContent || el.value || "").replace(/\s+/g, " ").trim();
+      return t.length > 0 && t.length < 90 && RE.test(t);
+    });
+    const top = hits.filter(el => !hits.some(o => o !== el && el.contains(o)));
+    if (!top.length) return false;
+    let dock = document.getElementById("mifasaBrainDock");
+    if (!dock) {
+      dock = document.createElement("div");
+      dock.id = "mifasaBrainDock";
+      dock.style.cssText = "text-align:center;margin:18px auto 96px;padding:0 12px";   // 96px: stays clear of the bottom menu
+      const foot = document.querySelector("footer, .footer, #footer");
+      if (foot && foot.parentNode) foot.parentNode.insertBefore(dock, foot); else document.body.appendChild(dock);
+    }
+    top.forEach(el => dock.appendChild(el));
+    return true;
+  } catch (e) { return false; }
+}
+if (typeof document !== "undefined") {
+  const __brainGo = () => {
+    let timer = 0;
+    const run = () => { clearTimeout(timer); timer = setTimeout(mifasaMoveBrainButton, 150); };
+    run();
+    try {
+      const mo = new MutationObserver(run);
+      mo.observe(document.body, { childList: true, subtree: true });
+      setTimeout(() => { try { mo.disconnect(); } catch (e) {} }, 20000);
+    } catch (e) { setTimeout(mifasaMoveBrainButton, 1500); }
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", __brainGo); else __brainGo();
+}
 })();
