@@ -1,6 +1,6 @@
 {
  "day": "2026-12-09",
- "count": 114,
+ "count": 115,
  "articles": [
   {
    "id": "crawl_1t31ufq",
@@ -81,6 +81,26 @@
    "title_en": "How 'ruthless' Real Madrid were able to beat Arsenal",
    "summary_en": "Match of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory.",
    "share_id": "MN202612_1qammllvw3r"
+  },
+  {
+   "id": "crawl_1n6rr5g",
+   "title": "Has Australia's under-16s social media ban worked, one year on?",
+   "summary": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
+   "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T23:09:13.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46a2/live/39c12e60-f39e-11f1-99b6-a35a62fa4264.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46a2/live/39c12e60-f39e-11f1-99b6-a35a62fa4264.jpg",
+   "title_en": "Has Australia's under-16s social media ban worked, one year on?",
+   "summary_en": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
+   "share_id": "MN202612_1n6rr5gkc9e"
   },
   {
    "id": "crawl_ngpp7a",
@@ -2342,5 +2362,5 @@
    "share_id": "MN202612_t5bbej47vd"
   }
  ],
- "updated": "2026-12-10T03:36:08.386Z"
+ "updated": "2026-12-10T18:52:46.182Z"
 }

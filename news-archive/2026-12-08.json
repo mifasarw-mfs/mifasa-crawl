@@ -1,6 +1,6 @@
 {
  "day": "2026-12-08",
- "count": 86,
+ "count": 87,
  "articles": [
   {
    "id": "crawl_d03rfw",
@@ -505,6 +505,26 @@
    "title_en": "Call to speed up botched insulation repairs over fears it could take 10 years",
    "summary_en": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
    "share_id": "MN202612_14t70sjzx9d"
+  },
+  {
+   "id": "crawl_1fcolh4",
+   "title": "Wales drops green power target as part of new energy strategy",
+   "summary": "The Welsh government says that by 2040 it wants to have \"substantially expanded renewable energy generation\".",
+   "link": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T15:38:14.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/bdcc0c50-aaa8-11f1-b109-879e35c24276.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/bdcc0c50-aaa8-11f1-b109-879e35c24276.jpg",
+   "title_en": "Wales drops green power target as part of new energy strategy",
+   "summary_en": "The Welsh government says that by 2040 it wants to have \"substantially expanded renewable energy generation\".",
+   "share_id": "MN202612_1fcolh4hhxy"
   },
   {
    "id": "crawl_1s52fyd",
@@ -1751,5 +1771,5 @@
    "share_id": "MN202612_1sm190iu5hc"
   }
  ],
- "updated": "2026-12-09T12:37:53.805Z"
+ "updated": "2026-12-10T18:52:46.183Z"
 }
