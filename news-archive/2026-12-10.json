@@ -1,7 +1,73 @@
 {
  "day": "2026-12-10",
- "count": 9,
+ "count": 12,
  "articles": [
+  {
+   "id": "crawl_g63wim",
+   "title": "Rubio yabwiye itangazamakuru ko Zelensky ari indashima",
+   "summary": "Mu kiganiro n’abanyamakuru i Washington, Rubio yasabye Zelensky kugaragaza ko ashima inkunga ya gisirikare, Amerika imaze imyaka iha Ukraine.",
+   "link": "https://www.bbc.co.uk/gahuza/live/cwdr1p18gl88t?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/gahuza/live/cwdr1p18gl88t?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T05:25:31.536Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09fb/live/84e36930-f416-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09fb/live/84e36930-f416-11f1-a11e-7d1d67700488.jpg",
+   "title_rw": "Rubio yabwiye itangazamakuru ko Zelensky ari indashima",
+   "summary_rw": "Mu kiganiro n’abanyamakuru i Washington, Rubio yasabye Zelensky kugaragaza ko ashima inkunga ya gisirikare, Amerika imaze imyaka iha Ukraine.",
+   "share_id": "MN202612_g63wim0jlo"
+  },
+  {
+   "id": "crawl_17xphxk",
+   "title": "U Rwanda rugiye gukorana na Slovakia mu kwagura ubufatanye mu mutekano w'ikoranabuhanga",
+   "summary": "U Rwanda na Slovakia bigiye kurushaho gufatanya mu guteza imbere umutekano w’ikoranabuhanga, binyuze mu guhanahana ubumenyi n’ubunararibonye no guteza imbere ubushobozi bw’inzobere muri uru rwego. (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/u-rwanda-rugiye-gukorana-na-slovakia-mu-kwagura-ubufatanye-mu-mutekano-w-ikoranabuhanga",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/u-rwanda-rugiye-gukorana-na-slovakia-mu-kwagura-ubufatanye-mu-mutekano-w-ikoranabuhanga",
+   "date": "2026-12-10T04:13:01.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-09_at_19.48_34.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-09_at_19.48_34.jpg",
+   "title_rw": "U Rwanda rugiye gukorana na Slovakia mu kwagura ubufatanye mu mutekano w'ikoranabuhanga",
+   "summary_rw": "U Rwanda na Slovakia bigiye kurushaho gufatanya mu guteza imbere umutekano w’ikoranabuhanga, binyuze mu guhanahana ubumenyi n’ubunararibonye no guteza imbere ubushobozi bw’inzobere muri uru rwego. (…)",
+   "share_id": "MN202612_17xphxkfi7a"
+  },
+  {
+   "id": "crawl_1aj4q47",
+   "title": "U Rwanda rwongeye kugaragaza abayobozi ba FDLR bakorana n'ingabo za FARDC muri Walikale",
+   "summary": "Buleusa muri Walikale, umudugudu ubamo abari mu mutwe w’iterabwoba wa FDLR Leta y’u Rwanda yongeye kugaragaza amakuru avuga ko abayobozi bakuru b’umutwe wa FDLR bakorana n’ingabo za Repubulika (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/u-rwanda-rwongeye-kugaragaza-abayobozi-ba-fdlr-bakorana-n-ingabo-za-fardc-muri-walikale",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/u-rwanda-rwongeye-kugaragaza-abayobozi-ba-fdlr-bakorana-n-ingabo-za-fardc-muri-walikale",
+   "date": "2026-12-10T03:55:59.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-10_05_57_36-images-32_jpeg_508_393_.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-10_05_57_36-images-32_jpeg_508_393_.png",
+   "title_rw": "U Rwanda rwongeye kugaragaza abayobozi ba FDLR bakorana n'ingabo za FARDC muri Walikale",
+   "summary_rw": "Buleusa muri Walikale, umudugudu ubamo abari mu mutwe w’iterabwoba wa FDLR Leta y’u Rwanda yongeye kugaragaza amakuru avuga ko abayobozi bakuru b’umutwe wa FDLR bakorana n’ingabo za Repubulika (…)",
+   "share_id": "MN202612_1aj4q47qoet"
+  },
   {
    "id": "crawl_e7l3db",
    "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
@@ -183,5 +249,5 @@
    "share_id": "MN202612_34b6vw85bu"
   }
  ],
- "updated": "2026-12-10T03:36:08.385Z"
+ "updated": "2026-12-10T05:26:49.304Z"
 }
