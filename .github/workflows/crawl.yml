@@ -10,6 +10,9 @@
 # NEW (LEARN): node crawl-learn.js lets MIFASA AI grow its own knowledge from Wikipedia every hour -> crawl-learned.json (goes to the HUB).
 # NEW (HUB): the FULL text of every story is kept in news-full/YYYY-MM-DD.json, and stories ONLY (no videos) are uploaded to
 #      https://mizeromifasa.neocities.org/ with the secret NEOCITIES_API_KEY_HUB (node upload-hub.js). Videos are never archived.
+# NEW (FACES): crawl-faces.js groups story photos that show the SAME face (128-number fingerprints only, no photo is ever kept) -> crawl-faces.json (story ids + names, no face data)
+#      -> uploaded to mifasarw + hub by upload-faces.js -> MIFASA AI lists stories about the same person. Only people who send THEIR OWN photos (face-<Izina>-1.jpg) are recognised by face;
+#      everyone else is only grouped, and named only when the story titles name them. See README-FACES.txt.
 name: mifasa-crawl
 on:
   schedule:
@@ -17,7 +20,7 @@ on:
     - cron: "7 * * * *"
   workflow_dispatch: {}
   push:
-    paths: ["crawl-feeds.json", "crawl-topics.json", "crawl.js", "crawl-knowledge.js", "crawl-learn.js", "learn-seeds.json", "crawl-videos.js", "notify-post.js", "make-sitemap.js", "make-story-pages.js", "make-feed.js", "upload-neocities.js", "upload-hub.js", "hub/hub-home.html", "404.html", ".github/workflows/crawl.yml"]
+    paths: ["crawl-feeds.json", "crawl-topics.json", "crawl.js", "crawl-knowledge.js", "crawl-learn.js", "learn-seeds.json", "crawl-videos.js", "notify-post.js", "make-sitemap.js", "make-story-pages.js", "make-feed.js", "upload-neocities.js", "upload-hub.js", "crawl-faces.js", "enroll-faces.js", "faces-engine.js", "upload-faces.js", "faces-corrections.json", "face-*.jpg", "face-*.jpeg", "face-*.png", "hub/hub-home.html", "404.html", ".github/workflows/crawl.yml"]
 permissions:
   contents: write
 concurrency:
@@ -63,6 +66,19 @@ jobs:
       - name: Make feed.xml (RSS, newest 60 stories)
         continue-on-error: true
         run: node make-feed.js
+      - name: FACES - install the face engine (pure JavaScript, no native build)
+        if: steps.mode.outputs.mode != 'fast'
+        continue-on-error: true
+        run: npm install --prefix .faces-deps --no-audit --no-fund --loglevel=error @vladmandic/face-api@1.7.15 @tensorflow/tfjs@4.22.0 @tensorflow/tfjs-backend-wasm@4.22.0 jpeg-js@0.4.4 pngjs@7.0.0
+      - name: FACES - enrol people who sent their OWN photos (face-Izina-1.jpg); keep only fingerprints, delete the photos
+        if: steps.mode.outputs.mode != 'fast'
+        continue-on-error: true
+        run: node enroll-faces.js
+      - name: FACES - group story photos that show the same face (only numbers + story ids are kept)
+        if: steps.mode.outputs.mode != 'fast'
+        continue-on-error: true
+        timeout-minutes: 5
+        run: node crawl-faces.js
       - name: Keep the new files in the repo
         id: keep
         run: |
@@ -74,6 +90,8 @@ jobs:
           git add news-full 2>/dev/null || true
           git add crawl-learned.json learn-state.json 2>/dev/null || true
           git add s 2>/dev/null || true
+          git add faces-known.json faces-clusters.json faces-seen.json crawl-faces.json 2>/dev/null || true
+          git add -A -- 'face-*.jpg' 'face-*.jpeg' 'face-*.png' 2>/dev/null || true
           git add videos 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -94,6 +112,13 @@ jobs:
         env:
           NEOCITIES_API_KEY_HUB: ${{ secrets.NEOCITIES_API_KEY_HUB }}
         run: node upload-hub.js
+      - name: Upload the faces file (story ids + names only) to mifasarw and the hub
+        if: steps.keep.outputs.changed == 'true' || github.event_name != 'schedule' || github.event.schedule == '7 * * * *'
+        continue-on-error: true
+        env:
+          NEOCITIES_API_KEY: ${{ secrets.NEOCITIES_API_KEY }}
+          NEOCITIES_API_KEY_HUB: ${{ secrets.NEOCITIES_API_KEY_HUB }}
+        run: node upload-faces.js
       - name: Tell people about new videos + stories (web push + Discord) - AFTER the upload, so the link already works
         continue-on-error: true
         env:
