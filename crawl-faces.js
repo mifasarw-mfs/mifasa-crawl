@@ -9,7 +9,7 @@
 "use strict";
 const E = require("./faces-engine.js");
 const OWNER_T = 0.45, GROUP_T = 0.45;           // smaller = stricter. 0.6 is the usual "same person" limit; we stay well below it on purpose.
-const MAX_FACES = 2, MAX_NEW = 120, BUDGET_MS = (+process.env.FACES_BUDGET_SEC || 150) * 1000;
+const MAX_FACES = 2, MAX_NEW = 400, BUDGET_MS = (+process.env.FACES_BUDGET_SEC || 150) * 1000;
 const FORGET_UNNAMED_DAYS = 30, SEEN_DAYS = 70, MAX_STORIES_PER_GROUP = 60, MAX_GROUPS = 3000;
 const NEWS = process.env.FACES_NEWS || "crawl-news.json";
 const t0 = Date.now(), left = () => BUDGET_MS - (Date.now() - t0);
