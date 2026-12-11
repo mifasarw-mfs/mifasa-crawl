@@ -12384,6 +12384,100 @@
    ],
    "auto": true,
    "taught": "2026-12-11"
+  },
+  {
+   "id": "ai16_6f69e12e_q",
+   "label_rw": "Ibarurishamibare ry'Ibanze ku Banyeshuri",
+   "label_en": "Basic Statistics for Students",
+   "patterns_en": [
+    "What is basic statistics?",
+    "Why is learning statistics important?"
+   ],
+   "patterns_rw": [
+    "Ni iki kitwa ibarurishamibare ry'ibanze?",
+    "Ni gute babara mean cyangwa impuzandengo?",
+    "Kuki kwiga ibarurishamibare bifite akamaro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ibarurishamibare ry'ibanze ryigisha uburyo bwo gukusanya, gusesengura, no gusobanura amakuru. Rimfasha abanyeshuri gusobanukirwa imibare n'ibipimo nka mean, median, na mode. Iri somo rifasha mu gufata ibyemezo bikoreshejwe amakuru nyayo mu buzima bwa buri munsi no mu bushakashatsi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Basic statistics teaches how to collect, analyze, and interpret data. It helps students understand numbers and measures such as mean, median, and mode. This subject assists in making decisions using real data in daily life and research.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-11"
+  },
+  {
+   "id": "ai16_d664553a_q",
+   "label_rw": "Kwandika Inkuru no Gusoma Imivugo",
+   "label_en": "Creative Writing and Poetry",
+   "patterns_en": [
+    "How does creative writing help students?",
+    "What is the importance of poetry in education?",
+    "How do children learn to read poems?"
+   ],
+   "patterns_rw": [
+    "Ese kwandika inkuru bifasha iki abanyeshuri?",
+    "Imivugo igira akahe kamaro mu burezi?",
+    "Ni gute abana biga gusoma imivugo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kwandika inkuru no gusoma imivugo bituma abanyeshuri berekana ibitekerezo byabo mu buryo bwiza. Ibi bikorwa bifasha mu guteza imbere ubuhanga bwo gutekereza no gusesengura. Abana biga kwandika inkuru ngufi no kuvuga imivugo mu ishuri.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Creative writing and poetry help students express their ideas effectively. These activities develop critical thinking and analytical skills. Students usually learn to write short stories and recite poems in school.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-11"
+  },
+  {
+   "id": "ai16_2701f76c_q",
+   "label_rw": "Inshamake ya Filozofiya ku Rubyiruko",
+   "label_en": "Introduction to Philosophy for Youth",
+   "patterns_en": [
+    "What is philosophy?",
+    "How does philosophy help youth?"
+   ],
+   "patterns_rw": [
+    "Filozofiya ni iki?",
+    "Ni gute filozofiya ifasha urubyiruko?",
+    "Kuki gutekereza neza ari ingenzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Filozofiya ni ubumenyi bwiga ku bibazo by'ingenzi by'ubuzima, ubwenge, n'imitekerereze. Ifasha urubyiruko gutekereza neza, kubaza ibibazo ku bintu bisanzwe, no gusesengura isi ibakikije. Kwiga filozofiya bituma abakiri bato bagira ubushobozi bwo gufata ibyemezo bifite ireme.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Philosophy is the study of fundamental questions about existence, knowledge, and reasoning. It helps youth think critically, question assumptions, and analyze the world around them. Studying philosophy enables young people to make well-reasoned decisions.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-11"
+  },
+  {
+   "id": "ai16_756e3e53_q",
+   "label_rw": "Imfatirwako ya Robotiki n'Ubwubatsi bw'Imashini",
+   "label_en": "Robotics and Engineering Basics",
+   "patterns_en": [
+    "What is robotics?",
+    "How does engineering help in Rwanda?",
+    "What skills are needed in robotics?"
+   ],
+   "patterns_rw": [
+    "Robotiki ni iki?",
+    "Ese ubwubatsi bw'imashini bufasha iki mu Rwanda?",
+    "Ni ubuhe bumenyi bukenewe muri robotiki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Robotiki n'ubwubatsi bw'imashini ni ubumenyi buhuza porogaramu za mudasipaka, amashanyarazi n'ubuhanga bwo kubaka ibikoresho byikoresha. Mu Rwanda, kwigisha ibi bintu bifasha urubyiruko guteza imbere udushya mu ikoranabuhanga no gukemura ibibazo by'ingenzi mu buzima bwa buri munsi hifashishijwe ubumenyi bwa STEM.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Robotics and engineering basics combine computer programming, electronics, and mechanical design to build automated systems. In Rwanda, teaching these subjects helps youth drive technological innovation and solve everyday challenges using STEM knowledge.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-11"
   }
  ],
  "knowledge": [
@@ -22598,6 +22692,86 @@
     "lever",
     "akazi",
     "work"
+   ],
+   "auto": true,
+   "taught": "2026-12-11"
+  },
+  {
+   "id": "ai16_6f69e12e",
+   "category": "education",
+   "title_rw": "Ibarurishamibare ry'Ibanze ku Banyeshuri",
+   "title_en": "Basic Statistics for Students",
+   "summary_rw": "Ibarurishamibare ry'ibanze ryigisha uburyo bwo gukusanya, gusesengura, no gusobanura amakuru. Rimfasha abanyeshuri gusobanukirwa imibare n'ibipimo nka mean, median, na mode. Iri somo rifasha mu gufata ibyemezo bikoreshejwe amakuru nyayo mu buzima bwa buri munsi no mu bushakashatsi.",
+   "summary_en": "Basic statistics teaches how to collect, analyze, and interpret data. It helps students understand numbers and measures such as mean, median, and mode. This subject assists in making decisions using real data in daily life and research.",
+   "keywords": [
+    "ibarurishamibare",
+    "statistics",
+    "amakuru",
+    "data",
+    "ibipimo",
+    "measures",
+    "ubushakashatsi",
+    "research"
+   ],
+   "auto": true,
+   "taught": "2026-12-11"
+  },
+  {
+   "id": "ai16_d664553a",
+   "category": "education",
+   "title_rw": "Kwandika Inkuru no Gusoma Imivugo",
+   "title_en": "Creative Writing and Poetry",
+   "summary_rw": "Kwandika inkuru no gusoma imivugo bituma abanyeshuri berekana ibitekerezo byabo mu buryo bwiza. Ibi bikorwa bifasha mu guteza imbere ubuhanga bwo gutekereza no gusesengura. Abana biga kwandika inkuru ngufi no kuvuga imivugo mu ishuri.",
+   "summary_en": "Creative writing and poetry help students express their ideas effectively. These activities develop critical thinking and analytical skills. Students usually learn to write short stories and recite poems in school.",
+   "keywords": [
+    "kwandika",
+    "inkuru",
+    "imivugo",
+    "uburezi",
+    "writing",
+    "poetry",
+    "education",
+    "literature"
+   ],
+   "auto": true,
+   "taught": "2026-12-11"
+  },
+  {
+   "id": "ai16_2701f76c",
+   "category": "education",
+   "title_rw": "Inshamake ya Filozofiya ku Rubyiruko",
+   "title_en": "Introduction to Philosophy for Youth",
+   "summary_rw": "Filozofiya ni ubumenyi bwiga ku bibazo by'ingenzi by'ubuzima, ubwenge, n'imitekerereze. Ifasha urubyiruko gutekereza neza, kubaza ibibazo ku bintu bisanzwe, no gusesengura isi ibakikije. Kwiga filozofiya bituma abakiri bato bagira ubushobozi bwo gufata ibyemezo bifite ireme.",
+   "summary_en": "Philosophy is the study of fundamental questions about existence, knowledge, and reasoning. It helps youth think critically, question assumptions, and analyze the world around them. Studying philosophy enables young people to make well-reasoned decisions.",
+   "keywords": [
+    "filozofiya",
+    "ubumenyi",
+    "urubyiruko",
+    "gutekereza",
+    "philosophy",
+    "youth",
+    "thinking",
+    "education"
+   ],
+   "auto": true,
+   "taught": "2026-12-11"
+  },
+  {
+   "id": "ai16_756e3e53",
+   "category": "education",
+   "title_rw": "Imfatirwako ya Robotiki n'Ubwubatsi bw'Imashini",
+   "title_en": "Robotics and Engineering Basics",
+   "summary_rw": "Robotiki n'ubwubatsi bw'imashini ni ubumenyi buhuza porogaramu za mudasipaka, amashanyarazi n'ubuhanga bwo kubaka ibikoresho byikoresha. Mu Rwanda, kwigisha ibi bintu bifasha urubyiruko guteza imbere udushya mu ikoranabuhanga no gukemura ibibazo by'ingenzi mu buzima bwa buri munsi hifashishijwe ubumenyi bwa STEM.",
+   "summary_en": "Robotics and engineering basics combine computer programming, electronics, and mechanical design to build automated systems. In Rwanda, teaching these subjects helps youth drive technological innovation and solve everyday challenges using STEM knowledge.",
+   "keywords": [
+    "robotiki",
+    "ubwubatsi",
+    "imashini",
+    "ikoranabuhanga",
+    "robotics",
+    "engineering",
+    "technology",
+    "stem"
    ],
    "auto": true,
    "taught": "2026-12-11"
