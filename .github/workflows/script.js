@@ -1298,7 +1298,7 @@ function askMifasaAI(query, searchResult) {
   }
 
   const mainIsCore = !!(search.hits[offset] && search.hits[offset].article._core);
-  const related = search.hits.slice(offset + 1, offset + 6).filter(h => mainIsCore || !h.article._core).slice(0, 3).map(h => getTitle(h.article)).filter(t => t && t !== mainTitle);
+  const related = mifasaFaceRelated(main, 2).map(a => getTitle(a)).concat(search.hits.slice(offset + 1, offset + 6).filter(h => mainIsCore || !h.article._core).map(h => getTitle(h.article))).filter((t, i, arr) => t && t !== mainTitle && arr.indexOf(t) === i).slice(0, 3);
 
   const introRw = offset > 0
     ? pickVariant("more_rw", ["Dore ibindi nabonye:", "Ibi na byo bijyanye n'ikibazo cyawe:"])
@@ -7470,16 +7470,16 @@ function mifasaSeasonInfo() {
     if (!phase) return null;
     const T = {
       soon: {
-        rw: `🎄 Noheli iregereje! MIFASA ibifurije Noheli nziza n'Umwaka Mushya muhire ${next}. Mugire amahoro, ubuzima bwiza n'ibyishimo mu miryango yanyu, kandi ibyo mwifuza byose bizagende neza. 🎁`,
-        en: `🎄 Christmas is near! MIFASA wishes you a Merry Christmas and a Happy New Year ${next}. May you have peace, good health and joy with your families, and may everything you hope for go well. 🎁`
+        rw: `🎄 Noheli iregereje! MIFASA ibifurije Noheli nziza n'Umwaka Mushya muhire ${next}. Murakoze cyane ku bufatanye bwanyu no gushyigikira MIFASARW, ndetse no kuri YouTube na TikTok. Mugire amahoro, ubuzima bwiza n'ibyishimo mu miryango yanyu. 🎁`,
+        en: `🎄 Christmas is near! MIFASA wishes you a Merry Christmas and a Happy New Year ${next}. Thank you so much for your partnership and for supporting MIFASARW, and also on YouTube and TikTok. May you have peace, good health and joy with your families. 🎁`
       },
       xmas: {
-        rw: `🎅 Noheli nziza! MIFASA ibifurije Noheli nziza n'Umwaka Mushya muhire ${next}. Mubone amahoro, ubuzima bwiza, ibyishimo no gusabana n'abo mukunda, kandi ibyo mwifuza byose bizagende neza. 🎄`,
-        en: `🎅 Merry Christmas! MIFASA wishes you a Merry Christmas and a Happy New Year ${next}. May you find peace, good health, joy and time with the people you love, and may everything you hope for go well. 🎄`
+        rw: `🎅 Noheli nziza! MIFASA ibifurije Noheli nziza n'Umwaka Mushya muhire ${next}. Murakoze cyane ku bufatanye bwanyu no gushyigikira MIFASARW, ndetse no kuri YouTube na TikTok. Mubone amahoro, ubuzima bwiza, ibyishimo no gusabana n'abo mukunda. 🎄`,
+        en: `🎅 Merry Christmas! MIFASA wishes you a Merry Christmas and a Happy New Year ${next}. Thank you so much for your partnership and for supporting MIFASARW, and also on YouTube and TikTok. May you find peace, good health, joy and time with the people you love. 🎄`
       },
       ny: {
-        rw: `🎆 Umwaka Mushya muhire ${next}! MIFASA ibifurije umwaka wuzuye amahoro, ubuzima bwiza, ibyishimo n'intsinzi, kandi ibyo mwifuza byose bizagende neza muri uyu mwaka. 🥳`,
-        en: `🎆 Happy New Year ${next}! MIFASA wishes you a year full of peace, good health, joy and success, and may everything you hope for go well this year. 🥳`
+        rw: `🎆 Umwaka Mushya muhire ${next}! MIFASA ibifurije umwaka wuzuye amahoro, ubuzima bwiza, ibyishimo n'intsinzi. Murakoze cyane ku bufatanye bwanyu no gushyigikira MIFASARW, ndetse no kuri YouTube na TikTok. Tuzakomezanya muri uyu mwaka! 🥳`,
+        en: `🎆 Happy New Year ${next}! MIFASA wishes you a year full of peace, good health, joy and success. Thank you so much for your partnership and for supporting MIFASARW, and also on YouTube and TikTok. Let's keep going together this year! 🥳`
       }
     };
     return { phase, year: next, key: "mifasa_season_" + next + "_" + phase, rw: T[phase].rw, en: T[phase].en };
@@ -7636,4 +7636,36 @@ if (typeof document !== "undefined") {
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", __brainGo); else __brainGo();
 }
+/* ---- FACES: stories about the same person, grouped by crawl-faces.js (only story ids + names; no photos, no face data) ---- */
+const MIFASA_FACES = { data: null, loading: null };
+function mifasaFacesLoad() {
+  if (!MIFASA_FACES.loading) {
+    MIFASA_FACES.loading = fetch("crawl-faces.json", { cache: "no-cache" })
+      .then(r => (r.ok ? r.json() : null)).then(d => { MIFASA_FACES.data = d; return d; }).catch(() => null);
+  }
+  return MIFASA_FACES.loading;
+}
+/* other stories that show the same person as `article` (newest first, at most `limit`) */
+function mifasaFaceRelated(article, limit) {
+  try {
+    const d = MIFASA_FACES.data, id = article && String(article.share_id || article.id || "");
+    if (!d || !id || !d.story || !d.story[id]) return [];
+    const ids = [];
+    d.story[id].forEach(g => ((d.people[g] && d.people[g].stories) || d.groups[g] || []).forEach(x => { if (x !== id && !ids.includes(x)) ids.push(x); }));
+    const out = [];
+    for (let i = ids.length - 1; i >= 0 && out.length < (limit || 2); i--) {
+      const a = allNews.find(n => String(n.share_id || n.id) === ids[i]);
+      if (a) out.push(a);
+    }
+    return out;
+  } catch (e) { return []; }
+}
+/* who is in this story (names only, and only when a name is known) */
+function mifasaFaceNames(article) {
+  try {
+    const d = MIFASA_FACES.data, id = article && String(article.share_id || article.id || "");
+    return d && d.story && d.story[id] ? d.story[id].map(g => d.people[g] && d.people[g].name).filter(Boolean) : [];
+  } catch (e) { return []; }
+}
+mifasaFacesLoad();
 })();
