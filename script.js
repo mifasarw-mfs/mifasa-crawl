@@ -1298,7 +1298,7 @@ function askMifasaAI(query, searchResult) {
   }
 
   const mainIsCore = !!(search.hits[offset] && search.hits[offset].article._core);
-  const related = search.hits.slice(offset + 1, offset + 6).filter(h => mainIsCore || !h.article._core).slice(0, 3).map(h => getTitle(h.article)).filter(t => t && t !== mainTitle);
+  const related = mifasaFaceRelated(main, 2).map(a => getTitle(a)).concat(search.hits.slice(offset + 1, offset + 6).filter(h => mainIsCore || !h.article._core).map(h => getTitle(h.article))).filter((t, i, arr) => t && t !== mainTitle && arr.indexOf(t) === i).slice(0, 3);
 
   const introRw = offset > 0
     ? pickVariant("more_rw", ["Dore ibindi nabonye:", "Ibi na byo bijyanye n'ikibazo cyawe:"])
@@ -7636,4 +7636,36 @@ if (typeof document !== "undefined") {
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", __brainGo); else __brainGo();
 }
+/* ---- FACES: stories about the same person, grouped by crawl-faces.js (only story ids + names; no photos, no face data) ---- */
+const MIFASA_FACES = { data: null, loading: null };
+function mifasaFacesLoad() {
+  if (!MIFASA_FACES.loading) {
+    MIFASA_FACES.loading = fetch("crawl-faces.json", { cache: "no-cache" })
+      .then(r => (r.ok ? r.json() : null)).then(d => { MIFASA_FACES.data = d; return d; }).catch(() => null);
+  }
+  return MIFASA_FACES.loading;
+}
+/* other stories that show the same person as `article` (newest first, at most `limit`) */
+function mifasaFaceRelated(article, limit) {
+  try {
+    const d = MIFASA_FACES.data, id = article && String(article.share_id || article.id || "");
+    if (!d || !id || !d.story || !d.story[id]) return [];
+    const ids = [];
+    d.story[id].forEach(g => ((d.people[g] && d.people[g].stories) || d.groups[g] || []).forEach(x => { if (x !== id && !ids.includes(x)) ids.push(x); }));
+    const out = [];
+    for (let i = ids.length - 1; i >= 0 && out.length < (limit || 2); i--) {
+      const a = allNews.find(n => String(n.share_id || n.id) === ids[i]);
+      if (a) out.push(a);
+    }
+    return out;
+  } catch (e) { return []; }
+}
+/* who is in this story (names only, and only when a name is known) */
+function mifasaFaceNames(article) {
+  try {
+    const d = MIFASA_FACES.data, id = article && String(article.share_id || article.id || "");
+    return d && d.story && d.story[id] ? d.story[id].map(g => d.people[g] && d.people[g].name).filter(Boolean) : [];
+  } catch (e) { return []; }
+}
+mifasaFacesLoad();
 })();
