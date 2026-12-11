@@ -12360,6 +12360,30 @@
    ],
    "auto": true,
    "taught": "2026-12-09"
+  },
+  {
+   "id": "ai16_85e1e4c1_q",
+   "label_rw": "Imashini Zoroheje",
+   "label_en": "Simple Machines",
+   "patterns_en": [
+    "What are simple machines?",
+    "How does a lever help with work?",
+    "Do simple machines reduce the effort needed?"
+   ],
+   "patterns_rw": [
+    "Imashini zoroheje ni izihe?",
+    "Ni gute urwego rufasha mu kazi?",
+    "Ese imashini zoroheje zigabanya ingufu zikenewe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imashini zoroheje ni ibikoresho bifasha guhindura ingufu kugira ngo akazi kororoke. Hari ubwoko butandukanye burimo uruziga n'axisi, urwego, n'umusozo. Zifashishwa mu buzima bwa buri munsi kugira ngo imbaraga zikenewe zigabanuke.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Simple machines are basic mechanical devices that change the direction or magnitude of force to make work easier. Common types include the lever, pulley, inclined plane, wheel and axle, wedge, and screw. They are widely used in daily life to reduce the effort needed to move objects.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-11"
   }
  ],
  "knowledge": [
@@ -22557,6 +22581,26 @@
    ],
    "auto": true,
    "taught": "2026-12-09"
+  },
+  {
+   "id": "ai16_85e1e4c1",
+   "category": "science",
+   "title_rw": "Imashini Zoroheje",
+   "title_en": "Simple Machines",
+   "summary_rw": "Imashini zoroheje ni ibikoresho bifasha guhindura ingufu kugira ngo akazi kororoke. Hari ubwoko butandukanye burimo uruziga n'axisi, urwego, n'umusozo. Zifashishwa mu buzima bwa buri munsi kugira ngo imbaraga zikenewe zigabanuke.",
+   "summary_en": "Simple machines are basic mechanical devices that change the direction or magnitude of force to make work easier. Common types include the lever, pulley, inclined plane, wheel and axle, wedge, and screw. They are widely used in daily life to reduce the effort needed to move objects.",
+   "keywords": [
+    "imashini",
+    "machines",
+    "ingufu",
+    "force",
+    "urwego",
+    "lever",
+    "akazi",
+    "work"
+   ],
+   "auto": true,
+   "taught": "2026-12-11"
   }
  ]
 }
