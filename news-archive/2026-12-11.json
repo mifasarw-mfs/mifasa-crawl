@@ -1,7 +1,27 @@
 {
  "day": "2026-12-11",
- "count": 103,
+ "count": 106,
  "articles": [
+  {
+   "id": "crawl_10dt09n",
+   "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+   "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+   "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T23:09:01.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg",
+   "title_en": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+   "summary_en": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+   "share_id": "MN202612_10dt09nlldl"
+  },
   {
    "id": "crawl_zor2so",
    "title": "Parkinson criticises referee in Wrexham loss by Bolton",
@@ -203,6 +223,26 @@
    "share_id": "MN202612_r5brvf4oc9"
   },
   {
+   "id": "crawl_tw2x0q",
+   "title": "Blind BBC News correspondent has surgery to remove both eyes",
+   "summary": "Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T21:21:32.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b6/live/e7535550-f590-11f1-9a25-eb54c6bfc352.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b6/live/e7535550-f590-11f1-9a25-eb54c6bfc352.jpg",
+   "title_en": "Blind BBC News correspondent has surgery to remove both eyes",
+   "summary_en": "Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.",
+   "share_id": "MN202612_tw2x0qvthk"
+  },
+  {
    "id": "crawl_90obwm",
    "title": "Fox loses World Cup rights amid Netflix deal reports",
    "summary": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix.",
@@ -395,6 +435,26 @@
    "title_en": "RRA Collects Rwf3.96 Trillion in Taxes, Exceeds Annual Target by 4%",
    "summary_en": "The Rwanda Revenue Authority (RRA) collected Rwf3,964.2 billion in domestic taxes during the 2025/2026 fiscal year, exceeding its annual revenue target by four percent. The collection represents 104% of the Rwf3,795.4 billion target set for the financial year, reflecting stronger-than-expected revenue mobilisation and improved tax collection performance. In absolute terms, the tax authority…",
    "share_id": "MN202612_16nw7p2af4k"
+  },
+  {
+   "id": "crawl_4sb1cq",
+   "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+   "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+   "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T17:48:41.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c88/live/eb652920-f545-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c88/live/eb652920-f545-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "Napoleon sword sells for €3.16m but must remain permanently in France",
+   "summary_en": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+   "share_id": "MN202612_4sb1cq3xtk"
   },
   {
    "id": "crawl_kym6lo",
@@ -2115,5 +2175,5 @@
    "share_id": "MN202612_z7a4xo31ei"
   }
  ],
- "updated": "2026-12-12T02:44:46.376Z"
+ "updated": "2026-12-12T17:24:10.167Z"
 }

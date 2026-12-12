@@ -1,7 +1,656 @@
 {
  "day": "2026-12-12",
- "count": 5,
+ "count": 38,
  "articles": [
+  {
+   "id": "crawl_auobpn",
+   "title": "Belgium's prime minister resigns after failed budget negotiations",
+   "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+   "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T17:15:24.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+   "title_en": "Belgium's prime minister resigns after failed budget negotiations",
+   "summary_en": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+   "share_id": "MN202612_auobpnh86h"
+  },
+  {
+   "id": "crawl_1sbrj1f",
+   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "summary": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said.",
+   "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T16:46:40.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "summary_en": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said.",
+   "share_id": "MN202612_1sbrj1fkfi9"
+  },
+  {
+   "id": "crawl_1fyxlmv",
+   "title": "Arrest made over Strictly Come Dancing lewd noises",
+   "summary": "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.",
+   "link": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T16:45:54.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a68/live/269a18a0-f647-11f1-998e-cbcd9eefb829.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a68/live/269a18a0-f647-11f1-998e-cbcd9eefb829.png",
+   "title_en": "Arrest made over Strictly Come Dancing lewd noises",
+   "summary_en": "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.",
+   "share_id": "MN202612_1fyxlmvqi3p"
+  },
+  {
+   "id": "crawl_38supx",
+   "title": "Chelsea ensure London remains royal blue",
+   "summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T16:36:17.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a4d/live/6ec2df70-f644-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a4d/live/6ec2df70-f644-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "Chelsea ensure London remains royal blue",
+   "summary_en": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
+   "share_id": "MN202612_38supxou3n"
+  },
+  {
+   "id": "crawl_1imqcbv",
+   "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+   "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
+   "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T16:06:32.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cab8/live/0c873150-f64c-11f1-998e-cbcd9eefb829.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cab8/live/0c873150-f64c-11f1-998e-cbcd9eefb829.jpg",
+   "title_en": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+   "summary_en": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
+   "share_id": "MN202612_1imqcbvj8sp"
+  },
+  {
+   "id": "crawl_5g2vju",
+   "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
+   "summary": "Lucy Bronze says Chelsea must maintain high standards as a 5-1 win against London City Lionesses puts them five points clear in the Women's Super League.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T15:45:29.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94ea/live/12c0ac00-f641-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94ea/live/12c0ac00-f641-11f1-a177-cdd300155b36.jpg",
+   "title_en": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
+   "summary_en": "Lucy Bronze says Chelsea must maintain high standards as a 5-1 win against London City Lionesses puts them five points clear in the Women's Super League.",
+   "share_id": "MN202612_5g2vjug714"
+  },
+  {
+   "id": "crawl_cvt588",
+   "title": "Chelsea's five-star statement win against London City",
+   "summary": "Chelsea tighten their grip on top spot in the Women's Super League with a statement victory over high-flying London City Lionesses at Stamford Bridge.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T15:28:40.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/770d/live/34c2cbf0-f63f-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/770d/live/34c2cbf0-f63f-11f1-8195-9b194497d3ab.jpg",
+   "title_en": "Chelsea's five-star statement win against London City",
+   "summary_en": "Chelsea tighten their grip on top spot in the Women's Super League with a statement victory over high-flying London City Lionesses at Stamford Bridge.",
+   "share_id": "MN202612_cvt5886gpi"
+  },
+  {
+   "id": "crawl_1s5mpb8",
+   "title": "Investigation after hundreds of fish found dead",
+   "summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+   "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T15:02:22.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fee/live/3e584d70-f635-11f1-bbc1-63997c6f5d9c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fee/live/3e584d70-f635-11f1-bbc1-63997c6f5d9c.jpg",
+   "title_en": "Investigation after hundreds of fish found dead",
+   "summary_en": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+   "share_id": "MN202612_1s5mpb8fls2"
+  },
+  {
+   "id": "crawl_bkrvjq",
+   "title": "UN Ends Rwf18m Allowance for Rwandans Living in Niger Safe House",
+   "summary": "The United Nations has declined to extend annual financial assistance of approximately Rwf18.4 million (US$12,400) for each of four Rwandans relocated to Niger after being acquitted or released from prison… The post UN Ends Rwf18m Allowance for Rwandans Living in Niger Safe House appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/un-ends-rwf18m-allowance-for-rwandans-living-in-niger-safe-house/",
+   "url": "https://www.ktpress.rw/2026/12/un-ends-rwf18m-allowance-for-rwandans-living-in-niger-safe-house/",
+   "date": "2026-12-12T14:51:01.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "International",
+    "big-story"
+   ],
+   "title_en": "UN Ends Rwf18m Allowance for Rwandans Living in Niger Safe House",
+   "summary_en": "The United Nations has declined to extend annual financial assistance of approximately Rwf18.4 million (US$12,400) for each of four Rwandans relocated to Niger after being acquitted or released from prison… The post UN Ends Rwf18m Allowance for Rwandans Living in Niger Safe House appeared first on KT PRESS .",
+   "share_id": "MN202612_bkrvjq62z8"
+  },
+  {
+   "id": "crawl_din2x1",
+   "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+   "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+   "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T13:56:31.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+   "title_en": "Ex-Catalan president renews independence call after returning to Spain from exile",
+   "summary_en": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+   "share_id": "MN202612_din2x1fzdv"
+  },
+  {
+   "id": "crawl_10ku6m5",
+   "title": "FRN Rebels Capture Sange, Last Line Of Defence For Uvira",
+   "summary": "Uvira City has become a major focus for the FRN rebels after they successfully overrun nearby Sange town which had been heavily fortified. Foreign mercenaries and heavily equipped Congolese troops, Burundian army and wazalendo militia had fortified Sange as the last line of defense to prevent the fall of Uvira. “Following this defeat, the FARDC […] The post FRN Rebels Capture Sange, Last Line Of…",
+   "link": "https://taarifa.rw/2026/12/12/frn-rebels-capture-sange-last-line-of-defence-for-uvira/",
+   "url": "https://taarifa.rw/2026/12/12/frn-rebels-capture-sange-last-line-of-defence-for-uvira/",
+   "date": "2026-12-12T13:04:11.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "DRC Special Edition"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261212-150336.jpg?fit=720%2C440&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261212-150336.jpg?fit=720%2C440&ssl=1",
+   "title_en": "FRN Rebels Capture Sange, Last Line Of Defence For Uvira",
+   "summary_en": "Uvira City has become a major focus for the FRN rebels after they successfully overrun nearby Sange town which had been heavily fortified. Foreign mercenaries and heavily equipped Congolese troops, Burundian army and wazalendo militia had fortified Sange as the last line of defense to prevent the fall of Uvira. “Following this defeat, the FARDC […] The post FRN Rebels Capture Sange, Last Line Of…",
+   "share_id": "MN202612_10ku6m5h197"
+  },
+  {
+   "id": "crawl_3yvdwd",
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T12:44:39.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+   "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "summary_en": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+   "share_id": "MN202612_3yvdwdoad7"
+  },
+  {
+   "id": "crawl_6vc7o1",
+   "title": "Burundi Fears Possible RedTabara – FRN Offensive Against Regime",
+   "summary": "Authorities in Burundi are in panic over a possible attack that could be launched by Red Tabara rebels supported by Kabila rebels from neighbouring DRC. Brig. Gen. Gaspard Baratuza, spokesperson for the Burundian army, has said that Red Tabara rebels alone are not strong enough to effectively topple President Evariste Ndayishimiye. However, Baratuza said that […] The post Burundi Fears Possible…",
+   "link": "https://taarifa.rw/2026/12/12/burundi-fears-possible-redtabara-frn-offensive-against-regime/",
+   "url": "https://taarifa.rw/2026/12/12/burundi-fears-possible-redtabara-frn-offensive-against-regime/",
+   "date": "2026-12-12T12:18:15.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "DRC Special Edition"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261212-141734.jpg?fit=720%2C526&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261212-141734.jpg?fit=720%2C526&ssl=1",
+   "title_en": "Burundi Fears Possible RedTabara – FRN Offensive Against Regime",
+   "summary_en": "Authorities in Burundi are in panic over a possible attack that could be launched by Red Tabara rebels supported by Kabila rebels from neighbouring DRC. Brig. Gen. Gaspard Baratuza, spokesperson for the Burundian army, has said that Red Tabara rebels alone are not strong enough to effectively topple President Evariste Ndayishimiye. However, Baratuza said that […] The post Burundi Fears Possible…",
+   "share_id": "MN202612_6vc7o10u0f"
+  },
+  {
+   "id": "crawl_6bov4e",
+   "title": "South Sudan Ruling Party Nominates Gen.Salva Kiir As Sole Presidential Candidate",
+   "summary": "Gen. Salva Kiir has been nominated by Sudanese People’s Liberation Movement (SPLM) Political party as it’s sole Presidential candidate in the forthcoming elections. According to the country’s electoral body, the elections are scheduled for February 11, 2027. On November 14, 2026, the National Elections Commission announced that the elections scheduled for December 22 would be […] The post South…",
+   "link": "https://taarifa.rw/2026/12/12/south-sudan-ruling-party-nominates-gen-salva-kiir-as-sole-presidential-candidate/",
+   "url": "https://taarifa.rw/2026/12/12/south-sudan-ruling-party-nominates-gen-salva-kiir-as-sole-presidential-candidate/",
+   "date": "2026-12-12T11:52:27.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Politics"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261212-133137.jpg?fit=720%2C696&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261212-133137.jpg?fit=720%2C696&ssl=1",
+   "title_en": "South Sudan Ruling Party Nominates Gen.Salva Kiir As Sole Presidential Candidate",
+   "summary_en": "Gen. Salva Kiir has been nominated by Sudanese People’s Liberation Movement (SPLM) Political party as it’s sole Presidential candidate in the forthcoming elections. According to the country’s electoral body, the elections are scheduled for February 11, 2027. On November 14, 2026, the National Elections Commission announced that the elections scheduled for December 22 would be […] The post South…",
+   "share_id": "MN202612_6bov4ehur0"
+  },
+  {
+   "id": "crawl_1ymjgwf",
+   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "summary": "A number of people are dead and hundreds injured, local officials say.",
+   "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T11:33:13.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "summary_en": "A number of people are dead and hundreds injured, local officials say.",
+   "share_id": "MN202612_1ymjgwfc20d"
+  },
+  {
+   "id": "crawl_1qptjec",
+   "title": "Abanyeshuri bibukijwe ko ubuzima bwabo ari ubw'Igihugu",
+   "summary": "Abanyenshuri biga mu mashuri yisumbuye yo mu Karere ka Huye basabwe kwirinda inzoga n’ibiyobyabwenge, bibutswa ko ubuzima bwabo ari ubw’Igihugu. Ni bimwe mu byari bikubiye mu butumwa bwa (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/abanyeshuri-bibukijwe-ko-ubuzima-bwabo-ari-ubw-igihugu",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/abanyeshuri-bibukijwe-ko-ubuzima-bwabo-ari-ubw-igihugu",
+   "date": "2026-12-12T10:57:21.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-11_at_23.36_28.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-11_at_23.36_28.jpg",
+   "title_rw": "Abanyeshuri bibukijwe ko ubuzima bwabo ari ubw'Igihugu",
+   "summary_rw": "Abanyenshuri biga mu mashuri yisumbuye yo mu Karere ka Huye basabwe kwirinda inzoga n’ibiyobyabwenge, bibutswa ko ubuzima bwabo ari ubw’Igihugu. Ni bimwe mu byari bikubiye mu butumwa bwa (…)",
+   "share_id": "MN202612_1qptjecvuky"
+  },
+  {
+   "id": "crawl_b26j66",
+   "title": "Serbie: Abantu 700 bakomeretse inyuma yaho ihinguriro ry'ibisasu riturikiye",
+   "summary": "Abantu n'imiburiburi 700 bakomeretse, abandi barapfa, inyuma y'aho habereye uguturika gukomeye mw'ihinguriro ry'ibisasu riri hafi y'umurwa mukuru wa Serbie",
+   "link": "https://www.bbc.com/gahuza/articles/cke89501jgzgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cke89501jgzgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T10:49:50.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af19/live/222cad30-f617-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af19/live/222cad30-f617-11f1-8195-9b194497d3ab.jpg",
+   "title_rw": "Serbie: Abantu 700 bakomeretse inyuma yaho ihinguriro ry'ibisasu riturikiye",
+   "summary_rw": "Abantu n'imiburiburi 700 bakomeretse, abandi barapfa, inyuma y'aho habereye uguturika gukomeye mw'ihinguriro ry'ibisasu riri hafi y'umurwa mukuru wa Serbie",
+   "share_id": "MN202612_b26j66zfn0"
+  },
+  {
+   "id": "crawl_otm1ws",
+   "title": "Urugagaga rw'abikorera rwasabye Ikigo cy'imisoro n'amahoro RRA kwihutisha isubizwa ry'umusoro wa rya TVA ku bacuruzi",
+   "summary": "Urugaga rw’Abikorera mu Rwanda (PSF) rurasaba Ikigo cy’Igihugu cy’Imisoro n’Amahoro (RRA) kunoza uburyo bwo gusubiza abikorera umusoro w’inyongeragaciro (TVA), kuko gutinda kw’ayo mafaranga (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/urugagaga-rw-abikorera-rwasabye-ikigo-cy-imisoro-n-amahoro-rra-kwihutisha-isubizwa-ry-umusoro-wa-rya-tva-ku-bacuruzi",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/urugagaga-rw-abikorera-rwasabye-ikigo-cy-imisoro-n-amahoro-rra-kwihutisha-isubizwa-ry-umusoro-wa-rya-tva-ku-bacuruzi",
+   "date": "2026-12-12T10:34:26.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Oswald Niyonzima"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-12_at_12.20_18.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-12_at_12.20_18.jpg",
+   "title_rw": "Urugagaga rw'abikorera rwasabye Ikigo cy'imisoro n'amahoro RRA kwihutisha isubizwa ry'umusoro wa rya TVA ku bacuruzi",
+   "summary_rw": "Urugaga rw’Abikorera mu Rwanda (PSF) rurasaba Ikigo cy’Igihugu cy’Imisoro n’Amahoro (RRA) kunoza uburyo bwo gusubiza abikorera umusoro w’inyongeragaciro (TVA), kuko gutinda kw’ayo mafaranga (…)",
+   "share_id": "MN202612_otm1wswhxm"
+  },
+  {
+   "id": "crawl_sfi9cf",
+   "title": "Ukraine n'Uburusiya birashigikiye umugambi wo guhagarika intambara mu gihe c'imisi mikuru",
+   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+   "link": "https://www.bbc.com/gahuza/articles/c83vg05nzl1xo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c83vg05nzl1xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T09:27:17.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+   "title_rw": "Ukraine n'Uburusiya birashigikiye umugambi wo guhagarika intambara mu gihe c'imisi mikuru",
+   "summary_rw": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+   "share_id": "MN202612_sfi9cfb5t9"
+  },
+  {
+   "id": "crawl_181anll",
+   "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
+   "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T08:31:45.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c5/live/bb2df070-f568-11f1-9834-4106e3e29939.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c5/live/bb2df070-f568-11f1-9834-4106e3e29939.jpg",
+   "title_en": "Is teenage superstar Lamine Yamal at risk of burnout?",
+   "summary_en": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+   "share_id": "MN202612_181anll2l07"
+  },
+  {
+   "id": "crawl_3rlbwj",
+   "title": "Rwanda: Ikigo Rwanda FDA kiza imbere mu bigo vya reta vyagaragayemwo ruswa – Transparency Rwanda",
+   "summary": "Ikigo cy'u Rwanda gishinzwe kugenzura ubuziranenge bw'ibiribwa n'imiti, Rwanda FDA, cyaje ku isonga mu bigo bya leta byagaragayemo ruswa, ku gipimo cya 6.1%, nk'uko icyegeranyo ngarukamwaka cy'umuryango urwanya ruswa.",
+   "link": "https://www.bbc.com/gahuza/articles/cm792gqw0y2eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cm792gqw0y2eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T08:05:34.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a184/live/52d2eca0-f5fa-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a184/live/52d2eca0-f5fa-11f1-a11e-7d1d67700488.jpg",
+   "title_rw": "Rwanda: Ikigo Rwanda FDA kiza imbere mu bigo vya reta vyagaragayemwo ruswa – Transparency Rwanda",
+   "summary_rw": "Ikigo cy'u Rwanda gishinzwe kugenzura ubuziranenge bw'ibiribwa n'imiti, Rwanda FDA, cyaje ku isonga mu bigo bya leta byagaragayemo ruswa, ku gipimo cya 6.1%, nk'uko icyegeranyo ngarukamwaka cy'umuryango urwanya ruswa.",
+   "share_id": "MN202612_3rlbwje8dd"
+  },
+  {
+   "id": "crawl_1cj1n0d",
+   "title": "Maresca faces Chelsea reunion after bitter separation",
+   "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T07:54:23.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b218/live/1d872f20-f555-11f1-a3b0-edb0cfb0b68a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b218/live/1d872f20-f555-11f1-a3b0-edb0cfb0b68a.jpg",
+   "title_en": "Maresca faces Chelsea reunion after bitter separation",
+   "summary_en": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+   "share_id": "MN202612_1cj1n0dtkez"
+  },
+  {
+   "id": "crawl_16jnl8c",
+   "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+   "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T07:42:08.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
+   "title_en": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+   "summary_en": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+   "share_id": "MN202612_16jnl8cghp6"
+  },
+  {
+   "id": "crawl_dw0cqj",
+   "title": "Busy schedule exposes Liverpool squad - will they act in January?",
+   "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T07:33:23.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
+   "title_en": "Busy schedule exposes Liverpool squad - will they act in January?",
+   "summary_en": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+   "share_id": "MN202612_dw0cqjwc49"
+  },
+  {
+   "id": "crawl_1os6l38",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T07:01:02.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "summary_en": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "share_id": "MN202612_1os6l38yihu"
+  },
+  {
+   "id": "crawl_hsp25e",
+   "title": "Kubera iki umukuru wa FBI yagiye mu Burusiya mu mpisho?",
+   "summary": "Kash Patel yagiye mu Burusiya kugirayo ibiganiro mu mpisho",
+   "link": "https://www.bbc.com/gahuza/articles/cv98x0581pl4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cv98x0581pl4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T06:48:41.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a73d/live/86259b80-f5ea-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a73d/live/86259b80-f5ea-11f1-8195-9b194497d3ab.jpg",
+   "title_rw": "Kubera iki umukuru wa FBI yagiye mu Burusiya mu mpisho?",
+   "summary_rw": "Kash Patel yagiye mu Burusiya kugirayo ibiganiro mu mpisho",
+   "share_id": "MN202612_hsp25ehym8"
+  },
+  {
+   "id": "crawl_ltsx7d",
+   "title": "Tottenham boost European hopes with narrow win over Charlton",
+   "summary": "Tottenham moved level on points with London City Lionesses in the Champions League qualification spots with a needlessly narrow home win over Women's Super League bottom side Charlton.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T06:21:26.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aca/live/b9af75e0-f5ac-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aca/live/b9af75e0-f5ac-11f1-a177-cdd300155b36.jpg",
+   "title_en": "Tottenham boost European hopes with narrow win over Charlton",
+   "summary_en": "Tottenham moved level on points with London City Lionesses in the Champions League qualification spots with a needlessly narrow home win over Women's Super League bottom side Charlton.",
+   "share_id": "MN202612_ltsx7d68on"
+  },
+  {
+   "id": "crawl_pdqqbg",
+   "title": "Arsenal hit four in win over Everton",
+   "summary": "Taylor Hinds scored a stunning individual goal before Alessia Russo hit a double as Arsenal began life after Renee Slegers with an impressive Women's Super League victory at Everton.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T06:18:26.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8200/live/91442110-f5ab-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8200/live/91442110-f5ab-11f1-a177-cdd300155b36.jpg",
+   "title_en": "Arsenal hit four in win over Everton",
+   "summary_en": "Taylor Hinds scored a stunning individual goal before Alessia Russo hit a double as Arsenal began life after Renee Slegers with an impressive Women's Super League victory at Everton.",
+   "share_id": "MN202612_pdqqbg41sq"
+  },
+  {
+   "id": "crawl_mh6lx8",
+   "title": "Imvo n'Imvano: Ibibazo byo kujya mu kiruhuko cy'izabukuru mu Rwanda",
+   "summary": "Ese kujya mu kiruhuko cy'izabukuru ni ryo herezo ry'ubuzima bw'umuntu? Cyangwa nyuma yo gucyura igihe mu kazi hari ubundi buzima umuntu ashobora kubamo kandi bumunyuze?'",
+   "link": "https://www.bbc.com/gahuza/listen/c6reg4d3vpvdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/listen/c6reg4d3vpvdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T06:04:13.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bf44/live/80515870-f58b-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bf44/live/80515870-f58b-11f1-a177-cdd300155b36.jpg",
+   "title_rw": "Imvo n'Imvano: Ibibazo byo kujya mu kiruhuko cy'izabukuru mu Rwanda",
+   "summary_rw": "Ese kujya mu kiruhuko cy'izabukuru ni ryo herezo ry'ubuzima bw'umuntu? Cyangwa nyuma yo gucyura igihe mu kazi hari ubundi buzima umuntu ashobora kubamo kandi bumunyuze?'",
+   "share_id": "MN202612_mh6lx8390a"
+  },
+  {
+   "id": "crawl_sxc5r2",
+   "title": "Uburundi bwoshobora kudahengama mu ntambara yo muri Congo?",
+   "summary": "Onesphore Sematumba, akorera ishirahamwe mpuzamakungu International Crisis Group (ICG), rijejwe gukinga amatati no gufasha kuyatorera umuti, avuga ko atari ubwa mbere Perezida Ndayishimiye abonana n'abaserukira FRN.",
+   "link": "https://www.bbc.com/gahuza/articles/c6vg2x9jz2v7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c6vg2x9jz2v7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T04:37:42.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5c0/live/3fc13010-f5e4-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5c0/live/3fc13010-f5e4-11f1-a11e-7d1d67700488.jpg",
+   "title_rw": "Uburundi bwoshobora kudahengama mu ntambara yo muri Congo?",
+   "summary_rw": "Onesphore Sematumba, akorera ishirahamwe mpuzamakungu International Crisis Group (ICG), rijejwe gukinga amatati no gufasha kuyatorera umuti, avuga ko atari ubwa mbere Perezida Ndayishimiye abonana n'abaserukira FRN.",
+   "share_id": "MN202612_sxc5r2527w"
+  },
+  {
+   "id": "crawl_3w0qr4",
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T03:54:14.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+   "title_en": "Senate passes funding bill to avert US government shutdown",
+   "summary_en": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+   "share_id": "MN202612_3w0qr4tn7y"
+  },
+  {
+   "id": "crawl_1u6vz1b",
+   "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+   "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+   "link": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T03:26:49.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg",
+   "title_en": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+   "summary_en": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+   "share_id": "MN202612_1u6vz1bovi5"
+  },
   {
    "id": "crawl_1rbsg7m",
    "title": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
@@ -63,6 +712,26 @@
    "share_id": "MN202612_v7eplod9a2"
   },
   {
+   "id": "crawl_1hlmnlr",
+   "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+   "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+   "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T00:32:35.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/465e/live/83e804a0-f547-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/465e/live/83e804a0-f547-11f1-a177-cdd300155b36.jpg",
+   "title_en": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+   "summary_en": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+   "share_id": "MN202612_1hlmnlrfk2l"
+  },
+  {
    "id": "crawl_1v481wn",
    "title": "Ryanair reports data breach, affecting half a million passengers",
    "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
@@ -103,5 +772,5 @@
    "share_id": "MN202612_1uvbhuw4ebq"
   }
  ],
- "updated": "2026-12-12T02:44:46.376Z"
+ "updated": "2026-12-12T17:24:10.165Z"
 }
