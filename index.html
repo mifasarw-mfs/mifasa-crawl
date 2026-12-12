@@ -292,6 +292,29 @@ body.dark-mode #vp{--ink:#eceef4;--muted:#a3a9b8;--line:#2c3040;--paper:#12141b;
 .vcard .fav{position:absolute;left:8px;top:8px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;font-size:16px;cursor:pointer}
 .mfv{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:8px}
 .vopen{margin-top:10px;border:0;border-radius:99px;padding:8px 16px;background:linear-gradient(135deg,#e63946,#c81e3a);color:#fff;font:700 13px Poppins,sans-serif;cursor:pointer}
+/* ===== Noheri & Umwaka Mushya ===== */
+#noheri { padding-top: 110px; }
+.xmas-card {
+    position: relative; overflow: hidden;
+    display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: center;
+    padding: 28px; border-radius: 22px;
+    background:
+      radial-gradient(circle at 12% 18%, rgba(255,201,60,.18), transparent 45%),
+      radial-gradient(circle at 90% 90%, rgba(47,214,117,.16), transparent 45%),
+      rgba(0,217,255,.05);
+    border: 1px solid rgba(255,201,60,.55);
+}
+.xmas-photo { width: 220px; height: 220px; object-fit: cover; border-radius: 50%; border: 4px solid var(--gold); box-shadow: 0 14px 40px -12px rgba(255,201,60,.55); }
+.xmas-body h2 { margin: 6px 0 12px; font-size: clamp(1.5rem, 3.2vw, 2.2rem); color: var(--gold); }
+.xmas-body p { margin: 0 0 10px; line-height: 1.75; }
+.xmas-en { opacity: .85; font-style: italic; padding-top: 10px; border-top: 1px dashed rgba(0,217,255,.3); }
+.xmas-sign { margin-top: 14px !important; font-weight: 700; color: var(--blue); }
+.xmas-flake { position: absolute; top: -10px; color: #fff; opacity: .7; pointer-events: none; animation: xfall linear infinite; }
+@keyframes xfall { to { transform: translateY(420px) rotate(180deg); opacity: 0; } }
+@media (max-width: 700px) {
+    .xmas-card { grid-template-columns: 1fr; text-align: center; padding: 22px; }
+    .xmas-photo { margin: 0 auto; width: 180px; height: 180px; }
+}
 </style>
 </head>
 <body>
@@ -556,7 +579,18 @@ body.dark-mode #vp{--ink:#eceef4;--muted:#a3a9b8;--line:#2c3040;--paper:#12141b;
 </div>
 
 <div class="logo-container"><img src="face1.jpg" alt="MIFASA Logo" class="logo"></div>
-
+<section id="noheri" class="reveal">
+    <div class="xmas-card" id="xmasCard">
+        <img class="xmas-photo" src="face-Mizero_Fabrice_Samuel_MIFASA-5.jpg" alt="Mizero Fabrice Samuel MIFASA" loading="lazy">
+        <div class="xmas-body">
+            <span class="eyebrow-sm">🎄 Noheri 2026 · Umwaka Mushya 2027</span>
+            <h2>Noheri Nziza n'Umwaka Mushya Muhire! 🎉</h2>
+            <p>Bakunzi ba MIFASA, ndabashimira ku mutima ku rukundo n'inkunga mukomeje kungaragariza umwaka wose. Noheri nziza! Umwaka wa 2027 uzababere uw'amahoro, ubuzima bwiza, umunezero n'imigisha myinshi. Dukomeze dufatanye mu muziki, mu ikoranabuhanga no mu nkuru nziza. 🎶</p>
+            <p class="xmas-en">Dear MIFASA fans, thank you from the bottom of my heart for your love and support all year long. Merry Christmas! May 2027 bring you peace, good health, joy and many blessings. Let's keep creating music, technology and great stories together. 🎶</p>
+            <p class="xmas-sign">— Mizero Fabrice Samuel (MIFASA) ❤️</p>
+        </div>
+    </div>
+</section>
 <footer>
   © 2026 MIFASARW | Rwanda and World News Platform <strong>Language:</strong> Kinyarwanda and English<br>
   Yaremwe na <a href="#umuremyi" style="color:#ffe066;text-decoration:none;font-weight:600;">Mifasa Mizero Fabrice Samuel</a>
@@ -580,6 +614,7 @@ body.dark-mode #vp{--ink:#eceef4;--muted:#a3a9b8;--line:#2c3040;--paper:#12141b;
   window.MIFASA_ASK_SELECTOR = "#mfAsk";   /* search ifungura widget ikoresheje buto yihishe; 🤖 ijya kuri page */
 </script>
 <script src="script.js?v=20261108"></script>
+<script src="mifasa-photo-match.js?v=1" defer></script>
 <script src="mifasa-i18n.js?v=1"></script>
 <script src="mifasa-ask-hint.js?v=1"></script>
 <script>
@@ -955,7 +990,8 @@ up();var s=document.getElementById("langSelect");if(s)s.addEventListener("change
     if (isImg) body.mode = "image"; else body.image = { mime: img.mime, data: img.data };
     showTyping(); statEl.textContent = en ? "● Thinking..." : "● Iri gutekereza...";
     var ctl = new AbortController(), tm = setTimeout(function() { ctl.abort(); }, 120000);
-    fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal, body: JSON.stringify(body) })
+    var pre = (!isImg && img && window.MifasaPhoto) ? window.MifasaPhoto.augment(prompt, img, en ? "en" : "rw").catch(function() { return prompt; }) : Promise.resolve(prompt);   /* izina rivuye mu nkuru, si mu isura */
+    pre.then(function(q2) { body.q = q2; return fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal, body: JSON.stringify(body) }); })
       .then(function(res) {
         if (res.status === 429) return { err: en ? "The free limit for pictures has been reached for now. Please try again later." : "Imbibi z'ubuntu z'amafoto zageze by'agateganyo. Ongera ugerageze nyuma." };
         if (!res.ok) return { err: en ? "Something went wrong. Please try again." : "Habaye ikibazo. Ongera ugerageze." };
@@ -1563,5 +1599,23 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 </script>
 <script src="/mifasa-app.js" defer></script>
 <script src="/mifasa-plus.js" defer></script>
+<script>
+(function () {
+  var card = document.getElementById("xmasCard"), sec = document.getElementById("noheri");
+  if (!card) return;
+  var d = new Date(), m = d.getMonth(), day = d.getDate();
+  if (!(m === 11 || (m === 0 && day <= 10))) { sec.style.display = "none"; return; }
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  for (var i = 0; i < 18; i++) {
+    var f = document.createElement("span");
+    f.className = "xmas-flake"; f.textContent = "❄";
+    f.style.left = Math.random() * 100 + "%";
+    f.style.fontSize = (10 + Math.random() * 12) + "px";
+    f.style.animationDuration = (5 + Math.random() * 6) + "s";
+    f.style.animationDelay = (-Math.random() * 8) + "s";
+    card.appendChild(f);
+  }
+})();
+</script>
 </body>
 </html>
