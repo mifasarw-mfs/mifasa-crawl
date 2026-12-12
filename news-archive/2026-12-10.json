@@ -1,6 +1,6 @@
 {
  "day": "2026-12-10",
- "count": 110,
+ "count": 112,
  "articles": [
   {
    "id": "crawl_1afw0dy",
@@ -63,6 +63,26 @@
    "share_id": "MN202612_eq3wevzvsl"
   },
   {
+   "id": "crawl_1ewuvw2",
+   "title": "Khelif considered quitting boxing after Olympic gender row",
+   "summary": "Algeria's Imane Khelif considered quitting boxing after being embroiled in a gender row at the 2024 Paris Olympics.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T22:30:49.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb72/live/242cfea0-f4e6-11f1-b049-71404b6b1b11.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb72/live/242cfea0-f4e6-11f1-b049-71404b6b1b11.jpg",
+   "title_en": "Khelif considered quitting boxing after Olympic gender row",
+   "summary_en": "Algeria's Imane Khelif considered quitting boxing after being embroiled in a gender row at the 2024 Paris Olympics.",
+   "share_id": "MN202612_1ewuvw287dc"
+  },
+  {
    "id": "crawl_19tdp0b",
    "title": "Chelsea in race for Nusa - Friday's gossip",
    "summary": "Chelsea are keen on Antonio Nusa but RB Leipzig do not plan to sell the winger, Richarlison would welcome switching Tottenham for Manchester United, Liverpool open talks for Monaco midfielder Lamine Camara, plus more.",
@@ -81,6 +101,26 @@
    "title_en": "Chelsea in race for Nusa - Friday's gossip",
    "summary_en": "Chelsea are keen on Antonio Nusa but RB Leipzig do not plan to sell the winger, Richarlison would welcome switching Tottenham for Manchester United, Liverpool open talks for Monaco midfielder Lamine Camara, plus more.",
    "share_id": "MN202612_19tdp0b5mex"
+  },
+  {
+   "id": "crawl_b9jdo7",
+   "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+   "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T22:23:13.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cff/live/a420b900-f4b2-11f1-adce-d13ac0b54061.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cff/live/a420b900-f4b2-11f1-adce-d13ac0b54061.jpg",
+   "title_en": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+   "summary_en": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
+   "share_id": "MN202612_b9jdo7ca51"
   },
   {
    "id": "crawl_nns7ul",
@@ -2250,5 +2290,5 @@
    "share_id": "MN202612_1cgtj6qcl1c"
   }
  ],
- "updated": "2026-12-11T09:29:54.647Z"
+ "updated": "2026-12-12T02:44:46.378Z"
 }
