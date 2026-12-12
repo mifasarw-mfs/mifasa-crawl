@@ -33,9 +33,9 @@ main{max-width:720px;margin:0 auto}h1{font-size:1.3rem;margin:.2rem 0 .8rem}
     $("state").innerHTML="";var st=document.createElement("span");st.className="ok";st.textContent=ageH<3?"● Irimo gukora":"● Yaheruka gukora hashize amasaha "+Math.round(ageH);$("state").appendChild(st);
     $("when").textContent="Run iheruka: "+new Date(s.lastRun).toLocaleString("rw-RW",{timeZone:"Africa/Kigali"});
     var n=$("nums");
-    [[s.photosChecked,"amafoto yasuzumwe"],[s.waiting,"ategereje gusuzumwa"],[s.groups,"amatsinda y'isura"],[s.linkedStories,"inkuru zihujwe"],[s.thisRun.withFace,"amafoto afite isura (run iheruka)"],[s.thisRun.unreadable,"adasomeka (run iheruka)"]].forEach(function(x){n.appendChild(num(x[0],x[1]))});
+    [[s.photosChecked,"amafoto yasuzumwe"],[s.waiting,"ategereje gusuzumwa"],[s.groups,"amatsinda y'isura"],[s.linkedStories,"inkuru zihujwe"],[s.thisRun.withFace,"amafoto afite isura (run iheruka)"],[s.thisRun.unreadable,"adasomeka (run iheruka)"],[s.thisRun.rotatedFixed||0,"yazunguruwe yakosowe (run iheruka)"],[Object.keys(s.thisRun.formats||{}).map(function(k){return k+" "+s.thisRun.formats[k]}).join(", ")||"—","ubwoko bw'amafoto yasomwe"]].forEach(function(x){n.appendChild(num(x[0],x[1]))});
     var e=$("enrolled");(s.enrolled||[]).forEach(function(p){e.appendChild(li(p.name+" — imibare "+p.fingerprints+", inkuru "+p.stories))});if(!e.children.length)e.appendChild(li("Nta n'umwe uraboneka."));
-    var nm=$("named"),ps=d.people||{},k=Object.keys(ps);k.forEach(function(id){nm.appendChild(li(ps[id].name+" — inkuru "+ps[id].stories.length+(ps[id].source==="self"?" (yiyandikishije)":"")))});if(!k.length)nm.appendChild(li("Nta rimaze kuboneka. Bizaza amasaha make."));
+    var nm=$("named"),ps=d.people||{},k=Object.keys(ps);k.forEach(function(id){nm.appendChild(li(ps[id].name+" — inkuru "+ps[id].stories.length+(ps[id].source==="self"?" (yiyandikishije)":"")+"  ["+id+"]"))});if(!k.length)nm.appendChild(li("Nta rimaze kuboneka. Bizaza amasaha make."));
   }).catch(function(){$("state").textContent="crawl-faces.json ntirabaho. Tegereza run ya workflow irangiye."});
 })();
 </script>
