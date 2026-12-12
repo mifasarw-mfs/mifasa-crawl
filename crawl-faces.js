@@ -147,7 +147,12 @@ async function getImg(url) {
     else continue;
     ids.forEach(id => (pub.story[id] = pub.story[id] || []).push(c.id));
   }
+  pub.stats = {                                                                          // for faces-status.html (no face data)
+    lastRun: pub.updated, storiesWithPhoto: all.length, photosChecked: Object.keys(seen).length, waiting: all.filter(s => !seen[s.id] || /:f\d+$/.test(seen[s.id])).length,
+    thisRun: { looked: did, withFace, crowds, unreadable: skipped }, groups: st.clusters.length, named: Object.keys(pub.people).length, linkedStories: Object.keys(pub.story).length,
+    enrolled: known.people.map(p => ({ name: p.name, fingerprints: p.descriptors.length, stories: ((st.clusters.find(c => c.person === p.id) || {}).s || []).length }))
+  };
   E.writeJSON("faces-clusters.json", st); E.writeJSON("faces-seen.json", seen); E.writeJSON("crawl-faces.json", pub);
-  console.log("faces: looked at " + did + " photos (" + withFace + " with 1-2 faces, " + crowds + " crowds skipped, " + skipped + " unreadable/WebP). Groups: " + st.clusters.length +
+  console.log("faces: looked at " + did + " photos (" + withFace + " with 1-2 faces, " + crowds + " crowds skipped, " + skipped + " unreadable). Groups: " + st.clusters.length +
     " | named: " + Object.keys(pub.people).length + " | linked stories: " + Object.keys(pub.story).length + " | " + Math.round((Date.now() - t0) / 1000) + "s");
 })().catch(e => { console.error(e); process.exit(1); });

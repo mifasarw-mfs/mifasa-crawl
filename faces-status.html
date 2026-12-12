@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIFASA – Imiterere y'isura (Faces status)</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#14181f;--mut:#5b6573;--ok:#0b7a4b;--line:#e2e6ec}
+@media (prefers-color-scheme:dark){:root{--bg:#10141a;--card:#181e27;--tx:#eef1f5;--mut:#9aa6b6;--ok:#38c98a;--line:#2a3340}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--tx);padding:16px}
+main{max-width:720px;margin:0 auto}h1{font-size:1.3rem;margin:.2rem 0 .8rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.n{font-size:1.7rem;font-weight:700}.l{color:var(--mut);font-size:.85rem}
+.ok{color:var(--ok);font-weight:600}ul{padding-left:1.1rem;margin:.4rem 0}small,.mut{color:var(--mut)}
+</style>
+</head>
+<body><main>
+<h1>MIFASA – Imiterere ya sisitemu y'isura</h1>
+<div class="card"><div id="state">Birimo gusoma…</div><small id="when"></small></div>
+<div class="grid" id="nums"></div>
+<div class="card"><b>Abantu biyandikishije (ku bushake bwabo)</b><ul id="enrolled"></ul></div>
+<div class="card"><b>Abantu bafite izina mu matsinda</b><ul id="named"></ul><small>Izina riva mu mitwe y'inkuru gusa (inkuru 3+). Ntirigera riva ku isura yonyine.</small></div>
+<div class="card mut"><small>Nta foto ibikwa. Hasigara imibare y'isura (itagaragara ku rubuga) n'inzira z'inkuru gusa. Amatsinda adafite izina asibwa nyuma y'iminsi 30.</small></div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  function li(t){var e=document.createElement("li");e.textContent=t;return e}
+  function num(v,l){var d=document.createElement("div");d.className="card";var a=document.createElement("div");a.className="n";a.textContent=v;var b=document.createElement("div");b.className="l";b.textContent=l;d.appendChild(a);d.appendChild(b);return d}
+  fetch("crawl-faces.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+    var s=d.stats;if(!s){$("state").textContent="Dosiye ihari ariko nta mibare irimo. Tegereza run nshya ya workflow.";return}
+    var ageH=(Date.now()-Date.parse(s.lastRun))/36e5;
+    $("state").innerHTML="";var st=document.createElement("span");st.className="ok";st.textContent=ageH<3?"● Irimo gukora":"● Yaheruka gukora hashize amasaha "+Math.round(ageH);$("state").appendChild(st);
+    $("when").textContent="Run iheruka: "+new Date(s.lastRun).toLocaleString("rw-RW",{timeZone:"Africa/Kigali"});
+    var n=$("nums");
+    [[s.photosChecked,"amafoto yasuzumwe"],[s.waiting,"ategereje gusuzumwa"],[s.groups,"amatsinda y'isura"],[s.linkedStories,"inkuru zihujwe"],[s.thisRun.withFace,"amafoto afite isura (run iheruka)"],[s.thisRun.unreadable,"adasomeka (run iheruka)"]].forEach(function(x){n.appendChild(num(x[0],x[1]))});
+    var e=$("enrolled");(s.enrolled||[]).forEach(function(p){e.appendChild(li(p.name+" — imibare "+p.fingerprints+", inkuru "+p.stories))});if(!e.children.length)e.appendChild(li("Nta n'umwe uraboneka."));
+    var nm=$("named"),ps=d.people||{},k=Object.keys(ps);k.forEach(function(id){nm.appendChild(li(ps[id].name+" — inkuru "+ps[id].stories.length+(ps[id].source==="self"?" (yiyandikishije)":"")))});if(!k.length)nm.appendChild(li("Nta rimaze kuboneka. Bizaza amasaha make."));
+  }).catch(function(){$("state").textContent="crawl-faces.json ntirabaho. Tegereza run ya workflow irangiye."});
+})();
+</script>
+</main></body></html>
