@@ -12478,6 +12478,30 @@
    ],
    "auto": true,
    "taught": "2026-12-11"
+  },
+  {
+   "id": "ai16_1367fcf5_q",
+   "label_rw": "Guhitamo Imizi y'Ibiti by'Imbuto",
+   "label_en": "Rootstock Selection for Fruit Trees",
+   "patterns_en": [
+    "Why is rootstock selection important?",
+    "What should be considered when choosing rootstocks?",
+    "How do good rootstocks help the tree?"
+   ],
+   "patterns_rw": [
+    "Kuki guhitamo imizi y'imbuto ari ingenzi?",
+    "Ni iki cyitonderwa mu guhitamo imizi?",
+    "Imizi yiza ifasha gute igiti?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Guhitamo imizi ikwiye y'ibiti by'imbuto ni ingenzi cyane mu buhinzi. Imizi yiza ifasha igiti kurwanya indwara zo mu butaka. Nanone ituma igiti gakura neza kandi kikera imbuto nyinshi. Abarimuzi bagomba kureba ubwoko bw'ubutaka n'ikirere mbere yo guhitamo imizi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Selecting the right rootstock for fruit trees is essential in agriculture. Good rootstocks help the tree resist soil-borne diseases. They also ensure healthy growth and high fruit yields. Farmers must consider soil type and climate before making a choice.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-12"
   }
  ],
  "knowledge": [
@@ -22775,6 +22799,26 @@
    ],
    "auto": true,
    "taught": "2026-12-11"
+  },
+  {
+   "id": "ai16_1367fcf5",
+   "category": "agriculture",
+   "title_rw": "Guhitamo Imizi y'Ibiti by'Imbuto",
+   "title_en": "Rootstock Selection for Fruit Trees",
+   "summary_rw": "Guhitamo imizi ikwiye y'ibiti by'imbuto ni ingenzi cyane mu buhinzi. Imizi yiza ifasha igiti kurwanya indwara zo mu butaka. Nanone ituma igiti gakura neza kandi kikera imbuto nyinshi. Abarimuzi bagomba kureba ubwoko bw'ubutaka n'ikirere mbere yo guhitamo imizi.",
+   "summary_en": "Selecting the right rootstock for fruit trees is essential in agriculture. Good rootstocks help the tree resist soil-borne diseases. They also ensure healthy growth and high fruit yields. Farmers must consider soil type and climate before making a choice.",
+   "keywords": [
+    "imizi",
+    "rootstock",
+    "imbuto",
+    "fruit",
+    "ubuhinzi",
+    "agriculture",
+    "ubutaka",
+    "soil"
+   ],
+   "auto": true,
+   "taught": "2026-12-12"
   }
  ]
 }
