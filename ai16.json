@@ -12502,6 +12502,30 @@
    ],
    "auto": true,
    "taught": "2026-12-12"
+  },
+  {
+   "id": "ai16_cbc0d46c_q",
+   "label_rw": "Kwaguka kw'Ibintu bitewe n'Ubushyuhe",
+   "label_en": "Thermal Expansion",
+   "patterns_en": [
+    "Why do objects expand when heated?",
+    "How does thermal expansion affect bridges and roads?",
+    "What is the difference in expansion between solids and gases?"
+   ],
+   "patterns_rw": [
+    "Kuki ibintu byaguka iyo bishyushye?",
+    "Ese amazi yaguka ate iyo ahindutse urubura?",
+    "Ni iki gitera kwaguka kw'ibintu?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kwaguka ni igihe ibintu bihindura ingano bitewe n'ubushyuhe. Iyo ubushyuhe bwiyongereye, ibintu biraguka bikaba binini cyangwa birebire. Iyo ubushyuhe bugabanutse, birasubana bikaba bitoya. Ibi bibaho mu bikomeye, mu bimyoro no mu gas.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Thermal expansion is the tendency of matter to change in volume in response to a change in temperature. When temperature increases, most substances usually expand and take up more space. When cooled, they contract. This physical principle affects solids, liquids, and gases differently.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
   }
  ],
  "knowledge": [
@@ -22819,6 +22843,26 @@
    ],
    "auto": true,
    "taught": "2026-12-12"
+  },
+  {
+   "id": "ai16_cbc0d46c",
+   "category": "science",
+   "title_rw": "Kwaguka kw'Ibintu bitewe n'Ubushyuhe",
+   "title_en": "Thermal Expansion",
+   "summary_rw": "Kwaguka ni igihe ibintu bihindura ingano bitewe n'ubushyuhe. Iyo ubushyuhe bwiyongereye, ibintu biraguka bikaba binini cyangwa birebire. Iyo ubushyuhe bugabanutse, birasubana bikaba bitoya. Ibi bibaho mu bikomeye, mu bimyoro no mu gas.",
+   "summary_en": "Thermal expansion is the tendency of matter to change in volume in response to a change in temperature. When temperature increases, most substances usually expand and take up more space. When cooled, they contract. This physical principle affects solids, liquids, and gases differently.",
+   "keywords": [
+    "ubushyuhe",
+    "temperature",
+    "kwaguka",
+    "expansion",
+    "ingano",
+    "volume",
+    "ubumenyi",
+    "science"
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
   }
  ]
 }
