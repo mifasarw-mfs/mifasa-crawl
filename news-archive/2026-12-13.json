@@ -1,7 +1,1113 @@
 {
  "day": "2026-12-13",
- "count": 16,
+ "count": 75,
  "articles": [
+  {
+   "id": "crawl_j3hmkh",
+   "title": "Match of the Day",
+   "summary": "Leaders Arsenal face Bournemouth on a busy Sunday in the Premier League.",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0035lq3?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035lq3?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T22:32:46.667Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0psr244.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0psr244.jpg",
+   "title_en": "Match of the Day",
+   "summary_en": "Leaders Arsenal face Bournemouth on a busy Sunday in the Premier League.",
+   "share_id": "MN202612_j3hmkhk87z"
+  },
+  {
+   "id": "crawl_ju8t9q",
+   "title": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+   "summary": "Head coach Mauricio Pochettino says he is not surprised by what he has seen at Manchester United and insists they will keep working to improve after a 2-1 defeat at Crystal Palace in the Premier League.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T22:16:16.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b2a/live/dc119230-f741-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b2a/live/dc119230-f741-11f1-8195-9b194497d3ab.jpg",
+   "title_en": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+   "summary_en": "Head coach Mauricio Pochettino says he is not surprised by what he has seen at Manchester United and insists they will keep working to improve after a 2-1 defeat at Crystal Palace in the Premier League.",
+   "share_id": "MN202612_ju8t9qm4r0"
+  },
+  {
+   "id": "crawl_1ouhiip",
+   "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+   "summary": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T22:00:49.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2617/live/cad3a8e0-f6f7-11f1-8356-f92457f632dc.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2617/live/cad3a8e0-f6f7-11f1-8356-f92457f632dc.jpg",
+   "title_en": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+   "summary_en": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
+   "share_id": "MN202612_1ouhiipaezj"
+  },
+  {
+   "id": "crawl_3javmg",
+   "title": "We have no money to keep national theatre going, says Michael Sheen",
+   "summary": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T21:58:44.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a528/live/893d1b60-f48f-11f1-95e4-7551c3b45a6e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a528/live/893d1b60-f48f-11f1-95e4-7551c3b45a6e.jpg",
+   "title_en": "We have no money to keep national theatre going, says Michael Sheen",
+   "summary_en": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
+   "share_id": "MN202612_3javmg3s3a"
+  },
+  {
+   "id": "crawl_1oiynv6",
+   "title": "Premiership progress the priority after cup glory eludes Hibs",
+   "summary": "After Sunday's 3-1 defeat by Rangers in the Premier Sports Cup final, Hibernian must shake off their disappointment quickly if they are to avoid a Scottish Premiership relegation battle.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm75207vw9e5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm75207vw9e5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T21:58:25.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f11/live/bed25380-f72d-11f1-9e95-1bf3157f852a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f11/live/bed25380-f72d-11f1-9e95-1bf3157f852a.jpg",
+   "title_en": "Premiership progress the priority after cup glory eludes Hibs",
+   "summary_en": "After Sunday's 3-1 defeat by Rangers in the Premier Sports Cup final, Hibernian must shake off their disappointment quickly if they are to avoid a Scottish Premiership relegation battle.",
+   "share_id": "MN202612_1oiynv6ql9s"
+  },
+  {
+   "id": "crawl_1h39yg8",
+   "title": "Bundesliga",
+   "summary": "Watch highlights from matchday 13 in the Bundesliga.",
+   "link": "https://www.bbc.co.uk/iplayer/episode/l005953j?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/iplayer/episode/l005953j?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T21:50:21.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0psjxdw.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0psjxdw.jpg",
+   "title_en": "Bundesliga",
+   "summary_en": "Watch highlights from matchday 13 in the Bundesliga.",
+   "share_id": "MN202612_1h39yg88i4m"
+  },
+  {
+   "id": "crawl_wk9tls",
+   "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+   "summary": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T21:37:00.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ce/live/5016d960-f738-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ce/live/5016d960-f738-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+   "summary_en": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
+   "share_id": "MN202612_wk9tlsn532"
+  },
+  {
+   "id": "crawl_1fy7a0a",
+   "title": "Arsenal thrash Bournemouth to extend lead at top of table",
+   "summary": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T21:29:13.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecd9/live/e8e7ed00-f71a-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecd9/live/e8e7ed00-f71a-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "Arsenal thrash Bournemouth to extend lead at top of table",
+   "summary_en": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
+   "share_id": "MN202612_1fy7a0aklhk"
+  },
+  {
+   "id": "crawl_1by8omb",
+   "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
+   "summary": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T21:28:12.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fdc/live/05d71b70-f725-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fdc/live/05d71b70-f725-11f1-8195-9b194497d3ab.jpg",
+   "title_en": "Jackson hits hat-trick as Aston Villa demolish Coventry",
+   "summary_en": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
+   "share_id": "MN202612_1by8ombm03l"
+  },
+  {
+   "id": "crawl_q7ccg7",
+   "title": "Brighton end winless run with victory against Everton",
+   "summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T21:28:04.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c256/live/3c35ff40-f71d-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c256/live/3c35ff40-f71d-11f1-a177-cdd300155b36.jpg",
+   "title_en": "Brighton end winless run with victory against Everton",
+   "summary_en": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
+   "share_id": "MN202612_q7ccg7pnxh"
+  },
+  {
+   "id": "crawl_ml5qt8",
+   "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
+   "summary": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T21:27:54.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06c1/live/e7c776f0-f71c-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06c1/live/e7c776f0-f71c-11f1-8195-9b194497d3ab.jpg",
+   "title_en": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
+   "summary_en": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
+   "share_id": "MN202612_ml5qt8j2ai"
+  },
+  {
+   "id": "crawl_1cm6bvc",
+   "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
+   "summary": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T21:01:31.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fd0/live/130ac8f0-f734-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fd0/live/130ac8f0-f734-11f1-8195-9b194497d3ab.jpg",
+   "title_en": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
+   "summary_en": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
+   "share_id": "MN202612_1cm6bvcy99y"
+  },
+  {
+   "id": "crawl_dj5ey3",
+   "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
+   "summary": "The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester.",
+   "link": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T21:00:24.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d95/live/11d5e180-f72b-11f1-9e95-1bf3157f852a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d95/live/11d5e180-f72b-11f1-9e95-1bf3157f852a.jpg",
+   "title_en": "Burnham rejects claims his Man City dealings look 'dodgy'",
+   "summary_en": "The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester.",
+   "share_id": "MN202612_dj5ey3ybex"
+  },
+  {
+   "id": "crawl_1v1qg8d",
+   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+   "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T20:59:41.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+   "title_en": "Serbia explosion death toll rises to 14 as thousands still displaced",
+   "summary_en": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+   "share_id": "MN202612_1v1qg8djcp7"
+  },
+  {
+   "id": "crawl_xom9qh",
+   "title": "Bayern want Spurs winger Moore - Monday's gossip",
+   "summary": "Bayern Munich are planning a move for Tottenham Hotspur's Mikey Moore, Real Madrid's Trent Alexander-Arnold is not for sale and Liverpool rule out a potential January exit for Ryan Gravenberch.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T20:40:15.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/996f/live/0b35dba0-f71c-11f1-8195-9b194497d3ab.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/996f/live/0b35dba0-f71c-11f1-8195-9b194497d3ab.png",
+   "title_en": "Bayern want Spurs winger Moore - Monday's gossip",
+   "summary_en": "Bayern Munich are planning a move for Tottenham Hotspur's Mikey Moore, Real Madrid's Trent Alexander-Arnold is not for sale and Liverpool rule out a potential January exit for Ryan Gravenberch.",
+   "share_id": "MN202612_xom9qhe753"
+  },
+  {
+   "id": "crawl_uvc39r",
+   "title": "Kane wins inaugural Men's Footballer of the Year award",
+   "summary": "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T20:21:25.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30f7/live/929412d0-f72e-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30f7/live/929412d0-f72e-11f1-a177-cdd300155b36.jpg",
+   "title_en": "Kane wins inaugural Men's Footballer of the Year award",
+   "summary_en": "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards.",
+   "share_id": "MN202612_uvc39rper1"
+  },
+  {
+   "id": "crawl_i23le6",
+   "title": "Kane is crowned BBC's Sports Personality of the Year",
+   "summary": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T20:11:30.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d81c/live/7090d6e0-f72f-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d81c/live/7090d6e0-f72f-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "Kane is crowned BBC's Sports Personality of the Year",
+   "summary_en": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third.",
+   "share_id": "MN202612_i23le6gwvg"
+  },
+  {
+   "id": "crawl_mino2d",
+   "title": "Journey drummer Deen Castronovo dies aged 62",
+   "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T20:10:42.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e707/live/dd516b60-f724-11f1-8809-836296c609cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e707/live/dd516b60-f724-11f1-8809-836296c609cb.jpg",
+   "title_en": "Journey drummer Deen Castronovo dies aged 62",
+   "summary_en": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+   "share_id": "MN202612_mino2dgkj7"
+  },
+  {
+   "id": "crawl_121fwhd",
+   "title": "Olsson scores four in 16 minutes as Liverpool beat Birmingham",
+   "summary": "Beata Olsson scores four goals in 16 remarkable first-half minutes as Liverpool blew Birmingham City away with a statement victory.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqglr79yz5dlo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cqglr79yz5dlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T19:59:55.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b896/live/df930e10-f710-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b896/live/df930e10-f710-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "Olsson scores four in 16 minutes as Liverpool beat Birmingham",
+   "summary_en": "Beata Olsson scores four goals in 16 remarkable first-half minutes as Liverpool blew Birmingham City away with a statement victory.",
+   "share_id": "MN202612_121fwhdt7yn"
+  },
+  {
+   "id": "crawl_1kp7py8",
+   "title": "McInnes hopes Rangers' cup final win is 'start of something'",
+   "summary": "Rangers manager Derek McInnes hopes Sunday's League Cup triumph is \"the start of something\" for the Ibrox outfit.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cklyej29l2g1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cklyej29l2g1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T19:57:05.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c605/live/f2db18b0-f72d-11f1-9e95-1bf3157f852a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c605/live/f2db18b0-f72d-11f1-9e95-1bf3157f852a.jpg",
+   "title_en": "McInnes hopes Rangers' cup final win is 'start of something'",
+   "summary_en": "Rangers manager Derek McInnes hopes Sunday's League Cup triumph is \"the start of something\" for the Ibrox outfit.",
+   "share_id": "MN202612_1kp7py8zncu"
+  },
+  {
+   "id": "crawl_85s9wq",
+   "title": "Kane wins BBC Sports Personality of the Year 2026",
+   "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T19:42:44.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d8b/live/315beed0-f732-11f1-9ee2-43aa62252482.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d8b/live/315beed0-f732-11f1-9ee2-43aa62252482.jpg",
+   "title_en": "Kane wins BBC Sports Personality of the Year 2026",
+   "summary_en": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
+   "share_id": "MN202612_85s9wqo9ag"
+  },
+  {
+   "id": "crawl_i4mrc2",
+   "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
+   "summary": "It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T19:35:00.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8272/live/967720c0-f72b-11f1-9e95-1bf3157f852a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8272/live/967720c0-f72b-11f1-9e95-1bf3157f852a.jpg",
+   "title_en": "Resilient Rangers end trophy famine - now they hope feast will follow",
+   "summary_en": "It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.",
+   "share_id": "MN202612_i4mrc2eoqo"
+  },
+  {
+   "id": "crawl_hc46dd",
+   "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+   "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+   "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T19:02:42.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4aa/live/52a78b60-f540-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4aa/live/52a78b60-f540-11f1-8195-9b194497d3ab.jpg",
+   "title_en": "A year on from Bondi shooting, a divided Australia looks for hope",
+   "summary_en": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+   "share_id": "MN202612_hc46ddx2u7"
+  },
+  {
+   "id": "crawl_ms7d4s",
+   "title": "Chawinga voted BBC Women's Footballer of the Year",
+   "summary": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.",
+   "link": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T18:35:22.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/816f/live/245642e0-f6e6-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/816f/live/245642e0-f6e6-11f1-a177-cdd300155b36.jpg",
+   "title_en": "Chawinga voted BBC Women's Footballer of the Year",
+   "summary_en": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.",
+   "share_id": "MN202612_ms7d4sx8ii"
+  },
+  {
+   "id": "crawl_983zdv",
+   "title": "'Special moment' - Lincoln and Norwich unite for Clement",
+   "summary": "Norwich City interim boss Ryan Garry praises Lincoln City's \"outstanding\" treatment of the Canaries as they created a \"special moment\" to pay tribute to Philippe Clement.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmgqxd04ez1no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmgqxd04ez1no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T18:33:39.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/676d/live/101d80f0-f71c-11f1-8809-836296c609cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/676d/live/101d80f0-f71c-11f1-8809-836296c609cb.jpg",
+   "title_en": "'Special moment' - Lincoln and Norwich unite for Clement",
+   "summary_en": "Norwich City interim boss Ryan Garry praises Lincoln City's \"outstanding\" treatment of the Canaries as they created a \"special moment\" to pay tribute to Philippe Clement.",
+   "share_id": "MN202612_983zdvzyrl"
+  },
+  {
+   "id": "crawl_4witvw",
+   "title": "APR FC yatsinze Gicumbi FC ifata umwanya wa kane, mu mukino Ouattara yigaragarijemo",
+   "summary": "Ikipe ya APR FC yatsinze Gicumbi FC ibitego 4-3, mu mukino w’Umunsi wa 13 wa Shampiyona, y’ikiciro cya mbere BK Pro League 2026-27, wakinwe kuri iki Cyumweru tariki ya 13 Ukuboza 2026, kuri Stade (…)",
+   "link": "https://www.kigalitoday.com/imikino/football/article/apr-fc-yatsinze-gicumbi-fc-ifata-umwanya-wa-kane-mu-mukino-ouattara-yigaragarijemo",
+   "url": "https://www.kigalitoday.com/imikino/football/article/apr-fc-yatsinze-gicumbi-fc-ifata-umwanya-wa-kane-mu-mukino-ouattara-yigaragarijemo",
+   "date": "2026-12-13T18:30:54.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Football",
+    "Amon B. Nuwamanya",
+    "Habiyaremye Japhet"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/img_3925.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/img_3925.jpg",
+   "title_rw": "APR FC yatsinze Gicumbi FC ifata umwanya wa kane, mu mukino Ouattara yigaragarijemo",
+   "summary_rw": "Ikipe ya APR FC yatsinze Gicumbi FC ibitego 4-3, mu mukino w’Umunsi wa 13 wa Shampiyona, y’ikiciro cya mbere BK Pro League 2026-27, wakinwe kuri iki Cyumweru tariki ya 13 Ukuboza 2026, kuri Stade (…)",
+   "share_id": "MN202612_4witvwk5re"
+  },
+  {
+   "id": "crawl_1ns3tr",
+   "title": "Title feels like a formality for Arsenal side yet to hit top gear",
+   "summary": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T18:24:49.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73d4/live/79487520-f71d-11f1-8809-836296c609cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73d4/live/79487520-f71d-11f1-8809-836296c609cb.jpg",
+   "title_en": "Title feels like a formality for Arsenal side yet to hit top gear",
+   "summary_en": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
+   "share_id": "MN202612_1ns3tro37h"
+  },
+  {
+   "id": "crawl_rrpyi0",
+   "title": "Le Tissier scores at both ends as Man Utd held by Brighton",
+   "summary": "Manchester United captain Maya le Tissier scores at both ends of the pitch as her side miss the chance to go third in the Women's Super League in a draw with Brighton & Hove Albion.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T18:04:34.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b227/live/d4588cf0-f70b-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b227/live/d4588cf0-f70b-11f1-a177-cdd300155b36.jpg",
+   "title_en": "Le Tissier scores at both ends as Man Utd held by Brighton",
+   "summary_en": "Manchester United captain Maya le Tissier scores at both ends of the pitch as her side miss the chance to go third in the Women's Super League in a draw with Brighton & Hove Albion.",
+   "share_id": "MN202612_rrpyi039za"
+  },
+  {
+   "id": "crawl_11nbg6e",
+   "title": "Amakimbirane yo mu muryango amaze imyaka atandukanyije Clever J n'umuryango wa ba Mayanja",
+   "summary": "Amakimbirane amaze imyaka hagati y’umuhanzi wamamaye nka Clever J, amazina ye nyakuri akaba Gerald Muwonge, n’umuryango wa Mayanja, uvukamo umuhanzi Dr Jose Chameleone uherutse kwitaba Imana, (…)",
+   "link": "https://www.kigalitoday.com/imyidagaduro/muzika/article/amakimbirane-yo-mu-muryango-amaze-imyaka-atandukanyije-clever-j-n-umuryango-wa-ba-mayanja",
+   "url": "https://www.kigalitoday.com/imyidagaduro/muzika/article/amakimbirane-yo-mu-muryango-amaze-imyaka-atandukanyije-clever-j-n-umuryango-wa-ba-mayanja",
+   "date": "2026-12-13T17:25:37.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Muzika",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-11_at_20.28_51.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-11_at_20.28_51.jpg",
+   "title_rw": "Amakimbirane yo mu muryango amaze imyaka atandukanyije Clever J n'umuryango wa ba Mayanja",
+   "summary_rw": "Amakimbirane amaze imyaka hagati y’umuhanzi wamamaye nka Clever J, amazina ye nyakuri akaba Gerald Muwonge, n’umuryango wa Mayanja, uvukamo umuhanzi Dr Jose Chameleone uherutse kwitaba Imana, (…)",
+   "share_id": "MN202612_11nbg6eji4k"
+  },
+  {
+   "id": "crawl_17jrfku",
+   "title": "CHUK yimuriye serivisi zo kubyaza no kuvura abana mu bitaro bishya i Masaka",
+   "summary": "Minisiteri y’Ubuzima mu bufatanye n’Ibitaro Bikuru bya Kaminuza bya Kigali (CHUK), byatangaje ko guhera ku wa 15 Ukuboza 2026, serivisi zo kwita ku bagore batwite n’ababyeyi babyara, iz’indwara (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/chuk-yimuriye-serivisi-zo-kubyaza-no-kuvura-abana-mu-bitaro-bishya-i-masaka",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/chuk-yimuriye-serivisi-zo-kubyaza-no-kuvura-abana-mu-bitaro-bishya-i-masaka",
+   "date": "2026-12-13T17:21:18.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-11_at_21.11_17.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-11_at_21.11_17.jpg",
+   "title_rw": "CHUK yimuriye serivisi zo kubyaza no kuvura abana mu bitaro bishya i Masaka",
+   "summary_rw": "Minisiteri y’Ubuzima mu bufatanye n’Ibitaro Bikuru bya Kaminuza bya Kigali (CHUK), byatangaje ko guhera ku wa 15 Ukuboza 2026, serivisi zo kwita ku bagore batwite n’ababyeyi babyara, iz’indwara (…)",
+   "share_id": "MN202612_17jrfkutcvw"
+  },
+  {
+   "id": "crawl_ml08ws",
+   "title": "Nkosi Ndabane avuga uko kwegukana PFL Africa byahinduye ubuzima bwe",
+   "summary": "Umunya-Afurika y’Epfo, Nkosi Ndabane, wegukanye irushanwa rya PFL Africa 2025 mu mikino njyarugamba (MMA) mu cyiciro cya Bantamweight mu 2025, avuga ko kwegukana iri rushanwa byahinduye ubuzima (…)",
+   "link": "https://www.kigalitoday.com/agaseke-ka-weekend/ati-iki/article/nkosi-ndabane-avuga-uko-kwegukana-pfl-africa-byahinduye-ubuzima-bwe",
+   "url": "https://www.kigalitoday.com/agaseke-ka-weekend/ati-iki/article/nkosi-ndabane-avuga-uko-kwegukana-pfl-africa-byahinduye-ubuzima-bwe",
+   "date": "2026-12-13T16:58:30.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Ati iki?",
+    "Ruzindana Janvier",
+    "AKW-044",
+    "AKW-044-MAIN"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-11_at_22.10_41.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-11_at_22.10_41.jpg",
+   "title_rw": "Nkosi Ndabane avuga uko kwegukana PFL Africa byahinduye ubuzima bwe",
+   "summary_rw": "Umunya-Afurika y’Epfo, Nkosi Ndabane, wegukanye irushanwa rya PFL Africa 2025 mu mikino njyarugamba (MMA) mu cyiciro cya Bantamweight mu 2025, avuga ko kwegukana iri rushanwa byahinduye ubuzima (…)",
+   "share_id": "MN202612_ml08wsgloa"
+  },
+  {
+   "id": "crawl_yw6ntb",
+   "title": "Gicumbi yabimburiye utundi Turere mu kwakira Munyakazi Country Tour",
+   "summary": "Urugendo rw’ibitaramo bya \"Munyakazi Country Tour\" rwatangiriye mu Karere ka Gicumbi ku wa 12 Ukuboza 2026, aho Bruce Melodie, Riderman, Juno Kizigenza na Zuba Ray basusurukije abakunzi b’umuziki (…)",
+   "link": "https://www.kigalitoday.com/imyidagaduro/muzika/article/gicumbi-yabimburiye-utundi-turere-mu-kwakira-munyakazi-country-tour",
+   "url": "https://www.kigalitoday.com/imyidagaduro/muzika/article/gicumbi-yabimburiye-utundi-turere-mu-kwakira-munyakazi-country-tour",
+   "date": "2026-12-13T16:52:30.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Muzika",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-13_at_13.57_06.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-13_at_13.57_06.jpg",
+   "title_rw": "Gicumbi yabimburiye utundi Turere mu kwakira Munyakazi Country Tour",
+   "summary_rw": "Urugendo rw’ibitaramo bya \"Munyakazi Country Tour\" rwatangiriye mu Karere ka Gicumbi ku wa 12 Ukuboza 2026, aho Bruce Melodie, Riderman, Juno Kizigenza na Zuba Ray basusurukije abakunzi b’umuziki (…)",
+   "share_id": "MN202612_yw6ntbqulp"
+  },
+  {
+   "id": "crawl_1o2epg3",
+   "title": "TV actor Lee Majors dies aged 87",
+   "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T16:43:12.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg",
+   "title_en": "TV actor Lee Majors dies aged 87",
+   "summary_en": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+   "share_id": "MN202612_1o2epg37lwx"
+  },
+  {
+   "id": "crawl_2x5788",
+   "title": "Minisitiri w'Intebe w'u Bubiligi, Bart De Wever, yeguye nyuma yo kunanirwa kumvikana ku ngengo y'imari",
+   "summary": "Minisitiri w’Intebe w’u Bubiligi, Bart De Wever, yeguye ku mirimo ye nyuma y’uko ibiganiro hagati y’amashyaka atanu yari agize Guverinoma ayoboye binaniranye, bakananirwa kumvikana ku ngengo (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/minisitiri-w-intebe-w-u-bubiligi-bart-de-wever-yeguye-nyuma-yo-kunanirwa-kumvikana-ku-ngengo-y-imari",
+   "url": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/minisitiri-w-intebe-w-u-bubiligi-bart-de-wever-yeguye-nyuma-yo-kunanirwa-kumvikana-ku-ngengo-y-imari",
+   "date": "2026-12-13T16:40:02.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu mahanga",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-13_at_09.23_55_1_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-13_at_09.23_55_1_.jpg",
+   "title_rw": "Minisitiri w'Intebe w'u Bubiligi, Bart De Wever, yeguye nyuma yo kunanirwa kumvikana ku ngengo y'imari",
+   "summary_rw": "Minisitiri w’Intebe w’u Bubiligi, Bart De Wever, yeguye ku mirimo ye nyuma y’uko ibiganiro hagati y’amashyaka atanu yari agize Guverinoma ayoboye binaniranye, bakananirwa kumvikana ku ngengo (…)",
+   "share_id": "MN202612_2x578856pi"
+  },
+  {
+   "id": "crawl_w3q7od",
+   "title": "Madamu Jeannette Kagame yakiriye abana mu birori ngarukamwaka bisoza umwaka",
+   "summary": "Madamu Jeannette Kagame, yakiriye abana mu birori ngarukamwaka bisoza umwaka byabereye muri Village Urugwiro, kuri uyu wa 13 Ukuboza 2026. Ibi birori bitegurwa buri mwaka mu rwego rwo guhuriza (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/madamu-jeannette-kagame-yakiriye-abana-mu-birori-ngarukamwaka-bisoza-umwaka",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/madamu-jeannette-kagame-yakiriye-abana-mu-birori-ngarukamwaka-bisoza-umwaka",
+   "date": "2026-12-13T16:37:11.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-13_at_17.16_19.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-13_at_17.16_19.jpg",
+   "title_rw": "Madamu Jeannette Kagame yakiriye abana mu birori ngarukamwaka bisoza umwaka",
+   "summary_rw": "Madamu Jeannette Kagame, yakiriye abana mu birori ngarukamwaka bisoza umwaka byabereye muri Village Urugwiro, kuri uyu wa 13 Ukuboza 2026. Ibi birori bitegurwa buri mwaka mu rwego rwo guhuriza (…)",
+   "share_id": "MN202612_w3q7ods4zf"
+  },
+  {
+   "id": "crawl_17xqc9h",
+   "title": "FDLR in Kitona, Which Third Country Will Take Them?",
+   "summary": "Democratic Republic of Congo’s Minister of Regional Integration, Floribert Anzuluni Isoloketshi says assembling the FDLR militia in Kitona is temporary and will be taken to a third country. Kitona is located in Kongo Central province, Minister Anzuluni says Democratic Forces for the Liberation of Rwanda (FDLR), are awaiting the process of disarmament, Cantonment and demobilisation. […] The post…",
+   "link": "https://taarifa.rw/2026/12/13/fdlr-in-kitona-which-third-country-will-take-them/",
+   "url": "https://taarifa.rw/2026/12/13/fdlr-in-kitona-which-third-country-will-take-them/",
+   "date": "2026-12-13T16:33:10.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "DRC Special Edition"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261213-183229.jpg?fit=720%2C418&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261213-183229.jpg?fit=720%2C418&ssl=1",
+   "title_en": "FDLR in Kitona, Which Third Country Will Take Them?",
+   "summary_en": "Democratic Republic of Congo’s Minister of Regional Integration, Floribert Anzuluni Isoloketshi says assembling the FDLR militia in Kitona is temporary and will be taken to a third country. Kitona is located in Kongo Central province, Minister Anzuluni says Democratic Forces for the Liberation of Rwanda (FDLR), are awaiting the process of disarmament, Cantonment and demobilisation. […] The post…",
+   "share_id": "MN202612_17xqc9hc5o3"
+  },
+  {
+   "id": "crawl_1jcx8gq",
+   "title": "Lacey Turner quit Strictly with suspected broken rib",
+   "summary": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
+   "link": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T16:28:26.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a3b/live/7df0cfe0-f70f-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a3b/live/7df0cfe0-f70f-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "Lacey Turner quit Strictly with suspected broken rib",
+   "summary_en": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
+   "share_id": "MN202612_1jcx8gqq4xk"
+  },
+  {
+   "id": "crawl_m4z4vz",
+   "title": "G20 Summit To Explore AI, Energy Security",
+   "summary": "Leaders of the worlds 20 powerful economies are gathered in Miami Florida, USA for the 21st G20 Leaders’ Summit. Organisers say the Summit kicking off on Monday will explore important subjects including; artificial intelligence and Energy Security among others. The G20 bloc of the world’s largest economies, represents approximately 85 percent of global GDP and […] The post G20 Summit To Explore…",
+   "link": "https://taarifa.rw/2026/12/13/g20-summit-to-explore-ai-energy-security/",
+   "url": "https://taarifa.rw/2026/12/13/g20-summit-to-explore-ai-energy-security/",
+   "date": "2026-12-13T15:59:51.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "National"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261213-175923.jpg?fit=720%2C354&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261213-175923.jpg?fit=720%2C354&ssl=1",
+   "title_en": "G20 Summit To Explore AI, Energy Security",
+   "summary_en": "Leaders of the worlds 20 powerful economies are gathered in Miami Florida, USA for the 21st G20 Leaders’ Summit. Organisers say the Summit kicking off on Monday will explore important subjects including; artificial intelligence and Energy Security among others. The G20 bloc of the world’s largest economies, represents approximately 85 percent of global GDP and […] The post G20 Summit To Explore…",
+   "share_id": "MN202612_m4z4vz9cyl"
+  },
+  {
+   "id": "crawl_fn4c",
+   "title": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
+   "summary": "How Arsenal and Bournemouth's players rated in their Premier League match.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T15:56:27.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c62a/live/68a73f30-f70e-11f1-a901-6b7ba727c513.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c62a/live/68a73f30-f70e-11f1-a901-6b7ba727c513.jpg",
+   "title_en": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
+   "summary_en": "How Arsenal and Bournemouth's players rated in their Premier League match.",
+   "share_id": "MN202612_fn4cbmi2"
+  },
+  {
+   "id": "crawl_1e25ohn",
+   "title": "Russia Warns It’s ‘Satan II’ Missile is Combat Ready",
+   "summary": "Russia’s never-used heavy Intercontinental Ballistic Missile RS-28 Sarmat is now combat ready, President Vladimir Putin has warned. The RS-28 Sarmat which NATO named Satan II, is nuclear-capable and is now on “combat duty”. Tests conducted earlier this year turned successful, according to Putin, fulfilling a vow the Russian president made in May. A couple of […] The post Russia Warns It’s ‘Satan…",
+   "link": "https://taarifa.rw/2026/12/13/russia-warns-its-satan-ii-missile-is-combat-ready/",
+   "url": "https://taarifa.rw/2026/12/13/russia-warns-its-satan-ii-missile-is-combat-ready/",
+   "date": "2026-12-13T14:22:06.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Russia-Ukraine WAR"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261213-162121.jpg?fit=720%2C485&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261213-162121.jpg?fit=720%2C485&ssl=1",
+   "title_en": "Russia Warns It’s ‘Satan II’ Missile is Combat Ready",
+   "summary_en": "Russia’s never-used heavy Intercontinental Ballistic Missile RS-28 Sarmat is now combat ready, President Vladimir Putin has warned. The RS-28 Sarmat which NATO named Satan II, is nuclear-capable and is now on “combat duty”. Tests conducted earlier this year turned successful, according to Putin, fulfilling a vow the Russian president made in May. A couple of […] The post Russia Warns It’s ‘Satan…",
+   "share_id": "MN202612_1e25ohnrhw9"
+  },
+  {
+   "id": "crawl_34krfo",
+   "title": "Rare species of spider found in Wales for the first time",
+   "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+   "link": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T12:50:20.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2bd/live/cba98f40-f572-11f1-9d6e-911d62292df9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2bd/live/cba98f40-f572-11f1-9d6e-911d62292df9.jpg",
+   "title_en": "Rare species of spider found in Wales for the first time",
+   "summary_en": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+   "share_id": "MN202612_34krfohpvm"
+  },
+  {
+   "id": "crawl_50td90",
+   "title": "Kigali Hosts PFL Africa Finals as Nigerian Fighters Claim Three Titles",
+   "summary": "Kigali once again took centre stage in African mixed martial arts as BK Arena hosted the Professional Fighters League (PFL) Africa 2026 Finals, bringing together some of the continent’s top fighters for a night of high-stakes competition. The event, attended by Mukazayire, marked the second time the Rwandan capital has hosted a PFL Africa competition, […] The post Kigali Hosts PFL Africa Finals…",
+   "link": "https://taarifa.rw/2026/12/13/kigali-hosts-pfl-africa-finals-as-nigerian-fighters-claim-three-titles/",
+   "url": "https://taarifa.rw/2026/12/13/kigali-hosts-pfl-africa-finals-as-nigerian-fighters-claim-three-titles/",
+   "date": "2026-12-13T12:45:31.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Africa",
+    "Entertainment"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-14.30.15.jpeg?fit=980%2C653&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-14.30.15.jpeg?fit=980%2C653&ssl=1",
+   "title_en": "Kigali Hosts PFL Africa Finals as Nigerian Fighters Claim Three Titles",
+   "summary_en": "Kigali once again took centre stage in African mixed martial arts as BK Arena hosted the Professional Fighters League (PFL) Africa 2026 Finals, bringing together some of the continent’s top fighters for a night of high-stakes competition. The event, attended by Mukazayire, marked the second time the Rwandan capital has hosted a PFL Africa competition, […] The post Kigali Hosts PFL Africa Finals…",
+   "share_id": "MN202612_50td90lagi"
+  },
+  {
+   "id": "crawl_l5gya3",
+   "title": "Beyond National Heroes Day, Rwanda Wants Heroism Reflected in Everyday Conduct",
+   "summary": "KIGALI – Heroism is often associated with extraordinary moments involving people who risked their lives to defend others, stood against injustice or made sacrifices that changed the course of a… The post Beyond National Heroes Day, Rwanda Wants Heroism Reflected in Everyday Conduct appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/beyond-national-heroes-day-rwanda-wants-heroism-reflected-in-everyday-conduct/",
+   "url": "https://www.ktpress.rw/2026/12/beyond-national-heroes-day-rwanda-wants-heroism-reflected-in-everyday-conduct/",
+   "date": "2026-12-13T12:26:07.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "National",
+    "latestnews"
+   ],
+   "title_en": "Beyond National Heroes Day, Rwanda Wants Heroism Reflected in Everyday Conduct",
+   "summary_en": "KIGALI – Heroism is often associated with extraordinary moments involving people who risked their lives to defend others, stood against injustice or made sacrifices that changed the course of a… The post Beyond National Heroes Day, Rwanda Wants Heroism Reflected in Everyday Conduct appeared first on KT PRESS .",
+   "share_id": "MN202612_l5gya3i4x5"
+  },
+  {
+   "id": "crawl_v6n93u",
+   "title": "Diabetes in Rwanda: Why Lifelong Care Must Go Beyond Medicine",
+   "summary": "KIGALI – When Arlene Umurerwa was diagnosed with Type 1 diabetes in 2017, she was still in Senior Four. She had been falling ill frequently, losing weight without explanation, feeling… The post Diabetes in Rwanda: Why Lifelong Care Must Go Beyond Medicine appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/diabetes-in-rwanda-why-lifelong-care-must-go-beyond-medicine/",
+   "url": "https://www.ktpress.rw/2026/12/diabetes-in-rwanda-why-lifelong-care-must-go-beyond-medicine/",
+   "date": "2026-12-13T12:25:24.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Society",
+    "latestnews"
+   ],
+   "title_en": "Diabetes in Rwanda: Why Lifelong Care Must Go Beyond Medicine",
+   "summary_en": "KIGALI – When Arlene Umurerwa was diagnosed with Type 1 diabetes in 2017, she was still in Senior Four. She had been falling ill frequently, losing weight without explanation, feeling… The post Diabetes in Rwanda: Why Lifelong Care Must Go Beyond Medicine appeared first on KT PRESS .",
+   "share_id": "MN202612_v6n93ubvg8"
+  },
+  {
+   "id": "crawl_h1zv03",
+   "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+   "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+   "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T11:33:40.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+   "title_en": "Republicans win last two House seats of midterms following Louisiana runoffs",
+   "summary_en": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+   "share_id": "MN202612_h1zv03srgx"
+  },
+  {
+   "id": "crawl_jnzsua",
+   "title": "Ocean Colour Scene pull out just hours before gig",
+   "summary": "The band apologise to fans and say they hope to reschedule the show for early 2027.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy0z41x5v0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy0z41x5v0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T11:29:59.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53ec/live/bf1cbf10-f6e2-11f1-8410-0dd10441ac1a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53ec/live/bf1cbf10-f6e2-11f1-8410-0dd10441ac1a.jpg",
+   "title_en": "Ocean Colour Scene pull out just hours before gig",
+   "summary_en": "The band apologise to fans and say they hope to reschedule the show for early 2027.",
+   "share_id": "MN202612_jnzsuaspb4"
+  },
+  {
+   "id": "crawl_i3r5a6",
+   "title": "The Chase star in hospital after falling ill before panto",
+   "summary": "Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was \"seriously unwell\".",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T11:21:12.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b265/live/405e37e0-f6eb-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b265/live/405e37e0-f6eb-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "The Chase star in hospital after falling ill before panto",
+   "summary_en": "Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was \"seriously unwell\".",
+   "share_id": "MN202612_i3r5a6k1r0"
+  },
+  {
+   "id": "crawl_3bmvuc",
+   "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+   "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+   "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T10:38:08.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
+   "title_en": "Smoke rises from site of Serbia blast as cause remains unclear",
+   "summary_en": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+   "share_id": "MN202612_3bmvucjixe"
+  },
+  {
+   "id": "crawl_3ju15z",
+   "title": "Uganda igiye gukura abandi basirikare bayo muri Somaliya kuva mu kwa mbere",
+   "summary": "Uganda igiye gukura abandi basirikare bayo muri Somaliya mu kwezi kwa Nzero (1), mu gice ca kabiri c'umugambi wo kugabanya igitigiri c'ingabo zayo ziri muri ico gihugu.",
+   "link": "https://www.bbc.com/gahuza/articles/cqm2jg2gz3mno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cqm2jg2gz3mno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T09:35:37.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/237c/live/73635fd0-f6d7-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/237c/live/73635fd0-f6d7-11f1-8195-9b194497d3ab.jpg",
+   "title_rw": "Uganda igiye gukura abandi basirikare bayo muri Somaliya kuva mu kwa mbere",
+   "summary_rw": "Uganda igiye gukura abandi basirikare bayo muri Somaliya mu kwezi kwa Nzero (1), mu gice ca kabiri c'umugambi wo kugabanya igitigiri c'ingabo zayo ziri muri ico gihugu.",
+   "share_id": "MN202612_3ju15zmxmt"
+  },
+  {
+   "id": "crawl_vjy9u9",
+   "title": "Nigeria Claims PFL Africa’s Three Crowns in a Kigali Night of Eight Stoppages",
+   "summary": "KIGALI – A year after being knocked out in Kigali, Angola’s Boule Godogo had a reason to celebrate his return to the BK Arena. The fighter walked away with a… The post Nigeria Claims PFL Africa’s Three Crowns in a Kigali Night of Eight Stoppages appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/nigeria-claims-pfl-africas-three-crowns-in-a-kigali-night-of-eight-stoppages/",
+   "url": "https://www.ktpress.rw/2026/12/nigeria-claims-pfl-africas-three-crowns-in-a-kigali-night-of-eight-stoppages/",
+   "date": "2026-12-13T09:24:54.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Sports",
+    "big-story"
+   ],
+   "title_en": "Nigeria Claims PFL Africa’s Three Crowns in a Kigali Night of Eight Stoppages",
+   "summary_en": "KIGALI – A year after being knocked out in Kigali, Angola’s Boule Godogo had a reason to celebrate his return to the BK Arena. The fighter walked away with a… The post Nigeria Claims PFL Africa’s Three Crowns in a Kigali Night of Eight Stoppages appeared first on KT PRESS .",
+   "share_id": "MN202612_vjy9u94mzz"
+  },
+  {
+   "id": "crawl_1xkvtr9",
+   "title": "Does the demise of TRNSMT mean the end of big music festivals in Scotland?",
+   "summary": "DF Concerts confirmed this week that TRNSMT was no more - and no replacement was forthcoming either.",
+   "link": "https://www.bbc.co.uk/news/articles/crx20vxdp5j5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crx20vxdp5j5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T08:59:07.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3078/live/2dd4f570-f586-11f1-9a25-eb54c6bfc352.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3078/live/2dd4f570-f586-11f1-9a25-eb54c6bfc352.jpg",
+   "title_en": "Does the demise of TRNSMT mean the end of big music festivals in Scotland?",
+   "summary_en": "DF Concerts confirmed this week that TRNSMT was no more - and no replacement was forthcoming either.",
+   "share_id": "MN202612_1xkvtr9oq83"
+  },
+  {
+   "id": "crawl_1ddknko",
+   "title": "Remembering Two Tragedies, Embracing One Future: A Reflection from Rwanda to the World",
+   "summary": "Each time I step into Kigali Genocide Memorial — either for personal visit or for KWIBUKA — I dress in solemn, long-sleeved attire. It is not merely a gesture of… The post Remembering Two Tragedies, Embracing One Future: A Reflection from Rwanda to the World appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/remembering-two-tragedies-embracing-one-future-a-reflection-from-rwanda-to-the-world/",
+   "url": "https://www.ktpress.rw/2026/12/remembering-two-tragedies-embracing-one-future-a-reflection-from-rwanda-to-the-world/",
+   "date": "2026-12-13T08:56:27.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Voices"
+   ],
+   "title_en": "Remembering Two Tragedies, Embracing One Future: A Reflection from Rwanda to the World",
+   "summary_en": "Each time I step into Kigali Genocide Memorial — either for personal visit or for KWIBUKA — I dress in solemn, long-sleeved attire. It is not merely a gesture of… The post Remembering Two Tragedies, Embracing One Future: A Reflection from Rwanda to the World appeared first on KT PRESS .",
+   "share_id": "MN202612_1ddknko0rjq"
+  },
+  {
+   "id": "crawl_wm11f9",
+   "title": "Have Hayes' once-intimidating USA lost their aura?",
+   "summary": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T08:42:42.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d144/live/3bf624d0-f6d5-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d144/live/3bf624d0-f6d5-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "Have Hayes' once-intimidating USA lost their aura?",
+   "summary_en": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
+   "share_id": "MN202612_wm11f9sytv"
+  },
+  {
+   "id": "crawl_1w0ip7r",
+   "title": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
+   "summary": "The author behind the massively popular series will not be on the red carpet at the Leicester Square premier as she has \"family stuff on\".",
+   "link": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T08:38:41.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25bb/live/828a9e60-79a6-11f0-a7e9-1ba858cfd910.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25bb/live/828a9e60-79a6-11f0-a7e9-1ba858cfd910.jpg",
+   "title_en": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
+   "summary_en": "The author behind the massively popular series will not be on the red carpet at the Leicester Square premier as she has \"family stuff on\".",
+   "share_id": "MN202612_1w0ip7rblol"
+  },
   {
    "id": "crawl_1wmk90k",
    "title": "Libiya ishaka kwakira igikombe ca CAN mu 2031 canke mu 2033",
@@ -63,6 +1169,26 @@
    "share_id": "MN202612_156gkjr9h0l"
   },
   {
+   "id": "crawl_1yppjjc",
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T06:01:25.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+   "title_en": "Palace warning over Andrew bankers' North Korea links",
+   "summary_en": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+   "share_id": "MN202612_1yppjjcig06"
+  },
+  {
    "id": "crawl_11f5d57",
    "title": "Nigeria immigration system breach - Could your identity be at risk?",
    "summary": "The breach has prompted concern among Nigerians and some previous visitors to the country.",
@@ -121,6 +1247,47 @@
    "title_en": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
    "summary_en": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
    "share_id": "MN202612_uriiljf5ol"
+  },
+  {
+   "id": "crawl_1edp51i",
+   "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+   "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T03:36:30.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+   "title_en": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+   "summary_en": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+   "share_id": "MN202612_1edp51ii1ic"
+  },
+  {
+   "id": "crawl_vsbx7v",
+   "title": "Dr Murangira Calls for Tougher Rules on Influencers and Online Advertising",
+   "summary": "Dr Murangira B. Thierry, is calling for stronger rules to protect Rwandan consumers from misleading online promotions, particularly those involving health products and investment schemes. In a legal paper, he argues that existing consumer protection laws prohibit false advertising but do not clearly address hidden influencer sponsorships or the role online platforms play in […] The post Dr…",
+   "link": "https://taarifa.rw/2026/12/13/dr-murangira-calls-for-tougher-rules-on-influencers-and-online-advertising/",
+   "url": "https://taarifa.rw/2026/12/13/dr-murangira-calls-for-tougher-rules-on-influencers-and-online-advertising/",
+   "date": "2026-12-13T03:35:23.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Crime"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG_9246.png?fit=1402%2C1122&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG_9246.png?fit=1402%2C1122&ssl=1",
+   "title_en": "Dr Murangira Calls for Tougher Rules on Influencers and Online Advertising",
+   "summary_en": "Dr Murangira B. Thierry, is calling for stronger rules to protect Rwandan consumers from misleading online promotions, particularly those involving health products and investment schemes. In a legal paper, he argues that existing consumer protection laws prohibit false advertising but do not clearly address hidden influencer sponsorships or the role online platforms play in […] The post Dr…",
+   "share_id": "MN202612_vsbx7v26dl"
   },
   {
    "id": "crawl_rmr1nt",
@@ -205,6 +1372,26 @@
    "share_id": "MN202612_1i5pajwi70q"
   },
   {
+   "id": "crawl_137rtz0",
+   "title": "How to keep your parcels safe from thieves ahead of Christmas",
+   "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T01:30:35.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
+   "title_en": "How to keep your parcels safe from thieves ahead of Christmas",
+   "summary_en": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+   "share_id": "MN202612_137rtz0kqfu"
+  },
+  {
    "id": "crawl_1ck1g4r",
    "title": "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
    "summary": "Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.",
@@ -243,6 +1430,26 @@
    "title_en": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
    "summary_en": "The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.",
    "share_id": "MN202612_iuh6d1a2tv"
+  },
+  {
+   "id": "crawl_1w4jhea",
+   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+   "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T00:27:57.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+   "summary_en": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+   "share_id": "MN202612_1w4jheacdv4"
   },
   {
    "id": "crawl_12dnkde",
@@ -325,5 +1532,5 @@
    "share_id": "MN202612_5m8pw15cz3"
   }
  ],
- "updated": "2026-12-13T06:59:13.903Z"
+ "updated": "2026-12-13T22:33:40.131Z"
 }
