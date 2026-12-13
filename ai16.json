@@ -12526,6 +12526,126 @@
    ],
    "auto": true,
    "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_62fc6507_q",
+   "label_rw": "Ubumenyi bw'Ibanze bw'Ubukungu n'Isoko",
+   "label_en": "Basic Economics and Market Principles",
+   "patterns_en": [
+    "What is economics?",
+    "How does a market work?",
+    "Why is a budget important?"
+   ],
+   "patterns_rw": [
+    "Ubukungu ni iki?",
+    "Isoko rikora rite?",
+    "Kuki ingengo y'imari ari ingenzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubukungu bushingiye ku buryo abantu bakoresha umutungo muke bafite. Isoko ni aho abagura n'abagurisha bahurira. Igiciro giterwa n'uko ibicuruzwa bihari n'uburyo abantu babikeneye. Gutegura ingengo y'imari bifasha urubyiruko gucunga neza amafaranga.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Economics is based on how people use limited resources. A market is where buyers and sellers meet. Prices usually depend on supply and demand. Budgeting helps youth manage their money effectively.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_c54f3e8b_q",
+   "label_rw": "Ubwubatsi n'Imiterere y'Imijyi",
+   "label_en": "Architecture and Urban Design",
+   "patterns_en": [
+    "What is architecture and urban design?",
+    "What are the goals of urban planning?",
+    "Why is architectural design important?"
+   ],
+   "patterns_rw": [
+    "Ubwubatsi n'imitunganyirize y'imijyi bivuze iki?",
+    "Ni iki kigamijwe mu gushushanya imijyi?",
+    "Kuki ubumenyi bw'ubwubatsi ariingenzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubwubatsi n'imitunganyirize y'imijyi ni ubumenyi bwo gushushanya no kubaka amazu n'aho abantu batuye. Bigamije kurema ibidukikije bikwiriye, bifite umutekano kandi byiza. Hita ku gukoresha neza ubutaka no kubungabunga ibidukikije kugira ngo imijyi ikore neza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Architecture and urban design involve the planning, designing, and construction of buildings and public spaces. The goal is to create functional, safe, and aesthetically pleasing environments. This field focuses on efficient land use and environmental sustainability to ensure cities support human life effectively.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_f8678a6e_q",
+   "label_rw": "Ubusitani n'Ubuhinzi mu Mashuri",
+   "label_en": "Gardening and Agriculture in Schools",
+   "patterns_en": [
+    "Why are school gardens important?",
+    "What do students learn from school agriculture?",
+    "How do farming activities help children?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma ubusitani bw'ishuri ari bwo ingenzi?",
+    "Ese abanyeshuri bigira iki mu buhinzi bw'amashuri?",
+    "Ni gute ibikorwa by'ubuhinzi bifasha abana?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gutera ibiti n'imboga mu mashuri bifasha abanyeshuri kwiga ubumenyi ngiro bw'ubuhinzi. Bigisha abanaakamaro ko kwiteza imbere binyuze mu mirimo y'amaboko no gutunganya ibiribwa bikomoka ku butaka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "School gardens and agriculture programs help students learn practical farming skills. They teach children the importance of self-reliance through manual labor and producing food directly from the land.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_54f47ab8_q",
+   "label_rw": "Ubugeni bwa Theater mu Burezi",
+   "label_en": "Theater Arts in Education",
+   "patterns_en": [
+    "How does theater help students?",
+    "How are theater arts used in education?",
+    "What changes does theater bring to students?"
+   ],
+   "patterns_rw": [
+    "Theater ifasha abanyeshuri mu ki?",
+    "Ni gute ubugeni bwa theater bukoreshwa mu burezi?",
+    "Ese theater itera izuhe mpinduka mu banyeshuri?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubugeni bwa theater bufasha abanyeshuri kwiga binyuze mu bikorwa bifatika. Bituma bagira ubushobozi bwo kuvuga imbere y'abantu, kwigirira icyizere, no kumva neza ibyo biga.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Theater arts help students learn through practical activities. They improve public speaking skills, boost self-confidence, and enhance understanding of educational concepts.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_689bbb8c_q",
+   "label_rw": "Ubumenyi bw'Ibanze bwo Guteka no Gufata neza Intungamubiri",
+   "label_en": "Basics of Culinary Arts and Nutrition Science",
+   "patterns_en": [
+    "Why is hygiene important in cooking?",
+    "Why are nutrients needed for health?",
+    "How does proper cooking contribute to good health?"
+   ],
+   "patterns_rw": [
+    "Kuki isuku ari ngombwa mu guteka?",
+    "Ni iki gituma intungamubiri zikenewe mu buzima?",
+    "Ese guteka neza bifasha bite mu buzima bwiza?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubumenyi bw'ibanze bwo guteka bukubiyemo uburyo bwo gutegura amafunguro neza no kwitondera isuku. Kwiga ibyerekeye intungamubiri bifasha abantu kumenya ibyo kurya bitanga imbaraga n'ubuzima bwiza. Guhuza ubumenyi bwo guteka n'ubumenyi bw'intungamubiri bituma abantu bategura amafunguro yuzuye. Ibi bifasha mu kurinda indwara no guteza imbere ubuzima bwiza mu mirango.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Culinary arts basics involve preparing food properly while maintaining hygiene. Learning about nutrition helps people understand foods that provide energy and good health. Combining cooking skills with nutrition science enables individuals to prepare balanced meals. This supports disease prevention and promotes better health in communities.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
   }
  ],
  "knowledge": [
@@ -22860,6 +22980,105 @@
     "volume",
     "ubumenyi",
     "science"
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_62fc6507",
+   "category": "education",
+   "title_rw": "Ubumenyi bw'Ibanze bw'Ubukungu n'Isoko",
+   "title_en": "Basic Economics and Market Principles",
+   "summary_rw": "Ubukungu bushingiye ku buryo abantu bakoresha umutungo muke bafite. Isoko ni aho abagura n'abagurisha bahurira. Igiciro giterwa n'uko ibicuruzwa bihari n'uburyo abantu babikeneye. Gutegura ingengo y'imari bifasha urubyiruko gucunga neza amafaranga.",
+   "summary_en": "Economics is based on how people use limited resources. A market is where buyers and sellers meet. Prices usually depend on supply and demand. Budgeting helps youth manage their money effectively.",
+   "keywords": [
+    "ubukungu",
+    "isoko",
+    "igiciro",
+    "uburezi",
+    "economy",
+    "market",
+    "price",
+    "youth"
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_c54f3e8b",
+   "category": "education",
+   "title_rw": "Ubwubatsi n'Imiterere y'Imijyi",
+   "title_en": "Architecture and Urban Design",
+   "summary_rw": "Ubwubatsi n'imitunganyirize y'imijyi ni ubumenyi bwo gushushanya no kubaka amazu n'aho abantu batuye. Bigamije kurema ibidukikije bikwiriye, bifite umutekano kandi byiza. Hita ku gukoresha neza ubutaka no kubungabunga ibidukikije kugira ngo imijyi ikore neza.",
+   "summary_en": "Architecture and urban design involve the planning, designing, and construction of buildings and public spaces. The goal is to create functional, safe, and aesthetically pleasing environments. This field focuses on efficient land use and environmental sustainability to ensure cities support human life effectively.",
+   "keywords": [
+    "ubwubatsi",
+    "architecture",
+    "imijyi",
+    "urban",
+    "design",
+    "imitunganyirize",
+    "ubutaka",
+    "planning"
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_f8678a6e",
+   "category": "education",
+   "title_rw": "Ubusitani n'Ubuhinzi mu Mashuri",
+   "title_en": "Gardening and Agriculture in Schools",
+   "summary_rw": "Gutera ibiti n'imboga mu mashuri bifasha abanyeshuri kwiga ubumenyi ngiro bw'ubuhinzi. Bigisha abanaakamaro ko kwiteza imbere binyuze mu mirimo y'amaboko no gutunganya ibiribwa bikomoka ku butaka.",
+   "summary_en": "School gardens and agriculture programs help students learn practical farming skills. They teach children the importance of self-reliance through manual labor and producing food directly from the land.",
+   "keywords": [
+    "ubuhinzi",
+    "agriculture",
+    "amashuri",
+    "schools",
+    "ubusitani",
+    "gardening",
+    "imboga",
+    "vegetables"
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_54f47ab8",
+   "category": "education",
+   "title_rw": "Ubugeni bwa Theater mu Burezi",
+   "title_en": "Theater Arts in Education",
+   "summary_rw": "Ubugeni bwa theater bufasha abanyeshuri kwiga binyuze mu bikorwa bifatika. Bituma bagira ubushobozi bwo kuvuga imbere y'abantu, kwigirira icyizere, no kumva neza ibyo biga.",
+   "summary_en": "Theater arts help students learn through practical activities. They improve public speaking skills, boost self-confidence, and enhance understanding of educational concepts.",
+   "keywords": [
+    "theater",
+    "uburezi",
+    "education",
+    "abanyeshuri",
+    "students",
+    "ubugeni",
+    "arts"
+   ],
+   "auto": true,
+   "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_689bbb8c",
+   "category": "education",
+   "title_rw": "Ubumenyi bw'Ibanze bwo Guteka no Gufata neza Intungamubiri",
+   "title_en": "Basics of Culinary Arts and Nutrition Science",
+   "summary_rw": "Ubumenyi bw'ibanze bwo guteka bukubiyemo uburyo bwo gutegura amafunguro neza no kwitondera isuku. Kwiga ibyerekeye intungamubiri bifasha abantu kumenya ibyo kurya bitanga imbaraga n'ubuzima bwiza. Guhuza ubumenyi bwo guteka n'ubumenyi bw'intungamubiri bituma abantu bategura amafunguro yuzuye. Ibi bifasha mu kurinda indwara no guteza imbere ubuzima bwiza mu mirango.",
+   "summary_en": "Culinary arts basics involve preparing food properly while maintaining hygiene. Learning about nutrition helps people understand foods that provide energy and good health. Combining cooking skills with nutrition science enables individuals to prepare balanced meals. This supports disease prevention and promotes better health in communities.",
+   "keywords": [
+    "guteka",
+    "cooking",
+    "intungamubiri",
+    "nutrition",
+    "isuku",
+    "hygiene",
+    "ubuzima",
+    "health"
    ],
    "auto": true,
    "taught": "2026-12-13"
