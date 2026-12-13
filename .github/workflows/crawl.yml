@@ -121,7 +121,8 @@ jobs:
           git add news-full 2>/dev/null || true
           git add crawl-learned.json learn-state.json 2>/dev/null || true
           git add s 2>/dev/null || true
-          git add faces-known.json faces-clusters.json faces-seen.json faces-hashes.json crawl-faces.json photo-hashes.json 2>/dev/null || true
+          git add faces-known.json faces-clusters.json faces-seen.json faces-hashes.json crawl-faces.json 2>/dev/null || true
+          git add photo-hashes.json 2>/dev/null || true
           git add -A -- 'face-*.jpg' 'face-*.jpeg' 'face-*.png' 'face-*.webp' 2>/dev/null || true
           git add videos 2>/dev/null || true
           if git diff --cached --quiet; then
