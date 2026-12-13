@@ -14,6 +14,8 @@
 #      -> uploaded to mifasarw + hub by upload-faces.js -> MIFASA AI lists stories about the same person. Only people who send THEIR OWN photos (face-<Izina>-1.jpg) are recognised by face;
 #      v2 engine: reads JPEG/PNG/WebP/AVIF/GIF/TIFF (sharp), turns rotated photos upright, enlarges small pictures, decodes ahead for speed.
 #      everyone else is only grouped, and named only when the story titles name them. See README-FACES.txt.
+# NEW (PHOTO HASHES): node make-photo-hashes.js keeps a 16-letter code of every story photo -> photo-hashes.json (no photo kept), uploaded by upload-photo-hashes.js.
+#      mifasa-photo-match.js (in the browser) compares a photo sent to MIFASA AI with that list, so the AI names people FROM THE MATCHING STORY, never from the face.
 name: mifasa-crawl
 on:
   schedule:
@@ -21,7 +23,7 @@ on:
     - cron: "7 * * * *"
   workflow_dispatch: {}
   push:
-    paths: ["crawl-feeds.json", "crawl-topics.json", "crawl.js", "crawl-knowledge.js", "crawl-learn.js", "learn-seeds.json", "crawl-videos.js", "notify-post.js", "make-sitemap.js", "make-story-pages.js", "make-feed.js", "upload-neocities.js", "upload-hub.js", "crawl-faces.js", "enroll-faces.js", "faces-engine.js", "faces-selftest.js", "upload-faces.js", "faces-corrections.json", "face-*.jpg", "face-*.jpeg", "face-*.png", "face-*.webp", "hub/hub-home.html", "404.html", ".github/workflows/crawl.yml"]
+    paths: ["crawl-feeds.json", "crawl-topics.json", "crawl.js", "crawl-knowledge.js", "crawl-learn.js", "learn-seeds.json", "crawl-videos.js", "notify-post.js", "make-sitemap.js", "make-story-pages.js", "make-feed.js", "upload-neocities.js", "upload-hub.js", "crawl-faces.js", "enroll-faces.js", "faces-engine.js", "faces-selftest.js", "upload-faces.js", "make-photo-hashes.js", "upload-photo-hashes.js", "mifasa-photo-match.js", "faces-corrections.json", "face-*.jpg", "face-*.jpeg", "face-*.png", "face-*.webp", "hub/hub-home.html", "404.html", ".github/workflows/crawl.yml"]
 permissions:
   contents: write
 concurrency:
@@ -71,6 +73,14 @@ jobs:
         id: h9
         continue-on-error: true
         run: node make-feed.js
+      - name: FACES - cache the face engine (saves minutes every hour)
+        id: h10c
+        if: steps.mode.outputs.mode != 'fast'
+        continue-on-error: true
+        uses: actions/cache@v4
+        with:
+          path: .faces-deps
+          key: faces-deps-${{ hashFiles('.github/workflows/crawl.yml') }}
       - name: FACES - install the face engine (pure JavaScript, no native build)
         id: h10
         if: steps.mode.outputs.mode != 'fast'
@@ -94,6 +104,12 @@ jobs:
         env:
           FACES_RETRY_ROTATE: "0"      # "1" = a photo with no face is looked at again turned 90 degrees (slower; only for pictures turned WITHOUT an EXIF tag)
         run: node crawl-faces.js
+      - name: PHOTO HASHES - 16-letter code of every story photo (so MIFASA AI can name people FROM THE STORY, never from the face)
+        id: h12b
+        if: steps.mode.outputs.mode != 'fast'
+        continue-on-error: true
+        timeout-minutes: 3
+        run: node make-photo-hashes.js
       - name: Keep the new files in the repo
         id: keep
         run: |
@@ -105,7 +121,8 @@ jobs:
           git add news-full 2>/dev/null || true
           git add crawl-learned.json learn-state.json 2>/dev/null || true
           git add s 2>/dev/null || true
-          git add faces-known.json faces-clusters.json faces-seen.json crawl-faces.json 2>/dev/null || true
+          git add faces-known.json faces-clusters.json faces-seen.json faces-hashes.json crawl-faces.json 2>/dev/null || true
+          git add photo-hashes.json 2>/dev/null || true
           git add -A -- 'face-*.jpg' 'face-*.jpeg' 'face-*.png' 'face-*.webp' 2>/dev/null || true
           git add videos 2>/dev/null || true
           if git diff --cached --quiet; then
@@ -117,25 +134,35 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Upload to Neocities (compares with what is REALLY on Neocities, so a missed file is always sent next run)
-        if: steps.keep.outputs.changed == 'true' || github.event_name != 'schedule' || github.event.schedule == '7 * * * *'
+        if: ${{ !cancelled() && (steps.keep.outputs.changed == 'true' || github.event_name != 'schedule' || github.event.schedule == '7 * * * *') }}
+        id: h14
+        continue-on-error: true
         env:
           NEOCITIES_API_KEY: ${{ secrets.NEOCITIES_API_KEY }}
         run: node upload-neocities.js
       - name: Upload STORIES ONLY (no videos) to the HUB mizeromifasa.neocities.org
         id: h15
-        if: steps.keep.outputs.changed == 'true' || github.event_name != 'schedule' || github.event.schedule == '7 * * * *'
+        if: ${{ !cancelled() && (steps.keep.outputs.changed == 'true' || github.event_name != 'schedule' || github.event.schedule == '7 * * * *') }}
         continue-on-error: true
         env:
           NEOCITIES_API_KEY_HUB: ${{ secrets.NEOCITIES_API_KEY_HUB }}
         run: node upload-hub.js
       - name: Upload the faces file (story ids + names only) to mifasarw and the hub
         id: h16
-        if: steps.keep.outputs.changed == 'true' || github.event_name != 'schedule' || github.event.schedule == '7 * * * *'
+        if: ${{ !cancelled() && (steps.keep.outputs.changed == 'true' || github.event_name != 'schedule' || github.event.schedule == '7 * * * *') }}
         continue-on-error: true
         env:
           NEOCITIES_API_KEY: ${{ secrets.NEOCITIES_API_KEY }}
           NEOCITIES_API_KEY_HUB: ${{ secrets.NEOCITIES_API_KEY_HUB }}
         run: node upload-faces.js
+      - name: Upload photo-hashes.json (story ids + titles + 16-letter codes, no photos) to mifasarw and the hub
+        id: h16b
+        if: ${{ !cancelled() && (steps.keep.outputs.changed == 'true' || github.event_name != 'schedule' || github.event.schedule == '7 * * * *') }}
+        continue-on-error: true
+        env:
+          NEOCITIES_API_KEY: ${{ secrets.NEOCITIES_API_KEY }}
+          NEOCITIES_API_KEY_HUB: ${{ secrets.NEOCITIES_API_KEY_HUB }}
+        run: node upload-photo-hashes.js
       - name: Tell people about new videos + stories (web push + Discord) - AFTER the upload, so the link already works
         id: h17
         continue-on-error: true
@@ -166,6 +193,7 @@ jobs:
             echo ""
             echo "| Step | Result |"
             echo "|---|---|"
+            echo "| Upload to mifasarw (Neocities) | ${{ steps.h14.outcome }} |"
             echo "| Learn new topics by itself | ${{ steps.h5.outcome }} |"
             echo "| Make one static HTML page per story | ${{ steps.h7.outcome }} |"
             echo "| Make sitemap.xml | ${{ steps.h8.outcome }} |"
@@ -174,12 +202,15 @@ jobs:
             echo "| FACES: self-test (manual runs only) | ${{ steps.h10b.outcome }} |"
             echo "| FACES: enrol people who sent their OWN photos | ${{ steps.h11.outcome }} |"
             echo "| FACES: group story photos that show the same face | ${{ steps.h12.outcome }} |"
+            echo "| PHOTO HASHES: make the story photo codes | ${{ steps.h12b.outcome }} |"
             echo "| Upload STORIES ONLY | ${{ steps.h15.outcome }} |"
             echo "| Upload the faces file | ${{ steps.h16.outcome }} |"
+            echo "| Upload photo-hashes.json | ${{ steps.h16b.outcome }} |"
             echo "| Tell people about new videos + stories | ${{ steps.h17.outcome }} |"
             echo "| Remember what was already announced | ${{ steps.h18.outcome }} |"
           } >> "$GITHUB_STEP_SUMMARY"
           FAILED=""
+          [ "${{ steps.h14.outcome }}" = "failure" ] && FAILED="$FAILED | Upload to mifasarw (Neocities)"
           [ "${{ steps.h5.outcome }}" = "failure" ] && FAILED="$FAILED | Learn new topics by itself"
           [ "${{ steps.h7.outcome }}" = "failure" ] && FAILED="$FAILED | Make one static HTML page per story"
           [ "${{ steps.h8.outcome }}" = "failure" ] && FAILED="$FAILED | Make sitemap.xml"
@@ -188,8 +219,10 @@ jobs:
           [ "${{ steps.h10b.outcome }}" = "failure" ] && FAILED="$FAILED | FACES: self-test"
           [ "${{ steps.h11.outcome }}" = "failure" ] && FAILED="$FAILED | FACES: enrol people who sent their OWN photos"
           [ "${{ steps.h12.outcome }}" = "failure" ] && FAILED="$FAILED | FACES: group story photos that show the same face"
+          [ "${{ steps.h12b.outcome }}" = "failure" ] && FAILED="$FAILED | PHOTO HASHES: make the story photo codes"
           [ "${{ steps.h15.outcome }}" = "failure" ] && FAILED="$FAILED | Upload STORIES ONLY"
           [ "${{ steps.h16.outcome }}" = "failure" ] && FAILED="$FAILED | Upload the faces file"
+          [ "${{ steps.h16b.outcome }}" = "failure" ] && FAILED="$FAILED | Upload photo-hashes.json"
           [ "${{ steps.h17.outcome }}" = "failure" ] && FAILED="$FAILED | Tell people about new videos + stories"
           [ "${{ steps.h18.outcome }}" = "failure" ] && FAILED="$FAILED | Remember what was already announced"
           if [ -n "$FAILED" ]; then echo "::warning title=MIFASA optional step failed::$FAILED"; fi

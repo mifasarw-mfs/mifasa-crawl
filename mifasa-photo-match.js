@@ -49,8 +49,14 @@
       im.onerror = function () { ok(""); };
       im.onload = function () {
         try {
+          var src = im, w = im.naturalWidth || im.width, h = im.naturalHeight || im.height;
+          while (w / 2 >= W * 2 && h / 2 >= H * 2) {                    // halve step by step = averages pixels like the server does (less noise than one big jump)
+            w = Math.floor(w / 2); h = Math.floor(h / 2);
+            var t = document.createElement("canvas"); t.width = w; t.height = h;
+            var tx = t.getContext("2d"); tx.imageSmoothingQuality = "high"; tx.drawImage(src, 0, 0, w, h); src = t;
+          }
           var c = document.createElement("canvas"); c.width = W; c.height = H;
-          var x = c.getContext("2d", { willReadFrequently: true }); x.fillStyle = "#fff"; x.fillRect(0, 0, W, H); x.drawImage(im, 0, 0, W, H);
+          var x = c.getContext("2d", { willReadFrequently: true }); x.imageSmoothingQuality = "high"; x.fillStyle = "#fff"; x.fillRect(0, 0, W, H); x.drawImage(src, 0, 0, W, H);
           ok(cache[key] = hashRGBA(x.getImageData(0, 0, W, H).data));
         } catch (e) { ok(""); }
       };
@@ -60,7 +66,7 @@
   function loadIndex() {
     if (!indexP) {
       var base = "/"; try { if (SRC) base = new URL(".", SRC).href; } catch (e) {}
-      indexP = fetch(base + "photo-hashes.json", { credentials: "omit" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { return (j && j.items) || []; }).catch(function () { indexP = null; return []; });
+      indexP = fetch(base + "photo-hashes.json", { credentials: "omit", cache: "no-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { return (j && j.items) || []; }).catch(function () { indexP = null; return []; });
     }
     return indexP;
   }
