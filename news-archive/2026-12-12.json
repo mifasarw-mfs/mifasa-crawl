@@ -1,6 +1,6 @@
 {
  "day": "2026-12-12",
- "count": 61,
+ "count": 63,
  "articles": [
   {
    "id": "crawl_22zw06",
@@ -729,6 +729,26 @@
    "share_id": "MN202612_6bov4ehur0"
   },
   {
+   "id": "crawl_10nhe4w",
+   "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
+   "summary": "Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor",
+   "link": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T11:48:31.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55cc/live/edd43d30-f61d-11f1-86ec-f5133ef2b269.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55cc/live/edd43d30-f61d-11f1-86ec-f5133ef2b269.jpg",
+   "title_en": "Sports presenter Mike Bushell leaving BBC after 37 years",
+   "summary_en": "Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor",
+   "share_id": "MN202612_10nhe4waalq"
+  },
+  {
    "id": "crawl_1ymjgwf",
    "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
    "summary": "A number of people are dead and hundreds injured, local officials say.",
@@ -813,6 +833,29 @@
    "title_rw": "Urugagaga rw'abikorera rwasabye Ikigo cy'imisoro n'amahoro RRA kwihutisha isubizwa ry'umusoro wa rya TVA ku bacuruzi",
    "summary_rw": "Urugaga rw’Abikorera mu Rwanda (PSF) rurasaba Ikigo cy’Igihugu cy’Imisoro n’Amahoro (RRA) kunoza uburyo bwo gusubiza abikorera umusoro w’inyongeragaciro (TVA), kuko gutinda kw’ayo mafaranga (…)",
    "share_id": "MN202612_otm1wswhxm"
+  },
+  {
+   "id": "crawl_10vyn6u",
+   "title": "Urugaga rw'abikorera rwasabye Ikigo cy'imisoro n'amahoro kwihutisha isubizwa ry'umusoro wa TVA ku bacuruzi",
+   "summary": "Urugaga rw’Abikorera mu Rwanda (PSF) rurasaba Ikigo cy’Igihugu cy’Imisoro n’Amahoro (RRA) kunoza uburyo bwo gusubiza abikorera umusoro w’inyongeragaciro (TVA), kuko gutinda kw’ayo mafaranga (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/Urugaga-rw-abikorera-rwasabye-Ikigo-cy-imisoro-n-amahoro-kwihutisha-isubizwa-ry-umusoro-wa-TVA-ku-bacuruzi",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/Urugaga-rw-abikorera-rwasabye-Ikigo-cy-imisoro-n-amahoro-kwihutisha-isubizwa-ry-umusoro-wa-TVA-ku-bacuruzi",
+   "date": "2026-12-12T10:34:26.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Oswald Niyonzima"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-12_at_12.20_18.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-12_at_12.20_18.jpg",
+   "title_rw": "Urugaga rw'abikorera rwasabye Ikigo cy'imisoro n'amahoro kwihutisha isubizwa ry'umusoro wa TVA ku bacuruzi",
+   "summary_rw": "Urugaga rw’Abikorera mu Rwanda (PSF) rurasaba Ikigo cy’Igihugu cy’Imisoro n’Amahoro (RRA) kunoza uburyo bwo gusubiza abikorera umusoro w’inyongeragaciro (TVA), kuko gutinda kw’ayo mafaranga (…)",
+   "share_id": "MN202612_10vyn6u3vgk"
   },
   {
    "id": "crawl_sfi9cf",
@@ -1235,5 +1278,5 @@
    "share_id": "MN202612_1uvbhuw4ebq"
   }
  ],
- "updated": "2026-12-13T06:59:13.904Z"
+ "updated": "2026-12-14T10:11:34.354Z"
 }
