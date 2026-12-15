@@ -12646,6 +12646,102 @@
    ],
    "auto": true,
    "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_11a1761d_q",
+   "label_rw": "Ubwami bwa Gisaka",
+   "label_en": "The Kingdom of Gisaka",
+   "patterns_en": [
+    "Where was the Kingdom of Gisaka located?",
+    "When was Gisaka annexed by Rwanda?",
+    "Was the Kingdom of Gisaka independent?"
+   ],
+   "patterns_rw": [
+    "Ese Ubwami bwa Gisaka bwari buherereyehe?",
+    "Ni ryari Gisaka cyigaruriwe n'u Rwanda?",
+    "Ubwami bwa Gisaka bwari bwigenga?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubwami bwa Gisaka bwahoze ari ubwami bwigenga mu burasirazuba bw'u Rwanda rwa none. Bwaje kwigarurwa n'u Rwanda mu kinyejana cya 19 mu gihe cy'abami b'u Rwanda bishyize hamwe kugira ngo bagure imbibi zabo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Kingdom of Gisaka was a historically independent state located in the east of present-day Rwanda. It was eventually annexed by Rwanda in the 19th century as Rwandan monarchs expanded their territory.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-15"
+  },
+  {
+   "id": "ai16_e5fdcab5_q",
+   "label_rw": "Ubwami bwa Bugesera",
+   "label_en": "The Kingdom of Bugesera",
+   "patterns_en": [
+    "When was the Kingdom of Bugesera conquered?",
+    "Which Rwandan king conquered Bugesera?",
+    "What are the inhabitants of Bugesera called?"
+   ],
+   "patterns_rw": [
+    "Ubwami bwa Bugesera bwigaruriwe ryari?",
+    "Ni uwuhe mwami w'u Rwanda wigaruriye Bugesera?",
+    "Abaturage bo muri Bugesera bitwa nde?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubwami bwa Bugesera bwari ubwami bwa kera mu karere kavugwamo Ikinyarwanda. Bugesera yaje kwigarurirwa n'u Rwanda mu kinyejana cya cumi na karindwi. Ibyo byabaye ku ngoma y'umwami w'u Rwanda Ruganzu II Ndoli. Abaturage baho bitwa Abagesera.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Kingdom of Bugesera was an ancient kingdom in the region where Kinyarwanda is spoken. Bugesera was later conquered by Rwanda in the seventeenth century. This happened during the reign of the Rwandan king Ruganzu II Ndoli. The inhabitants are known as Abagesera.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-15"
+  },
+  {
+   "id": "ai16_fc6fe8f6_q",
+   "label_rw": "Amateka y'ububumbyi mu Rwanda",
+   "label_en": "The History of Rwandan Pottery",
+   "patterns_en": [
+    "When did pottery start in Rwanda?",
+    "What items were made from ancient Rwandan clay?",
+    "How does pottery help Rwandan communities?"
+   ],
+   "patterns_rw": [
+    "Ububumbyi mu Rwanda bwatangiye ryari?",
+    "Ni ibiki byakorishwaga mu bumba ryo mu Rwanda rwa kera?",
+    "Ububumbyi bufasha iki abaturage b'u Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ububumbyi mu Rwanda bufite amateka maremare. Abanyarwanda ba kera babumbye ibumba bakora ibikoresho nk'amasafuriya n'ibyansi byo gutwaramo amazi n'amata. Ubu buhanzi bwaragiye buvugururwa buza no gufasha mu iterambere ry'ubukungu n'imibereho y'abaturage.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Pottery in Rwanda has a long history. Ancient Rwandans molded clay to make items like cooking pots and milk containers. This traditional art has evolved and continues to support the economic and social development of communities.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-15"
+  },
+  {
+   "id": "ai16_ad4817ba_q",
+   "label_rw": "Ubworozi bw'inka mu Rwanda rwo hambere",
+   "label_en": "Traditional Rwandan Pastoralism",
+   "patterns_en": [
+    "What was the value of cattle keeping in traditional Rwanda?",
+    "Why did people gift cattle to each other?",
+    "What was the basis of wealth in traditional Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ubworozi bw'inka bwari bufite akahe gaciro mu Rwanda rwo hambere?",
+    "Kuki abantu bagabiranaga inka?",
+    "Ni iki cyariishingiro ry'ubukungu mu Rwanda rwo hambere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, ubworozi bw'inka bwafatwaga nk'ishingiro ry'ubukungu n'icyubahiro. Inka zari zifite agaciro gakomeye mu mico, mu mibanire, no mu guhana amasezerano hagati y'Abanyarwanda. Aborozi bitaga ku nka zabo cyane, bakazigabira abandi nk'ikimenyetso cy'ubucuti n'ubumwe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, cattle keeping was considered the foundation of wealth and social status. Cattle held immense value in culture, social relations, and agreements among Rwandans. Herders cared deeply for their cattle and practiced gift-giving of cows as a sign of friendship and unity.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-15"
   }
  ],
  "knowledge": [
@@ -23082,6 +23178,85 @@
    ],
    "auto": true,
    "taught": "2026-12-13"
+  },
+  {
+   "id": "ai16_11a1761d",
+   "category": "history",
+   "title_rw": "Ubwami bwa Gisaka",
+   "title_en": "The Kingdom of Gisaka",
+   "summary_rw": "Ubwami bwa Gisaka bwahoze ari ubwami bwigenga mu burasirazuba bw'u Rwanda rwa none. Bwaje kwigarurwa n'u Rwanda mu kinyejana cya 19 mu gihe cy'abami b'u Rwanda bishyize hamwe kugira ngo bagure imbibi zabo.",
+   "summary_en": "The Kingdom of Gisaka was a historically independent state located in the east of present-day Rwanda. It was eventually annexed by Rwanda in the 19th century as Rwandan monarchs expanded their territory.",
+   "keywords": [
+    "gisaka",
+    "rwanda",
+    "amateka",
+    "history",
+    "ubwami",
+    "kingdom",
+    "u burasirazuba",
+    "east"
+   ],
+   "auto": true,
+   "taught": "2026-12-15"
+  },
+  {
+   "id": "ai16_e5fdcab5",
+   "category": "history",
+   "title_rw": "Ubwami bwa Bugesera",
+   "title_en": "The Kingdom of Bugesera",
+   "summary_rw": "Ubwami bwa Bugesera bwari ubwami bwa kera mu karere kavugwamo Ikinyarwanda. Bugesera yaje kwigarurirwa n'u Rwanda mu kinyejana cya cumi na karindwi. Ibyo byabaye ku ngoma y'umwami w'u Rwanda Ruganzu II Ndoli. Abaturage baho bitwa Abagesera.",
+   "summary_en": "The Kingdom of Bugesera was an ancient kingdom in the region where Kinyarwanda is spoken. Bugesera was later conquered by Rwanda in the seventeenth century. This happened during the reign of the Rwandan king Ruganzu II Ndoli. The inhabitants are known as Abagesera.",
+   "keywords": [
+    "bugesera",
+    "rwanda",
+    "ubwami",
+    "kingdom",
+    "amateka",
+    "history",
+    "ruganzu"
+   ],
+   "auto": true,
+   "taught": "2026-12-15"
+  },
+  {
+   "id": "ai16_fc6fe8f6",
+   "category": "history",
+   "title_rw": "Amateka y'ububumbyi mu Rwanda",
+   "title_en": "The History of Rwandan Pottery",
+   "summary_rw": "Ububumbyi mu Rwanda bufite amateka maremare. Abanyarwanda ba kera babumbye ibumba bakora ibikoresho nk'amasafuriya n'ibyansi byo gutwaramo amazi n'amata. Ubu buhanzi bwaragiye buvugururwa buza no gufasha mu iterambere ry'ubukungu n'imibereho y'abaturage.",
+   "summary_en": "Pottery in Rwanda has a long history. Ancient Rwandans molded clay to make items like cooking pots and milk containers. This traditional art has evolved and continues to support the economic and social development of communities.",
+   "keywords": [
+    "ububumbyi",
+    "ibumba",
+    "amateka",
+    "u rwanda",
+    "pottery",
+    "clay",
+    "history",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-15"
+  },
+  {
+   "id": "ai16_ad4817ba",
+   "category": "history",
+   "title_rw": "Ubworozi bw'inka mu Rwanda rwo hambere",
+   "title_en": "Traditional Rwandan Pastoralism",
+   "summary_rw": "Mu Rwanda rwo hambere, ubworozi bw'inka bwafatwaga nk'ishingiro ry'ubukungu n'icyubahiro. Inka zari zifite agaciro gakomeye mu mico, mu mibanire, no mu guhana amasezerano hagati y'Abanyarwanda. Aborozi bitaga ku nka zabo cyane, bakazigabira abandi nk'ikimenyetso cy'ubucuti n'ubumwe.",
+   "summary_en": "In traditional Rwanda, cattle keeping was considered the foundation of wealth and social status. Cattle held immense value in culture, social relations, and agreements among Rwandans. Herders cared deeply for their cattle and practiced gift-giving of cows as a sign of friendship and unity.",
+   "keywords": [
+    "inka",
+    "ubworozi",
+    "umuco",
+    "ubukungu",
+    "ubucuti",
+    "rwanda",
+    "cattle",
+    "pastoralism"
+   ],
+   "auto": true,
+   "taught": "2026-12-15"
   }
  ]
 }
