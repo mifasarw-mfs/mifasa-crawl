@@ -1,0 +1,53 @@
+# MIFASA: sends worker/worker.js to the Cloudflare Worker "mifasa-llm" by itself.
+#   WHEN : you change worker/worker.js in this repo (or press "Run workflow").
+#   HOW  : Cloudflare's "update script CONTENT" call. It changes ONLY the code: secrets (API keys, OWNER_SECRET), KV "RATE", the AI binding and variables stay as they are.
+#   NEEDS: 2 GitHub secrets  CLOUDFLARE_API_TOKEN  and  CLOUDFLARE_ACCOUNT_ID   (Settings > Secrets and variables > Actions).
+#   Wrong version? Cloudflare > Workers > mifasa-llm > Deployments > roll back to the previous one (1 click).
+name: deploy-worker
+on:
+  push:
+    paths: ["worker/worker.js", ".github/workflows/deploy-worker.yml"]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: deploy-worker
+  cancel-in-progress: false
+env:
+  WORKER_NAME: mifasa-llm
+  WORKER_URL: https://mifasa-llm.mifasarw.workers.dev
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the code first (a broken file is never sent)
+        run: |
+          cp worker/worker.js /tmp/w.mjs
+          node --check /tmp/w.mjs
+          grep -q "export default" worker/worker.js
+          echo "worker.js: $(wc -c < worker/worker.js) bytes, syntax OK"
+      - name: Send the code to Cloudflare
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CF_TOKEN" ] || [ -z "$CF_ACCOUNT" ]; then echo "::error::Add the secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID first"; exit 1; fi
+          code=$(curl -sS -o /tmp/out.json -w "%{http_code}" -X PUT \
+            "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/workers/scripts/$WORKER_NAME/content" \
+            -H "Authorization: Bearer $CF_TOKEN" \
+            -F 'metadata={"main_module":"worker.js"};type=application/json' \
+            -F 'worker.js=@worker/worker.js;type=application/javascript+module;filename=worker.js')
+          cat /tmp/out.json | head -c 600; echo
+          [ "$code" = "200" ] || { echo "::error::Cloudflare answered HTTP $code"; exit 1; }
+      - name: Check that the new version is live
+        run: |
+          want=$(grep -o 'version: "[0-9.]*"' worker/worker.js | head -1 | grep -o '[0-9.]\+')
+          for i in 1 2 3 4 5; do
+            got=$(curl -fsS "$WORKER_URL/v1/health" | grep -o '"version":"[0-9.]*"' | grep -o '[0-9.]\+' || true)
+            echo "wanted $want, live $got"
+            [ "$got" = "$want" ] && { echo "Live."; exit 0; }
+            sleep 6
+          done
+          echo "::warning::The new version is not answering yet. Open Cloudflare > Workers > mifasa-llm > Deployments."
