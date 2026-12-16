@@ -1,6 +1,6 @@
 {
  "day": "2026-12-15",
- "count": 98,
+ "count": 100,
  "articles": [
   {
    "id": "crawl_qfm6t4",
@@ -221,6 +221,26 @@
    "title_en": "Kagame Says Over US$1bn Loot Uncovered in Tshisekedi Properties in Belgium",
    "summary_en": "KIGALI – President Paul Kagame has said that more than US$1 billion in cash, gold and diamonds was found in properties linked to Democratic Republic of Congo (DRC) leaders, including… The post Kagame Says Over US$1bn Loot Uncovered in Tshisekedi Properties in Belgium appeared first on KT PRESS .",
    "share_id": "MN202612_3j756axec0"
+  },
+  {
+   "id": "crawl_6n8pyd",
+   "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+   "summary": "King Charles says too many people will feel isolated and lonely at Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T19:11:15.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d3/live/e0600960-f931-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d3/live/e0600960-f931-11f1-8195-9b194497d3ab.jpg",
+   "title_en": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+   "summary_en": "King Charles says too many people will feel isolated and lonely at Christmas.",
+   "share_id": "MN202612_6n8pyd1mf7"
   },
   {
    "id": "crawl_ia1a6u",
@@ -710,6 +730,29 @@
    "title_rw": "BK n'u Busuwisi bagiye gutanga inguzanyo ya Miliyari 27 Frw ku bigo bito",
    "summary_rw": "Banki ya Kigali (BK) n’Igihugu cy’u Busuwisi (Suède), binyuze mu Kigo gishinzwe Ubutwererane mu Iterambere Mpuzamahanga (Sida), byagiranye amasezerano mashya agamije korohereza ibigo bito (…)",
    "share_id": "MN202612_190s5slqp6b"
+  },
+  {
+   "id": "crawl_15kksb",
+   "title": "BK n'Igihugu cya Suwede bagiye gutanga inguzanyo ya Miliyari 27 Frw ku bigo bito",
+   "summary": "Banki ya Kigali (BK) n’Igihugu cy’u Busuwisi (Suède), binyuze mu Kigo gishinzwe Ubutwererane mu Iterambere Mpuzamahanga (Sida), byagiranye amasezerano mashya agamije korohereza ibigo bito (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/BK-n-Igihugu-cya-Suwede-bagiye-gutanga-inguzanyo-ya-Miliyari-27-Frw-ku-bigo-bito",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/BK-n-Igihugu-cya-Suwede-bagiye-gutanga-inguzanyo-ya-Miliyari-27-Frw-ku-bigo-bito",
+   "date": "2026-12-15T15:56:20.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/dsc01003.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/dsc01003.jpg",
+   "title_rw": "BK n'Igihugu cya Suwede bagiye gutanga inguzanyo ya Miliyari 27 Frw ku bigo bito",
+   "summary_rw": "Banki ya Kigali (BK) n’Igihugu cy’u Busuwisi (Suède), binyuze mu Kigo gishinzwe Ubutwererane mu Iterambere Mpuzamahanga (Sida), byagiranye amasezerano mashya agamije korohereza ibigo bito (…)",
+   "share_id": "MN202612_15kksbj461"
   },
   {
    "id": "crawl_xegkmk",
@@ -1991,5 +2034,5 @@
    "share_id": "MN202612_bvnqnpgn4j"
   }
  ],
- "updated": "2026-12-16T03:10:27.736Z"
+ "updated": "2026-12-16T14:15:26.008Z"
 }
