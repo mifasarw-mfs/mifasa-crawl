@@ -1,0 +1,328 @@
+
+name: MIFASARW Android V3
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mifasarw-android-build
+  cancel-in-progress: true
+
+jobs:
+  build-android:
+    name: Build MIFASARW APK and AAB
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    env:
+      APP_ID: rw.mifasarw.app
+      APP_NAME: MIFASARW
+      WEBSITE_URL: https://mifasarw.neocities.org
+      VITE_ONESIGNAL_APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
+
+    steps:
+      # 1. Get source code
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. Install Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # 3. Install Java
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      # 4. Setup Android SDK
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: platform-tools
+          accept-android-sdk-licenses: true
+
+      # 5. Install required Android packages
+      - name: Install Android platform and build tools
+        run: |
+          sdkmanager --licenses
+          sdkmanager \
+            "platforms;android-35" \
+            "build-tools;35.0.0" \
+            "platform-tools"
+
+      # 6. Create Capacitor project
+      - name: Create MIFASARW app
+        run: |
+          mkdir -p app
+          cd app
+
+          npm init -y
+
+          npm pkg set type=module
+          npm pkg set scripts.build="vite build"
+
+          npm install --save-exact \
+            @capacitor/core@7 \
+            @onesignal/capacitor-plugin
+
+          npm install --save-dev --save-exact \
+            @capacitor/cli@7 \
+            @capacitor/android@7 \
+            vite@6
+
+      # 7. Create app configuration
+      - name: Configure Capacitor
+        working-directory: app
+        run: |
+          cat > capacitor.config.json <<'EOF'
+          {
+            "appId": "rw.mifasarw.app",
+            "appName": "MIFASARW",
+            "webDir": "www",
+            "bundledWebRuntime": false,
+            "plugins": {
+              "SplashScreen": {
+                "launchShowDuration": 2000,
+                "backgroundColor": "#ffffff"
+              }
+            }
+          }
+          EOF
+
+      # 8. Create local app interface
+      - name: Create MIFASARW interface
+        working-directory: app
+        run: |
+          mkdir -p src
+
+          cat > index.html <<'EOF'
+          <!DOCTYPE html>
+          <html lang="en">
+          <head>
+            <meta charset="UTF-8">
+            <meta name="viewport"
+              content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+            <meta name="theme-color" content="#f4c400">
+            <title>MIFASARW</title>
+          </head>
+          <body>
+            <div id="app">
+              <header>
+                <strong>MIFASARW</strong>
+                <button id="notify">Enable Notifications</button>
+              </header>
+              <main>
+                <iframe
+                  id="website"
+                  title="MIFASARW Website"
+                  src="https://mifasarw.neocities.org"
+                  allow="notifications; clipboard-read; clipboard-write"
+                  referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+              </main>
+            </div>
+            <script type="module" src="/src/main.js"></script>
+          </body>
+          </html>
+          EOF
+
+          cat > src/main.js <<'EOF'
+          import OneSignal from '@onesignal/capacitor-plugin';
+          import { Capacitor } from '@capacitor/core';
+
+          const appId = import.meta.env.VITE_ONESIGNAL_APP_ID || '';
+          const button = document.getElementById('notify');
+
+          let oneSignalReady = false;
+
+          async function initializeOneSignal() {
+            if (!Capacitor.isNativePlatform()) return;
+
+            if (!appId) {
+              console.warn('ONESIGNAL_APP_ID is not configured.');
+              button.textContent = 'Notifications unavailable';
+              return;
+            }
+
+            try {
+              await OneSignal.initialize(appId);
+              oneSignalReady = true;
+              button.textContent = 'Enable Notifications';
+            } catch (error) {
+              console.error('OneSignal initialization failed:', error);
+            }
+          }
+
+          button.addEventListener('click', async () => {
+            if (!oneSignalReady) {
+              alert('Notifications are not configured yet.');
+              return;
+            }
+
+            try {
+              await OneSignal.Notifications.requestPermission(true);
+            } catch (error) {
+              console.error('Notification permission error:', error);
+            }
+          });
+
+          initializeOneSignal();
+          EOF
+
+          cat > style.css <<'EOF'
+          * {
+            box-sizing: border-box;
+          }
+
+          html, body, #app {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+          }
+
+          header {
+            height: 52px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 12px;
+            background: #f4c400;
+            color: #111;
+          }
+
+          header strong {
+            font-size: 17px;
+          }
+
+          button {
+            border: 0;
+            border-radius: 6px;
+            padding: 8px 10px;
+            background: #111;
+            color: white;
+            font-size: 12px;
+          }
+
+          main {
+            height: calc(100% - 52px);
+          }
+
+          iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+          }
+          EOF
+
+          # Load stylesheet
+          sed -i '/<title>MIFASARW<\/title>/a\    <link rel="stylesheet" href="/style.css">' index.html
+
+      # 9. Build website wrapper
+      - name: Build web assets
+        working-directory: app
+        run: |
+          npx vite build --outDir www
+
+      # 10. Add Android platform
+      - name: Add Android platform
+        working-directory: app
+        run: |
+          npx cap add android
+          npx cap sync android
+
+      # 11. Build APK and AAB
+      - name: Build Android release
+        working-directory: app/android
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleRelease bundleRelease
+
+      # 12. Sign APK and AAB if secrets exist
+      - name: Sign APK and AAB
+        working-directory: app
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          mkdir -p ../dist-artifacts
+
+          APK="android/app/build/outputs/apk/release/app-release-unsigned.apk"
+          AAB="android/app/build/outputs/bundle/release/app-release.aab"
+
+          if [ -n "$KEYSTORE_BASE64" ] && \
+             [ -n "$KEYSTORE_PASSWORD" ] && \
+             [ -n "$KEY_ALIAS" ] && \
+             [ -n "$KEY_PASSWORD" ]; then
+
+            echo "$KEYSTORE_BASE64" | base64 --decode > signing-key.jks
+
+            keytool -list \
+              -keystore signing-key.jks \
+              -storepass "$KEYSTORE_PASSWORD" \
+              -alias "$KEY_ALIAS"
+
+            BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
+
+            "$BUILD_TOOLS/zipalign" -f -p 4 \
+              "$APK" ../dist-artifacts/MIFASARW-aligned.apk
+
+            "$BUILD_TOOLS/apksigner" sign \
+              --ks signing-key.jks \
+              --ks-key-alias "$KEY_ALIAS" \
+              --ks-pass env:KEYSTORE_PASSWORD \
+              --key-pass env:KEY_PASSWORD \
+              --out ../dist-artifacts/MIFASARW-V3.apk \
+              ../dist-artifacts/MIFASARW-aligned.apk
+
+            "$BUILD_TOOLS/apksigner" verify \
+              --verbose ../dist-artifacts/MIFASARW-V3.apk
+
+            cp "$AAB" ../dist-artifacts/MIFASARW-V3.aab
+
+            jarsigner \
+              -keystore signing-key.jks \
+              -storepass "$KEYSTORE_PASSWORD" \
+              -keypass "$KEY_PASSWORD" \
+              ../dist-artifacts/MIFASARW-V3.aab \
+              "$KEY_ALIAS"
+
+            jarsigner -verify ../dist-artifacts/MIFASARW-V3.aab
+
+            rm -f signing-key.jks
+            echo "Signed APK and AAB created successfully."
+
+          else
+            echo "Signing secrets missing. Creating debug APK."
+
+            cd android
+            ./gradlew --no-daemon assembleDebug
+            cd ..
+
+            cp android/app/build/outputs/apk/debug/app-debug.apk \
+              ../dist-artifacts/MIFASARW-V3-DEBUG.apk
+          fi
+
+      # 13. Upload build files
+      - name: Upload Android artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: MIFASARW-ANDROID-V3
+          path: dist-artifacts/*
+          if-no-files-found: error
+          retention-days: 30
