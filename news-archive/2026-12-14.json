@@ -1,6 +1,6 @@
 {
  "day": "2026-12-14",
- "count": 89,
+ "count": 91,
  "articles": [
   {
    "id": "crawl_1pwiweo",
@@ -121,6 +121,26 @@
    "title_en": "Who has made Troy's Premier League team of the week?",
    "summary_en": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
    "share_id": "MN202612_4ivy8yrxmo"
+  },
+  {
+   "id": "crawl_tiaztu",
+   "title": "South Africa v England Test series preview",
+   "summary": "Mark Chapman, Alastair Cook and Phil Tufnell look preview England's tour of South Africa.",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pt89np?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pt89np?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T22:39:00.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0mtrrfm.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0mtrrfm.jpg",
+   "title_en": "South Africa v England Test series preview",
+   "summary_en": "Mark Chapman, Alastair Cook and Phil Tufnell look preview England's tour of South Africa.",
+   "share_id": "MN202612_tiaztu44cg"
   },
   {
    "id": "crawl_1hjat07",
@@ -678,6 +698,26 @@
    "title_en": "Very Angry Tshisekedi Threatens to Bomb Kigali With Drones",
    "summary_en": "A very angry Congolese President Felix Tshisekedi has gone out of his way and issued threats of regime change in Rwanda. The threats seem extremely scarry to the extent that Rwanda’s office of the government spokesperson has captured the tirade spewed by Tshisekedi. “The President of the DRC has repeatedly made hostile statements against Rwanda, […] The post Very Angry Tshisekedi Threatens to…",
    "share_id": "MN202612_17u32m9v00v"
+  },
+  {
+   "id": "crawl_1v9hbmv",
+   "title": "Six-game ban is sad and weird - Springboks' Erasmus",
+   "summary": "South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is \"sad\".",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T16:25:43.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd69/live/01e57400-f7d7-11f1-81eb-0b0948ae7bf8.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd69/live/01e57400-f7d7-11f1-81eb-0b0948ae7bf8.jpg",
+   "title_en": "Six-game ban is sad and weird - Springboks' Erasmus",
+   "summary_en": "South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is \"sad\".",
+   "share_id": "MN202612_1v9hbmv5xz9"
   },
   {
    "id": "crawl_1aarn20",
@@ -1820,5 +1860,5 @@
    "share_id": "MN202612_d9uamyn73s"
   }
  ],
- "updated": "2026-12-15T07:40:50.603Z"
+ "updated": "2026-12-16T03:10:27.738Z"
 }
