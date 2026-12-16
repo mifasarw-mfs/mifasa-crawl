@@ -12742,6 +12742,78 @@
    ],
    "auto": true,
    "taught": "2026-12-15"
+  },
+  {
+   "id": "ai16_97dcb486_q",
+   "label_rw": "Gucika mu cyumba gifunze mu gihe cy'ihutirwa",
+   "label_en": "Escaping a locked room during an emergency",
+   "patterns_en": [
+    "What should I do if the door is hot during a fire?",
+    "How can I call for help if I am trapped in a room?",
+    "What can help prevent smoke from entering the room?"
+   ],
+   "patterns_rw": [
+    "Nakorana iki niba urugi rushyuha mu gihe cy'inkongi?",
+    "Ndashobora kwitabaza nte niba nifunze mu cyumba?",
+    "Ni iki cyafasha gukumira umwotsi kwinjira mu cyumba?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu gihe cy'ihutirwa nk'inkongi y'umuriro, niba urugi rufunze kandi rushyuha, ntugifungure ahubwo shakisha idirishya. Shyira ibikoresho munsi y'urugi kugira ngo umwotsi utinjira. Gerageza kumenyekanisha aho uri ukoresha telefoni cyangwa utabaza unyuze mu idirishya.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "During an emergency like a fire, if a door is locked and hot, do not open it and look for a window instead. Place materials under the door to block smoke. Try to signal your location using a phone or call for help through a window.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-16"
+  },
+  {
+   "id": "ai16_8f11dffe_q",
+   "label_rw": "Kwirinda mu gihe cy'imiyaga ikaze",
+   "label_en": "Staying safe during windstorms",
+   "patterns_en": [
+    "What should you do during a severe windstorm?",
+    "Where is it safe to stay during strong winds?",
+    "How can you avoid falling trees in a storm?"
+   ],
+   "patterns_rw": [
+    "Wakora iki mu gihe cy'umuyaga mwinshi?",
+    "Ni he hantu hatekanye mu gihe cy'imiyaga ikaze?",
+    "Ni gute wakwirinda ibitibigwa n'umuyaga?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imiyaga ikaze ishobora guteza akaga ikangiza ibikorwa remezo n'inzu. Mu gihe cy'umuyaga mwinshi, ugomba kuguma mu nzu ahantu hatari ibiti binini cyangwa insinga z'amashanyarazi. Irinde kugendagenda hanze kugira ngo wirinde ibintu bigwa.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Severe windstorms can cause danger and damage infrastructure and buildings. During a strong wind, you should stay indoors away from large trees or power lines. Avoid walking outside to prevent falling debris.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-16"
+  },
+  {
+   "id": "ai16_0872eb56_q",
+   "label_rw": "Umutekano mu gukoresha ibiturika n'ibishashi",
+   "label_en": "Firecracker and Pyrotechnics Safety",
+   "patterns_en": [
+    "How should we handle firecrackers safely?",
+    "Can children use pyrotechnics alone?",
+    "What should you do if a firecracker fails to ignite?"
+   ],
+   "patterns_rw": [
+    "Ni gute twitwararika mu gukoresha ibiturika?",
+    "Ese abana bashobora gukoresha ibishashi bonyine?",
+    "Twakora iki iyo ibiturika byanze kwaka?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gukoresha ibiturika n'ibishashi bisaba kwitonda cyane. Ugomba kubiha abana ari uko abakuze babegereye. Ntukongere gucana ibyanze kwaka. Koresha ibi bikoresho hanze y'inzu gusa. Bigabanya ibyago byo gushya no gukomeretsa abantu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Using firecrackers and pyrotechnics requires extreme caution. Children should only use them under adult supervision. Never attempt to relight duds. Always use these items outdoors. This reduces the risk of burns and injuries.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-16"
   }
  ],
  "knowledge": [
@@ -23257,6 +23329,66 @@
    ],
    "auto": true,
    "taught": "2026-12-15"
+  },
+  {
+   "id": "ai16_97dcb486",
+   "category": "safety",
+   "title_rw": "Gucika mu cyumba gifunze mu gihe cy'ihutirwa",
+   "title_en": "Escaping a locked room during an emergency",
+   "summary_rw": "Mu gihe cy'ihutirwa nk'inkongi y'umuriro, niba urugi rufunze kandi rushyuha, ntugifungure ahubwo shakisha idirishya. Shyira ibikoresho munsi y'urugi kugira ngo umwotsi utinjira. Gerageza kumenyekanisha aho uri ukoresha telefoni cyangwa utabaza unyuze mu idirishya.",
+   "summary_en": "During an emergency like a fire, if a door is locked and hot, do not open it and look for a window instead. Place materials under the door to block smoke. Try to signal your location using a phone or call for help through a window.",
+   "keywords": [
+    "ihutirwa",
+    "emergency",
+    "ubutabazi",
+    "rescue",
+    "inkongi",
+    "fire",
+    "umwotsi",
+    "smoke"
+   ],
+   "auto": true,
+   "taught": "2026-12-16"
+  },
+  {
+   "id": "ai16_8f11dffe",
+   "category": "safety",
+   "title_rw": "Kwirinda mu gihe cy'imiyaga ikaze",
+   "title_en": "Staying safe during windstorms",
+   "summary_rw": "Imiyaga ikaze ishobora guteza akaga ikangiza ibikorwa remezo n'inzu. Mu gihe cy'umuyaga mwinshi, ugomba kuguma mu nzu ahantu hatari ibiti binini cyangwa insinga z'amashanyarazi. Irinde kugendagenda hanze kugira ngo wirinde ibintu bigwa.",
+   "summary_en": "Severe windstorms can cause danger and damage infrastructure and buildings. During a strong wind, you should stay indoors away from large trees or power lines. Avoid walking outside to prevent falling debris.",
+   "keywords": [
+    "umuyaga",
+    "windstorm",
+    "umutekano",
+    "safety",
+    "ibiza",
+    "disaster",
+    "inyubako",
+    "building"
+   ],
+   "auto": true,
+   "taught": "2026-12-16"
+  },
+  {
+   "id": "ai16_0872eb56",
+   "category": "safety",
+   "title_rw": "Umutekano mu gukoresha ibiturika n'ibishashi",
+   "title_en": "Firecracker and Pyrotechnics Safety",
+   "summary_rw": "Gukoresha ibiturika n'ibishashi bisaba kwitonda cyane. Ugomba kubiha abana ari uko abakuze babegereye. Ntukongere gucana ibyanze kwaka. Koresha ibi bikoresho hanze y'inzu gusa. Bigabanya ibyago byo gushya no gukomeretsa abantu.",
+   "summary_en": "Using firecrackers and pyrotechnics requires extreme caution. Children should only use them under adult supervision. Never attempt to relight duds. Always use these items outdoors. This reduces the risk of burns and injuries.",
+   "keywords": [
+    "safety",
+    "umutekano",
+    "firecracker",
+    "ibiturika",
+    "pyrotechnics",
+    "ibishashi",
+    "burns",
+    "gushya"
+   ],
+   "auto": true,
+   "taught": "2026-12-16"
   }
  ]
 }
