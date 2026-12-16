@@ -1,6 +1,6 @@
 {
  "day": "2026-12-15",
- "count": 100,
+ "count": 101,
  "articles": [
   {
    "id": "crawl_qfm6t4",
@@ -2014,6 +2014,26 @@
    "share_id": "MN202612_ohjyw2cvcw"
   },
   {
+   "id": "crawl_n7ke93",
+   "title": "How India became the world's 'protest capital'",
+   "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+   "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T00:31:52.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg",
+   "title_en": "How India became the world's 'protest capital'",
+   "summary_en": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+   "share_id": "MN202612_n7ke93dapx"
+  },
+  {
    "id": "crawl_bvnqnp",
    "title": "Will the Nvidia scandal help rival chip makers?",
    "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
@@ -2034,5 +2054,5 @@
    "share_id": "MN202612_bvnqnpgn4j"
   }
  ],
- "updated": "2026-12-16T14:15:26.008Z"
+ "updated": "2026-12-16T22:14:38.590Z"
 }

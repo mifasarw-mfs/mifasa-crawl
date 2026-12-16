@@ -1,7 +1,699 @@
 {
  "day": "2026-12-16",
- "count": 59,
+ "count": 94,
  "articles": [
+  {
+   "id": "crawl_xagv2m",
+   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T21:50:42.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+   "title_en": "US Supreme Court to review E Jean Carroll judgement against Trump",
+   "summary_en": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+   "share_id": "MN202612_xagv2m9rjg"
+  },
+  {
+   "id": "crawl_6q96ei",
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T21:48:51.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+   "title_en": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "summary_en": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "share_id": "MN202612_6q96ei22vc"
+  },
+  {
+   "id": "crawl_1x4eiz9",
+   "title": "New BBC licence fee plan for every household set out by culture secretary",
+   "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T21:27:42.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
+   "title_en": "New BBC licence fee plan for every household set out by culture secretary",
+   "summary_en": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+   "share_id": "MN202612_1x4eiz97fg3"
+  },
+  {
+   "id": "crawl_17sbxnf",
+   "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+   "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+   "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T21:19:43.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c66/live/18c1ca00-f996-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c66/live/18c1ca00-f996-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+   "summary_en": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+   "share_id": "MN202612_17sbxnf4ird"
+  },
+  {
+   "id": "crawl_1060elq",
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T21:15:58.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+   "title_en": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "summary_en": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+   "share_id": "MN202612_1060elqtb2k"
+  },
+  {
+   "id": "crawl_r4f9i3",
+   "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+   "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T20:49:20.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png",
+   "title_en": "Man Utd target Schlotterbeck move - Thursday's gossip",
+   "summary_en": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+   "share_id": "MN202612_r4f9i376wp"
+  },
+  {
+   "id": "crawl_1du4pe3",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T20:46:34.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+   "title_en": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "summary_en": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "share_id": "MN202612_1du4pe3xlux"
+  },
+  {
+   "id": "crawl_1w88pxj",
+   "title": "Vrancken demands 'top level' as Hearts enter defining four days",
+   "summary": "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T19:54:15.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5448/live/036cbe10-f989-11f1-8ec8-a5714a53bc30.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5448/live/036cbe10-f989-11f1-8ec8-a5714a53bc30.jpg",
+   "title_en": "Vrancken demands 'top level' as Hearts enter defining four days",
+   "summary_en": "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.",
+   "share_id": "MN202612_1w88pxj0nc5"
+  },
+  {
+   "id": "crawl_1iaxr99",
+   "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+   "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
+   "link": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T19:41:08.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4112/live/7958fb70-f984-11f1-8ec8-a5714a53bc30.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4112/live/7958fb70-f984-11f1-8ec8-a5714a53bc30.jpg",
+   "title_en": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+   "summary_en": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
+   "share_id": "MN202612_1iaxr99qcd7"
+  },
+  {
+   "id": "crawl_1pnbqky",
+   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+   "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T19:26:16.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
+   "title_en": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "summary_en": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+   "share_id": "MN202612_1pnbqky4n1s"
+  },
+  {
+   "id": "crawl_fee5zn",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T19:05:16.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+   "title_en": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "summary_en": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "share_id": "MN202612_fee5zn72gh"
+  },
+  {
+   "id": "crawl_3y1972",
+   "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+   "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+   "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T18:10:29.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
+   "title_en": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+   "summary_en": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+   "share_id": "MN202612_3y1972u5nw"
+  },
+  {
+   "id": "crawl_q3mhfp",
+   "title": "Watford owner Pozzo in talks to sell Championship club",
+   "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T17:59:05.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png",
+   "title_en": "Watford owner Pozzo in talks to sell Championship club",
+   "summary_en": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+   "share_id": "MN202612_q3mhfpeeub"
+  },
+  {
+   "id": "crawl_1pz1ww5",
+   "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+   "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T17:57:44.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg",
+   "title_en": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+   "summary_en": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+   "share_id": "MN202612_1pz1ww5tuar"
+  },
+  {
+   "id": "crawl_i892fb",
+   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+   "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T17:45:34.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
+   "title_en": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+   "summary_en": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+   "share_id": "MN202612_i892fb1yw5"
+  },
+  {
+   "id": "crawl_e9ni6t",
+   "title": "How much money will the BBC get from the new licence fee?",
+   "summary": "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income.",
+   "link": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T17:30:17.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d02/live/3404f6f0-f970-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d02/live/3404f6f0-f970-11f1-a177-cdd300155b36.jpg",
+   "title_en": "How much money will the BBC get from the new licence fee?",
+   "summary_en": "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income.",
+   "share_id": "MN202612_e9ni6tk59v"
+  },
+  {
+   "id": "crawl_1ociy9e",
+   "title": "Arsenal agree deal to appoint Cushing as manager",
+   "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
+   "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T17:22:44.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+   "title_en": "Arsenal agree deal to appoint Cushing as manager",
+   "summary_en": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
+   "share_id": "MN202612_1ociy9e4ro0"
+  },
+  {
+   "id": "crawl_1dy7iks",
+   "title": "Calls for public inquiry over new maternity hospital delays",
+   "summary": "The project is now more than a decade overdue and will cost more than £100m.",
+   "link": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T17:22:41.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ab3/live/1ba13520-4b97-11f0-8efc-193ffd471116.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ab3/live/1ba13520-4b97-11f0-8efc-193ffd471116.jpg",
+   "title_en": "Calls for public inquiry over new maternity hospital delays",
+   "summary_en": "The project is now more than a decade overdue and will cost more than £100m.",
+   "share_id": "MN202612_1dy7iks0f1m"
+  },
+  {
+   "id": "crawl_18kktfj",
+   "title": "Two arrested in fraud investigation at Evri",
+   "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
+   "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:53:13.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f37/live/ca31aa70-f4b0-11f1-9c42-6d6f284401b6.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f37/live/ca31aa70-f4b0-11f1-9c42-6d6f284401b6.jpg",
+   "title_en": "Two arrested in fraud investigation at Evri",
+   "summary_en": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
+   "share_id": "MN202612_18kktfjdpwd"
+  },
+  {
+   "id": "crawl_1ynwd88",
+   "title": "Charting a comeback for one of Scotland's rarest birds",
+   "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+   "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:45:38.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
+   "title_en": "Charting a comeback for one of Scotland's rarest birds",
+   "summary_en": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+   "share_id": "MN202612_1ynwd88oyc6"
+  },
+  {
+   "id": "crawl_1i37kci",
+   "title": "Full Monty club to be demolished after arson attack",
+   "summary": "Sheffield City Council say it will work to remove and preserve the club's original signage",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:42:44.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11a5/live/67dabab0-f96f-11f1-b71d-2b58b566d9bd.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11a5/live/67dabab0-f96f-11f1-b71d-2b58b566d9bd.jpg",
+   "title_en": "Full Monty club to be demolished after arson attack",
+   "summary_en": "Sheffield City Council say it will work to remove and preserve the club's original signage",
+   "share_id": "MN202612_1i37kci0gtc"
+  },
+  {
+   "id": "crawl_y68xnz",
+   "title": "Galaxy discovery casts light on how stars form",
+   "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+   "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:10:04.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d948/live/5f4d0f40-f958-11f1-b36e-f5b06db2f034.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d948/live/5f4d0f40-f958-11f1-b36e-f5b06db2f034.jpg",
+   "title_en": "Galaxy discovery casts light on how stars form",
+   "summary_en": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+   "share_id": "MN202612_y68xnz1u4t"
+  },
+  {
+   "id": "crawl_173om0r",
+   "title": "Fifa to revamp Peace Prize after Trump controversy",
+   "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:06:39.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg",
+   "title_en": "Fifa to revamp Peace Prize after Trump controversy",
+   "summary_en": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+   "share_id": "MN202612_173om0rgjfd"
+  },
+  {
+   "id": "crawl_12t1hrl",
+   "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
+   "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:05:17.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg",
+   "title_en": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
+   "summary_en": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
+   "share_id": "MN202612_12t1hrltf67"
+  },
+  {
+   "id": "crawl_1q1o7y5",
+   "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+   "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:02:12.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg",
+   "title_en": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+   "summary_en": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+   "share_id": "MN202612_1q1o7y5h4ez"
+  },
+  {
+   "id": "crawl_148fiu1",
+   "title": "Dundee won't rush finding Pressley's successor - Longwell",
+   "summary": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T15:54:07.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/04c20d50-f967-11f1-aa4a-73337801dd7a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/04c20d50-f967-11f1-aa4a-73337801dd7a.jpg",
+   "title_en": "Dundee won't rush finding Pressley's successor - Longwell",
+   "summary_en": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
+   "share_id": "MN202612_148fiu17g8n"
+  },
+  {
+   "id": "crawl_176nar9",
+   "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+   "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
+   "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T15:46:04.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55f/live/23d44e60-f967-11f1-a177-cdd300155b36.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55f/live/23d44e60-f967-11f1-a177-cdd300155b36.png",
+   "title_en": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+   "summary_en": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
+   "share_id": "MN202612_176nar9g783"
+  },
+  {
+   "id": "crawl_90go39",
+   "title": "Mu gucunga umutekano, mugomba gushaka amikoro ahagije - Museveni ku bihugu by'Akarere",
+   "summary": "Perezida wa Uganda, Yoweri Kaguta Museveni we yasabye ibihugu by’Afurika kwigira mu bijyanye no gucunga umutekano wabyo, birimo no gushaka ubushobozi bw’amafaranga akenewe mu bikorwa by’ingabo (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/mu-gucunga-umutekano-mugomba-gushaka-amikoro-ahagije-museveni-ku-bihugu-by-akarere",
+   "url": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/mu-gucunga-umutekano-mugomba-gushaka-amikoro-ahagije-museveni-ku-bihugu-by-akarere",
+   "date": "2026-12-16T15:44:52.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu mahanga",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-16_17_37_24-221017103932-ugandas-president-yoweri-museveni_jpg_1600_1048_.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-16_17_37_24-221017103932-ugandas-president-yoweri-museveni_jpg_1600_1048_.png",
+   "title_rw": "Mu gucunga umutekano, mugomba gushaka amikoro ahagije - Museveni ku bihugu by'Akarere",
+   "summary_rw": "Perezida wa Uganda, Yoweri Kaguta Museveni we yasabye ibihugu by’Afurika kwigira mu bijyanye no gucunga umutekano wabyo, birimo no gushaka ubushobozi bw’amafaranga akenewe mu bikorwa by’ingabo (…)",
+   "share_id": "MN202612_90go39qdar"
+  },
+  {
+   "id": "crawl_jyb0hv",
+   "title": "Ubushinjacyaha burifuza inyoroshyo ku bihano bihabwa umuntu usambanya umwana bajya kungana",
+   "summary": "Ubushinjacyaha n’Abadepite bagaragaje impungenge ku buremere bw’ibihano bihabwa abasore bakurikiranyweho gusambanya abakobwa bari mu kigero cy’imyaka yabo, aho hari abakatiwe igifungo kiri hagati (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/ubushinjacyaha-burifuza-inyoroshyo-ku-bihano-bihabwa-umuntu-usambanya-umwana-bajya-kungana",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/ubushinjacyaha-burifuza-inyoroshyo-ku-bihano-bihabwa-umuntu-usambanya-umwana-bajya-kungana",
+   "date": "2026-12-16T15:32:08.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Oswald Niyonzima"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-16_17_29_07-umushinjacyaha-mukuru-wungirije-bonaventure-ruberwa-yavuze-ko-amadosiye-49-amaze.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-16_17_29_07-umushinjacyaha-mukuru-wungirije-bonaventure-ruberwa-yavuze-ko-amadosiye-49-amaze.png",
+   "title_rw": "Ubushinjacyaha burifuza inyoroshyo ku bihano bihabwa umuntu usambanya umwana bajya kungana",
+   "summary_rw": "Ubushinjacyaha n’Abadepite bagaragaje impungenge ku buremere bw’ibihano bihabwa abasore bakurikiranyweho gusambanya abakobwa bari mu kigero cy’imyaka yabo, aho hari abakatiwe igifungo kiri hagati (…)",
+   "share_id": "MN202612_jyb0hvbza9"
+  },
+  {
+   "id": "crawl_jryp6t",
+   "title": "Five sports added to Ahmedabad Commonwealth Games",
+   "summary": "Archery, badminton, shooting, squash and wrestling are confirmed for the 2030 Commonwealth Games, with the full line-up to be announced next year.",
+   "link": "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T15:05:52.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ee0/live/60bceec0-f95f-11f1-9ec6-e95abe20823b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ee0/live/60bceec0-f95f-11f1-9ec6-e95abe20823b.jpg",
+   "title_en": "Five sports added to Ahmedabad Commonwealth Games",
+   "summary_en": "Archery, badminton, shooting, squash and wrestling are confirmed for the 2030 Commonwealth Games, with the full line-up to be announced next year.",
+   "share_id": "MN202612_jryp6tokkj"
+  },
+  {
+   "id": "crawl_1fsmt1f",
+   "title": "Arsenal won title despite most injuries in Europe",
+   "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T15:00:09.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
+   "title_en": "Arsenal won title despite most injuries in Europe",
+   "summary_en": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
+   "share_id": "MN202612_1fsmt1feqg1"
+  },
+  {
+   "id": "crawl_1bzbb1x",
+   "title": "Abadepite bagaragaje ko hari ababyeyi bagihishira abasambanya abana",
+   "summary": "Mu gihe ikibazo cy’inda ziterwa abangavu n’icyaha cyo gusambanya abana bihangayikishije Umuryango Nyarwanda, abadepite bacuga ko hari bamwe mu babyeyi bagihishira abasambanyiriza abana, mu gihe (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/abadepite-bagaragaje-ko-hari-ababyeyi-bagihishira-abasambanya-abana",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/abadepite-bagaragaje-ko-hari-ababyeyi-bagihishira-abasambanya-abana",
+   "date": "2026-12-16T14:30:28.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Oswald Niyonzima"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-16_at_14.40_46.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-16_at_14.40_46.jpg",
+   "title_rw": "Abadepite bagaragaje ko hari ababyeyi bagihishira abasambanya abana",
+   "summary_rw": "Mu gihe ikibazo cy’inda ziterwa abangavu n’icyaha cyo gusambanya abana bihangayikishije Umuryango Nyarwanda, abadepite bacuga ko hari bamwe mu babyeyi bagihishira abasambanyiriza abana, mu gihe (…)",
+   "share_id": "MN202612_1bzbb1xtbir"
+  },
+  {
+   "id": "crawl_bg2zud",
+   "title": "CLADHO irasaba ko hashyirwaho Ikigega cy'Indishyi ku bana basambanyijwe",
+   "summary": "Ihuriro ry’Imiryango Nyarwanda itegamiye kuri Leta iharanira uburenganzira bwa muntu (CLADHO) rirasaba ko hashyirwaho Ikigega cyihariye cy’Indishyi z’abana basambanyijwe, kugira ngo abahohotewe (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/cladho-irasaba-ko-hashyirwaho-ikigega-cy-indishyi-ku-bana-basambanyijwe",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/cladho-irasaba-ko-hashyirwaho-ikigega-cy-indishyi-ku-bana-basambanyijwe",
+   "date": "2026-12-16T14:25:57.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Oswald Niyonzima"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-16_at_14.00_43.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-16_at_14.00_43.jpg",
+   "title_rw": "CLADHO irasaba ko hashyirwaho Ikigega cy'Indishyi ku bana basambanyijwe",
+   "summary_rw": "Ihuriro ry’Imiryango Nyarwanda itegamiye kuri Leta iharanira uburenganzira bwa muntu (CLADHO) rirasaba ko hashyirwaho Ikigega cyihariye cy’Indishyi z’abana basambanyijwe, kugira ngo abahohotewe (…)",
+   "share_id": "MN202612_bg2zudnsur"
+  },
+  {
+   "id": "crawl_1ififf0",
+   "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+   "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+   "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T14:21:56.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
+   "title_en": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+   "summary_en": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+   "share_id": "MN202612_1ififf0bbvu"
+  },
   {
    "id": "crawl_lkf1gz",
    "title": "Trump yasoje inama ya G20 ashyigikira umubano we na Putin",
@@ -369,6 +1061,26 @@
    "title_en": "Newcastle United announce plan to build new stadium",
    "summary_en": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
    "share_id": "MN202612_1ycgfgt8cvf"
+  },
+  {
+   "id": "crawl_17y0nae",
+   "title": "How do other countries fund public service broadcasting?",
+   "summary": "Public service broadcasters create news, education and entertainment programming across TV, radio and digital channels.",
+   "link": "https://www.bbc.co.uk/news/articles/cklyw05154dyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cklyw05154dyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T12:48:50.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c03f/live/da0c0b60-f948-11f1-a177-cdd300155b36.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c03f/live/da0c0b60-f948-11f1-a177-cdd300155b36.jpg",
+   "title_en": "How do other countries fund public service broadcasting?",
+   "summary_en": "Public service broadcasters create news, education and entertainment programming across TV, radio and digital channels.",
+   "share_id": "MN202612_17y0naetjr8"
   },
   {
    "id": "crawl_86fxuq",
@@ -1203,5 +1915,5 @@
    "share_id": "MN202612_ecm22peyjj"
   }
  ],
- "updated": "2026-12-16T14:15:26.006Z"
+ "updated": "2026-12-16T22:14:38.588Z"
 }
