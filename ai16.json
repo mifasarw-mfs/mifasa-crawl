@@ -12884,6 +12884,30 @@
    ],
    "auto": true,
    "taught": "2026-12-17"
+  },
+  {
+   "id": "ai16_96a8c650_q",
+   "label_rw": "Umuhora w'Imitsi y'Umubiri w'Umuntu",
+   "label_en": "The Human Muscular System",
+   "patterns_en": [
+    "How many muscles are in the human body?",
+    "What are the three main types of muscles?",
+    "Which muscles are under voluntary control?"
+   ],
+   "patterns_rw": [
+    "Hari imitsi ingahe mu mubiri w'umuntu?",
+    "Ni ubuhe bwoko butatu bw'ingenzi bw'imitsi?",
+    "Ni iyihe mitsi umuntu ashobora kwitegekera?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Umuhora w'imitsi y'umubiri w'umuntu ugizwe n'imitsi irenga 600 ituma umuntu agenda, igafata umubiri neza, kandi igatembera amaraso. Hariho ubwoko butatu bw'ingenzi bw'imitsi: imitsi y'amagufwa, imitsi yoroheje, n'imitsi y'umutima. Imitsi y'amagufwa yomataye ku magufwa kandi umuntu ayitegeka. Imitsi yoroheje iba mu bice by'imbere mu mubiri, niyo y'umutima ikora nk'inkike z'umutima, yombi ikora nta ruhare rw'umuntu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The human muscular system consists of more than 600 muscles that allow movement, maintain posture, and circulate blood. There are three main types of muscle tissue: skeletal, smooth, and cardiac. Skeletal muscles attach to bones and are under voluntary control. Smooth muscles are found in internal organs, and cardiac muscle forms the heart walls, both operating involuntarily.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-17"
   }
  ],
  "knowledge": [
@@ -23516,6 +23540,26 @@
     "bravery",
     "sticks",
     "martial arts"
+   ],
+   "auto": true,
+   "taught": "2026-12-17"
+  },
+  {
+   "id": "ai16_96a8c650",
+   "category": "science",
+   "title_rw": "Umuhora w'Imitsi y'Umubiri w'Umuntu",
+   "title_en": "The Human Muscular System",
+   "summary_rw": "Umuhora w'imitsi y'umubiri w'umuntu ugizwe n'imitsi irenga 600 ituma umuntu agenda, igafata umubiri neza, kandi igatembera amaraso. Hariho ubwoko butatu bw'ingenzi bw'imitsi: imitsi y'amagufwa, imitsi yoroheje, n'imitsi y'umutima. Imitsi y'amagufwa yomataye ku magufwa kandi umuntu ayitegeka. Imitsi yoroheje iba mu bice by'imbere mu mubiri, niyo y'umutima ikora nk'inkike z'umutima, yombi ikora nta ruhare rw'umuntu.",
+   "summary_en": "The human muscular system consists of more than 600 muscles that allow movement, maintain posture, and circulate blood. There are three main types of muscle tissue: skeletal, smooth, and cardiac. Skeletal muscles attach to bones and are under voluntary control. Smooth muscles are found in internal organs, and cardiac muscle forms the heart walls, both operating involuntarily.",
+   "keywords": [
+    "imitsi",
+    "muscles",
+    "umubiri",
+    "body",
+    "movement",
+    "heart",
+    "umutima",
+    "science"
    ],
    "auto": true,
    "taught": "2026-12-17"
