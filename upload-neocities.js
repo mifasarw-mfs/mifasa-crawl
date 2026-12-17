@@ -14,7 +14,7 @@ const H = { Authorization: "Bearer " + KEY };
 const BATCH = 40;
 
 /* what we keep on Neocities (folders are walked, single files are taken as they are) */
-const SINGLE = ["crawl-news.json", "crawl-words.json", "crawl-knowledge.json", "sitemap.xml", "feed.xml", "404.html"];
+const SINGLE = ["crawl-news.json", "crawl-words.json", "crawl-knowledge.json", "news-translations.json", "sitemap.xml", "feed.xml", "404.html"];
 const FOLDERS = [
   { dir: "s", ext: /\.html$/i },
   { dir: "news-archive", ext: /\.json$/i },
