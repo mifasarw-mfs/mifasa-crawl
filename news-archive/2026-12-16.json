@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "count": 104,
+ "count": 105,
  "articles": [
   {
    "id": "crawl_1cyyslm",
@@ -661,6 +661,26 @@
    "title_en": "Dundee won't rush finding Pressley's successor - Longwell",
    "summary_en": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
    "share_id": "MN202612_148fiu17g8n"
+  },
+  {
+   "id": "crawl_1yqfcg7",
+   "title": "South Africa all-rounder Mulder to return to Essex",
+   "summary": "South Africa all-rounder Wiaan Mulder signs a deal to play for Essex in all formats next season.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T15:50:24.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16a/live/7e3e5040-f957-11f1-b36e-f5b06db2f034.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16a/live/7e3e5040-f957-11f1-b36e-f5b06db2f034.jpg",
+   "title_en": "South Africa all-rounder Mulder to return to Essex",
+   "summary_en": "South Africa all-rounder Wiaan Mulder signs a deal to play for Essex in all formats next season.",
+   "share_id": "MN202612_1yqfcg72let"
   },
   {
    "id": "crawl_176nar9",
@@ -2117,5 +2137,5 @@
    "share_id": "MN202612_ecm22peyjj"
   }
  ],
- "updated": "2026-12-17T08:41:36.705Z"
+ "updated": "2026-12-17T15:23:37.154Z"
 }
