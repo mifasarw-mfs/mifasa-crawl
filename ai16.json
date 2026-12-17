@@ -12814,6 +12814,76 @@
    ],
    "auto": true,
    "taught": "2026-12-16"
+  },
+  {
+   "id": "ai16_6a7ae8c1_q",
+   "label_rw": "Uburyo gakondo bwo gukora umunyu",
+   "label_en": "Traditional salt making",
+   "patterns_en": [
+    "What materials were used to produce salt from marshlands?",
+    "What was the traditional process of salt making in early Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyakoreshwaga mu gukora umunyu mu bishanga?",
+    "Ese uburyo bwo gukora umunyu bwari buhe mu Rwanda rwo hambere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abantu bakoraga umunyu mu bishanga byihariye hakoreshejwe ibyatsi bishya byo mu mazi. Ibyo byatsi byatwikirwaga mu buryo bwabugenewe, hanyuma ivú rikayungururwa kugira ngo havmo umunyu w'amazi. Ayo mazi yatogishwaga kugeza ashize, hagasigaramo umunyu w'umweru wakoreshwaga mu buzima bwa buri munsi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, people produced salt from specific marshlands using aquatic plants. These plants were burned systematically, and the ashes were filtered to extract salty water. This water was then boiled until it evaporated, leaving behind white salt used for daily consumption.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-17"
+  },
+  {
+   "id": "ai16_e908044f_q",
+   "label_rw": "Ibisakuzo mu muco Nyarwanda",
+   "label_en": "Traditional Rwandan Riddles",
+   "patterns_en": [
+    "What do ibisakuzo mean in Rwandan culture?",
+    "Who used to exchange riddles in traditional Rwanda?",
+    "How do riddles help children?"
+   ],
+   "patterns_rw": [
+    "Ibisakuzo bisobanura iki mu muco Nyarwanda?",
+    "Ni bande bateraga ibisakuzo mu Rwanda rwo hambere?",
+    "Ese ibisakuzo bifasha iki abana?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ibisakuzo ni umuco nyarwanda wo gupiganwa mu bwenge hifashishijwe amagambo y’amayobera. Abana n'abakuze baterana ibisakuzo byubaka ubushishozi n'ubumenyi bw'ururimi. Ibi bifasha abato kwiga kwitegereza no gusesengura ibintu bibakikije.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Ibisakuzo are traditional Rwandan riddles used to test wit through metaphorical language. Children and adults exchange these puzzles to build critical thinking and language skills. This practice helps young people learn to observe and analyze their environment.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-17"
+  },
+  {
+   "id": "ai16_4f7510e4_q",
+   "label_rw": "Ubutwari n'ubugeni bwo kurwanisha inkoni mu Rwanda",
+   "label_en": "Traditional Rwandan stick-fighting and martial arts",
+   "patterns_en": [
+    "What was the purpose of traditional stick-fighting?",
+    "Who was trained in these martial arts in ancient Rwanda?",
+    "How were fighting skills used in traditional society?"
+   ],
+   "patterns_rw": [
+    "Ubutwari bwo kurwanisha inkoni bwaribufite akahe kamaro?",
+    "Ni bande batozwaga ubu bugeni mu Rwanda rwo hambere?",
+    "Ese kurwanisha inkoni byakoreshwaga mu ki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, kwiga kurwanisha inkoni n'amacumu byari ngombwa mu kwigaragaza ubutwari no kwirengera. Abagabo n'abasore batozwaga ubu bugeni kugira ngo bagire ubuhanga bwo kurinda umuryango n'igihugu cyabo mu gihe cy'intambara cyangwa akaga.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, learning to fight with sticks and spears was essential for demonstrating bravery and self-defense. Men and young boys were trained in these martial arts to develop the skills needed to protect their families and country during conflicts.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-17"
   }
  ],
  "knowledge": [
@@ -23389,6 +23459,66 @@
    ],
    "auto": true,
    "taught": "2026-12-16"
+  },
+  {
+   "id": "ai16_6a7ae8c1",
+   "category": "rwanda",
+   "title_rw": "Uburyo gakondo bwo gukora umunyu",
+   "title_en": "Traditional salt making",
+   "summary_rw": "Mu Rwanda rwo hambere, abantu bakoraga umunyu mu bishanga byihariye hakoreshejwe ibyatsi bishya byo mu mazi. Ibyo byatsi byatwikirwaga mu buryo bwabugenewe, hanyuma ivú rikayungururwa kugira ngo havmo umunyu w'amazi. Ayo mazi yatogishwaga kugeza ashize, hagasigaramo umunyu w'umweru wakoreshwaga mu buzima bwa buri munsi.",
+   "summary_en": "In traditional Rwanda, people produced salt from specific marshlands using aquatic plants. These plants were burned systematically, and the ashes were filtered to extract salty water. This water was then boiled until it evaporated, leaving behind white salt used for daily consumption.",
+   "keywords": [
+    "umunyu",
+    "salt",
+    "uburyo gakondo",
+    "traditional method",
+    "ibishanga",
+    "marshlands",
+    "u rwanda",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-17"
+  },
+  {
+   "id": "ai16_e908044f",
+   "category": "rwanda",
+   "title_rw": "Ibisakuzo mu muco Nyarwanda",
+   "title_en": "Traditional Rwandan Riddles",
+   "summary_rw": "Ibisakuzo ni umuco nyarwanda wo gupiganwa mu bwenge hifashishijwe amagambo y’amayobera. Abana n'abakuze baterana ibisakuzo byubaka ubushishozi n'ubumenyi bw'ururimi. Ibi bifasha abato kwiga kwitegereza no gusesengura ibintu bibakikije.",
+   "summary_en": "Ibisakuzo are traditional Rwandan riddles used to test wit through metaphorical language. Children and adults exchange these puzzles to build critical thinking and language skills. This practice helps young people learn to observe and analyze their environment.",
+   "keywords": [
+    "ibisakuzo",
+    "umuco",
+    "ubwenge",
+    "amateka",
+    "rwandan",
+    "culture",
+    "riddles",
+    "tradition"
+   ],
+   "auto": true,
+   "taught": "2026-12-17"
+  },
+  {
+   "id": "ai16_4f7510e4",
+   "category": "rwanda",
+   "title_rw": "Ubutwari n'ubugeni bwo kurwanisha inkoni mu Rwanda",
+   "title_en": "Traditional Rwandan stick-fighting and martial arts",
+   "summary_rw": "Mu Rwanda rwo hambere, kwiga kurwanisha inkoni n'amacumu byari ngombwa mu kwigaragaza ubutwari no kwirengera. Abagabo n'abasore batozwaga ubu bugeni kugira ngo bagire ubuhanga bwo kurinda umuryango n'igihugu cyabo mu gihe cy'intambara cyangwa akaga.",
+   "summary_en": "In traditional Rwanda, learning to fight with sticks and spears was essential for demonstrating bravery and self-defense. Men and young boys were trained in these martial arts to develop the skills needed to protect their families and country during conflicts.",
+   "keywords": [
+    "ubutwari",
+    "inkoni",
+    "amacumu",
+    "umuco",
+    "rwanda",
+    "bravery",
+    "sticks",
+    "martial arts"
+   ],
+   "auto": true,
+   "taught": "2026-12-17"
   }
  ]
 }
