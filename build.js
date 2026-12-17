@@ -5,7 +5,7 @@
    Usage:  node build.js            checks, then writes script.js
            node build.js --check    only tells you whether script.js is up to date (exit code 1 if not)
            node build.js --list     lists the parts with size and line count
-   parts/000-header.js stays OUTSIDE the closure; every other part (010 ... 270) goes inside, in name order.
+   parts/000-header.js stays OUTSIDE the closure; every other part (010 ... 300) goes inside, in name order.
    Checks (build stops with exit code 1 when one of them fails):
      - the part numbers expected by EXPECTED below are all present (a missing part = missing feature)
      - no top-level name (function / const / let / var / class) is declared in two parts (SyntaxError for const/let)
@@ -14,7 +14,7 @@
 const fs = require("fs"), path = require("path");
 
 const EXPECTED = ["000", "010", "020", "030", "040", "050", "060", "070", "080", "090", "100", "110", "120", "130", "140", "150",
-  "160", "170", "175", "176", "180", "190", "200", "210", "220", "230", "240", "250", "260", "265", "270", "280", "285", "290", "295"];
+  "160", "170", "175", "176", "180", "190", "200", "210", "220", "230", "240", "250", "260", "265", "270", "280", "290", "295", "297", "300"];
 
 function topLevelNames(src) {
   const out = [], re = /^(?:async\s+)?(?:function\*?|const|let|var|class)\s+([A-Za-z_$][\w$]*)/gm;
