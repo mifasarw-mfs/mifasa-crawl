@@ -2,6 +2,7 @@
 # Needs ONE secret:  Settings > Secrets and variables > Actions > New repository secret
 #     NEOCITIES_API_TOKEN   (Neocities > your site > Settings > Manage Site Settings > API)
 # Assumes the site files (index.html, script.js, ...) are in the ROOT of the repo. If they are in a folder, change SITE_SRC below.
+# news-translations.json (made by translate-news.js in the mifasa-crawl workflow) is kept and deployed here too.
 name: MIFASA auto
 on:
   schedule: [{ cron: "*/30 * * * *" }]      # every 30 minutes (GitHub may delay a few minutes)
@@ -50,7 +51,7 @@ jobs:
       - name: 5. Save what was learned/crawled back into the repo
         run: |
           git config user.name "mifasa-bot"; git config user.email "mifasa-bot@users.noreply.github.com"
-          for p in words learned daily news-archive news-full crawl-news.json crawl-words.json dictionary-auto.json learn-state.json; do [ -e "$p" ] && git add -A "$p"; done
+          for p in words learned daily news-archive news-full crawl-news.json crawl-words.json news-translations.json dictionary-auto.json learn-state.json; do [ -e "$p" ] && git add -A "$p"; done
           if git diff --cached --quiet; then echo "nothing new"; else
             git commit -m "auto: learn+crawl $(date -u +'%Y-%m-%d %H:%M')"
             git pull --rebase --autostash && git push
@@ -61,7 +62,7 @@ jobs:
           rm -rf _site && mkdir _site
           rsync -a --prune-empty-dirs \
             --exclude='_site/' --exclude='.git/' --exclude='.github/' --exclude='node_modules/' --exclude='worker-learn/' --exclude='hub-part/' --exclude='parts/' \
-            --exclude='crawl.js' --exclude='learn-daily.js' --exclude='build.js' --exclude='apply-*.js' --exclude='make-*.js' --exclude='check-all.js' --exclude='test-*' --exclude='*.mjs' --exclude='script.orig.js' --exclude='README-AI.txt' \
+            --exclude='crawl.js' --exclude='learn-daily.js' --exclude='translate-news.js' --exclude='build.js' --exclude='apply-*.js' --exclude='make-*.js' --exclude='check-all.js' --exclude='test-*' --exclude='*.mjs' --exclude='script.orig.js' --exclude='README-AI.txt' \
             --include='*/' --include='*.html' --include='*.css' --include='*.js' --include='*.json' --include='*.txt' --include='*.xml' --include='*.svg' --include='*.png' --include='*.jpg' --include='*.jpeg' --include='*.gif' --include='*.webp' --include='*.ico' --include='*.webmanifest' --include='*.woff' --include='*.woff2' --include='*.md' \
             --exclude='*' "$SITE_SRC"/ _site/
           echo "files to deploy: $(find _site -type f | wc -l)"; du -sh _site
