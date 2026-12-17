@@ -12908,6 +12908,30 @@
    ],
    "auto": true,
    "taught": "2026-12-17"
+  },
+  {
+   "id": "ai16_39f7536f_q",
+   "label_rw": "Inzira z'Inyanja zifunganye",
+   "label_en": "Major Strait Passages",
+   "patterns_en": [
+    "What is a strait passage?",
+    "Why are major strait passages important?",
+    "What is an example of a strait passage?"
+   ],
+   "patterns_rw": [
+    "Inzira y'inyanja ifunganye ni iki?",
+    "Kuki inzira z'inyanja zifunganye zifite akamaro?",
+    "Tanga urugero rw'inzira y'inyanja ifunganye."
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Inzira z'inyanja zifunganye ni ahantu hato hagahuza inyanja ebyiri nini. Izi nzira zifite akamaro kadasanzwe mu buhahirane no mu ngendo z'amato ku isi hose. Urugero rwa hafi ni Inzira ya Gibraltar ihuza Inyanja ya Mediterane na Nyanja Atlantika.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Major strait passages are narrow water bodies that connect two larger bodies of water. These routes are critically important for international trade and maritime shipping worldwide. A prominent example is the Strait of Gibraltar connecting the Mediterranean Sea to the Atlantic Ocean.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-17"
   }
  ],
  "knowledge": [
@@ -23560,6 +23584,26 @@
     "heart",
     "umutima",
     "science"
+   ],
+   "auto": true,
+   "taught": "2026-12-17"
+  },
+  {
+   "id": "ai16_39f7536f",
+   "category": "world",
+   "title_rw": "Inzira z'Inyanja zifunganye",
+   "title_en": "Major Strait Passages",
+   "summary_rw": "Inzira z'inyanja zifunganye ni ahantu hato hagahuza inyanja ebyiri nini. Izi nzira zifite akamaro kadasanzwe mu buhahirane no mu ngendo z'amato ku isi hose. Urugero rwa hafi ni Inzira ya Gibraltar ihuza Inyanja ya Mediterane na Nyanja Atlantika.",
+   "summary_en": "Major strait passages are narrow water bodies that connect two larger bodies of water. These routes are critically important for international trade and maritime shipping worldwide. A prominent example is the Strait of Gibraltar connecting the Mediterranean Sea to the Atlantic Ocean.",
+   "keywords": [
+    "inyanja",
+    "ubuhahirane",
+    "amato",
+    "inzira",
+    "sea",
+    "trade",
+    "shipping",
+    "strait"
    ],
    "auto": true,
    "taught": "2026-12-17"
