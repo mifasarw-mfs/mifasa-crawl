@@ -12932,6 +12932,30 @@
    ],
    "auto": true,
    "taught": "2026-12-17"
+  },
+  {
+   "id": "ai16_d58e675a_q",
+   "label_rw": "Gutwara amagaza y'amazi",
+   "label_en": "Surfing waves and board types",
+   "patterns_en": [
+    "What is surfing?",
+    "What are the types of surfboards used?",
+    "Where is surfing typically practiced?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitwara amagaza y'amazi?",
+    "Ni ubuhe bwoko bw'imbaho zikoreshwa?",
+    "Umukino wo gutwara amagaza ukorerwa he?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gutwara amagaza y'amazi ni umukino wo koga ku mazi ukoreshejwe imbaho zitandukanye. Hari ubwoko bw'imbaho nka shortboard na longboard zifashishwa bitewe n'ubunini bw'umuraba n'ubumenyi bw'ukina.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Surfing is a water sport where participants ride ocean waves using various board types. Different boards like shortboards and longboards are typically used depending on wave size and the surfer's skill level.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
   }
  ],
  "knowledge": [
@@ -23607,6 +23631,25 @@
    ],
    "auto": true,
    "taught": "2026-12-17"
+  },
+  {
+   "id": "ai16_d58e675a",
+   "category": "sports",
+   "title_rw": "Gutwara amagaza y'amazi",
+   "title_en": "Surfing waves and board types",
+   "summary_rw": "Gutwara amagaza y'amazi ni umukino wo koga ku mazi ukoreshejwe imbaho zitandukanye. Hari ubwoko bw'imbaho nka shortboard na longboard zifashishwa bitewe n'ubunini bw'umuraba n'ubumenyi bw'ukina.",
+   "summary_en": "Surfing is a water sport where participants ride ocean waves using various board types. Different boards like shortboards and longboards are typically used depending on wave size and the surfer's skill level.",
+   "keywords": [
+    "surfing",
+    "amagaza",
+    "imbaho",
+    "sport",
+    "amazu",
+    "waves",
+    "boards"
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
   }
  ]
 }
