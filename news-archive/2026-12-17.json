@@ -1,6 +1,6 @@
 {
  "day": "2026-12-17",
- "count": 108,
+ "count": 109,
  "articles": [
   {
    "id": "crawl_1r64y1p",
@@ -1760,6 +1760,26 @@
    "share_id": "MN202612_n0ofxxmvv"
   },
   {
+   "id": "crawl_1tpra1q",
+   "title": "What will Apple deal mean for publicly owned Beatles artefacts?",
+   "summary": "Questions are raised about what happens to taxpayer-owned Beatles artefacts as part of a new deal with Apple Corps.",
+   "link": "https://www.bbc.co.uk/news/articles/c9n7033d4ev4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9n7033d4ev4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T06:16:00.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8268/live/5a7d4040-f96f-11f1-b71d-2b58b566d9bd.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8268/live/5a7d4040-f96f-11f1-b71d-2b58b566d9bd.png",
+   "title_en": "What will Apple deal mean for publicly owned Beatles artefacts?",
+   "summary_en": "Questions are raised about what happens to taxpayer-owned Beatles artefacts as part of a new deal with Apple Corps.",
+   "share_id": "MN202612_1tpra1qk6ik"
+  },
+  {
    "id": "crawl_1uylb23",
    "title": "Former fighter pilot extradited from Australia to face charges in US",
    "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
@@ -2182,5 +2202,5 @@
    "share_id": "MN202612_r8h7rma48g"
   }
  ],
- "updated": "2026-12-18T08:15:43.687Z"
+ "updated": "2026-12-18T15:02:55.915Z"
 }

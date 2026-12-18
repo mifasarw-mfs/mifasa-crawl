@@ -1,7 +1,694 @@
 {
  "day": "2026-12-18",
- "count": 27,
+ "count": 66,
  "articles": [
+  {
+   "id": "crawl_1b89n1j",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T14:44:23.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+   "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "summary_en": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "share_id": "MN202612_1b89n1j2jid"
+  },
+  {
+   "id": "crawl_ow5mra",
+   "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+   "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+   "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T14:21:37.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+   "summary_en": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+   "share_id": "MN202612_ow5mra29uc"
+  },
+  {
+   "id": "crawl_17fs7pe",
+   "title": "German states back commission to assess possible AfD ban",
+   "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+   "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T14:01:45.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "German states back commission to assess possible AfD ban",
+   "summary_en": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+   "share_id": "MN202612_17fs7pel468"
+  },
+  {
+   "id": "crawl_gj5nxq",
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T14:00:56.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db6f/live/ab3c1370-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db6f/live/ab3c1370-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "007 will return - James Bond game sequel revealed to be in the works",
+   "summary_en": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+   "share_id": "MN202612_gj5nxqykek"
+  },
+  {
+   "id": "crawl_qqcbz3",
+   "title": "Basketball: REG itsinze CNSS yo muri DR Congo igera muri 1/2",
+   "summary": "Ikipe ya REG Women Basketball club ihagarariye u Rwanda mu mikino ya Africa Women Basketball I Cairo mu Misiri, igeze muri 1/2 nyuma yo gusezererwa CNSS yo muri Dr Congo iyitsinze amanota 70 kuri (…)",
+   "link": "https://www.kigalitoday.com/imikino/basketball/article/basketball-reg-itsinze-cnss-yo-muri-dr-congo-igera-muri-1-2",
+   "url": "https://www.kigalitoday.com/imikino/basketball/article/basketball-reg-itsinze-cnss-yo-muri-dr-congo-igera-muri-1-2",
+   "date": "2026-12-18T13:13:35.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Basketball",
+    "Amon B. Nuwamanya"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/08ef4e11-93ba-47a6-8b83-83b1a00adfba.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/08ef4e11-93ba-47a6-8b83-83b1a00adfba.jpg",
+   "title_rw": "Basketball: REG itsinze CNSS yo muri DR Congo igera muri 1/2",
+   "summary_rw": "Ikipe ya REG Women Basketball club ihagarariye u Rwanda mu mikino ya Africa Women Basketball I Cairo mu Misiri, igeze muri 1/2 nyuma yo gusezererwa CNSS yo muri Dr Congo iyitsinze amanota 70 kuri (…)",
+   "share_id": "MN202612_qqcbz38t31"
+  },
+  {
+   "id": "crawl_1kypj2e",
+   "title": "Jeannette Kagame Shares Festive Wishes with Genocide Survivors at Urugo rw’Impinganzima",
+   "summary": "First Lady Mrs Jeannette Kagame has joined members of Unity Club Intwararumuri and various partners in Bugesera District to celebrate the Christmas and New Year season with elderly survivors of the 1994 Genocide against the Tutsi, known as Intwaza. The gathering took place at Urugo rw’Impinganzima, a residential facility dedicated to providing care, companionship and […] The post Jeannette Kagame…",
+   "link": "https://taarifa.rw/2026/12/18/jeannette-kagame-shares-festive-wishes-with-genocide-survivors-at-urugo-rwimpinganzima/",
+   "url": "https://taarifa.rw/2026/12/18/jeannette-kagame-shares-festive-wishes-with-genocide-survivors-at-urugo-rwimpinganzima/",
+   "date": "2026-12-18T13:10:57.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Culture"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-14.08.34.jpeg?fit=1280%2C960&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-14.08.34.jpeg?fit=1280%2C960&ssl=1",
+   "title_en": "Jeannette Kagame Shares Festive Wishes with Genocide Survivors at Urugo rw’Impinganzima",
+   "summary_en": "First Lady Mrs Jeannette Kagame has joined members of Unity Club Intwararumuri and various partners in Bugesera District to celebrate the Christmas and New Year season with elderly survivors of the 1994 Genocide against the Tutsi, known as Intwaza. The gathering took place at Urugo rw’Impinganzima, a residential facility dedicated to providing care, companionship and […] The post Jeannette Kagame…",
+   "share_id": "MN202612_1kypj2ekqec"
+  },
+  {
+   "id": "crawl_1szipo3",
+   "title": "Arsenal to face PSG in Champions League play-off",
+   "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T12:57:18.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "Arsenal to face PSG in Champions League play-off",
+   "summary_en": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+   "share_id": "MN202612_1szipo3an2p"
+  },
+  {
+   "id": "crawl_q1v7mn",
+   "title": "Justin Timberlake tells documentary he was abused as a toddler",
+   "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+   "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T12:49:23.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc2/live/076c82d0-fae6-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc2/live/076c82d0-fae6-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "Justin Timberlake tells documentary he was abused as a toddler",
+   "summary_en": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+   "share_id": "MN202612_q1v7mno43h"
+  },
+  {
+   "id": "crawl_sqiizs",
+   "title": "Arrests after nearly six million Kenyan coins stolen in UK",
+   "summary": "Police say the coins, destined for Kenya, are believed to be hidden in the West Midlands.",
+   "link": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T12:46:04.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05ec/live/287b8270-fadf-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05ec/live/287b8270-fadf-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "Arrests after nearly six million Kenyan coins stolen in UK",
+   "summary_en": "Police say the coins, destined for Kenya, are believed to be hidden in the West Midlands.",
+   "share_id": "MN202612_sqiizsbfgm"
+  },
+  {
+   "id": "crawl_aql4ry",
+   "title": "Eight people die as floods hit Tanzania's main city",
+   "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+   "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T12:34:50.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "Eight people die as floods hit Tanzania's main city",
+   "summary_en": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+   "share_id": "MN202612_aql4rye18s"
+  },
+  {
+   "id": "crawl_1obrgrd",
+   "title": "Players will be happy to join Man City - Maresca",
+   "summary": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T12:29:26.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a71/live/f0e8e2f0-facd-11f1-8681-e74b0f3b9c42.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a71/live/f0e8e2f0-facd-11f1-8681-e74b0f3b9c42.jpg",
+   "title_en": "Players will be happy to join Man City - Maresca",
+   "summary_en": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca.",
+   "share_id": "MN202612_1obrgrdje5z"
+  },
+  {
+   "id": "crawl_6wtcpq",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T12:26:05.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "summary_en": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+   "share_id": "MN202612_6wtcpqm96k"
+  },
+  {
+   "id": "crawl_o98zd1",
+   "title": "Swindon leave 'mediocre' training ground",
+   "summary": "Swindon Town head coach Andy Woodman tells BBC Radio Wiltshire the Robins' training ground was not up to standard.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T12:21:48.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c76f/live/76985e20-fa2f-11f1-89f2-4ff09550d950.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c76f/live/76985e20-fa2f-11f1-89f2-4ff09550d950.jpg",
+   "title_en": "Swindon leave 'mediocre' training ground",
+   "summary_en": "Swindon Town head coach Andy Woodman tells BBC Radio Wiltshire the Robins' training ground was not up to standard.",
+   "share_id": "MN202612_o98zd10wrn"
+  },
+  {
+   "id": "crawl_ulj567",
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T12:20:42.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "summary_en": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "share_id": "MN202612_ulj567c1n1"
+  },
+  {
+   "id": "crawl_fdogc4",
+   "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+   "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+   "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T11:57:00.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg",
+   "title_en": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+   "summary_en": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+   "share_id": "MN202612_fdogc4hcsy"
+  },
+  {
+   "id": "crawl_1wcyu25",
+   "title": "Man Utd boss Pochettino happy with Rashford talks",
+   "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T11:52:33.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "Man Utd boss Pochettino happy with Rashford talks",
+   "summary_en": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+   "share_id": "MN202612_1wcyu25qrgr"
+  },
+  {
+   "id": "crawl_19fobfa",
+   "title": "Volunteer 'goat checkers' wanted in city park",
+   "summary": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
+   "link": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T11:27:07.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e82/live/7c03f180-fad4-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e82/live/7c03f180-fad4-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "Volunteer 'goat checkers' wanted in city park",
+   "summary_en": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
+   "share_id": "MN202612_19fobfah7w4"
+  },
+  {
+   "id": "crawl_1s227fp",
+   "title": "Kanye West settles lawsuit over house music sample on Donda 2",
+   "summary": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission.",
+   "link": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T11:17:04.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d80/live/1b296cf0-facf-11f1-af39-ef6600e7d42c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d80/live/1b296cf0-facf-11f1-af39-ef6600e7d42c.jpg",
+   "title_en": "Kanye West settles lawsuit over house music sample on Donda 2",
+   "summary_en": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission.",
+   "share_id": "MN202612_1s227fpv3wj"
+  },
+  {
+   "id": "crawl_phq4jm",
+   "title": "Netflix yatsindiye uburenganzira bwo kwerekana inkino z'igikombe c'isi zo mu 2030 na 2034 muri Amerika",
+   "summary": "Netflix yatsindiye uburenganzira bwo kwerekana, muri Reta Zunze Ubumwe za Amerika, inkino z'amahiganwa y'Igikombe c'Isi y'abagabo yo mu 2030 na 2034.",
+   "link": "https://www.bbc.com/gahuza/articles/c98r77681d63o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c98r77681d63o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T11:01:29.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg",
+   "title_rw": "Netflix yatsindiye uburenganzira bwo kwerekana inkino z'igikombe c'isi zo mu 2030 na 2034 muri Amerika",
+   "summary_rw": "Netflix yatsindiye uburenganzira bwo kwerekana, muri Reta Zunze Ubumwe za Amerika, inkino z'amahiganwa y'Igikombe c'Isi y'abagabo yo mu 2030 na 2034.",
+   "share_id": "MN202612_phq4jmj10g"
+  },
+  {
+   "id": "crawl_eoh4ou",
+   "title": "UN Chief Guterres Mourns Fallen Rwandan Peacekeepers",
+   "summary": "KIGALI – United Nations Secretary-General António Guterres has paid tribute to two Rwandan peacekeepers who died while serving in South Sudan, describing their deaths as a grim reminder of the… The post UN Chief Guterres Mourns Fallen Rwandan Peacekeepers appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/un-chief-guterres-mourns-fallen-rwandan-peacekeepers/",
+   "url": "https://www.ktpress.rw/2026/12/un-chief-guterres-mourns-fallen-rwandan-peacekeepers/",
+   "date": "2026-12-18T10:52:26.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "International",
+    "latestnews"
+   ],
+   "title_en": "UN Chief Guterres Mourns Fallen Rwandan Peacekeepers",
+   "summary_en": "KIGALI – United Nations Secretary-General António Guterres has paid tribute to two Rwandan peacekeepers who died while serving in South Sudan, describing their deaths as a grim reminder of the… The post UN Chief Guterres Mourns Fallen Rwandan Peacekeepers appeared first on KT PRESS .",
+   "share_id": "MN202612_eoh4ou06jg"
+  },
+  {
+   "id": "crawl_14hij9s",
+   "title": "Beyond the Music: R.M.H’s Vision for Rwanda’s Hip-Hop Scene",
+   "summary": "Behind some of Rwanda’s contemporary hip-hop projects is a music executive whose work stretches beyond the recording studio, bringing together artists, producers and creative ideas. U. Shema Olivier, professionally known as R.M.H, is building a career at the intersection of music, talent development and the business of entertainment. Born in August 1985, R.M.H is a […] The post Beyond the Music:…",
+   "link": "https://taarifa.rw/2026/12/18/beyond-the-music-r-m-hs-vision-for-rwandas-hip-hop-scene-2/",
+   "url": "https://taarifa.rw/2026/12/18/beyond-the-music-r-m-hs-vision-for-rwandas-hip-hop-scene-2/",
+   "date": "2026-12-18T10:49:54.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Celebrity Buzz"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG-20261218-WA0014.jpg?fit=1080%2C1083&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG-20261218-WA0014.jpg?fit=1080%2C1083&ssl=1",
+   "title_en": "Beyond the Music: R.M.H’s Vision for Rwanda’s Hip-Hop Scene",
+   "summary_en": "Behind some of Rwanda’s contemporary hip-hop projects is a music executive whose work stretches beyond the recording studio, bringing together artists, producers and creative ideas. U. Shema Olivier, professionally known as R.M.H, is building a career at the intersection of music, talent development and the business of entertainment. Born in August 1985, R.M.H is a […] The post Beyond the Music:…",
+   "share_id": "MN202612_14hij9sagoe"
+  },
+  {
+   "id": "crawl_5bmdmf",
+   "title": "RSSB Investments Generate 40% of Rwanda’s Formal Jobs",
+   "summary": "The Rwanda Social Security Board (RSSB) says its investments account for 40% of formal employment in Rwanda, highlighting the institution’s growing role in job creation and the country’s economic development. RSSB Director General Régis Rugemanshuro revealed that the institution’s investments generate employment both directly and indirectly, making it one of the significant contributors to formal…",
+   "link": "https://taarifa.rw/2026/12/18/rssb-investments-generate-40-of-rwandas-formal-jobs-2/",
+   "url": "https://taarifa.rw/2026/12/18/rssb-investments-generate-40-of-rwandas-formal-jobs-2/",
+   "date": "2026-12-18T10:40:04.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Business"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG-20261218-WA0015.jpg?fit=717%2C838&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG-20261218-WA0015.jpg?fit=717%2C838&ssl=1",
+   "title_en": "RSSB Investments Generate 40% of Rwanda’s Formal Jobs",
+   "summary_en": "The Rwanda Social Security Board (RSSB) says its investments account for 40% of formal employment in Rwanda, highlighting the institution’s growing role in job creation and the country’s economic development. RSSB Director General Régis Rugemanshuro revealed that the institution’s investments generate employment both directly and indirectly, making it one of the significant contributors to formal…",
+   "share_id": "MN202612_5bmdmf5fh1"
+  },
+  {
+   "id": "crawl_ut2xlc",
+   "title": "Rwanda Sets Mid-2027 Target for First Arrivals Under European Migration Partnership",
+   "summary": "KIGALI – Rwanda expects to receive the first group of migrants under its proposed partnership with five European countries around mid-2027.Government says the arrangement will begin with a pilot phase… The post Rwanda Sets Mid-2027 Target for First Arrivals Under European Migration Partnership appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/rwanda-sets-mid-2027-target-for-first-arrivals-under-european-migration-partnership/",
+   "url": "https://www.ktpress.rw/2026/12/rwanda-sets-mid-2027-target-for-first-arrivals-under-european-migration-partnership/",
+   "date": "2026-12-18T10:38:57.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "National",
+    "latestnews"
+   ],
+   "title_en": "Rwanda Sets Mid-2027 Target for First Arrivals Under European Migration Partnership",
+   "summary_en": "KIGALI – Rwanda expects to receive the first group of migrants under its proposed partnership with five European countries around mid-2027.Government says the arrangement will begin with a pilot phase… The post Rwanda Sets Mid-2027 Target for First Arrivals Under European Migration Partnership appeared first on KT PRESS .",
+   "share_id": "MN202612_ut2xlcz5ym"
+  },
+  {
+   "id": "crawl_1iujejf",
+   "title": "Kagame Questions UN’s $40 Billion Peacekeeping Record in DR Congo",
+   "summary": "For three decades, the United Nations has maintained a major peacekeeping presence in eastern Democratic Republic of the Congo, deploying thousands of troops and spending billions of dollars in an… The post Kagame Questions UN’s $40 Billion Peacekeeping Record in DR Congo appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/kagame-questions-uns-40-billion-peacekeeping-record-in-dr-congo/",
+   "url": "https://www.ktpress.rw/2026/12/kagame-questions-uns-40-billion-peacekeeping-record-in-dr-congo/",
+   "date": "2026-12-18T10:29:35.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "International",
+    "big-story"
+   ],
+   "title_en": "Kagame Questions UN’s $40 Billion Peacekeeping Record in DR Congo",
+   "summary_en": "For three decades, the United Nations has maintained a major peacekeeping presence in eastern Democratic Republic of the Congo, deploying thousands of troops and spending billions of dollars in an… The post Kagame Questions UN’s $40 Billion Peacekeeping Record in DR Congo appeared first on KT PRESS .",
+   "share_id": "MN202612_1iujejf5mex"
+  },
+  {
+   "id": "crawl_k1lf29",
+   "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T10:28:56.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+   "title_en": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "summary_en": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+   "share_id": "MN202612_k1lf29ebj3"
+  },
+  {
+   "id": "crawl_zugaxg",
+   "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+   "summary": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T10:22:59.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg",
+   "title_en": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+   "summary_en": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
+   "share_id": "MN202612_zugaxg88c2"
+  },
+  {
+   "id": "crawl_12d3p5x",
+   "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
+   "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T10:22:03.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg",
+   "title_en": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
+   "summary_en": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
+   "share_id": "MN202612_12d3p5xwlmr"
+  },
+  {
+   "id": "crawl_15b7vzc",
+   "title": "Why the Scottish Premiership is Europe's most entertaining league",
+   "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T10:04:51.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png",
+   "title_en": "Why the Scottish Premiership is Europe's most entertaining league",
+   "summary_en": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+   "share_id": "MN202612_15b7vzcztdy"
+  },
+  {
+   "id": "crawl_1itxcsi",
+   "title": "Rwanda Govt Seeks Review of Prison Terms for Young Men Convicted of Sex Offences Against Teenagers",
+   "summary": "Rwanda’s prosecution authority has called for a review of lengthy prison sentences imposed on young men convicted of sexually abusing teenage girls, particularly in cases where the offenders and victims… The post Rwanda Govt Seeks Review of Prison Terms for Young Men Convicted of Sex Offences Against Teenagers appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/rwanda-govt-seeks-review-of-prison-terms-for-young-men-convicted-of-sex-offences-against-teenagers/",
+   "url": "https://www.ktpress.rw/2026/12/rwanda-govt-seeks-review-of-prison-terms-for-young-men-convicted-of-sex-offences-against-teenagers/",
+   "date": "2026-12-18T09:54:12.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "National",
+    "latestnews"
+   ],
+   "title_en": "Rwanda Govt Seeks Review of Prison Terms for Young Men Convicted of Sex Offences Against Teenagers",
+   "summary_en": "Rwanda’s prosecution authority has called for a review of lengthy prison sentences imposed on young men convicted of sexually abusing teenage girls, particularly in cases where the offenders and victims… The post Rwanda Govt Seeks Review of Prison Terms for Young Men Convicted of Sex Offences Against Teenagers appeared first on KT PRESS .",
+   "share_id": "MN202612_1itxcsidpk0"
+  },
+  {
+   "id": "crawl_ko30qc",
+   "title": "3,900 Cooperatives Are Inactive but Still on Official Register",
+   "summary": "Nearly 3,900 cooperatives in Rwanda have ceased operations but remain on the country’s official register, raising concerns about the accuracy of cooperative records, accountability and the management of their assets.… The post 3,900 Cooperatives Are Inactive but Still on Official Register appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/3900-cooperatives-are-inactive-but-still-on-official-register/",
+   "url": "https://www.ktpress.rw/2026/12/3900-cooperatives-are-inactive-but-still-on-official-register/",
+   "date": "2026-12-18T09:40:15.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Economy",
+    "big-story",
+    "latestnews"
+   ],
+   "title_en": "3,900 Cooperatives Are Inactive but Still on Official Register",
+   "summary_en": "Nearly 3,900 cooperatives in Rwanda have ceased operations but remain on the country’s official register, raising concerns about the accuracy of cooperative records, accountability and the management of their assets.… The post 3,900 Cooperatives Are Inactive but Still on Official Register appeared first on KT PRESS .",
+   "share_id": "MN202612_ko30qczo0i"
+  },
+  {
+   "id": "crawl_1euqehz",
+   "title": "Kenya Targets To Increase Electricity Generation Capacity to 10,000 MW",
+   "summary": "Kenya has set an ambitious target of increasing the country’s electricity generation capacity to a level of 10,000Meggawatts. The country’s President William Ruto said on Friday that Kenya aspires to transform into a first world economy. He added that to achieve and industrialised first world status, Kenya needs more energy than it’s current production capacity. […] The post Kenya Targets To…",
+   "link": "https://taarifa.rw/2026/12/18/kenya-targets-to-increase-electricity-generation-capacity-to-10000-mw/",
+   "url": "https://taarifa.rw/2026/12/18/kenya-targets-to-increase-electricity-generation-capacity-to-10000-mw/",
+   "date": "2026-12-18T09:32:07.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Business"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261218-112903.jpg?fit=720%2C520&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261218-112903.jpg?fit=720%2C520&ssl=1",
+   "title_en": "Kenya Targets To Increase Electricity Generation Capacity to 10,000 MW",
+   "summary_en": "Kenya has set an ambitious target of increasing the country’s electricity generation capacity to a level of 10,000Meggawatts. The country’s President William Ruto said on Friday that Kenya aspires to transform into a first world economy. He added that to achieve and industrialised first world status, Kenya needs more energy than it’s current production capacity. […] The post Kenya Targets To…",
+   "share_id": "MN202612_1euqehzqhvp"
+  },
+  {
+   "id": "crawl_zt49hd",
+   "title": "Igisirikare ca RDC kivuga ko cishe 'abacangero b'abazungu' barwana ku ruhande rwa FRN",
+   "summary": "Hamwe ayo makuru yokwemezwa mu buryo bwigenga, buzoba bubaye ubwa mbere bigaragaye ko uruhande rwa FRN na rwo rukoresha abacangero b'abazungu.",
+   "link": "https://www.bbc.com/gahuza/articles/cq1k99xjmnygo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cq1k99xjmnygo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T09:17:42.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c1d1/live/3c0765c0-faad-11f1-83aa-1be806eb3ef7.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c1d1/live/3c0765c0-faad-11f1-83aa-1be806eb3ef7.png",
+   "title_rw": "Igisirikare ca RDC kivuga ko cishe 'abacangero b'abazungu' barwana ku ruhande rwa FRN",
+   "summary_rw": "Hamwe ayo makuru yokwemezwa mu buryo bwigenga, buzoba bubaye ubwa mbere bigaragaye ko uruhande rwa FRN na rwo rukoresha abacangero b'abazungu.",
+   "share_id": "MN202612_zt49hdx5y7"
+  },
+  {
+   "id": "crawl_z42795",
+   "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+   "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T09:15:33.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
+   "title_en": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+   "summary_en": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+   "share_id": "MN202612_z42795u4nr"
+  },
+  {
+   "id": "crawl_toqq7h",
+   "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+   "summary": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T08:15:28.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ab/live/1c1d3a80-fa19-11f1-a380-ff5aea4ad335.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ab/live/1c1d3a80-fa19-11f1-a380-ff5aea4ad335.jpg",
+   "title_en": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+   "summary_en": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
+   "share_id": "MN202612_toqq7hinm3"
+  },
   {
    "id": "crawl_1mk5suv",
    "title": "Inteko ishingamategeko y'Amerika yarushije ububasha Trump iburizamo gutambamira isohorwa rya dosiye za Epstein",
@@ -21,6 +708,46 @@
    "title_rw": "Inteko ishingamategeko y'Amerika yarushije ububasha Trump iburizamo gutambamira isohorwa rya dosiye za Epstein",
    "summary_rw": "Uku gucyaha Trump kw'imbonekarimwe kubaye hashize amasaha atambamiye uwo mushinga w'itegeko wo gusohora izo dosiye, aho yavugaga ko ushyira mu kaga ubuzima bwite bw'abahohotewe ndetse ugatuma abategetsi bashobora kugabwaho \"igitero\" cyo mu bucamanza.",
    "share_id": "MN202612_1mk5suvydyt"
+  },
+  {
+   "id": "crawl_liudg9",
+   "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+   "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T08:13:49.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg",
+   "title_en": "'Bring on relegation' - why some Man Utd fans want the drop",
+   "summary_en": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
+   "share_id": "MN202612_liudg9mauv"
+  },
+  {
+   "id": "crawl_1dvbr6b",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T08:12:12.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
+   "title_en": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "summary_en": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+   "share_id": "MN202612_1dvbr6b4nn5"
   },
   {
    "id": "crawl_1s0srxr",
@@ -81,6 +808,27 @@
    "title_en": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
    "summary_en": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
    "share_id": "MN202612_aah5q2a26w"
+  },
+  {
+   "id": "crawl_1xs0qgy",
+   "title": "Bank of Kigali @60 Worth Rwf3 Trillion in Assets, Rwf110 Billion Profit",
+   "summary": "Bank of Kigali (BK) has grown into one of Rwanda’s leading financial institutions, with assets worth Rwf3 trillion and a loan portfolio of Rwf1.6 trillion, as the bank celebrates six decades of operations. Dr Uzziel Ndagijimana, Chief Executive Officer of BK Group Plc, highlighted the bank’s financial performance and expansion during the BK 60 Gala […] The post Bank of Kigali @60 Worth Rwf3…",
+   "link": "https://taarifa.rw/2026/12/18/bank-of-kigali-60-worth-rwf3-trillion-in-assets-rwf110-billion-profit/",
+   "url": "https://taarifa.rw/2026/12/18/bank-of-kigali-60-worth-rwf3-trillion-in-assets-rwf110-billion-profit/",
+   "date": "2026-12-18T07:37:50.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Business"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG-20261218-WA0013.jpg?fit=1600%2C1067&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG-20261218-WA0013.jpg?fit=1600%2C1067&ssl=1",
+   "title_en": "Bank of Kigali @60 Worth Rwf3 Trillion in Assets, Rwf110 Billion Profit",
+   "summary_en": "Bank of Kigali (BK) has grown into one of Rwanda’s leading financial institutions, with assets worth Rwf3 trillion and a loan portfolio of Rwf1.6 trillion, as the bank celebrates six decades of operations. Dr Uzziel Ndagijimana, Chief Executive Officer of BK Group Plc, highlighted the bank’s financial performance and expansion during the BK 60 Gala […] The post Bank of Kigali @60 Worth Rwf3…",
+   "share_id": "MN202612_1xs0qgy0tuo"
   },
   {
    "id": "crawl_ffprwz",
@@ -207,6 +955,27 @@
    "share_id": "MN202612_nuj3xcc0e6"
   },
   {
+   "id": "crawl_2hekpk",
+   "title": "RSSB Investments Generate 40% of Rwanda’s Formal Jobs",
+   "summary": "The Rwanda Social Security Board (RSSB) says its investments account for 40% of formal employment in Rwanda, highlighting the institution’s growing role in job creation and the country’s economic development. RSSB Director General Régis Rugemanshuro revealed that the institution’s investments generate employment both directly and indirectly, making it one of the significant contributors to formal…",
+   "link": "https://taarifa.rw/2026/12/18/rssb-investments-generate-40-of-rwandas-formal-jobs/",
+   "url": "https://taarifa.rw/2026/12/18/rssb-investments-generate-40-of-rwandas-formal-jobs/",
+   "date": "2026-12-18T06:55:15.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "National"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG-20261218-WA0015.jpg?fit=717%2C838&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG-20261218-WA0015.jpg?fit=717%2C838&ssl=1",
+   "title_en": "RSSB Investments Generate 40% of Rwanda’s Formal Jobs",
+   "summary_en": "The Rwanda Social Security Board (RSSB) says its investments account for 40% of formal employment in Rwanda, highlighting the institution’s growing role in job creation and the country’s economic development. RSSB Director General Régis Rugemanshuro revealed that the institution’s investments generate employment both directly and indirectly, making it one of the significant contributors to formal…",
+   "share_id": "MN202612_2hekpkwnau"
+  },
+  {
    "id": "crawl_u2fv06",
    "title": "Rwanda and Qatar Strengthen Bilateral Defence Cooperation",
    "summary": "Rwanda and Qatar are pressing on to strengthen their defense cooperation, Taarifa Investigative Desk reports. Under this arrangement, General MK Mubarakh Chief of Defence Staff of the Rwanda Defence Force (RDF) has led a Rwandan delegation to Doha for a working visit. The Rwandan Defense Ministry said on Thursday, Gen. MK Mubarakh held meetings with […] The post Rwanda and Qatar Strengthen…",
@@ -226,6 +995,27 @@
    "title_en": "Rwanda and Qatar Strengthen Bilateral Defence Cooperation",
    "summary_en": "Rwanda and Qatar are pressing on to strengthen their defense cooperation, Taarifa Investigative Desk reports. Under this arrangement, General MK Mubarakh Chief of Defence Staff of the Rwanda Defence Force (RDF) has led a Rwandan delegation to Doha for a working visit. The Rwandan Defense Ministry said on Thursday, Gen. MK Mubarakh held meetings with […] The post Rwanda and Qatar Strengthen…",
    "share_id": "MN202612_u2fv0633ys"
+  },
+  {
+   "id": "crawl_31comp",
+   "title": "Beyond the Music: R.M.H’s Vision for Rwanda’s Hip-Hop Scene",
+   "summary": "Behind some of Rwanda’s contemporary hip-hop projects is a music executive whose work stretches beyond the recording studio, bringing together artists, producers and creative ideas. U. Shema Olivier, professionally known as R.M.H, is building a career at the intersection of music, talent development and the business of entertainment. Born in August 1985, R.M.H is a […] The post Beyond the Music:…",
+   "link": "https://taarifa.rw/2026/12/18/beyond-the-music-r-m-hs-vision-for-rwandas-hip-hop-scene/",
+   "url": "https://taarifa.rw/2026/12/18/beyond-the-music-r-m-hs-vision-for-rwandas-hip-hop-scene/",
+   "date": "2026-12-18T06:45:02.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Entertainment"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG-20261218-WA0014.jpg?fit=1080%2C1083&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG-20261218-WA0014.jpg?fit=1080%2C1083&ssl=1",
+   "title_en": "Beyond the Music: R.M.H’s Vision for Rwanda’s Hip-Hop Scene",
+   "summary_en": "Behind some of Rwanda’s contemporary hip-hop projects is a music executive whose work stretches beyond the recording studio, bringing together artists, producers and creative ideas. U. Shema Olivier, professionally known as R.M.H, is building a career at the intersection of music, talent development and the business of entertainment. Born in August 1985, R.M.H is a […] The post Beyond the Music:…",
+   "share_id": "MN202612_31compq03z"
   },
   {
    "id": "crawl_we6p5k",
@@ -548,5 +1338,5 @@
    "share_id": "MN202612_1wqw6bgp2sa"
   }
  ],
- "updated": "2026-12-18T08:15:43.678Z"
+ "updated": "2026-12-18T15:02:55.913Z"
 }
