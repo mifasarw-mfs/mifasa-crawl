@@ -12956,6 +12956,54 @@
    ],
    "auto": true,
    "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_5f1552bf_q",
+   "label_rw": "Imibare igizwe n'igice gihamye n'igice cy'impimbano",
+   "label_en": "Complex Numbers",
+   "patterns_en": [
+    "What is a complex number?",
+    "How is a complex number written?",
+    "Where are complex numbers used?"
+   ],
+   "patterns_rw": [
+    "Umubare ugizwe n'igice gihamye n'igice cy'impimbano ni iki?",
+    "Ni gute umubare w'impimbano wandikwa?",
+    "Amashami akoresha imibare y'impimbano ni ayahe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Umubare ugizwe n'igice gihamye n'igice cy'impimbano ni umubarewandikwa mu buryo bwa a + bi. Aho a n' b ni imibare isanzwe, naho i ni umubare w'impimbano aho i kare ingana na minus rimwe. Iyi mibare ikoreshwa cyane muri esiye n'ubumenyi bw'imibare.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A complex number is a number that can be expressed in the form a + bi. Here a and b are real numbers, and i is the imaginary unit satisfying i squared equal to minus one. These numbers are widely used in engineering and mathematics.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_41925c3c_q",
+   "label_rw": "Permutations",
+   "label_en": "Permutations",
+   "patterns_en": [
+    "What are permutations in mathematics?",
+    "How do you calculate permutations of different items?",
+    "What is the difference between permutations and combinations?"
+   ],
+   "patterns_rw": [
+    "Permutations ni iki mu ibaruramibare?",
+    "Ni gute habarwa permutations z'ibintu bitandukanye?",
+    "Ni iki gitandukanya permutations na combinations?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Permutations ni uburyo bwo gutondeka ibintu mu buryo bwihariye aho gahunda ari ngombwa. Mu ibaruramibare, bifasha kumenya umubare w'ibisubizo bishoboka. Umubare wa permutations z'ibintu n usobanurwa na n factorial.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Permutations refer to the arrangement of items in a specific order where sequence matters. In mathematics, they help determine the number of possible outcomes. The number of permutations of n items is usually calculated using n factorial.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
   }
  ],
  "knowledge": [
@@ -23647,6 +23695,43 @@
     "amazu",
     "waves",
     "boards"
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_5f1552bf",
+   "category": "math",
+   "title_rw": "Imibare igizwe n'igice gihamye n'igice cy'impimbano",
+   "title_en": "Complex Numbers",
+   "summary_rw": "Umubare ugizwe n'igice gihamye n'igice cy'impimbano ni umubarewandikwa mu buryo bwa a + bi. Aho a n' b ni imibare isanzwe, naho i ni umubare w'impimbano aho i kare ingana na minus rimwe. Iyi mibare ikoreshwa cyane muri esiye n'ubumenyi bw'imibare.",
+   "summary_en": "A complex number is a number that can be expressed in the form a + bi. Here a and b are real numbers, and i is the imaginary unit satisfying i squared equal to minus one. These numbers are widely used in engineering and mathematics.",
+   "keywords": [
+    "imibare",
+    "complex",
+    "numbers",
+    "impimbano",
+    "algebra",
+    "math"
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_41925c3c",
+   "category": "math",
+   "title_rw": "Permutations",
+   "title_en": "Permutations",
+   "summary_rw": "Permutations ni uburyo bwo gutondeka ibintu mu buryo bwihariye aho gahunda ari ngombwa. Mu ibaruramibare, bifasha kumenya umubare w'ibisubizo bishoboka. Umubare wa permutations z'ibintu n usobanurwa na n factorial.",
+   "summary_en": "Permutations refer to the arrangement of items in a specific order where sequence matters. In mathematics, they help determine the number of possible outcomes. The number of permutations of n items is usually calculated using n factorial.",
+   "keywords": [
+    "permutations",
+    "ibaruramibare",
+    "math",
+    "gahunda",
+    "order",
+    "factorial",
+    "uburyo"
    ],
    "auto": true,
    "taught": "2026-12-18"
