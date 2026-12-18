@@ -13004,6 +13004,126 @@
    ],
    "auto": true,
    "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_9590a801_q",
+   "label_rw": "Ubumenyi bw'Imari ku Bahinzi",
+   "label_en": "Financial Literacy for Farmers",
+   "patterns_en": [
+    "How can a farmer improve financial management?",
+    "In what ways do banks help farmers?",
+    "How does an agricultural budget work?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyatuma umuhinzi amenya gucunga imari ye?",
+    "Ese abahinzi bafashwa bate na banki?",
+    "Ni gute umuhinzi yategura ingengo y'imari?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubumenyi bw'imari bufasha abahinzi gucunga amafaranga yabo neza no kwizigamira. Buri munsi, abahinzi bigishwa gufata inguzanyo mu buryo burambirye, gukoresha za konti za banki, no gutegura ingengo y'imari y'igihe cy'ubuhinzi. Ibyo bitumaiterambere riramba ry'imiryango yabo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial literacy helps farmers manage their money well and save for the future. Farmers typically learn how to access sustainable loans, use bank accounts, and plan agricultural budgets. This knowledge supports the long-term development of their households.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_9a268859_q",
+   "label_rw": "Uburenganzira bw'Umuguzi mu by'Imari",
+   "label_en": "Consumer Rights in Finance",
+   "patterns_en": [
+    "What are the rights of a financial consumer?",
+    "Why is clear financial information important?",
+    "How can a consumer file a complaint?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe burenganzira bw'umuguzi mu by'imari?",
+    "Kuki ari ngombwa guhabwa amakuru yuzuye?",
+    "Umuguzi wataka ate nabi yafashwe na serivisi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Abaguzi b'ibigo by'imari bafite uburenganzira bwo guhabwa amakuru yuzuye ku bicuruzwa n'serivisi. Ibi bibafasha gufataibyemezo byiza. Bagomba kurindwa amakuru yabo y'ibanga no guhabwa uburyo bwo gutanga ibirego iyo serivisi zitagenze neza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial consumers have the right to clear and accurate information about financial products and services. This helps them make informed decisions. They are also entitled to data privacy and mechanisms to lodge complaints when service delivery fails.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_4246d19d_q",
+   "label_rw": "Gusobanukirwa Ubushobozi bwo Kubona Amafaranga",
+   "label_en": "Understanding Financial Liquidity",
+   "patterns_en": [
+    "What does financial liquidity mean?",
+    "Which asset has the fastest liquidity?",
+    "Why is liquidity important in business?"
+   ],
+   "patterns_rw": [
+    "Ubushobozi bwo kubona amafaranga bisobanuye iki?",
+    "Ni uwuhe mutungo ufite ubushobozi bwo kubona amafaranga bwihuse?",
+    "Kuki ubushobozi bwo kubona amafaranga ari bwo bwiza mu bucuruzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubushobozi bwo kubona amafaranga ni uburyo bworoshye bwo guhindura umutungo amafaranga y'imari nta gihombo kinini. Mu Rwanda, amafaranga abitse kuri konte zisanzwe afite ubushobozi buruseho bw'imari ugereranyije n'imitungo itimukanwa nk'ubutaka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial liquidity refers to how quickly an asset can be converted into cash without a significant loss in value. In Rwanda, funds in savings accounts generally have higher financial liquidity compared to fixed assets like land.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_86e00c98_q",
+   "label_rw": "Ubunyangamugayo mu Gutegura Imari",
+   "label_en": "Ethics in Financial Planning",
+   "patterns_en": [
+    "Why is ethics fundamental in financial planning?",
+    "How do financial advisors avoid conflicts of interest?",
+    "Why is transparency important in financial advice?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma ubunyangamugayo ari bwo shingiro ryo gutegura imari?",
+    "Ni gute abashinzwe imari birinda amakimbirane y'inyungu?",
+    "Kuki umucyo ari ingenzi mu nama z'imari?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubunyangamugayo mu gutegura imari ni ngombwa kugira ngo abashinzwe inama z'imari bashyire inyungu z'abakiriya babo imbere. Ibi bisobanura ko bagomba gutanga amakuru yizewe, kwirinda amakimbirane y'inyungu, no gukora mu mucyo kugira ngo abakiriya bafatije ibyemezo bifite ireme.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Ethics in financial planning is essential to ensure that financial advisors prioritize their clients' best interests. This involves providing reliable information, avoiding conflicts of interest, and operating with transparency so clients can make informed decisions.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_4492937f_q",
+   "label_rw": "Gusobanukirwa Ibikomoka ku Ishoramari",
+   "label_en": "Understanding Financial Derivatives",
+   "patterns_en": [
+    "What are financial derivatives?",
+    "How do people use financial derivatives?",
+    "What risks are associated with financial derivatives?"
+   ],
+   "patterns_rw": [
+    "Ibikomoka ku ishoramari ni iki?",
+    "Ni gute abantu bakoresha ibikomoka ku ishoramari?",
+    "Ni izihe ngorane ziri mu bikomoka ku ishoramari?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ibikomoka ku ishoraramari ni amasezerano y'ubucuruzi agaciro kayo gashingiye ku mutungo fatizo runaka nka serivisi cyangwa ibicuruzwa. Abantu bayifashisha mu kugabanya ibyago byo gutakaza amafaranga cyangwa mu gushaka inyungu. Gusa ishobora no guteza ibyago bikomeye ku isoko ry'imari n'umutungo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial derivatives are business contracts whose value depends on an underlying asset like a commodity or service. People typically use them to reduce financial risks or to seek profits. However, they can also introduce significant risks to financial markets.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
   }
  ],
  "knowledge": [
@@ -23732,6 +23852,105 @@
     "order",
     "factorial",
     "uburyo"
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_9590a801",
+   "category": "finance",
+   "title_rw": "Ubumenyi bw'Imari ku Bahinzi",
+   "title_en": "Financial Literacy for Farmers",
+   "summary_rw": "Ubumenyi bw'imari bufasha abahinzi gucunga amafaranga yabo neza no kwizigamira. Buri munsi, abahinzi bigishwa gufata inguzanyo mu buryo burambirye, gukoresha za konti za banki, no gutegura ingengo y'imari y'igihe cy'ubuhinzi. Ibyo bitumaiterambere riramba ry'imiryango yabo.",
+   "summary_en": "Financial literacy helps farmers manage their money well and save for the future. Farmers typically learn how to access sustainable loans, use bank accounts, and plan agricultural budgets. This knowledge supports the long-term development of their households.",
+   "keywords": [
+    "ubyinzi",
+    "imari",
+    "kuzigama",
+    "inguzanyo",
+    "farmers",
+    "finance",
+    "saving",
+    "loans"
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_9a268859",
+   "category": "finance",
+   "title_rw": "Uburenganzira bw'Umuguzi mu by'Imari",
+   "title_en": "Consumer Rights in Finance",
+   "summary_rw": "Abaguzi b'ibigo by'imari bafite uburenganzira bwo guhabwa amakuru yuzuye ku bicuruzwa n'serivisi. Ibi bibafasha gufataibyemezo byiza. Bagomba kurindwa amakuru yabo y'ibanga no guhabwa uburyo bwo gutanga ibirego iyo serivisi zitagenze neza.",
+   "summary_en": "Financial consumers have the right to clear and accurate information about financial products and services. This helps them make informed decisions. They are also entitled to data privacy and mechanisms to lodge complaints when service delivery fails.",
+   "keywords": [
+    "uburenganzira",
+    "imari",
+    "umuguzi",
+    "amakuru",
+    "serivisi",
+    "rights",
+    "finance",
+    "consumer"
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_4246d19d",
+   "category": "finance",
+   "title_rw": "Gusobanukirwa Ubushobozi bwo Kubona Amafaranga",
+   "title_en": "Understanding Financial Liquidity",
+   "summary_rw": "Ubushobozi bwo kubona amafaranga ni uburyo bworoshye bwo guhindura umutungo amafaranga y'imari nta gihombo kinini. Mu Rwanda, amafaranga abitse kuri konte zisanzwe afite ubushobozi buruseho bw'imari ugereranyije n'imitungo itimukanwa nk'ubutaka.",
+   "summary_en": "Financial liquidity refers to how quickly an asset can be converted into cash without a significant loss in value. In Rwanda, funds in savings accounts generally have higher financial liquidity compared to fixed assets like land.",
+   "keywords": [
+    "amafaranga",
+    "ubutunzi",
+    "imari",
+    "konti",
+    "rwanda",
+    "cash",
+    "liquidity",
+    "finance"
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_86e00c98",
+   "category": "finance",
+   "title_rw": "Ubunyangamugayo mu Gutegura Imari",
+   "title_en": "Ethics in Financial Planning",
+   "summary_rw": "Ubunyangamugayo mu gutegura imari ni ngombwa kugira ngo abashinzwe inama z'imari bashyire inyungu z'abakiriya babo imbere. Ibi bisobanura ko bagomba gutanga amakuru yizewe, kwirinda amakimbirane y'inyungu, no gukora mu mucyo kugira ngo abakiriya bafatije ibyemezo bifite ireme.",
+   "summary_en": "Ethics in financial planning is essential to ensure that financial advisors prioritize their clients' best interests. This involves providing reliable information, avoiding conflicts of interest, and operating with transparency so clients can make informed decisions.",
+   "keywords": [
+    "imari",
+    "ubunyangamugayo",
+    "finance",
+    "ethics",
+    "inama",
+    "umucyo",
+    "client"
+   ],
+   "auto": true,
+   "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_4492937f",
+   "category": "finance",
+   "title_rw": "Gusobanukirwa Ibikomoka ku Ishoramari",
+   "title_en": "Understanding Financial Derivatives",
+   "summary_rw": "Ibikomoka ku ishoraramari ni amasezerano y'ubucuruzi agaciro kayo gashingiye ku mutungo fatizo runaka nka serivisi cyangwa ibicuruzwa. Abantu bayifashisha mu kugabanya ibyago byo gutakaza amafaranga cyangwa mu gushaka inyungu. Gusa ishobora no guteza ibyago bikomeye ku isoko ry'imari n'umutungo.",
+   "summary_en": "Financial derivatives are business contracts whose value depends on an underlying asset like a commodity or service. People typically use them to reduce financial risks or to seek profits. However, they can also introduce significant risks to financial markets.",
+   "keywords": [
+    "ibikomoka ku ishoramari",
+    "financial derivatives",
+    "agaciro",
+    "value",
+    "ibyago",
+    "risk",
+    "isoko ry'imari",
+    "financial market"
    ],
    "auto": true,
    "taught": "2026-12-18"
