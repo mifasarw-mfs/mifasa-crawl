@@ -1,6 +1,6 @@
 {
  "day": "2026-12-17",
- "count": 107,
+ "count": 108,
  "articles": [
   {
    "id": "crawl_1r64y1p",
@@ -81,6 +81,26 @@
    "title_en": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
    "summary_en": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
    "share_id": "MN202612_1gtwva4prqy"
+  },
+  {
+   "id": "crawl_1u92yos",
+   "title": "Watch: Why is the US population growing at its lowest rate in history?",
+   "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+   "link": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T22:41:04.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97db/live/0fd216a0-fa6a-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97db/live/0fd216a0-fa6a-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Watch: Why is the US population growing at its lowest rate in history?",
+   "summary_en": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+   "share_id": "MN202612_1u92yosvjsq"
   },
   {
    "id": "crawl_1uj85we",
@@ -2162,5 +2182,5 @@
    "share_id": "MN202612_r8h7rma48g"
   }
  ],
- "updated": "2026-12-18T02:16:41.691Z"
+ "updated": "2026-12-18T08:15:43.687Z"
 }
