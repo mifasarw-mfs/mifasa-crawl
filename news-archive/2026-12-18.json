@@ -1,7 +1,50 @@
 {
  "day": "2026-12-18",
- "count": 95,
+ "count": 97,
  "articles": [
+  {
+   "id": "crawl_12m4ih1",
+   "title": "MINISANTE yahembye umubyeyi wibarutse imfura ya CHUK Masaka",
+   "summary": "Uyu mwana w’umuhungu witwa Bwiza Mundhir yavukiye muri CHUK-Masaka ku wa Kabiri, afite ibiro 2,8. Yavutse saa yine n’iminota 26 za mu gitondo, akaba yari ameze neza, kimwe na nyina witwa Nuriat, (…)",
+   "link": "https://www.kigalitoday.com/agaseke-ka-weekend/weekend-iryoshye/article/minisante-yahembye-umubyeyi-wibarutse-imfura-ya-chuk-masaka",
+   "url": "https://www.kigalitoday.com/agaseke-ka-weekend/weekend-iryoshye/article/minisante-yahembye-umubyeyi-wibarutse-imfura-ya-chuk-masaka",
+   "date": "2026-12-18T23:15:25.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Weekend Iryoshye",
+    "AKW-045",
+    "AKW-045-MAIN"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-17_at_09.07_38_1_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-17_at_09.07_38_1_.jpg",
+   "title_rw": "MINISANTE yahembye umubyeyi wibarutse imfura ya CHUK Masaka",
+   "summary_rw": "Uyu mwana w’umuhungu witwa Bwiza Mundhir yavukiye muri CHUK-Masaka ku wa Kabiri, afite ibiro 2,8. Yavutse saa yine n’iminota 26 za mu gitondo, akaba yari ameze neza, kimwe na nyina witwa Nuriat, (…)",
+   "share_id": "MN202612_12m4ih1btur"
+  },
+  {
+   "id": "crawl_127xp62",
+   "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+   "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+   "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T23:01:59.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+   "summary_en": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+   "share_id": "MN202612_127xp62qlmw"
+  },
   {
    "id": "crawl_1hasc2d",
    "title": "Rwanda Approves New Industrial, Financing and Packaging Reforms",
@@ -1942,5 +1985,5 @@
    "share_id": "MN202612_1wqw6bgp2sa"
   }
  ],
- "updated": "2026-12-18T23:05:40.653Z"
+ "updated": "2026-12-19T02:00:37.197Z"
 }
