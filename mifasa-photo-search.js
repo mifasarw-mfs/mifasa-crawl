@@ -83,8 +83,8 @@
     var url = window.MIFASA_LLM_URL, en = lang() === "en";
     if (!url) return Promise.reject(new Error("no worker"));
     var q = (en ? "Analyze this photo for a news-site search. Reply with ONLY one JSON object, no markdown: " : "Suzuma iyi foto kugira ngo dushakishe mu nkuru z'urubuga. Subiza na JSON imwe GUSA, nta markdown: ") +
-      '{"description":"' + (en ? "a thorough, organized description in English" : "ibisobanuro birambuye kandi bitondetse mu Kinyarwanda") + '","observations":["all clear, relevant visible details"],"visible_text":["all exact legible words"],"entities":[{"name":"a film, song, website, public person, place, or organization","kind":"film|music|website|public_person|place|organization","evidence":"visible_text|matching_story"}],"keywords_rw":["up to 16 Kinyarwanda terms"],"keywords_en":["up to 16 English terms"]}. ' +
-      (en ? "Describe the scene, objects, activities, colors, positions, and other clear details. Copy only legible text. Include entities only when the name is supported by visible text or a matching MIFASARW story; set evidence accordingly. Never identify someone from their face or body alone. Do not invent URLs; links will be generated as web searches." : "Sobanura ahantu, ibintu, ibikorwa, amabara, imyanya n'ibindi bigaragara neza. Andika gusa amagambo asomeka. Shyiramo ikintu kizwi gusa iyo izina ryacyo rishingiye ku nyandiko igaragara cyangwa inkuru ya MIFASARW ihuye; werekane aho warikuye. Ntuzigere uvuga umuntu ukoresheje isura cyangwa umubiri gusa. Ntuhimbe URL; links zizaba ubushakashatsi bwo kuri interineti.");
+      '{"description":"' + (en ? "a thorough, organized description in English" : "ibisobanuro birambuye kandi bitondetse mu Kinyarwanda") + '","observations":["all clear, relevant visible details"],"visible_text":["all exact legible words"],"entities":[{"name":"a film, song, website, public person, actor, place, or organization","kind":"film|music|website|public_person|actor|place|organization","evidence":"visible_text|matching_story"}],"keywords_rw":["up to 16 Kinyarwanda terms"],"keywords_en":["up to 16 English terms"]}. ' +
+      (en ? "Describe the scene, objects, activities, colors, positions, and other clear details. Copy only legible text. Include named entities only when the name is supported by visible text or a matching MIFASARW story; set evidence accordingly. Classify someone as an actor only if that occupation is also supported by the text or story. Never identify someone or infer their occupation from their face or body alone. Do not invent URLs; links will be generated as web searches." : "Sobanura ahantu, ibintu, ibikorwa, amabara, imyanya n'ibindi bigaragara neza. Andika gusa amagambo asomeka. Shyiramo amazina gusa iyo ashingiye ku nyandiko igaragara cyangwa inkuru ya MIFASARW ihuye; werekane aho wayakuye. Vuga ko umuntu ari umukinnyi wa filimi gusa iyo ibyo na byo bishyigikiwe n'inyandiko cyangwa inkuru. Ntuzigere umenya umuntu cyangwa umurimo akora ukoresheje isura cyangwa umubiri gusa. Ntuhimbe URL; links zizaba ubushakashatsi bwo kuri interineti.");
     var pre = window.MifasaPhoto ? window.MifasaPhoto.augment(q, img, en ? "en" : "rw") : Promise.resolve(q);
     return pre.then(function (q2) {
       var body = { q: q2, lang: en ? "en" : "rw", history: [], image: { mime: img.mime, data: img.data } };
@@ -128,7 +128,7 @@
   var box, run = 0;
   function row(s) { return '<a class="mfps-r" href="s/' + encodeURIComponent(s.id) + '.html">' + (s.img ? '<img src="' + esc(s.img) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : "") + "<span>" + esc(s.title) + "<small>" + esc([s.date, s.src].filter(Boolean).join(" · ")) + "</small></span></a>"; }
   function supportedEntities(st) {
-    var valid = new Set(["film", "music", "website", "public_person", "place", "organization"]);
+    var valid = new Set(["film", "music", "website", "public_person", "actor", "place", "organization"]);
     return (st.entities || []).filter(function (e) {
       if (!valid.has(e.kind)) return false;
       var name = e.name.toLowerCase();
@@ -144,7 +144,7 @@
     if (st.visibleText && st.visibleText.length) h += "<h4>" + esc(T.text) + '</h4><div class="mfps-text">' + st.visibleText.map(function (x) { return "<span>" + esc(x) + "</span>"; }).join("") + "</div>";
     var entities = supportedEntities(st);
     if (entities.length) h += "<h4>" + esc(T.entities) + '</h4><div class="mfps-links">' + entities.map(function (e) {
-      var query = e.name + " " + ({ film: "film", music: "music song", website: "official website", public_person: "public profile", place: "place", organization: "organization" }[e.kind]);
+      var query = e.name + " " + ({ film: "film", music: "music song", website: "official website", public_person: "biography career", actor: "actor filmography movies acted in", place: "place", organization: "organization" }[e.kind]);
       return '<a href="https://www.google.com/search?q=' + encodeURIComponent(query) + '" target="_blank" rel="noopener noreferrer">' + esc(T.search) + ": " + esc(e.name) + "</a>";
     }).join("") + "</div>";
     if (st.kws && st.kws.length) h += '<div class="mfps-k">' + st.kws.map(function (k) { return '<button type="button" data-k="' + esc(k) + '">' + esc(k) + "</button>"; }).join("") + "</div>";
