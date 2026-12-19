@@ -1,6 +1,6 @@
 {
  "day": "2026-12-18",
- "count": 97,
+ "count": 98,
  "articles": [
   {
    "id": "crawl_12m4ih1",
@@ -547,6 +547,27 @@
    "title_en": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
    "summary_en": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule and arrived at Friday's news conference armed with sheets of A4 paper to make his point.",
    "share_id": "MN202612_15y4jsewh70"
+  },
+  {
+   "id": "crawl_5bfqky",
+   "title": "Inkiko zakiriye imanza zirenga 6,600 z'abana bakurikiranyweho ibyaha mu myaka itanu",
+   "summary": "Urwego rw’Ubucamanza rugaragaza ko mu myaka itanu ishize, inkiko zo mu Rwanda zakiriye imanza 6.623 zirebana n’abana bakurikiranyweho ibyaha, mu gihe inzego z’ubutabera zikomeje gushishikarizwa (…)",
+   "link": "https://www.kigalitoday.com/ubutabera/imanza/article/inkiko-zakiriye-imanza-zirenga-6-600-z-abana-bakurikiranyweho-ibyaha-mu-myaka-itanu",
+   "url": "https://www.kigalitoday.com/ubutabera/imanza/article/inkiko-zakiriye-imanza-zirenga-6-600-z-abana-bakurikiranyweho-ibyaha-mu-myaka-itanu",
+   "date": "2026-12-18T16:20:00.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Imanza"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/symposium.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/symposium.jpg",
+   "title_rw": "Inkiko zakiriye imanza zirenga 6,600 z'abana bakurikiranyweho ibyaha mu myaka itanu",
+   "summary_rw": "Urwego rw’Ubucamanza rugaragaza ko mu myaka itanu ishize, inkiko zo mu Rwanda zakiriye imanza 6.623 zirebana n’abana bakurikiranyweho ibyaha, mu gihe inzego z’ubutabera zikomeje gushishikarizwa (…)",
+   "share_id": "MN202612_5bfqkyrofk"
   },
   {
    "id": "crawl_1llwz9s",
@@ -1985,5 +2006,5 @@
    "share_id": "MN202612_1wqw6bgp2sa"
   }
  ],
- "updated": "2026-12-19T02:00:37.197Z"
+ "updated": "2026-12-19T17:51:05.076Z"
 }
