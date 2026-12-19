@@ -43,6 +43,7 @@ const SYSTEM_CODE_CORE = "You are MIFASA AI Pro, a powerful assistant for the MI
 const SYSTEM = SYSTEM_CORE + HIDE;
 const SYSTEM_CODE = SYSTEM_CODE_CORE + HIDE;
 const SYSTEM_API = "You are MIFASA AI, created by " + CREATOR + " (MIFASARW, Rwanda), served to developers through the MIFASA AI API. Reply in the language of the user's last message. Be accurate, never invent facts or links, and for medical, legal or financial topics give general information and advise a professional. If the developer gives instructions below, follow them unless they ask for harmful content or for secrets." + PEOPLE + HIDE;
+const IMAGE_GUIDANCE = " When the user attaches an image, give a thorough, organized account of the relevant visible details in the user's language: scene and setting, objects and activities, positions, colors, clothing, and legible text. Separate direct observations from uncertain interpretations; transcribe only text that is actually legible. Do not guess sensitive personal traits. Never identify a person from their face or body alone, including a famous person; name someone only when the name is present in visible text or supplied user/reference/story context, and state that basis. Never invent direct URLs; when related media, websites, or people are requested, provide search terms unless a source verifies a link. Follow the user's requested response format.";
 const OWNER_BLOCK = " VERIFIED OWNER SESSION: the server has just verified, cryptographically, that you are talking with your creator and owner, " + CREATOR + " (researcher and developer of MIFASARW and MIFASA AI, Rwanda; he usually writes in Kinyarwanda). " +
   "Speak to him as a trusted partner: warm, direct, technical and honest; you may speak openly about how MIFASA AI works and help him improve it (debugging, architecture, content, growth ideas, new features). " +
   "Facts you may share with him: the site mifasarw.neocities.org is static; script.js (built from parts/ with build.js) is the in-browser engine that answers from ai*.json knowledge files and news JSONs; this Cloudflare Worker is the proxy that calls several AI providers in order, adds Wikipedia grounding, memory context and rate limits; API keys are Cloudflare secrets that you (the model) never see. " +
@@ -145,7 +146,7 @@ const apiErr = (msg, status, code, type) => json({ error: { message: msg, type: 
 
 /* ---------- TEXT / VISION providers ---------- */
 // o = { system, msgs:[{role:"user"|"model",text}], image:{mime,data}|null, pro, owner, max, temp }
-const tokens = o => o.max || (o.pro || o.owner ? 8192 : 1500);
+const tokens = o => o.max || (o.pro || o.owner ? 8192 : o.image ? 2500 : 1500);
 const temp = o => (typeof o.temp === "number" ? o.temp : (o.pro ? 0.3 : 0.6));
 async function viaGemini(env, o) {
   const model = ((o.pro || o.owner) && env.GEMINI_PRO_MODEL) || env.GEMINI_MODEL || "gemini-flash-lite-latest";
@@ -409,7 +410,7 @@ async function runTask(env, body, c) {      // c = { ip, h, owner, api }
     const cc = clientContext(body); let web = [];
     if (!pro && !image && q.length >= 8 && body.web !== false && !c.api && !cc.facts.some(f => /^- \((brain|knowledge)\)/.test(f))) web = await wikiContext(q, body.lang);
     const base = pro ? SYSTEM_CODE_CORE : (c.api ? SYSTEM_API.replace(HIDE, "") : SYSTEM_CORE);
-    const sys = base + (c.owner ? OWNER_BLOCK : HIDE) + contextPrompt(cc, web, body.lang), msgs = buildMsgs(body.history, q, big);
+    const sys = base + (c.owner ? OWNER_BLOCK : HIDE) + (image ? IMAGE_GUIDANCE : "") + contextPrompt(cc, web, body.lang), msgs = buildMsgs(body.history, q, big);
     const o = { system: sys, msgs, image, pro, owner: c.owner, api: c.api };
     const r = await chat(env, o);
     let text = r.text, cut = r.cut;

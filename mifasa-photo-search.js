@@ -2,7 +2,7 @@
    Add ONE line to index.html:   <script src="mifasa-photo-search.js?v=1" defer></script>
    WHAT IT DOES: a "📷 Shakisha n'ifoto" button under the search box. The person picks a photo, then:
      1. (instant, on the phone) the SAME photo in other MIFASARW stories is listed;
-     2. (MIFASA AI through the Worker) the photo is described and 8+8 keywords (Kinyarwanda + English) are made;
+     2. (MIFASA AI through the Worker) the photo is described, visible text is read, and related search terms are made;
      3. (on the phone) those keywords are searched in crawl-news.json -> stories with the same MEANING, best first. Keyword chips fill the normal search box.
    NAMES: never from the face. Same rules as the AI chat (MifasaPhoto.RULES): a name only from a matching story, visible text, or what the person wrote.
    The photo is shown only on the device and sent only to the same Worker that MIFASA AI already uses. */
@@ -12,8 +12,8 @@
   var $ = function (id) { return document.getElementById(id); };
   var lang = function () { var l = window.currentLang; try { l = l || localStorage.getItem("siteLang"); } catch (e) {} return l === "en" ? "en" : "rw"; };
   var TX = {
-    rw: { attach: "Shakisha n'ifoto (ohereza ifoto)", mic: "Vuga ushakishe", listen: "Umva ijwi… kanda ⏹️", think: "Biri gutekerezwa…", noVoice: "Mikoro ntiboneka kuri iki gikoresho cyangwa ntiyemewe.", nohear: "Sinumvise ijwi neza. Ongera ugerageze.", long: "Ijwi ni rirerire. Rigomba kuba munsi y'iminota 1.", limit: "Imbibi z'ubuntu zageze by'agateganyo. Ongera ugerageze nyuma.", btn: "📷 Shakisha n'ifoto", title: "Ishakisha ry'ifoto", look: "MIFASA AI iri gusuzuma ifoto…", same: "Ifoto imwe mu nkuru", rel: "Inkuru zihuje n'ifoto", none: "Nta nkuru ihuye ibonetse. Gerageza ifoto indi cyangwa wandike ijambo mu mwanya wo gushakisha.", kw: "Gushakisha uko: ", err: "MIFASA AI ntiyashoboye gusuzuma iyi foto ubu; ibisubizo by'ifoto imwe gusa nibyo bigaragara.", bad: "Iyi dosiye si ifoto.", close: "Funga", desc: "Ibyo MIFASA AI ibona", note: "Ifoto yawe ntibikwa. Amazina avugwa gusa iyo ava mu nkuru cyangwa mu nyandiko iri ku ifoto.", pq: "Suzuma iyi foto kugira ngo dushakishe inkuru zijyanye na yo." },
-    en: { attach: "Search by photo (send a picture)", mic: "Speak to search", listen: "Listening… tap ⏹️", think: "Thinking…", noVoice: "No microphone on this device, or it was not allowed.", nohear: "I could not hear anything. Please try again.", long: "Recording is too long. Keep it under 1 minute.", limit: "The free limit has been reached for now. Try again later.", btn: "📷 Search by photo", title: "Photo search", look: "MIFASA AI is looking at the photo…", same: "Same photo in stories", rel: "Stories related to the photo", none: "No matching story found. Try another photo, or type a word in the search box.", kw: "Search for: ", err: "MIFASA AI could not look at this photo right now; only same-photo results are shown.", bad: "This file is not a photo.", close: "Close", desc: "What MIFASA AI sees", note: "Your photo is not stored. Names are given only when they come from a story or visible text.", pq: "Look at this photo so we can search for related stories." }
+    rw: { attach: "Shakisha n'ifoto (ohereza ifoto)", mic: "Vuga ushakishe", listen: "Umva ijwi… kanda ⏹️", think: "Biri gutekerezwa…", noVoice: "Mikoro ntiboneka kuri iki gikoresho cyangwa ntiyemewe.", nohear: "Sinumvise ijwi neza. Ongera ugerageze.", long: "Ijwi ni rirerire. Rigomba kuba munsi y'iminota 1.", limit: "Imbibi z'ubuntu zageze by'agateganyo. Ongera ugerageze nyuma.", btn: "📷 Shakisha n'ifoto", title: "Ishakisha ry'ifoto", look: "MIFASA AI iri gusuzuma ifoto…", same: "Ifoto imwe mu nkuru", rel: "Inkuru zihuje n'ifoto", none: "Nta nkuru ihuye ibonetse. Gerageza ifoto indi cyangwa wandike ijambo mu mwanya wo gushakisha.", kw: "Gushakisha uko: ", err: "MIFASA AI ntiyashoboye gusuzuma iyi foto ubu; ibisubizo by'ifoto imwe gusa nibyo bigaragara.", bad: "Iyi dosiye si ifoto.", close: "Funga", desc: "Ibyo MIFASA AI ibona", details: "Ibisobanuro birambuye", text: "Inyandiko igaragara", entities: "Shakisha ibyagaragaye mu nyandiko cyangwa mu nkuru", search: "Shakisha kuri Google", note: "Ifoto yawe ntibikwa. Amazina y'abantu atangwa gusa iyo ashingiye ku nyandiko igaragara cyangwa ku nkuru ihuye, si ku maso gusa.", pq: "Suzuma iyi foto kugira ngo dushakishe inkuru zijyanye na yo." },
+    en: { attach: "Search by photo (send a picture)", mic: "Speak to search", listen: "Listening… tap ⏹️", think: "Thinking…", noVoice: "No microphone on this device, or it was not allowed.", nohear: "I could not hear anything. Please try again.", long: "Recording is too long. Keep it under 1 minute.", limit: "The free limit has been reached for now. Try again later.", btn: "📷 Search by photo", title: "Photo search", look: "MIFASA AI is looking at the photo…", same: "Same photo in stories", rel: "Stories related to the photo", none: "No matching story found. Try another photo, or type a word in the search box.", kw: "Search for: ", err: "MIFASA AI could not look at this photo right now; only same-photo results are shown.", bad: "This file is not a photo.", close: "Close", desc: "What MIFASA AI sees", details: "More visible details", text: "Visible text", entities: "Search names supported by visible text or matching stories", search: "Search Google", note: "Your photo is not stored. People are named only when supported by visible text or a matching story, never from their face alone.", pq: "Look at this photo so we can search for related stories." }
   };
   var t = function () { return TX[lang()]; };
   var esc = function (s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); };
@@ -82,9 +82,9 @@
   function askAI(img) {
     var url = window.MIFASA_LLM_URL, en = lang() === "en";
     if (!url) return Promise.reject(new Error("no worker"));
-    var q = (en ? "Look at this photo for a news-site search. Reply with ONLY one JSON object, no markdown: " : "Suzuma iyi foto kugira ngo dushakishe mu nkuru z'urubuga. Subiza na JSON imwe GUSA, nta markdown: ") +
-      '{"description":"' + (en ? "1-2 sentences in English" : "interuro 1-2 mu Kinyarwanda") + '","keywords_rw":["up to 8 Kinyarwanda words"],"keywords_en":["up to 8 English words"]}. ' +
-      (en ? "Keywords = places, events, objects, organisations, countries/flags, the topic, visible text. Add a person's name only if the naming rules below allow it." : "Amagambo = ahantu, ibikorwa, ibintu, ibigo, ibihugu/amabendera, insanganyamatsiko, inyandiko igaragara. Ongeraho izina ry'umuntu gusa iyo amategeko y'amazina hepfo abyemera.");
+    var q = (en ? "Analyze this photo for a news-site search. Reply with ONLY one JSON object, no markdown: " : "Suzuma iyi foto kugira ngo dushakishe mu nkuru z'urubuga. Subiza na JSON imwe GUSA, nta markdown: ") +
+      '{"description":"' + (en ? "a thorough, organized description in English" : "ibisobanuro birambuye kandi bitondetse mu Kinyarwanda") + '","observations":["all clear, relevant visible details"],"visible_text":["all exact legible words"],"entities":[{"name":"a film, song, website, public person, place, or organization","kind":"film|music|website|public_person|place|organization","evidence":"visible_text|matching_story"}],"keywords_rw":["up to 16 Kinyarwanda terms"],"keywords_en":["up to 16 English terms"]}. ' +
+      (en ? "Describe the scene, objects, activities, colors, positions, and other clear details. Copy only legible text. Include entities only when the name is supported by visible text or a matching MIFASARW story; set evidence accordingly. Never identify someone from their face or body alone. Do not invent URLs; links will be generated as web searches." : "Sobanura ahantu, ibintu, ibikorwa, amabara, imyanya n'ibindi bigaragara neza. Andika gusa amagambo asomeka. Shyiramo ikintu kizwi gusa iyo izina ryacyo rishingiye ku nyandiko igaragara cyangwa inkuru ya MIFASARW ihuye; werekane aho warikuye. Ntuzigere uvuga umuntu ukoresheje isura cyangwa umubiri gusa. Ntuhimbe URL; links zizaba ubushakashatsi bwo kuri interineti.");
     var pre = window.MifasaPhoto ? window.MifasaPhoto.augment(q, img, en ? "en" : "rw") : Promise.resolve(q);
     return pre.then(function (q2) {
       var body = { q: q2, lang: en ? "en" : "rw", history: [], image: { mime: img.mime, data: img.data } };
@@ -99,8 +99,16 @@
   function parse(txt) {
     var j = null, m = /\{[\s\S]*\}/.exec(txt);
     if (m) { try { j = JSON.parse(m[0]); } catch (e) { j = null; } }
-    var arr = function (v) { return Array.isArray(v) ? v.map(function (x) { return plain(x); }).filter(Boolean).slice(0, 10) : []; };
-    if (j) return { desc: plain(j.description), kws: arr(j.keywords_rw).concat(arr(j.keywords_en)) };
+    var arr = function (v) { return Array.isArray(v) ? v.map(function (x) { return plain(x); }).filter(Boolean) : []; };
+    if (j) return {
+      desc: plain(j.description),
+      observations: arr(j.observations),
+      visibleText: arr(j.visible_text),
+      entities: Array.isArray(j.entities) ? j.entities.map(function (x) {
+        return x && typeof x === "object" ? { name: plain(x.name), kind: String(x.kind || ""), evidence: String(x.evidence || "") } : null;
+      }).filter(function (x) { return x && x.name; }) : [],
+      kws: arr(j.keywords_rw).concat(arr(j.keywords_en))
+    };
     var p = plain(txt); return { desc: p.slice(0, 300), kws: tok(p).slice(0, 12) };    // the AI did not give JSON: use its words
   }
 
@@ -115,13 +123,31 @@
     ".mfps-k{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.mfps-k button{border:1px solid var(--line,#ddd);background:transparent;color:inherit;border-radius:99px;padding:4px 10px;font:13px Poppins,sans-serif;cursor:pointer}" +
     ".mfps-r{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line,#eee);text-decoration:none;color:inherit}.mfps-r:first-of-type{border-top:0}" +
     ".mfps-r img{width:72px;height:54px;object-fit:cover;border-radius:8px;flex:none;background:#ddd}.mfps-r span{font-weight:600;font-size:14px}.mfps-r small{display:block;opacity:.7;font-weight:400}" +
-    ".mfps-n{margin-top:10px;font-size:12px;opacity:.65}";
+    ".mfps-list{margin:4px 0 0;padding-left:22px}.mfps-list li{margin:3px 0}.mfps-text{display:flex;flex-wrap:wrap;gap:6px}.mfps-text span{padding:3px 8px;border-radius:8px;background:var(--paper2,rgba(0,0,0,.06))}" +
+    ".mfps-links{display:flex;flex-wrap:wrap;gap:8px}.mfps-links a{color:var(--red,#c62828);text-decoration:underline}.mfps-n{margin-top:10px;font-size:12px;opacity:.65}";
   var box, run = 0;
   function row(s) { return '<a class="mfps-r" href="s/' + encodeURIComponent(s.id) + '.html">' + (s.img ? '<img src="' + esc(s.img) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : "") + "<span>" + esc(s.title) + "<small>" + esc([s.date, s.src].filter(Boolean).join(" · ")) + "</small></span></a>"; }
-  function draw(st) {   // st = { thumb, status, desc, kws, same:[story], rel:[story]|null }
+  function supportedEntities(st) {
+    var valid = new Set(["film", "music", "website", "public_person", "place", "organization"]);
+    return (st.entities || []).filter(function (e) {
+      if (!valid.has(e.kind)) return false;
+      var name = e.name.toLowerCase();
+      if (e.evidence === "visible_text") return (st.visibleText || []).some(function (x) { return x.toLowerCase().indexOf(name) !== -1; });
+      if (e.evidence === "matching_story") return (st.same || []).some(function (x) { return String(x.title || "").toLowerCase().indexOf(name) !== -1; });
+      return false;
+    });
+  }
+  function draw(st) {   // st = { thumb, status, desc, observations, visibleText, entities, kws, same:[story], rel:[story]|null }
     var T = t(), h = '<div class="mfps-h">' + (st.thumb ? '<img src="' + esc(st.thumb) + '" alt="">' : "") + "<div><b>" + esc(T.title) + "</b>" +
       (st.desc ? "<div>" + esc(st.desc) + "</div>" : '<div class="mfps-st">' + esc(st.status || "") + "</div>") + '</div><button class="mfps-x" type="button" aria-label="' + esc(T.close) + '">×</button></div>';
-    if (st.kws && st.kws.length) h += '<div class="mfps-k">' + st.kws.slice(0, 10).map(function (k) { return '<button type="button" data-k="' + esc(k) + '">' + esc(k) + "</button>"; }).join("") + "</div>";
+    if (st.observations && st.observations.length) h += "<h4>" + esc(T.details) + '</h4><ul class="mfps-list">' + st.observations.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+    if (st.visibleText && st.visibleText.length) h += "<h4>" + esc(T.text) + '</h4><div class="mfps-text">' + st.visibleText.map(function (x) { return "<span>" + esc(x) + "</span>"; }).join("") + "</div>";
+    var entities = supportedEntities(st);
+    if (entities.length) h += "<h4>" + esc(T.entities) + '</h4><div class="mfps-links">' + entities.map(function (e) {
+      var query = e.name + " " + ({ film: "film", music: "music song", website: "official website", public_person: "public profile", place: "place", organization: "organization" }[e.kind]);
+      return '<a href="https://www.google.com/search?q=' + encodeURIComponent(query) + '" target="_blank" rel="noopener noreferrer">' + esc(T.search) + ": " + esc(e.name) + "</a>";
+    }).join("") + "</div>";
+    if (st.kws && st.kws.length) h += '<div class="mfps-k">' + st.kws.map(function (k) { return '<button type="button" data-k="' + esc(k) + '">' + esc(k) + "</button>"; }).join("") + "</div>";
     if (st.same && st.same.length) h += "<h4>🟰 " + esc(T.same) + "</h4>" + st.same.map(row).join("");
     if (st.rel && st.rel.length) h += "<h4>🔎 " + esc(T.rel) + "</h4>" + st.rel.map(row).join("");
     if (st.rel && !st.rel.length && !(st.same && st.same.length)) h += '<div class="mfps-st" style="margin-top:10px">' + esc(T.none) + "</div>";
@@ -145,7 +171,7 @@
         st.same = f.map(function (x) { skip[x.it[0]] = 1; return { id: x.it[0], title: x.it[2], date: String(x.it[3] || "").slice(0, 10), src: x.it[4], img: "" }; });
         if (my === run) draw(st);
       });
-      var ai = askAI(img).then(function (r) { st.desc = r.desc; st.kws = r.kws; }, function () { st.error = 1; });
+      var ai = askAI(img).then(function (r) { st.desc = r.desc; st.observations = r.observations; st.visibleText = r.visibleText; st.entities = r.entities; st.kws = r.kws; }, function () { st.error = 1; });
       return Promise.all([same, ai, stories()]).then(function (all) {
         if (my !== run) return;
         var db = all[2];
