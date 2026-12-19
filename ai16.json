@@ -13124,6 +13124,30 @@
    ],
    "auto": true,
    "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_3284f66d_q",
+   "label_rw": "Ijisho ry'Umuntu n'Ubushobozi bwo Kubona",
+   "label_en": "The Human Eye and Vision",
+   "patterns_en": [
+    "What enables humans to see?",
+    "How does the human eye work?",
+    "What role does the brain play in vision?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma dushobora kubona?",
+    "Ijisho ry'umuntu rikora rite?",
+    "Ni uruhe rugero rw'uruhare rw'ubwonko mu kureba?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ijisho ry'umuntu ni urwego rw'umubiri rufasha kureba. Rifata umucyo uva ku bintu bigafatwa n'urusoro rw'inyuma. Ubwonko buhita buhindura uwo mucyo mu ishusho y'ibyo tubona. Ibi bifasha abantu kuyobora ubuzima bwabo bwa buri munsi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The human eye is an organ that enables vision. It captures light reflected from objects and focuses it onto the retina at the back. The brain then processes this light into the images we perceive, helping people navigate their daily lives.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
   }
  ],
  "knowledge": [
@@ -23954,6 +23978,26 @@
    ],
    "auto": true,
    "taught": "2026-12-18"
+  },
+  {
+   "id": "ai16_3284f66d",
+   "category": "science",
+   "title_rw": "Ijisho ry'Umuntu n'Ubushobozi bwo Kubona",
+   "title_en": "The Human Eye and Vision",
+   "summary_rw": "Ijisho ry'umuntu ni urwego rw'umubiri rufasha kureba. Rifata umucyo uva ku bintu bigafatwa n'urusoro rw'inyuma. Ubwonko buhita buhindura uwo mucyo mu ishusho y'ibyo tubona. Ibi bifasha abantu kuyobora ubuzima bwabo bwa buri munsi.",
+   "summary_en": "The human eye is an organ that enables vision. It captures light reflected from objects and focuses it onto the retina at the back. The brain then processes this light into the images we perceive, helping people navigate their daily lives.",
+   "keywords": [
+    "ijisho",
+    "eye",
+    "ubushobozi bwo kubona",
+    "vision",
+    "umucyo",
+    "light",
+    "ubwonko",
+    "brain"
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
   }
  ]
 }
