@@ -13220,6 +13220,54 @@
    ],
    "auto": true,
    "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_f5694ed8_q",
+   "label_rw": "Ubumenyi bw'itangazamakuru",
+   "label_en": "Media literacy and fact-checking",
+   "patterns_en": [
+    "What is media literacy?",
+    "How can we check fake news?",
+    "Why is fact-checking important?"
+   ],
+   "patterns_rw": [
+    "Ubumenyi bw'itangazamakuru ni iki?",
+    "Twagenzura dute amakuru y'ibinyoma?",
+    "Kuki kugenzura amakuru bikomeye?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubumenyi bw'itangazamakuru bufasha abaturage gusobanukirwa no kugenzura amakuru bahawe. Kugenzura amakuru bifasha mu kurwanya ibihuha n'amakuru y'ibinyoma ku mbuga nkoranyambaga n'ahandi hose.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Media literacy helps citizens understand and evaluate the information they receive. Fact-checking helps combat rumors and fake information on social media and other platforms.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_c1e9f054_q",
+   "label_rw": "Inshamake y'ibitekerezo ku ngufu zishobora kuvugururwa",
+   "label_en": "Introduction to renewable energy concepts",
+   "patterns_en": [
+    "Where does renewable energy come from?",
+    "What are the benefits of solar energy?",
+    "Why is renewable energy good for the environment?"
+   ],
+   "patterns_rw": [
+    "Ingufu zishobora kuvugururwa zikomoka he?",
+    "Ni izihe nyungu z'ingufu z'izuba?",
+    "Kuki ingufu zishobora kuvugururwa ari nziza ku bidukikije?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ingufu zishobora kuvugururwa zikomoka ku masoko kamere yisubiramo nk'izuba n'umuyaga. Zifasha kugabanya ihumana ry'ikirere ugereranyije n'ibicanwa bikomoka kuri peteroli.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Renewable energy comes from natural sources that replenish themselves, such as sun and wind. They generally help reduce air pollution compared to fossil fuels.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
   }
  ],
  "knowledge": [
@@ -24125,6 +24173,46 @@
     "umuco",
     "culture",
     "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_f5694ed8",
+   "category": "education",
+   "title_rw": "Ubumenyi bw'itangazamakuru",
+   "title_en": "Media literacy and fact-checking",
+   "summary_rw": "Ubumenyi bw'itangazamakuru bufasha abaturage gusobanukirwa no kugenzura amakuru bahawe. Kugenzura amakuru bifasha mu kurwanya ibihuha n'amakuru y'ibinyoma ku mbuga nkoranyambaga n'ahandi hose.",
+   "summary_en": "Media literacy helps citizens understand and evaluate the information they receive. Fact-checking helps combat rumors and fake information on social media and other platforms.",
+   "keywords": [
+    "amakuru",
+    "ubumenyi",
+    "itangazamakuru",
+    "ibihuha",
+    "media",
+    "literacy",
+    "information",
+    "fact-checking"
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_c1e9f054",
+   "category": "education",
+   "title_rw": "Inshamake y'ibitekerezo ku ngufu zishobora kuvugururwa",
+   "title_en": "Introduction to renewable energy concepts",
+   "summary_rw": "Ingufu zishobora kuvugururwa zikomoka ku masoko kamere yisubiramo nk'izuba n'umuyaga. Zifasha kugabanya ihumana ry'ikirere ugereranyije n'ibicanwa bikomoka kuri peteroli.",
+   "summary_en": "Renewable energy comes from natural sources that replenish themselves, such as sun and wind. They generally help reduce air pollution compared to fossil fuels.",
+   "keywords": [
+    "ingufu",
+    "izuba",
+    "umuyaga",
+    "kurengera ibidukikije",
+    "energy",
+    "solar",
+    "wind",
+    "environment"
    ],
    "auto": true,
    "taught": "2026-12-19"
