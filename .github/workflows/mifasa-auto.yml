@@ -38,6 +38,8 @@ jobs:
 
       - name: 4a. Tests that BLOCK the deploy (offline, no network)
         run: |
+          node test-hub-articles.js
+          node test-worker.mjs
           node test-learn-daily.js
           if [ -f test-site-learned.js ]; then
             node test-site-learned.js | tee /tmp/site.txt

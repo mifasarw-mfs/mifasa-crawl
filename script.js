@@ -6043,6 +6043,8 @@ async function mifasaAskAsync(message, limit) {
     } catch (e) { /* fall through to the normal answer */ }
   }
   const r = mifasaAskApi(raw, limit);
+  const articleAnswer = await mifasaHubAnswer(raw);
+  if (articleAnswer) return articleAnswer;
   const noAnswer = r && !r.html && (!r.items || !r.items.length);
   const weak = r && r.html && /(nta makuru ndabona|nta bisubizo|couldn't find|no results)/i.test(r.html) && (!r.items || !r.items.length);
   if ((noAnswer || weak || mifasaKbFresh(raw)) && raw.length >= 6 && (typeof MIFASA_SAFETY_RE === "undefined" || !MIFASA_SAFETY_RE.test(raw))) {
@@ -7027,7 +7029,7 @@ function mifasaLlmCount() {
 }
 
 /* Ubumenyi bwa MIFASA (ai.json, knowledge, amakuru ya crawl) bwoherezwa kuri LLM kugira ngo isubize ishingiye kuri byo. */
-function mifasaLlmContext(raw) {
+function mifasaLlmContext(raw, article) {
   const out = [];
   try {
     const sc = brainScoreAll(raw);                                   // intent yegeranye cyane muri ai*.json
@@ -7054,7 +7056,14 @@ function mifasaLlmContext(raw) {
     if (coach) out.unshift({ src: "style", text: coach });
   } catch (e) {}
   if (nm) out.unshift({ src: "user", text: "The user's name is " + nm + ". You may use it naturally now and then; do not overuse it." });
-  return out.slice(0, 7);
+  const news = article && article.text ? {
+    src: "news_full",
+    text: ["Title: " + String(article.title || ""), "Source: " + String(article.source || ""), "URL: " + String(article.url || ""), "Full article text:", String(article.text).slice(0, 5000)].join("\n")
+  } : null;
+  if (!news) return out.slice(0, 7);
+  const personal = out.filter(x => /^(user|user_memory|style)$/.test(x.src));
+  const facts = out.filter(x => !/^(user|user_memory|style)$/.test(x.src));
+  return [...personal, news, ...facts].slice(0, 8);
 }
 
 async function mifasaLlmAnswer(raw, opt) {          // opt.web = "search": force a live web search on the server
@@ -7063,7 +7072,7 @@ async function mifasaLlmAnswer(raw, opt) {          // opt.web = "search": force
   const en = (detectQueryLang(raw) || currentLang) === "en";
   MIFASA_LLM.busy = true;
   const prevQ = (() => { for (let i = MIFASA_CONV.turns.length - 1; i >= 0; i--) if (MIFASA_CONV.turns[i].r === "u") return MIFASA_CONV.turns[i].t; return ""; })();
-  const ctx = mifasaLlmContext(prevQ && mifasaConvIsFollowUp(raw) ? prevQ + " " + raw : raw);      // a follow-up is searched together with the question before it
+  const ctx = mifasaLlmContext(prevQ && mifasaConvIsFollowUp(raw) ? prevQ + " " + raw : raw, opt && opt.article);      // a follow-up is searched together with the question before it
   try {
     const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
     const res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal,
@@ -7085,8 +7094,18 @@ async function mifasaLlmAnswer(raw, opt) {          // opt.web = "search": force
     if (d.taught) note = "";                    // taught by the owner: it is MIFASA's own knowledge, no "external AI" warning
     else if (d.kb && !d.web) note = en ? "\n\n_📚 Based on MIFASA's knowledge base, completed by a free external AI. Double-check important facts._" : "\n\n_📚 Gishingiye ku bubiko bw'ubumenyi bwa MIFASA, cyongerwaho na AI y'ubuntu. Genzura ibyingenzi._";
     else if (d.web) note = en ? "\n\n_🌐 Based on a live web search plus MIFASA's knowledge. Check the sources; they may be wrong or out of date._" : "\n\n_🌐 Gishingiye ku byashakishijwe kuri murandasi hamwe n'ubumenyi bwa MIFASA. Genzura aho byavuye; bishobora kuba bitari byo cyangwa bishaje._";
+    if (opt && opt.article && !d.taught) note += en
+      ? "\n\n_The selected public article text was also sent to the external AI to answer this request._"
+      : "\n\n_Inyandiko y'iyi nkuru rusange nayo yoherejwe kuri AI yo hanze kugira ngo isubize iki kibazo._";
+    const sources = Array.isArray(d.sources) ? d.sources.slice(0, 3).map(x => ({
+      title: String(x && x.title || "").slice(0, 60), url: safeHref(x && x.url || "", "")
+    })).filter(x => x.url && x.url !== "#") : [];
+    if (opt && opt.article) {
+      const href = safeHref(opt.article.url, "");
+      if (href && href !== "#" && !sources.some(x => x.url === href)) sources.unshift({ title: opt.article.title || "Article", url: href });
+    }
     mifasaSpellFixes = [];      // the external AI saw the raw question: no "I fixed a typo" note from the local spell-checker
-    return { items: [], corrected: "", html: mifasaAnswerBox("🤖 **MIFASA AI**\n\n" + d.text + (Array.isArray(d.sources) && d.sources.length ? "\n\n📚 " + (en ? "Sources: " : "Aho byavuye: ") + d.sources.slice(0, 3).map(x => String(x.title || "").slice(0, 60) + " (" + String(x.url || "") + ")").join("; ") : "") + note), llm: true };
+    return { items: [], corrected: "", html: mifasaAnswerBox("🤖 **MIFASA AI**\n\n" + d.text + (sources.length ? "\n\n📚 " + (en ? "Sources: " : "Aho byavuye: ") + sources.slice(0, 3).map(x => `[${String(x.title || "").slice(0, 60)}](${String(x.url || "")})`).join("; ") : "") + note), llm: true };
   } catch (e) { return null; }
   finally { MIFASA_LLM.busy = false; }
 }
@@ -7443,11 +7462,90 @@ async function mifasaHubFull(a) {
   try {
     const day = String((a && (a.date || a.publish)) || "").slice(0, 10);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || !a.share_id) return "";
-    const j = await mifasaHubJSON("news-full/" + day + ".json", 15000), it = j && j.items && j.items[a.share_id];
+    let j = MIFASA_HUB_FULL_CACHE.get(day);
+    if (!j || Date.now() - j.time > 15 * 60 * 1000) {
+      const data = await mifasaHubJSON("news-full/" + day + ".json", 15000);
+      if (!data) return "";
+      j = { time: Date.now(), data };
+      if (MIFASA_HUB_FULL_CACHE.size > 20) MIFASA_HUB_FULL_CACHE.delete(MIFASA_HUB_FULL_CACHE.keys().next().value);
+      MIFASA_HUB_FULL_CACHE.set(day, j);
+    }
+    const it = j.data && j.data.items && j.data.items[a.share_id];
     return (it && it.t) || "";
   } catch (e) { return ""; }
 }
+const MIFASA_HUB_FULL_CACHE = new Map();
+
+const MIFASA_ARTICLE_SUMMARY_RE = /\b(?:summari[sz](?:e|es|ed|ing|ation)?|summary|overview|incamake|muri make|vuga muri make|mbwira muri make)\b/i;
+const MIFASA_ARTICLE_QUESTION_RE = /[?]|\b(?:who|what|when|where|why|how|which|according to|ninde|ese|iki|ryari|hehe|kuki|gute|angahe|watangaje|ivuga iki)\b/i;
+function mifasaArticleIntent(raw) {
+  const q = String(raw || "").trim();
+  if (MIFASA_ARTICLE_SUMMARY_RE.test(q)) return "summary";
+  if (/\b(?:this|that|the)\s+(?:article|story)\b|\b(?:iyi|iyo)\s+(?:nkuru|article)\b|\b(?:inkuru|amakuru)\s+(?:ivuga|ivugiye|yavuze)\b/i.test(q)) return "summary";
+  return MIFASA_ARTICLE_QUESTION_RE.test(q) ? "answer" : "";
+}
+function mifasaArticleSentences(text) {
+  return String(text || "").replace(/\r/g, "").split(/\n+/).flatMap(p => p.match(/[^.!?]+[.!?]?/g) || [])
+    .map(s => s.replace(/\s+/g, " ").trim()).filter(s => s.length >= 35);
+}
+function mifasaArticleSummary(text) {
+  const out = []; let size = 0;
+  for (const sentence of mifasaArticleSentences(text)) {
+    if (out.length >= 4) break;
+    if (size + sentence.length > 900) {
+      if (!out.length && size < 800) out.push(sentence.slice(0, 900).replace(/\s+\S*$/, "") + "…");
+      break;
+    }
+    out.push(sentence); size += sentence.length;
+  }
+  return out;
+}
+function mifasaArticleEvidence(query, text) {
+  const terms = [...new Set(tokenize(query).filter(w => w.length > 2 && !MIFASA_STOP_WORDS.has(w)))];
+  const minMatches = terms.length > 3 ? 2 : 1;
+  return mifasaArticleSentences(text).map((text, i) => {
+    const words = new Set(tokenize(text));
+    return { text, i, score: terms.reduce((n, term) => n + (words.has(term) ? 1 : 0), 0) };
+  }).filter(x => x.score >= minMatches).sort((a, b) => b.score - a.score || a.i - b.i).slice(0, 2).sort((a, b) => a.i - b.i).map(x => x.text);
+}
+async function mifasaHubAnswer(raw) {
+  const intent = mifasaArticleIntent(raw);
+  if (!intent || !mifasaHubBase()) return null;
+  const findArticle = () => {
+    const search = mifasaSearch(raw, 10);
+    if (intent === "answer" && search.nEff < 2) return null;
+    return search.hits.find(h => h && h.article && h.article._external && !h.article.video &&
+      h.cov >= (intent === "summary" ? 0.55 : 0.65) && h.article.share_id) || null;
+  };
+  let hit = findArticle();
+  if (!hit && !MIFASA_HUB.all.length && MIFASA_HUB.ok !== false) {
+    await mifasaHubLoad(3);
+    hit = findArticle();
+  } else if (!hit && MIFASA_HUB.loaded.size < MIFASA_HUB.all.length) {
+    await mifasaHubLoad(3);
+    hit = findArticle();
+  }
+  if (!hit) return null;
+  const article = hit.article, text = await mifasaHubFull(article);
+  if (!text) return null;
+  const articleInfo = { mode: intent, title: getTitle(article), source: article.source || "", url: article.link || article.url || "", text };
+  const remote = await mifasaLlmAnswer(raw, { article: articleInfo });
+  if (remote) return { ...remote, articleGrounded: true, article };
+
+  const en = (detectQueryLang(raw) || currentLang) === "en";
+  const selected = intent === "summary" ? mifasaArticleSummary(text) : mifasaArticleEvidence(raw, text);
+  const link = safeHref(articleInfo.url, "");
+  const source = link && link !== "#" ? "\n\n📚 " + (en ? "Source: " : "Inkomoko: ") + mifasaLinkMd(articleInfo.title, link) : "";
+  const body = selected.length
+    ? selected.join("\n\n")
+    : (en ? "I found the article, but it does not state this detail clearly." : "Nabonye inkuru, ariko ntiyatanze neza igisubizo cy'iki kibazo.");
+  const intro = intent === "summary"
+    ? (en ? "📄 **Summary from the full article**" : "📄 **Incamake ishingiye ku nkuru yose**")
+    : (en ? "🔎 **What the article says**" : "🔎 **Ibyo inkuru ivuga**");
+  return { items: [article], corrected: "", html: mifasaAnswerBox("🤖 **MIFASA AI**\n\n" + intro + "\n\n**" + mifasaCleanLabel(articleInfo.title) + "**\n\n" + body + source), articleGrounded: true, article };
+}
 MifasaAI.hubFull = mifasaHubFull;
+MifasaAI.hubAnswer = mifasaHubAnswer;
 MifasaAI.hubLoad = mifasaHubLoad;
 MifasaAI.hubMore = mifasaHubMore;
 MifasaAI.hubStatus = () => ({ base: mifasaHubBase(), ok: MIFASA_HUB.ok, days: MIFASA_HUB.all.length, loaded: MIFASA_HUB.loaded.size });
