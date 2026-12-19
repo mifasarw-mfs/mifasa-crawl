@@ -51,6 +51,19 @@ function safeUrl(u, base) {
   if (!String(u || "").trim()) return "";
   try { const x = new URL(String(u || "").trim(), base); return /^https?:$/.test(x.protocol) ? x.href : ""; } catch (e) { return ""; }
 }
+function linkKey(link) {
+  try {
+    const u = new URL(String(link || ""));
+    u.hash = "";
+    u.hostname = u.hostname.replace(/^www\./i, "");
+    for (const key of [...u.searchParams.keys()]) {
+      if (/^(utm_.+|fbclid|gclid|dclid|mc_cid|mc_eid|igshid|ref_src|ref_url|_ga)$/i.test(key)) u.searchParams.delete(key);
+    }
+    u.searchParams.sort();
+    if (u.pathname.length > 1) u.pathname = u.pathname.replace(/\/+$/, "");
+    return u.href;
+  } catch (e) { return String(link || ""); }
+}
 function monthOf(date) { const d = new Date(String(date || "")); return isNaN(d) ? new Date().toISOString().slice(0, 7) : d.toISOString().slice(0, 7); }
 function dayOf(date) { const d = new Date(String(date || "")); return isNaN(d) ? new Date().toISOString().slice(0, 10) : d.toISOString().slice(0, 10); }
 function permanentId(a) { const k = String(a.link || a.url || a.title || ""); return "MN" + monthOf(a.date).replace("-", "") + "_" + hash(k) + hash("~" + k).slice(-4); }   // same story = same id, forever
@@ -165,7 +178,7 @@ function parseArticle(html, url, feed) {               // accepts only real stor
 }
 async function crawlSite(feed, known) {
   const html = await fetchText(feed.url);
-  const links = extractLinks(html, feed.url, feed).filter(u => !known.has(u)).slice(0, feed.max || 10);      // stories we already have are not fetched again
+  const links = extractLinks(html, feed.url, feed).filter(u => !known.has(linkKey(u))).slice(0, feed.max || 10);      // stories we already have are not fetched again
   const items = [];
   for (const u of links) {
     try {
@@ -284,8 +297,8 @@ function merge(oldItems, fresh) {
   const map = new Map();
   [...oldItems, ...fresh].forEach(a => {
     if (!a || !a.link) return;
-    const before = map.get(a.link);
-    map.set(a.link, { ...(before || {}), ...a, ...(before && before.date ? { date: before.date } : {}), ...(before && before.share_id ? { share_id: before.share_id } : {}) });   // first-seen date and first id stay
+    const key = linkKey(a.link), before = map.get(key);
+    map.set(key, { ...(before || {}), ...a, ...(before ? { link: before.link } : {}), ...(before && before.date ? { date: before.date } : {}), ...(before && before.share_id ? { share_id: before.share_id } : {}) });   // first-seen link, date and id stay
   });
   const cutoff = Date.now() - CFG.keepDays * 864e5;
   return [...map.values()]
@@ -397,7 +410,7 @@ async function main() {
   const testOnly = args.includes("--test"), dry = args.includes("--dry");
   let old = [];
   try { const j = JSON.parse(fs.readFileSync(OUT_FILE, "utf8")); old = Array.isArray(j) ? j : (j.articles || j.items || []); } catch (e) {}
-  const known = new Set(old.map(a => a.link));
+  const known = new Set(old.map(a => linkKey(a.link)));
   const fresh = []; let ok = 0, bad = 0;
   console.log(`mode: ${mode}, ${feeds.length} sources`);
   for (const f0 of feeds) {
@@ -468,6 +481,8 @@ function selftest() {
     ["atom: escaped html stripped", b[0].summary === "Sum x"],
     ["article: rw fields + id", art.title_rw === "Amatora & byinshi" && art.id.startsWith("crawl_")],
     ["merge: dedupe by link, newest first", merge([{ link: "x", date: "2026-11-01", title: "old" }], [{ link: "x", date: "2026-11-02", title: "new" }, { link: "y", date: "2026-11-03" }]).map(z => z.link).join() === "y,x"],
+    ["merge: tracking params, www, slash and fragment do not duplicate a story", (() => { const old = { link: "https://www.example.rw/news/story/?utm_source=feed#top", date: "2026-11-01", share_id: "stable" }; const result = merge([old], [{ link: "https://example.rw/news/story?fbclid=abc", date: "2026-11-02", title: "Updated" }]); return result.length === 1 && result[0].link === old.link && result[0].date === old.date && result[0].share_id === old.share_id && result[0].title === "Updated"; })()],
+    ["link key: tracking parameters removed but content parameters retained", linkKey("https://www.example.rw/story?id=12&utm_source=rss#comments") === "https://example.rw/story?id=12"],
     ["image: media:content", parseFeed('<rss><channel><item><title>T</title><link>https://ex.rw/1</link><media:content url="http://cdn.ex.rw/p.jpg?w=600&amp;h=1" medium="image"/></item></channel></rss>', { url: "https://ex.rw/f" })[0].image === "https://cdn.ex.rw/p.jpg?w=600&h=1"],
     ["image: enclosure", parseFeed('<rss><channel><item><title>T</title><link>https://ex.rw/2</link><enclosure url="https://cdn.ex.rw/e.png" type="image/png" length="1"/></item></channel></rss>', { url: "https://ex.rw/f" })[0].image === "https://cdn.ex.rw/e.png"],
     ["image: first <img> in escaped description (tracking pixel skipped)", parseFeed('<rss><channel><item><title>T</title><link>https://ex.rw/3</link><description>&lt;img src="https://x.rw/pixel.gif"&gt;&lt;img src="/uploads/a.jpg"&gt; text</description></item></channel></rss>', { url: "https://ex.rw/f" })[0].image === "https://ex.rw/uploads/a.jpg"],
