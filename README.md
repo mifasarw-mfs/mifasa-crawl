@@ -12,6 +12,8 @@ Add the following repository secret before enabling Neocities uploads:
 
 The generated files are `crawl-news.json`, `crawl-words.json`, and `crawl-knowledge.json`. The knowledge crawler reads topics from `crawl-topics.json` and uses Wikipedia's public API.
 
+The news crawler deduplicates equivalent article URLs across feeds, ignoring common tracking parameters, fragments, `www`, and trailing slashes while preserving the first-seen story URL and ID.
+
 ## Run locally
 
 ```sh
