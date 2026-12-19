@@ -1,7 +1,227 @@
 {
  "day": "2026-12-19",
- "count": 64,
+ "count": 77,
  "articles": [
+  {
+   "id": "crawl_famfdz",
+   "title": "Match of the Day",
+   "summary": "Five games from the Premier League, including high-flying Hull’s trip to Manchester City.",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T23:27:57.080Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptyp8n.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptyp8n.jpg",
+   "title_en": "Match of the Day",
+   "summary_en": "Five games from the Premier League, including high-flying Hull’s trip to Manchester City.",
+   "share_id": "MN202612_famfdzp11h"
+  },
+  {
+   "id": "crawl_a0yujd",
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T23:05:29.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+   "title_en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "summary_en": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "share_id": "MN202612_a0yujdrr07"
+  },
+  {
+   "id": "crawl_lxu9ru",
+   "title": "Watkins attracting Premier League interest - Sunday's gossip",
+   "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T22:50:08.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png",
+   "title_en": "Watkins attracting Premier League interest - Sunday's gossip",
+   "summary_en": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+   "share_id": "MN202612_lxu9rum76g"
+  },
+  {
+   "id": "crawl_1lcb6rl",
+   "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+   "summary": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T22:44:58.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8c/live/58424ef0-fbe1-11f1-8a11-ef5424b11305.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8c/live/58424ef0-fbe1-11f1-8a11-ef5424b11305.jpg",
+   "title_en": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+   "summary_en": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
+   "share_id": "MN202612_1lcb6rl3467"
+  },
+  {
+   "id": "crawl_1fats7t",
+   "title": "Spurs crying out for a goalscorer - and a penalty",
+   "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T22:40:02.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg",
+   "title_en": "Spurs crying out for a goalscorer - and a penalty",
+   "summary_en": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+   "share_id": "MN202612_1fats7tlpmf"
+  },
+  {
+   "id": "crawl_1gzjh8o",
+   "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+   "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T22:30:48.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg",
+   "title_en": "Pochettino was once his 'protection', now Arteta is the benchmark",
+   "summary_en": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+   "share_id": "MN202612_1gzjh8obena"
+  },
+  {
+   "id": "crawl_y8ozgj",
+   "title": "Doctors could have saved my husband's life - but they let him die",
+   "summary": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
+   "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T22:01:06.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa1e/live/1b6d5ba0-f98e-11f1-9271-195d8410df2e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa1e/live/1b6d5ba0-f98e-11f1-9271-195d8410df2e.jpg",
+   "title_en": "Doctors could have saved my husband's life - but they let him die",
+   "summary_en": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
+   "share_id": "MN202612_y8ozgjhvxd"
+  },
+  {
+   "id": "crawl_1jwl0b4",
+   "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+   "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T21:58:13.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
+   "title_en": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+   "summary_en": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+   "share_id": "MN202612_1jwl0b4cxpq"
+  },
+  {
+   "id": "crawl_1ogfez9",
+   "title": "Strictly Come Dancing crowns its latest winner",
+   "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T21:49:01.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f3/live/4df56ab0-fbf3-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f3/live/4df56ab0-fbf3-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "Strictly Come Dancing crowns its latest winner",
+   "summary_en": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+   "share_id": "MN202612_1ogfez98bg3"
+  },
+  {
+   "id": "crawl_zy1ewy",
+   "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+   "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T20:41:48.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe4/live/404f4820-fbeb-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe4/live/404f4820-fbeb-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+   "summary_en": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+   "share_id": "MN202612_zy1ewyeqe8"
+  },
+  {
+   "id": "crawl_znr2t5",
+   "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T20:38:17.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+   "title_en": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "summary_en": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "share_id": "MN202612_znr2t5jz9z"
+  },
   {
    "id": "crawl_1y0z84v",
    "title": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
@@ -41,6 +261,26 @@
    "title_en": "Liverpool deserved win in 'high-level' game - Iraola",
    "summary_en": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
    "share_id": "MN202612_9nji0lwthv"
+  },
+  {
+   "id": "crawl_ywyqeg",
+   "title": "Rwanda to Challenge EU Sanctions Against New Mines Minister in European Court",
+   "summary": "Rwanda will challenge European Union sanctions against its newly appointed Minister of Mines, Alice Uwase, through diplomatic channels and legal proceedings before European courts, Foreign Affairs Minister Olivier Nduhungirehe announced.… The post Rwanda to Challenge EU Sanctions Against New Mines Minister in European Court appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/rwanda-to-challenge-eu-sanctions-against-new-mines-minister-in-european-court/",
+   "url": "https://www.ktpress.rw/2026/12/rwanda-to-challenge-eu-sanctions-against-new-mines-minister-in-european-court/",
+   "date": "2026-12-19T20:20:04.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "International",
+    "latestnews"
+   ],
+   "title_en": "Rwanda to Challenge EU Sanctions Against New Mines Minister in European Court",
+   "summary_en": "Rwanda will challenge European Union sanctions against its newly appointed Minister of Mines, Alice Uwase, through diplomatic channels and legal proceedings before European courts, Foreign Affairs Minister Olivier Nduhungirehe announced.… The post Rwanda to Challenge EU Sanctions Against New Mines Minister in European Court appeared first on KT PRESS .",
+   "share_id": "MN202612_ywyqegzx1i"
   },
   {
    "id": "crawl_za2vgc",
@@ -141,6 +381,26 @@
    "title_en": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
    "summary_en": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
    "share_id": "MN202612_tprjbr4ut1"
+  },
+  {
+   "id": "crawl_2k72dp",
+   "title": "Musanze’s GOICO Plaza to Be Demolished and Rebuilt After Fire",
+   "summary": "GOICO Plaza in Musanze District is set to be demolished and rebuilt after a fire in October 2026 caused extensive damage to the building, with authorities saying repairs would not… The post Musanze’s GOICO Plaza to Be Demolished and Rebuilt After Fire appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/musanzes-goico-plaza-to-be-demolished-and-rebuilt-after-fire/",
+   "url": "https://www.ktpress.rw/2026/12/musanzes-goico-plaza-to-be-demolished-and-rebuilt-after-fire/",
+   "date": "2026-12-19T19:42:55.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "National",
+    "big-story"
+   ],
+   "title_en": "Musanze’s GOICO Plaza to Be Demolished and Rebuilt After Fire",
+   "summary_en": "GOICO Plaza in Musanze District is set to be demolished and rebuilt after a fire in October 2026 caused extensive damage to the building, with authorities saying repairs would not… The post Musanze’s GOICO Plaza to Be Demolished and Rebuilt After Fire appeared first on KT PRESS .",
+   "share_id": "MN202612_2k72dpzqp7"
   },
   {
    "id": "crawl_1xbztsd",
@@ -1290,5 +1550,5 @@
    "share_id": "MN202612_a431tovyai"
   }
  ],
- "updated": "2026-12-19T20:37:59.425Z"
+ "updated": "2026-12-19T23:28:50.880Z"
 }
