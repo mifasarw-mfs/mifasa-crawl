@@ -13148,6 +13148,78 @@
    ],
    "auto": true,
    "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_af3fc284_q",
+   "label_rw": "Ubwami bwa Bunyoro bwo hambere",
+   "label_en": "The Ancient Kingdom of Bunyoro",
+   "patterns_en": [
+    "When was the Kingdom of Bunyoro established?",
+    "What caused the decline of the Bunyoro Kingdom?",
+    "Where was the Bunyoro Kingdom located in the Great Lakes region?"
+   ],
+   "patterns_rw": [
+    "Ubwami bwa Bunyoro bwari bwubatswe ryari?",
+    "Ni iki cyateye kugwa kw'ubwami bwa Bunyoro?",
+    "Ubwami bwa Bunyoro bwabagahe mu karere k'ibiyaga bigari?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubwami bwa Bunyoro-Kitara bwari ubwami bukomeye mu karere k'ibiyaga bigari by'u Rwanda na Uganda. Bwajeho mu kinyejana cya cumi n'agatandatu kandi bwagize ubutegetsi bukomeye mu bucuruzi no mu gisirikare. Ubwami bwavunitse mu bice bitewe n'ibibazo by'imbere mu gihugu ndetse no kuhagera kw'abakoloni b'Abongereza mu kinyejana cya cumi n'icyenda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Kingdom of Bunyoro-Kitara was a major state in the African Great Lakes region. Emerging around the sixteenth century, it held strong military and economic power. The kingdom eventually declined due to internal succession disputes and British colonial expansion during the late nineteenth century.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_05ab9487_q",
+   "label_rw": "Intwaro n'uburyo bw'urugamba gakondo mu Rwanda",
+   "label_en": "Traditional Rwandan Weaponry and Warfare",
+   "patterns_en": [
+    "What traditional weapons were used in early Rwanda?",
+    "How were traditional military forces organized?",
+    "What was the main purpose of traditional Rwandan weaponry?"
+   ],
+   "patterns_rw": [
+    "Ni izihe ntwaro gakondo zakoreshwaga mu Rwanda?",
+    "Urubyiruko rwatozwaga gute mu by'urugamba rwo hambere?",
+    "Intego nyamukuru y'intwaro gakondo yari iyihe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, intwaro gakondo zakoreshwaga mu rugamba zahahejwe n'umuco wo kwirwanaho no kurinda igihugu. Intwaro z'ibanze zari umuheto n'imyambi, amacumu, n'ingabo zo kwikingira. Ingabo z'u Rwanda zari zitegurijwe neza mu buryo bw'ubwirinzi n'igitero.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, weaponry used in warfare was part of the culture of self-defense and protecting the nation. The primary weapons included bows and arrows, spears, and defensive shields. The military organization was structured for both defense and strategic operations.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_066402c0_q",
+   "label_rw": "Amateka y'ububoshyi gakondo mu Rwanda",
+   "label_en": "The history of traditional weaving in Rwanda",
+   "patterns_en": [
+    "What was known in traditional weaving?",
+    "What materials were used for weaving?",
+    "What is the significance of the Agaseke basket in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyari kizwi mu buboshyi gakondo?",
+    "Ni ibikoresho iki byakoreshwaga mu kuboha?",
+    "Agaseke gafite akahe kamaro mu Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ububoshyi ni umuco wa kera mu Rwanda. Abaturage bakoreshaga ibyatsi n'imigano mu kuboha ibiseke n'ibirago. Uturima tw'Agaseke twari twaramenyekanye cyane ku rwego mpuzamahanga. Ibi bikoresho byakoreshwaga mu buzima bwa buri munsi no mu minsi mikuru.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional weaving is an ancient cultural practice in Rwanda. Artisans used grass and fibers to make baskets and mats. The Agaseke basket became internationally recognized. These items were used in daily life and during important ceremonies.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
   }
  ],
  "knowledge": [
@@ -23995,6 +24067,64 @@
     "light",
     "ubwonko",
     "brain"
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_af3fc284",
+   "category": "history",
+   "title_rw": "Ubwami bwa Bunyoro bwo hambere",
+   "title_en": "The Ancient Kingdom of Bunyoro",
+   "summary_rw": "Ubwami bwa Bunyoro-Kitara bwari ubwami bukomeye mu karere k'ibiyaga bigari by'u Rwanda na Uganda. Bwajeho mu kinyejana cya cumi n'agatandatu kandi bwagize ubutegetsi bukomeye mu bucuruzi no mu gisirikare. Ubwami bwavunitse mu bice bitewe n'ibibazo by'imbere mu gihugu ndetse no kuhagera kw'abakoloni b'Abongereza mu kinyejana cya cumi n'icyenda.",
+   "summary_en": "The Kingdom of Bunyoro-Kitara was a major state in the African Great Lakes region. Emerging around the sixteenth century, it held strong military and economic power. The kingdom eventually declined due to internal succession disputes and British colonial expansion during the late nineteenth century.",
+   "keywords": [
+    "bunyoro",
+    "kitara",
+    "history",
+    "amateka",
+    "kingdom",
+    "ubwami",
+    "uganda"
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_05ab9487",
+   "category": "history",
+   "title_rw": "Intwaro n'uburyo bw'urugamba gakondo mu Rwanda",
+   "title_en": "Traditional Rwandan Weaponry and Warfare",
+   "summary_rw": "Mu Rwanda rwo hambere, intwaro gakondo zakoreshwaga mu rugamba zahahejwe n'umuco wo kwirwanaho no kurinda igihugu. Intwaro z'ibanze zari umuheto n'imyambi, amacumu, n'ingabo zo kwikingira. Ingabo z'u Rwanda zari zitegurijwe neza mu buryo bw'ubwirinzi n'igitero.",
+   "summary_en": "In traditional Rwanda, weaponry used in warfare was part of the culture of self-defense and protecting the nation. The primary weapons included bows and arrows, spears, and defensive shields. The military organization was structured for both defense and strategic operations.",
+   "keywords": [
+    "intwaro",
+    "urugamba",
+    "umuheto",
+    "icumu",
+    "ingabo",
+    "weaponry",
+    "warfare",
+    "shield"
+   ],
+   "auto": true,
+   "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_066402c0",
+   "category": "history",
+   "title_rw": "Amateka y'ububoshyi gakondo mu Rwanda",
+   "title_en": "The history of traditional weaving in Rwanda",
+   "summary_rw": "Ububoshyi ni umuco wa kera mu Rwanda. Abaturage bakoreshaga ibyatsi n'imigano mu kuboha ibiseke n'ibirago. Uturima tw'Agaseke twari twaramenyekanye cyane ku rwego mpuzamahanga. Ibi bikoresho byakoreshwaga mu buzima bwa buri munsi no mu minsi mikuru.",
+   "summary_en": "Traditional weaving is an ancient cultural practice in Rwanda. Artisans used grass and fibers to make baskets and mats. The Agaseke basket became internationally recognized. These items were used in daily life and during important ceremonies.",
+   "keywords": [
+    "ububoshyi",
+    "weaving",
+    "agaseke",
+    "baskets",
+    "umuco",
+    "culture",
+    "rwanda"
    ],
    "auto": true,
    "taught": "2026-12-19"
