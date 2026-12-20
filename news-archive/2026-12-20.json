@@ -1,7 +1,67 @@
 {
  "day": "2026-12-20",
- "count": 42,
+ "count": 45,
  "articles": [
+  {
+   "id": "crawl_44zshz",
+   "title": "Spurs make WSL strides as Man Utd seek forward power",
+   "summary": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T18:12:52.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Spurs make WSL strides as Man Utd seek forward power",
+   "summary_en": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+   "share_id": "MN202612_44zshzvrvp"
+  },
+  {
+   "id": "crawl_xh5u4c",
+   "title": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
+   "summary": "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T18:08:06.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/0eb13f20-fca0-11f1-b58d-1b7a227a3a13.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/0eb13f20-fca0-11f1-b58d-1b7a227a3a13.jpg",
+   "title_en": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
+   "summary_en": "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable.",
+   "share_id": "MN202612_xh5u4cxriy"
+  },
+  {
+   "id": "crawl_wyzvah",
+   "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
+   "summary": "Manchester City produce a statement 5-1 win over Everton in the WSL, to close the gap on league leaders Chelsea to four points.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T18:05:58.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da5a/live/46eb7f30-fc83-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da5a/live/46eb7f30-fc83-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Man City put five past Everton to keep pressure on leaders Chelsea",
+   "summary_en": "Manchester City produce a statement 5-1 win over Everton in the WSL, to close the gap on league leaders Chelsea to four points.",
+   "share_id": "MN202612_wyzvahd6rr"
+  },
   {
    "id": "crawl_1oepam6",
    "title": "'Things are just not going our way' - Frank on Sunderland draw",
@@ -846,5 +906,5 @@
    "share_id": "MN202612_56tdn96p4j"
   }
  ],
- "updated": "2026-12-20T18:07:30.944Z"
+ "updated": "2026-12-20T18:16:42.427Z"
 }
