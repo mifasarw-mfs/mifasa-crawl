@@ -5264,6 +5264,56 @@ function mifasaCardAskHTML(article, en) {
     <div class="card-ai-answer" aria-live="polite"></div>
   </form>`;
 }
+function mifasaCardQuestionNeedsImage(question) {
+  return /\b(?:ifoto|amafoto|foto|ishusho|amashusho|photo|photograph|picture|image)\b/i.test(String(question || ""));
+}
+async function mifasaCardImagePayload(source) {
+  const url = new URL(String(source || ""), window.location.href);
+  if (!/^https?:$/.test(url.protocol)) throw new Error("unsupported image URL");
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 12000);
+  let objectUrl = "";
+  let bitmap;
+  try {
+    const response = await fetch(url.href, { mode: "cors", credentials: "omit", signal: controller.signal });
+    if (!response.ok) throw new Error("image unavailable");
+    const blob = await response.blob();
+    if (!/^image\/(?:jpeg|png|webp|gif)$/i.test(blob.type)) throw new Error("unsupported image type");
+    let width, height, draw;
+    if (typeof createImageBitmap === "function") {
+      bitmap = await createImageBitmap(blob);
+      width = bitmap.width; height = bitmap.height;
+      draw = context => context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    } else {
+      objectUrl = URL.createObjectURL(blob);
+      const image = await new Promise((resolve, reject) => {
+        const element = new Image();
+        element.onload = () => resolve(element);
+        element.onerror = () => reject(new Error("image decode failed"));
+        element.src = objectUrl;
+      });
+      width = image.naturalWidth; height = image.naturalHeight;
+      draw = context => context.drawImage(image, 0, 0, canvas.width, canvas.height);
+    }
+    if (!width || !height) throw new Error("empty image");
+    const scale = Math.min(1, 1024 / Math.max(width, height));
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.max(1, Math.round(width * scale));
+    canvas.height = Math.max(1, Math.round(height * scale));
+    const context = canvas.getContext("2d");
+    if (!context) throw new Error("canvas unavailable");
+    context.fillStyle = "#fff";
+    context.fillRect(0, 0, canvas.width, canvas.height);
+    draw(context);
+    const encoded = canvas.toDataURL("image/jpeg", 0.82).split(",");
+    if (encoded.length !== 2 || encoded[1].length > 4500000) throw new Error("image too large");
+    return { mime: "image/jpeg", data: encoded[1] };
+  } finally {
+    clearTimeout(timer);
+    if (bitmap) bitmap.close();
+    if (objectUrl) URL.revokeObjectURL(objectUrl);
+  }
+}
 function renderCardHTML(article) {
   const newsLink = mifasaStoryHref(article);
 
@@ -5335,6 +5385,7 @@ async function mifasaAskCardAI(form) {
   }
   const en = currentLang === "en";
   const title = getTitle(article), summary = getSummary(article);
+  const needsImage = mifasaCardQuestionNeedsImage(question);
   const detail = [article.content, article.full_text, article.body, article.text, article.description].find(value => typeof value === "string") || "";
   const cleanDetail = mifasaStrip(detail, 1680);
   const context = [
@@ -5346,14 +5397,30 @@ async function mifasaAskCardAI(form) {
   }
   context.push({ src: "news_story", text: "Publisher/source: " + String(article.source || "MIFASARW") + "; date: " + String(article.date || "").slice(0, 10) + "; story page: " + absoluteUrl(mifasaStoryHref(article)) });
   const prompt = en
-    ? "Analyze the MIFASARW news story in the reference context. Answer the reader's question using the story, distinguish reported facts from interpretation, and say clearly if the supplied story does not contain enough information.\n\nReader's question: " + question
-    : "Sesengura inkuru ya MIFASARW iri mu makuru y'ishingiro. Subiza ikibazo ukoresheje inkuru, tandukanya ibyavuzwe n'ibitekerezo, kandi uvuge niba amakuru yatanzwe adahagije.\n\nIkibazo cy'umukoresha: " + question;
+    ? (needsImage
+      ? "The user is asking about the image attached to this MIFASARW story. Inspect the attached image and answer about what is visibly present; use the story context only as supporting context. Distinguish observation from inference and never claim to have seen the image unless it is attached.\n\nReader's question: "
+      : "Analyze the MIFASARW news story in the reference context. Answer the reader's question using the story, distinguish reported facts from interpretation, and say clearly if the supplied story does not contain enough information.\n\nReader's question: ") + question
+    : (needsImage
+      ? "Umukoresha abaza ku ifoto iri kuri iyi nkuru ya MIFASARW. Suzuma ifoto yoherejwe usubize ku byo uyibonamo; koresha inkuru nk'inyunganizi gusa. Tandukanya ibyo ureba n'ibyo ukeka, kandi ntuvuge ko wabonye ifoto itoherejwe.\n\nIkibazo cy'umukoresha: "
+      : "Sesengura inkuru ya MIFASARW iri mu makuru y'ishingiro. Subiza ikibazo ukoresheje inkuru, tandukanya ibyavuzwe n'ibitekerezo, kandi uvuge niba amakuru yatanzwe adahagije.\n\nIkibazo cy'umukoresha: ") + question;
   const oldText = button.textContent;
   button.disabled = true;
   form.setAttribute("aria-busy", "true");
   output.innerHTML = `<div class="mifasa-ai-box">${escapeHTML(en ? "MIFASA AI is analyzing this story…" : "MIFASA AI iri gusesengura iyi nkuru…")}</div>`;
   try {
-    const answer = await mifasaLlmAnswer(prompt, { context, isolated: true });
+    const options = { context, isolated: true };
+    if (needsImage) {
+      if (!article.image) throw new Error("story image unavailable");
+      try {
+        options.image = await mifasaCardImagePayload(article.image);
+      } catch (error) {
+        const aiQuestion = (en ? "Please analyze the photo in this story: " : "Nyabuneka sesengura ifoto iri muri iyi nkuru: ") + title + " — " + question;
+        const href = "mifasa-ai?lang=" + (en ? "en" : "rw") + "&q=" + encodeURIComponent(aiQuestion.slice(0, 300));
+        output.innerHTML = `<div class="mifasa-ai-box">${escapeHTML(en ? "I couldn't securely load this story image in the browser, so I have not sent a text-only answer as photo analysis." : "Browser ntiyashoboye gusoma iyi foto mu buryo bwizewe, bityo sinatanga igisubizo gishingiye ku nyandiko gusa ngo ni isesengura ry'ifoto.")} <a href="${escapeHTML(href)}">${escapeHTML(en ? "Open MIFASA AI and attach the photo" : "Fungura MIFASA AI wohereze ifoto")}</a></div>`;
+        return;
+      }
+    }
+    const answer = await mifasaLlmAnswer(prompt, options);
     if (answer && answer.html) {
       output.innerHTML = answer.html;
     } else {
@@ -7203,9 +7270,9 @@ async function mifasaLlmAnswer(raw, opt) {          // opt.web = "search": force
     ? opt.context.slice(0, 8)
     : mifasaLlmContext(prevQ && mifasaConvIsFollowUp(raw) ? prevQ + " " + raw : raw);      // a follow-up is searched together with the question before it
   try {
-    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), opt && opt.image ? 30000 : 15000);
     const res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal,
-      body: JSON.stringify({ q: raw, lang: en ? "en" : "rw", history: opt && opt.isolated ? [] : mifasaConvHistory(), context: ctx, web: opt && opt.web ? opt.web : undefined }) });
+      body: JSON.stringify({ q: raw, lang: en ? "en" : "rw", history: opt && opt.isolated ? [] : mifasaConvHistory(), context: ctx, image: opt && opt.image ? opt.image : undefined, web: opt && opt.web ? opt.web : undefined }) });
     clearTimeout(t);
     if (res.status === 429) {
       mifasaSpellFixes = [];
