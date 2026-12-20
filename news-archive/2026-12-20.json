@@ -1,7 +1,27 @@
 {
  "day": "2026-12-20",
- "count": 15,
+ "count": 16,
  "articles": [
+  {
+   "id": "crawl_1mr1ef9",
+   "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+   "summary": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T07:45:20.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg",
+   "title_en": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+   "summary_en": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
+   "share_id": "MN202612_1mr1ef9tbtv"
+  },
   {
    "id": "crawl_ehxgnz",
    "title": "Ancient woodland purchase expands nature reserve",
@@ -303,5 +323,5 @@
    "share_id": "MN202612_56tdn96p4j"
   }
  ],
- "updated": "2026-12-20T07:32:39.952Z"
+ "updated": "2026-12-20T07:57:06.852Z"
 }
