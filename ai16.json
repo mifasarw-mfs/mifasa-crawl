@@ -13436,6 +13436,78 @@
    ],
    "auto": true,
    "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_07d5c8c2_q",
+   "label_rw": "Kurinda Ikiyaga cya Ruhondo na Burera",
+   "label_en": "Protection of Crater Lakes in Ruhondo and Burera",
+   "patterns_en": [
+    "Where are Lake Ruhondo and Lake Burera located in Rwanda?",
+    "Why is it important to protect the shores of these lakes?",
+    "What helps ensure the continued generation of hydroelectric power from these lakes?"
+   ],
+   "patterns_rw": [
+    "Ikiyaga cya Ruhondo na Burera biherereye he mu Rwanda?",
+    "Kuki ari ngombwa kurinda inkengero z'ibi biyaga?",
+    "Ni iki gituma amashanyarazi akomoka kuri ibi biyaga akomeza kuboneka?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ikiyaga cya Ruhondo na Burera biri mu majyaruguru y'u Rwanda mu karere k'ibirunga. Guverinoma y'u Rwanda n'abaturage barinda ibi biyaga kugira ngo bidatwarwa n'isuri. Kurinda inkengero zabyo bifasha kubungabunga ibidukikije n'amazi meza. Ibi bituma amashanyarazi akorerwa aho akomeza kuboneka neza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Lake Ruhondo and Lake Burera are located in northern Rwanda near the volcanic region. The Rwandan government and local communities protect these lakes to prevent soil erosion. Protecting their shores helps preserve the environment and clean water sources. This ensures the continuous generation of hydroelectric power in the area.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_aa0d033d_q",
+   "label_rw": "Kurinda Irimera Kamere ryo mu Rwanda",
+   "label_en": "Protection of Endemic Flora in Rwanda",
+   "patterns_en": [
+    "Where is endemic flora mainly found in Rwanda?",
+    "What measures are taken to protect native plants in Rwanda?",
+    "Why is it important to protect endemic flora?"
+   ],
+   "patterns_rw": [
+    "Ni he hantu h'ingenzi haboneka irimera kamere mu Rwanda?",
+    "Ni izihe ngamba zifatwa mu kurengera ibimera bisangwamo mu Rwanda?",
+    "Kuki ari ngombwa kurinda irimera kamere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "u Rwanda rufite irimera kamere ryinshi mu mashyaka ya Nyungwe na Pariki y'Igihugu y'Ibirunga. Leta ishyiraho ingamba zo kurengera ibimera bisangwamo kugira ngo bitazima. Kurinda ibi bimera bifasha kubungabunga ibidukikije n'amashyamba\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Rwanda has rich endemic flora located mainly in Nyungwe and Volcanoes National Park. The government implements measures to protect these native plants from extinction. Protecting this flora helps preserve the natural environment and forests\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_963330e7_q",
+   "label_rw": "Gukora Ifumbire y'Imborera mu Miryango Nyarwanda",
+   "label_en": "Composting Organic Waste in Rwandan Communities",
+   "patterns_en": [
+    "Why is making organic compost important?",
+    "What materials are used to make compost at home?",
+    "How does composting help Rwandan soils?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma gukora ifumbire y'imborera bifite akamaro?",
+    "Ni ibiki bikoreshwa mu gukora ifumbire y'imborera mu rugo?",
+    "Gukora ifumbire bifasha gute ubutaka bwo mu Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gukora ifumbire y'imborera bifasha imiryango yo mu Rwanda kugabanya imicafu no kubona ifumbire yoroshye y'ubuhinzi. Abaturage bashyira hamwe ibisigara by'ibiribwa n'ibyatsi kug ngo bihoremo ibinyabuzima bituma ubutaka burumbuka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Composting organic waste helps Rwandan households reduce waste and obtain affordable agricultural fertilizer. Communities collect food scraps and plant matter so that biological processes enrich the soil.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
   }
  ],
  "knowledge": [
@@ -24522,6 +24594,66 @@
     "ubuhinzi",
     "organic",
     "imyanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_07d5c8c2",
+   "category": "environment",
+   "title_rw": "Kurinda Ikiyaga cya Ruhondo na Burera",
+   "title_en": "Protection of Crater Lakes in Ruhondo and Burera",
+   "summary_rw": "Ikiyaga cya Ruhondo na Burera biri mu majyaruguru y'u Rwanda mu karere k'ibirunga. Guverinoma y'u Rwanda n'abaturage barinda ibi biyaga kugira ngo bidatwarwa n'isuri. Kurinda inkengero zabyo bifasha kubungabunga ibidukikije n'amazi meza. Ibi bituma amashanyarazi akorerwa aho akomeza kuboneka neza.",
+   "summary_en": "Lake Ruhondo and Lake Burera are located in northern Rwanda near the volcanic region. The Rwandan government and local communities protect these lakes to prevent soil erosion. Protecting their shores helps preserve the environment and clean water sources. This ensures the continuous generation of hydroelectric power in the area.",
+   "keywords": [
+    "ruhondo",
+    "burera",
+    "ibirunga",
+    "isuri",
+    "amazi",
+    "lakes",
+    "environment",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_aa0d033d",
+   "category": "environment",
+   "title_rw": "Kurinda Irimera Kamere ryo mu Rwanda",
+   "title_en": "Protection of Endemic Flora in Rwanda",
+   "summary_rw": "u Rwanda rufite irimera kamere ryinshi mu mashyaka ya Nyungwe na Pariki y'Igihugu y'Ibirunga. Leta ishyiraho ingamba zo kurengera ibimera bisangwamo kugira ngo bitazima. Kurinda ibi bimera bifasha kubungabunga ibidukikije n'amashyamba",
+   "summary_en": "Rwanda has rich endemic flora located mainly in Nyungwe and Volcanoes National Park. The government implements measures to protect these native plants from extinction. Protecting this flora helps preserve the natural environment and forests",
+   "keywords": [
+    "irimera",
+    "flora",
+    "rwanda",
+    "nyungwe",
+    "ibidukikije",
+    "environment",
+    "amashyamba",
+    "forests"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_963330e7",
+   "category": "environment",
+   "title_rw": "Gukora Ifumbire y'Imborera mu Miryango Nyarwanda",
+   "title_en": "Composting Organic Waste in Rwandan Communities",
+   "summary_rw": "Gukora ifumbire y'imborera bifasha imiryango yo mu Rwanda kugabanya imicafu no kubona ifumbire yoroshye y'ubuhinzi. Abaturage bashyira hamwe ibisigara by'ibiribwa n'ibyatsi kug ngo bihoremo ibinyabuzima bituma ubutaka burumbuka.",
+   "summary_en": "Composting organic waste helps Rwandan households reduce waste and obtain affordable agricultural fertilizer. Communities collect food scraps and plant matter so that biological processes enrich the soil.",
+   "keywords": [
+    "ifumbire",
+    "compost",
+    "ubuhinzi",
+    "agriculture",
+    "ibidukikije",
+    "environment",
+    "u rwanda",
+    "rwanda"
    ],
    "auto": true,
    "taught": "2026-12-20"
