@@ -1,7 +1,87 @@
 {
  "day": "2026-12-20",
- "count": 11,
+ "count": 15,
  "articles": [
+  {
+   "id": "crawl_ehxgnz",
+   "title": "Ancient woodland purchase expands nature reserve",
+   "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T07:05:49.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
+   "title_en": "Ancient woodland purchase expands nature reserve",
+   "summary_en": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+   "share_id": "MN202612_ehxgnzqd4t"
+  },
+  {
+   "id": "crawl_17uyqsl",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T07:02:56.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "summary_en": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "share_id": "MN202612_17uyqslqo77"
+  },
+  {
+   "id": "crawl_yh9200",
+   "title": "Melania Trump avuga ko ibyo umudepite yamushinje ku bijyanye na Epstein ari 'ibinyoma'",
+   "summary": "Massie, uhagarariye leta ya Kentucky mu Nteko Ishinga Amategeko ya Amerika, akaba amaze igihe anenga Perezida Donald Trump, yari yavuze ko Trump arwanya ko inyandiko zijyanye na Epstein zishyirwa ahagaragara kuko zishobora kuba zirimo amakuru ateye isoni ku mugore we.",
+   "link": "https://www.bbc.com/gahuza/articles/c6eq4qqwpj08o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c6eq4qqwpj08o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T06:44:11.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+   "title_rw": "Melania Trump avuga ko ibyo umudepite yamushinje ku bijyanye na Epstein ari 'ibinyoma'",
+   "summary_rw": "Massie, uhagarariye leta ya Kentucky mu Nteko Ishinga Amategeko ya Amerika, akaba amaze igihe anenga Perezida Donald Trump, yari yavuze ko Trump arwanya ko inyandiko zijyanye na Epstein zishyirwa ahagaragara kuko zishobora kuba zirimo amakuru ateye isoni ku mugore we.",
+   "share_id": "MN202612_yh92001ygu"
+  },
+  {
+   "id": "crawl_hwit4l",
+   "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+   "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T06:37:35.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
+   "title_en": "Man Utd's January signings need 'mentality for a relegation battle'",
+   "summary_en": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+   "share_id": "MN202612_hwit4laqj7"
+  },
   {
    "id": "crawl_1h4mwti",
    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
@@ -223,5 +303,5 @@
    "share_id": "MN202612_56tdn96p4j"
   }
  ],
- "updated": "2026-12-20T05:33:09.645Z"
+ "updated": "2026-12-20T07:32:39.952Z"
 }
