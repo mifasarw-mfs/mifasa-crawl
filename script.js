@@ -148,7 +148,6 @@ const newsText = mifasaEl("newsText");
 const latestNewsBox = mifasaEl("latestNews");
 const hotImage = mifasaEl("hotImage");
 const hotTitle = mifasaEl("hotTitle");
-const hotSummary = mifasaEl("hotSummary");
 
 const MIFASA_SITE_URL = "https://mifasarw.neocities.org";
 const MIFASA_CACHE_PREFIX = "mifasa_json_v4_";
@@ -1498,6 +1497,16 @@ function mifasaNorm(str) {
     .replace(/[^a-z0-9\s']/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+function mifasaLearnId(lang, normalizedQuestion) {
+  let hash = 2166136261;
+  const value = String(lang || "rw") + "|" + String(normalizedQuestion || "");
+  for (let i = 0; i < value.length; i++) {
+    hash ^= value.charCodeAt(i);
+    hash = Math.imul(hash, 16777619) >>> 0;
+  }
+  return "L" + hash.toString(36) + value.length.toString(36);
 }
 
 // A lightweight question profile: it does not invent facts; it helps select a relevant next question.
@@ -5239,44 +5248,127 @@ function mifasaHomeNews() {
 function mifasaVideoWrap(article, imgHtml) {
   const id = article && article.video && /^[\w-]{11}$/.test(String(article.video.id || "")) ? article.video.id : "";
   if (!id || !imgHtml) return imgHtml;
-  return `<div class="mf-vid" data-vid="${id}" role="button" tabindex="0" aria-label="Play video" style="position:relative;cursor:pointer;">${imgHtml}<span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:52px;color:#fff;text-shadow:0 2px 14px #000b;pointer-events:none;">▶</span></div>`;
+  const label = currentLang === "en" ? "Play video: " : "Kina video: ";
+  return `<div class="mf-vid" data-vid="${id}" role="button" tabindex="0" aria-label="${escapeHTML(label + getTitle(article))}">${imgHtml}<span class="mf-play" aria-hidden="true">▶</span></div>`;
+}
+function mifasaCardAskHTML(article, en) {
+  const id = String(article && (article.share_id || article.id) || "");
+  if (!id) return "";
+  const label = en ? "Ask MIFASA AI about this story" : "Baza MIFASA AI kuri iyi nkuru";
+  return `<form class="card-ai" data-card-ai data-story-id="${escapeHTML(id)}">
+    <label>${label}</label>
+    <div class="card-ai-row">
+      <input type="text" name="question" maxlength="240" required autocomplete="off" aria-label="${label}" placeholder="${en ? "Ask a question or request an analysis…" : "Baza cyangwa saba isesengura…"}">
+      <button type="submit">${en ? "Ask AI" : "Baza AI"}</button>
+    </div>
+    <div class="card-ai-answer" aria-live="polite"></div>
+  </form>`;
 }
 function renderCardHTML(article) {
-  const isExternal = false;                                    // always open inside story.html
   const newsLink = mifasaStoryHref(article);
 
   const en0 = currentLang === "en", ext = !!article._external;
-  const imgTag = `<img ${ext ? 'data-ext-pic referrerpolicy="no-referrer" ' : ""}src="${escapeHTML(article.image)}" alt="${escapeHTML(getTitle(article))}" loading="lazy" decoding="async" style="width:100%;height:180px;object-fit:cover;">`;
+  const imgTag = `<img class="news-card-image" ${ext ? 'data-ext-pic referrerpolicy="no-referrer" ' : ""}src="${escapeHTML(article.image)}" alt="${escapeHTML(getTitle(article))}" loading="lazy" decoding="async">`;
   const pic = mifasaVideoWrap(article, imgTag);
   const credit = ext ? `<small style="opacity:.75;display:block;padding:6px 2px 0">${article.video ? "▶️" : "🌐"} ${escapeHTML(article.source || "")}${article.date ? " · " + escapeHTML(String(article.date).slice(0, 10)) : ""}</small>` : "";
   return `
-    <div class="card">
+    <article class="card${article.video ? " card-video" : ""}">
       ${pic}
       ${credit}
       <h3>${escapeHTML(getTitle(article))}</h3>
       <p>${escapeHTML(getSummary(article))}</p>
       <div>
-        <a href="${escapeHTML(safeHref(newsLink))}" ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ""}>
+        <a href="${escapeHTML(safeHref(newsLink))}">
           ${article.video ? (en0 ? "Full story →" : "Inkuru yose →") : (en0 ? "Read →" : "Soma →")}
         </a>
-        ${article.video && /^[\w-]{11}$/.test(String(article.video.id || "")) ? `<button type="button" data-play-card="1">▶ ${en0 ? "Watch" : "Reba"}</button>` : ""}
+        ${article.video && /^[\w-]{11}$/.test(String(article.video.id || "")) ? `<button type="button" data-play-card="1" data-vid="${escapeHTML(article.video.id)}">▶ ${en0 ? "Watch" : "Reba"}</button>` : ""}
         <button type="button" data-audio-id="${escapeHTML(article.share_id)}">
           🔊 ${currentLang === "en" ? "Listen" : "Umva"}
         </button>
         ${MIFASA_BRAND.addSharing ? `<button type="button" data-share-id="${escapeHTML(article.share_id)}">📤 ${currentLang === "en" ? "Share" : "Sangiza"}</button>` : ""}
       </div>
-    </div>`;
+      ${mifasaCardAskHTML(article, en0)}
+    </article>`;
 }
 
 function attachCardAudioHandlers(container) {
   if (!container) return;
   if (typeof mifasaDropBrokenPics === "function") mifasaDropBrokenPics(container);
-  container.querySelectorAll("[data-audio-id]").forEach(btn => {
-    btn.addEventListener("click", () => { toggleAudio(btn.getAttribute("data-audio-id")); });
+  if (container.dataset.cardEventsBound) return;
+  container.dataset.cardEventsBound = "1";
+  container.addEventListener("click", event => {
+    const video = event.target.closest && event.target.closest("[data-play-card], .mf-vid[data-vid]");
+    if (video) {
+      event.preventDefault();
+      const id = video.getAttribute("data-vid");
+      if (window.MifasaVideos && id) window.MifasaVideos.play(id);
+      return;
+    }
+    const audio = event.target.closest && event.target.closest("[data-audio-id]");
+    if (audio) { toggleAudio(audio.getAttribute("data-audio-id")); return; }
+    const share = event.target.closest && event.target.closest("[data-share-id]");
+    if (share) shareArticle(share.getAttribute("data-share-id"));
   });
-  container.querySelectorAll("[data-share-id]").forEach(btn => {
-    btn.addEventListener("click", () => { shareArticle(btn.getAttribute("data-share-id")); });
+  container.addEventListener("keydown", event => {
+    const video = event.target.closest && event.target.closest(".mf-vid[data-vid]");
+    if (!video || (event.key !== "Enter" && event.key !== " ")) return;
+    event.preventDefault();
+    if (window.MifasaVideos) window.MifasaVideos.play(video.getAttribute("data-vid"));
   });
+  container.addEventListener("submit", event => {
+    const form = event.target.closest && event.target.closest("[data-card-ai]");
+    if (!form) return;
+    event.preventDefault();
+    mifasaAskCardAI(form);
+  });
+}
+
+async function mifasaAskCardAI(form) {
+  const input = form.elements.question, output = form.querySelector(".card-ai-answer"), button = form.querySelector('button[type="submit"]');
+  const question = String(input && input.value || "").trim();
+  if (!question || !output || !button) return;
+  const id = form.getAttribute("data-story-id");
+  const article = allNews.find(item => String(item && (item.share_id || item.id) || "") === id);
+  if (!article) {
+    output.innerHTML = `<div>${escapeHTML(currentLang === "en" ? "This story is no longer available. Reload the page and try again." : "Iyi nkuru ntikiboneka. Ongera ufungure paji ugerageze nanone.")}</div>`;
+    return;
+  }
+  const en = currentLang === "en";
+  const title = getTitle(article), summary = getSummary(article);
+  const detail = [article.content, article.full_text, article.body, article.text, article.description].find(value => typeof value === "string") || "";
+  const cleanDetail = mifasaStrip(detail, 1680);
+  const context = [
+    { src: "news_story", text: "Title: " + title },
+    { src: "news_story", text: "Summary: " + summary }
+  ];
+  for (let offset = 0; offset < cleanDetail.length; offset += 400) {
+    context.push({ src: "news_story", text: "Article text: " + cleanDetail.slice(offset, offset + 400) });
+  }
+  context.push({ src: "news_story", text: "Publisher/source: " + String(article.source || "MIFASARW") + "; date: " + String(article.date || "").slice(0, 10) + "; story page: " + absoluteUrl(mifasaStoryHref(article)) });
+  const prompt = en
+    ? "Analyze the MIFASARW news story in the reference context. Answer the reader's question using the story, distinguish reported facts from interpretation, and say clearly if the supplied story does not contain enough information.\n\nReader's question: " + question
+    : "Sesengura inkuru ya MIFASARW iri mu makuru y'ishingiro. Subiza ikibazo ukoresheje inkuru, tandukanya ibyavuzwe n'ibitekerezo, kandi uvuge niba amakuru yatanzwe adahagije.\n\nIkibazo cy'umukoresha: " + question;
+  const oldText = button.textContent;
+  button.disabled = true;
+  form.setAttribute("aria-busy", "true");
+  output.innerHTML = `<div class="mifasa-ai-box">${escapeHTML(en ? "MIFASA AI is analyzing this story…" : "MIFASA AI iri gusesengura iyi nkuru…")}</div>`;
+  try {
+    const answer = await mifasaLlmAnswer(prompt, { context, isolated: true });
+    if (answer && answer.html) {
+      output.innerHTML = answer.html;
+    } else {
+      const aiQuestion = (en ? "Analyze this story: " : "Sesengura iyi nkuru: ") + title + " — " + question;
+      const lang = en ? "en" : "rw";
+      const href = "mifasa-ai?lang=" + lang + "&q=" + encodeURIComponent(aiQuestion.slice(0, 300));
+      output.innerHTML = `<div class="mifasa-ai-box">${escapeHTML(en ? "MIFASA AI is temporarily unavailable here or has reached its current usage limit." : "MIFASA AI ntiboneka muri aka gasanduku ubu cyangwa igeze ku gipimo cy'imikoreshereze.")} <a href="${escapeHTML(href)}">${escapeHTML(en ? "Continue with MIFASA AI" : "Komeza kuri MIFASA AI")}</a></div>`;
+    }
+  } catch (error) {
+    output.innerHTML = `<div class="mifasa-ai-box">${escapeHTML(en ? "The analysis could not be completed. Please try again." : "Isesengura ntiryashobotse. Ongera ugerageze.")}</div>`;
+  } finally {
+    button.disabled = false;
+    button.textContent = oldText;
+    form.removeAttribute("aria-busy");
+  }
 }
 
 function renderNextNewsPage() {
@@ -5323,7 +5415,7 @@ function loadLatestNews() {
   }
 }
 
-let hotNewsTimer = null;
+let hotNewsTimer = null, hotPaused = false;
 function loadHotNews() {
   if (mifasaHotNews().length === 0 || !hotImage) return;
 
@@ -5332,7 +5424,7 @@ function loadHotNews() {
     hotNewsTimer = null;
   }
 
-  const update = () => {
+  const paint = () => {
     const list = mifasaHotNews();
     if (!list.length) return;
     hotIndex = hotIndex % list.length;
@@ -5344,9 +5436,11 @@ function loadHotNews() {
       hotImage.src = news.image;
       hotImage.alt = getTitle(news);
       if (hotTitle) hotTitle.innerText = getTitle(news);
-      if (hotSummary) hotSummary.innerText = getSummary(news);
       const hotBadge = document.getElementById("hotBadge");
-      if (hotBadge) hotBadge.innerText = ext ? "📡 " + (news.source || "") : "";
+      if (hotBadge) {
+        hotBadge.innerText = ext ? "📡 " + (news.source || "") : "";
+        hotBadge.hidden = !ext || !news.source;
+      }
 
       const hotReadMore = document.getElementById("hotReadMore");
       if (hotReadMore) {
@@ -5355,12 +5449,54 @@ function loadHotNews() {
         hotReadMore.href = mifasaStoryHref(news);
         hotReadMore.innerText = currentLang === "en" ? "Read Full Story →" : "Soma Inkuru Yose →";
       }
+      const play = document.getElementById("hotPlayVideo");
+      const videoId = news.video && /^[\w-]{11}$/.test(String(news.video.id || "")) ? String(news.video.id) : "";
+      if (play) {
+        play.hidden = !videoId;
+        play.setAttribute("data-vid", videoId);
+        play.setAttribute("aria-label", currentLang === "en" ? "Play featured video" : "Kina video y'ingenzi");
+      }
     }
-    hotIndex = (hotIndex + 1) % list.length;
+    const dots = document.getElementById("hotDots");
+    if (dots) dots.innerHTML = list.map((item, index) => `<button type="button" data-hot-index="${index}" aria-label="${escapeHTML((currentLang === "en" ? "Show story " : "Erekana inkuru ") + (index + 1))}" aria-current="${index === hotIndex ? "true" : "false"}"></button>`).join("");
+    if (previous) previous.setAttribute("aria-label", currentLang === "en" ? "Previous story" : "Inkuru ibanza");
+    if (next) next.setAttribute("aria-label", currentLang === "en" ? "Next story" : "Inkuru ikurikira");
+    const pause = document.getElementById("hotPause");
+    if (pause) {
+      pause.setAttribute("aria-pressed", hotPaused ? "true" : "false");
+      pause.textContent = hotPaused
+        ? (currentLang === "en" ? "▶ Resume" : "▶ Komeza")
+        : (currentLang === "en" ? "⏸ Pause" : "⏸ Hagarika");
+    }
   };
 
-  update();
-  hotNewsTimer = setInterval(update, 5000);
+  const move = step => {
+    const count = mifasaHotNews().length;
+    if (!count) return;
+    hotIndex = (hotIndex + step + count) % count;
+    paint();
+  };
+  const previous = document.getElementById("hotPrev"), next = document.getElementById("hotNext");
+  const pause = document.getElementById("hotPause"), dots = document.getElementById("hotDots"), play = document.getElementById("hotPlayVideo");
+  if (previous && !previous.dataset.bound) { previous.dataset.bound = "1"; previous.addEventListener("click", () => move(-1)); }
+  if (next && !next.dataset.bound) { next.dataset.bound = "1"; next.addEventListener("click", () => move(1)); }
+  if (pause && !pause.dataset.bound) { pause.dataset.bound = "1"; pause.addEventListener("click", () => { hotPaused = !hotPaused; paint(); }); }
+  if (dots && !dots.dataset.bound) {
+    dots.dataset.bound = "1";
+    dots.addEventListener("click", event => {
+      const dot = event.target.closest && event.target.closest("[data-hot-index]");
+      if (dot) { hotIndex = Number(dot.getAttribute("data-hot-index")) || 0; paint(); }
+    });
+  }
+  if (play && !play.dataset.bound) {
+    play.dataset.bound = "1";
+    play.addEventListener("click", () => {
+      const id = play.getAttribute("data-vid");
+      if (id && window.MifasaVideos) window.MifasaVideos.play(id);
+    });
+  }
+  paint();
+  hotNewsTimer = setInterval(() => { if (!hotPaused && !document.hidden) move(1); }, 7000);
 }
 
 let trendingTimer = null;
@@ -7000,7 +7136,7 @@ if (typeof window !== "undefined") {
   window.MifasaAI = MifasaAI;
   if (!MIFASA_API_ONLY) {
     // Pages that use script.js normally (index.html, politics.html, ...) still find their globals.
-    Object.assign(window, { absoluteUrl, askMifasaAI, safeHref, attachCardAudioHandlers, boundedEdit, brainCanon, brainCompileIntent, brainFill, brainFixQuery, brainHas, brainLabel, brainPatternScore, brainQType, mifasaAnalyzeQuestion, mifasaRelevantFollowups, brainScoreAll, brainScoreIntent, brainStrList, brainThenQuery, brainToks, brainVars, buildComparison, buildSearchIndex, buildShareText, buildSynonymMap, changeTheme, collectBodyText, compareSide, detectGreeting, detectQueryLang, discoverJSONFiles, doSearch, doSearchCore, emptySearch, ensureIndex, escapeHTML, expandTerm, extractItemsFromJSON, extractTrends, fetchFileRecord, fetchWithTimeout, fillSearch, friendlyCategory, generateSlug, getArticleCategory, getArticleId, getCoreDocs, getFileBaseName, getMifasaGreeting, getMifasaUserName, getQueryParam, getSearchHistory, getSummary, getTimeOfDay, getTitle, getVisitInfo, idbGetAll, idbSet, indexTokens, ingestFile, kigaliNow, learnUserName, levenshtein, loadDailyNews, loadHotNews, loadLatestNews, loadSearchData, loadTicker, lowerBound, mifasaAnswerBox, mifasaAskApi, mifasaAskCore, mifasaBrainApplySources, mifasaBrainAnalyze, mifasaBrainButtons, mifasaBrainFactDocs, mifasaBrainFallback, mifasaBrainLoad, mifasaBrainLoadSingle, mifasaMergeBrainModules, mifasaBrainMatch, mifasaBrainRespond, mifasaCoreLoad, mifasaCoreMatch, mifasaCoreRespond, mifasaLearningClear, mifasaLearningExport, mifasaLearningRead, mifasaLearningWrite, mifasaFindLearnedAnswer, mifasaRateLearning, mifasaTeach, mifasaTokenOverlap, mifasaDB, mifasaEvalExpr, mifasaFormatNumber, mifasaInjectBrand, mifasaIsBrainFile, mifasaLatestSearch, mifasaNorm, mifasaNotify, mifasaSearch, mifasaSignature, mifasaSiteUrl, mifasaSmartTool, mifasaSocialLinks, normalizeArticle, normalizeUrl, onDataReady, paintUI, pickAnswerSentences, pickVariant, playArticleAudio, questionBoost, readLS, rebuildAllNews, removeDuplicates, renderAIText, renderCardHTML, renderNextNewsPage, renderSuggestions, runPool, saveSearchHistory, scheduleIndexBuild, setLanguage, shareArticle, showSearchHistory, splitLatestIntent, splitSentences, startTrending, toggleAudio, tokenize, topicSuggestions, tryCalculate, tryConvert, tryDates, tryNumberWords, tryMathExtras, tryRandom, tryDictionary, mifasaPrecise, mifasaResolveFollowUp, mifasaLogMiss, mifasaGetMisses, tryCompare, tryDateTime, updateAllLinksWithLang, wordSimilarity, writeLS });
+    Object.assign(window, { absoluteUrl, askMifasaAI, safeHref, attachCardAudioHandlers, boundedEdit, brainCanon, brainCompileIntent, brainFill, brainFixQuery, brainHas, brainLabel, brainPatternScore, brainQType, mifasaAnalyzeQuestion, mifasaRelevantFollowups, brainScoreAll, brainScoreIntent, brainStrList, brainThenQuery, brainToks, brainVars, buildComparison, buildSearchIndex, buildShareText, buildSynonymMap, changeTheme, collectBodyText, compareSide, detectGreeting, detectQueryLang, discoverJSONFiles, doSearch, doSearchCore, emptySearch, ensureIndex, escapeHTML, expandTerm, extractItemsFromJSON, extractTrends, fetchFileRecord, fetchWithTimeout, fillSearch, friendlyCategory, generateSlug, getArticleCategory, getArticleId, getCoreDocs, getFileBaseName, getMifasaGreeting, getMifasaUserName, getQueryParam, getSearchHistory, getSummary, getTimeOfDay, getTitle, getVisitInfo, idbGetAll, idbSet, indexTokens, ingestFile, kigaliNow, learnUserName, levenshtein, loadDailyNews, loadHotNews, loadLatestNews, loadSearchData, loadTicker, lowerBound, mifasaAnswerBox, mifasaAskApi, mifasaAskCore, mifasaBrainApplySources, mifasaBrainAnalyze, mifasaBrainButtons, mifasaBrainFactDocs, mifasaBrainFallback, mifasaBrainLoad, mifasaBrainLoadSingle, mifasaMergeBrainModules, mifasaBrainMatch, mifasaBrainRespond, mifasaCoreLoad, mifasaCoreMatch, mifasaCoreRespond, mifasaLearnId, mifasaLearningClear, mifasaLearningExport, mifasaLearningRead, mifasaLearningWrite, mifasaFindLearnedAnswer, mifasaRateLearning, mifasaTeach, mifasaTokenOverlap, mifasaDB, mifasaEvalExpr, mifasaFormatNumber, mifasaInjectBrand, mifasaIsBrainFile, mifasaLatestSearch, mifasaNorm, mifasaNotify, mifasaSearch, mifasaSignature, mifasaSiteUrl, mifasaSmartTool, mifasaSocialLinks, normalizeArticle, normalizeUrl, onDataReady, paintUI, pickAnswerSentences, pickVariant, playArticleAudio, questionBoost, readLS, rebuildAllNews, removeDuplicates, renderAIText, renderCardHTML, renderNextNewsPage, renderSuggestions, runPool, saveSearchHistory, scheduleIndexBuild, setLanguage, shareArticle, showSearchHistory, splitLatestIntent, splitSentences, startTrending, toggleAudio, tokenize, topicSuggestions, tryCalculate, tryConvert, tryDates, tryNumberWords, tryMathExtras, tryRandom, tryDictionary, mifasaPrecise, mifasaResolveFollowUp, mifasaLogMiss, mifasaGetMisses, tryCompare, tryDateTime, updateAllLinksWithLang, wordSimilarity, writeLS });
     Object.defineProperty(window, "currentLang", { get: () => currentLang, set: v => { currentLang = v; }, configurable: true });
     Object.defineProperty(window, "allNews", { get: () => allNews, configurable: true });
   }
@@ -7063,11 +7199,13 @@ async function mifasaLlmAnswer(raw, opt) {          // opt.web = "search": force
   const en = (detectQueryLang(raw) || currentLang) === "en";
   MIFASA_LLM.busy = true;
   const prevQ = (() => { for (let i = MIFASA_CONV.turns.length - 1; i >= 0; i--) if (MIFASA_CONV.turns[i].r === "u") return MIFASA_CONV.turns[i].t; return ""; })();
-  const ctx = mifasaLlmContext(prevQ && mifasaConvIsFollowUp(raw) ? prevQ + " " + raw : raw);      // a follow-up is searched together with the question before it
+  const ctx = opt && Array.isArray(opt.context)
+    ? opt.context.slice(0, 8)
+    : mifasaLlmContext(prevQ && mifasaConvIsFollowUp(raw) ? prevQ + " " + raw : raw);      // a follow-up is searched together with the question before it
   try {
     const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
     const res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal,
-      body: JSON.stringify({ q: raw, lang: en ? "en" : "rw", history: mifasaConvHistory(), context: ctx, web: opt && opt.web ? opt.web : undefined }) });
+      body: JSON.stringify({ q: raw, lang: en ? "en" : "rw", history: opt && opt.isolated ? [] : mifasaConvHistory(), context: ctx, web: opt && opt.web ? opt.web : undefined }) });
     clearTimeout(t);
     if (res.status === 429) {
       mifasaSpellFixes = [];
