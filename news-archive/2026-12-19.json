@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 77,
+ "count": 78,
  "articles": [
   {
    "id": "crawl_famfdz",
@@ -41,6 +41,26 @@
    "title_en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
    "summary_en": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
    "share_id": "MN202612_a0yujdrr07"
+  },
+  {
+   "id": "crawl_prcf4r",
+   "title": "Why Spurs should have been given a penalty in Liverpool loss",
+   "summary": "Why Spurs should have been given a penalty in Liverpool loss",
+   "link": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T22:58:57.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv6sf0.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv6sf0.jpg",
+   "title_en": "Why Spurs should have been given a penalty in Liverpool loss",
+   "summary_en": "Why Spurs should have been given a penalty in Liverpool loss",
+   "share_id": "MN202612_prcf4rmn7d"
   },
   {
    "id": "crawl_lxu9ru",
@@ -1550,5 +1570,5 @@
    "share_id": "MN202612_a431tovyai"
   }
  ],
- "updated": "2026-12-19T23:28:50.880Z"
+ "updated": "2026-12-20T01:33:06.900Z"
 }
