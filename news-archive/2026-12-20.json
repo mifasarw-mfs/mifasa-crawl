@@ -1,7 +1,67 @@
 {
  "day": "2026-12-20",
- "count": 6,
+ "count": 11,
  "articles": [
+  {
+   "id": "crawl_1h4mwti",
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T05:26:43.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+   "title_en": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "summary_en": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+   "share_id": "MN202612_1h4mwtiftac"
+  },
+  {
+   "id": "crawl_eq0hu6",
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T04:15:07.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+   "title_en": "Vance calls out hecklers as he's booed at conservative conference",
+   "summary_en": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "share_id": "MN202612_eq0hu6teb0"
+  },
+  {
+   "id": "crawl_bcqxf5",
+   "title": "Serbia seeks international help to investigate factory explosion",
+   "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T02:00:53.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+   "title_en": "Serbia seeks international help to investigate factory explosion",
+   "summary_en": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "share_id": "MN202612_bcqxf5jtvz"
+  },
   {
    "id": "crawl_17vg00t",
    "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
@@ -83,6 +143,46 @@
    "share_id": "MN202612_1xhiw8tbspn"
   },
   {
+   "id": "crawl_1t71rgh",
+   "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+   "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+   "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T00:16:54.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg",
+   "title_en": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+   "summary_en": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+   "share_id": "MN202612_1t71rghuckf"
+  },
+  {
+   "id": "crawl_3ps98o",
+   "title": "Police officers injured as Israel anti-government protests turn violent",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T00:05:23.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
+   "title_en": "Police officers injured as Israel anti-government protests turn violent",
+   "summary_en": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "share_id": "MN202612_3ps98ol5pi"
+  },
+  {
    "id": "crawl_m9r3d8",
    "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
    "summary": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
@@ -123,5 +223,5 @@
    "share_id": "MN202612_56tdn96p4j"
   }
  ],
- "updated": "2026-12-20T01:33:06.900Z"
+ "updated": "2026-12-20T05:33:09.645Z"
 }
