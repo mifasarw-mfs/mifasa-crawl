@@ -13508,6 +13508,102 @@
    ],
    "auto": true,
    "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_70f29d15_q",
+   "label_rw": "Guhomba kw'umuntu ku giti cye",
+   "label_en": "Personal Bankruptcy",
+   "patterns_en": [
+    "What causes personal bankruptcy?",
+    "How does debt restructuring work?",
+    "What are the options for handling heavy debt?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera guhomba kw'umuntu ku giti cye?",
+    "Gusubiramo inguzanyo bikora gute?",
+    "Wafasha ute umuntu uri mu myenda myinshi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Guhomba kw'umuntu ni igihe utabasha kwishyura imyenda yawe. Gusubiramo inguzanyo bifasha kumvikana n'abakwishyuza kugira ngo uhindure uburyo bwo kwishyura.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Personal bankruptcy occurs when an individual cannot pay their debts. Debt restructuring helps negotiate with creditors to change repayment terms, usually making them more manageable.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_633f6c8a_q",
+   "label_rw": "Gushora imari mu mishinga mishya",
+   "label_en": "Angel Investing in Local Startups",
+   "patterns_en": [
+    "What is an angel investor?",
+    "How can local startups attract early-stage funding?",
+    "What role does angel investing play in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni iki gisobanuro cy'umushoramari w'ibanze?",
+    "Ni gute abikorera bashobora kubona ishoramari?",
+    "Aho ishoramari ry'ibanze rifasha mu Rwanda ni hehe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Abashoramari batanga amafaranga yabo bwite ku mishinga mito iri gutangira kugira ngo ibashe gukura. Mu Rwanda, ubu buryo buri gufasha urubyiruko rukora ubucuruzi bushingiye ku ikoranabuhanga kubona ubushobozi. Mu ntangiriro, uyu mushoramari aba ashaka umugabane mutoya w'ubucuruzi bw'uwo mushinga.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Angel investors provide private capital to early-stage startups in exchange for equity. In Rwanda, this financing model is increasingly supporting young entrepreneurs in technology and other sectors. Investors typically take a minority ownership stake while offering mentorship and business networks.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_57e635f7_q",
+   "label_rw": "Imyenda y'igihugu",
+   "label_en": "Sovereign Debt",
+   "patterns_en": [
+    "What is sovereign debt?",
+    "Why do governments borrow money?",
+    "What are the impacts of high national debt?"
+   ],
+   "patterns_rw": [
+    "Umwenda w'igihugu ni iki?",
+    "Kuki leta zifata imyenda?",
+    "Ni izihe ngaruka z'imyenda myinshi ku gihugu?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Umwenda w'igihugu ni amafaranga leta yose ibereyemo abandi bafatanyabikorwa cyangwa ibigo by'imari. Leta zikoresha iyi myenda mu kubaka ibikorwa remezo no gufasha ubukungu gukura. Iyo umwenda urenze urugero, ushobora guteza ikibazo mu kwishyura no kugabanya ubushobozi bw'ubukungu bw'igihugu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Sovereign debt is the total amount of money owed by a national government to creditors or financial institutions. Governments usually use this debt to finance infrastructure and stimulate economic growth. When debt becomes excessively high, it can create repayment challenges and constrain the national economy.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_9a67e5a7_q",
+   "label_rw": "Gutegura imari y'amashuri",
+   "label_en": "Financial Planning for Higher Education",
+   "patterns_en": [
+    "How can I plan for university funds?",
+    "Why is it good to save early?",
+    "What are the ways to pay for education?"
+   ],
+   "patterns_rw": [
+    "Ni gute nategura amafaranga ya Kaminuza?",
+    "Kuki ari byiza kuzigama hakiri kare?",
+    "Ni izihe nzira zo kwishyura amashuri?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gutegura imari y'amashuri bifasha ababyeyi kwitegura amafaranga ya Kaminuza. Gushyiraho gahunda yo kuzigama hakiri kare bituma umwana abona amafaranga y'ishuri uko bikwiriye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial planning for higher education helps families prepare for university expenses. Starting a savings plan early usually ensures that students have adequate funds for their education.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
   }
  ],
  "knowledge": [
@@ -24654,6 +24750,86 @@
     "environment",
     "u rwanda",
     "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_70f29d15",
+   "category": "finance",
+   "title_rw": "Guhomba kw'umuntu ku giti cye",
+   "title_en": "Personal Bankruptcy",
+   "summary_rw": "Guhomba kw'umuntu ni igihe utabasha kwishyura imyenda yawe. Gusubiramo inguzanyo bifasha kumvikana n'abakwishyuza kugira ngo uhindure uburyo bwo kwishyura.",
+   "summary_en": "Personal bankruptcy occurs when an individual cannot pay their debts. Debt restructuring helps negotiate with creditors to change repayment terms, usually making them more manageable.",
+   "keywords": [
+    "guhomba",
+    "imyenda",
+    "inguzanyo",
+    "amafaranga",
+    "bankruptcy",
+    "debt",
+    "finance",
+    "restructuring"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_633f6c8a",
+   "category": "finance",
+   "title_rw": "Gushora imari mu mishinga mishya",
+   "title_en": "Angel Investing in Local Startups",
+   "summary_rw": "Abashoramari batanga amafaranga yabo bwite ku mishinga mito iri gutangira kugira ngo ibashe gukura. Mu Rwanda, ubu buryo buri gufasha urubyiruko rukora ubucuruzi bushingiye ku ikoranabuhanga kubona ubushobozi. Mu ntangiriro, uyu mushoramari aba ashaka umugabane mutoya w'ubucuruzi bw'uwo mushinga.",
+   "summary_en": "Angel investors provide private capital to early-stage startups in exchange for equity. In Rwanda, this financing model is increasingly supporting young entrepreneurs in technology and other sectors. Investors typically take a minority ownership stake while offering mentorship and business networks.",
+   "keywords": [
+    "imari",
+    "startup",
+    "ubucuruzi",
+    "ishoramari",
+    "finance",
+    "investment",
+    "entrepreneurship",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_57e635f7",
+   "category": "finance",
+   "title_rw": "Imyenda y'igihugu",
+   "title_en": "Sovereign Debt",
+   "summary_rw": "Umwenda w'igihugu ni amafaranga leta yose ibereyemo abandi bafatanyabikorwa cyangwa ibigo by'imari. Leta zikoresha iyi myenda mu kubaka ibikorwa remezo no gufasha ubukungu gukura. Iyo umwenda urenze urugero, ushobora guteza ikibazo mu kwishyura no kugabanya ubushobozi bw'ubukungu bw'igihugu.",
+   "summary_en": "Sovereign debt is the total amount of money owed by a national government to creditors or financial institutions. Governments usually use this debt to finance infrastructure and stimulate economic growth. When debt becomes excessively high, it can create repayment challenges and constrain the national economy.",
+   "keywords": [
+    "umwenda",
+    "leta",
+    "ubukungu",
+    "amafaranga",
+    "debt",
+    "government",
+    "economy",
+    "finance"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_9a67e5a7",
+   "category": "finance",
+   "title_rw": "Gutegura imari y'amashuri",
+   "title_en": "Financial Planning for Higher Education",
+   "summary_rw": "Gutegura imari y'amashuri bifasha ababyeyi kwitegura amafaranga ya Kaminuza. Gushyiraho gahunda yo kuzigama hakiri kare bituma umwana abona amafaranga y'ishuri uko bikwiriye.",
+   "summary_en": "Financial planning for higher education helps families prepare for university expenses. Starting a savings plan early usually ensures that students have adequate funds for their education.",
+   "keywords": [
+    "imari",
+    "kaminuza",
+    "kuzigama",
+    "amashuri",
+    "finance",
+    "education",
+    "savings",
+    "university"
    ],
    "auto": true,
    "taught": "2026-12-20"
