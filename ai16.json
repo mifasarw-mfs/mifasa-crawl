@@ -13268,6 +13268,102 @@
    ],
    "auto": true,
    "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_f82c3f99_q",
+   "label_rw": "Uko wategura agasanduku k'ibanze k'ubutabazi mu rugo",
+   "label_en": "Basic emergency preparedness kit for homes",
+   "patterns_en": [
+    "What should be in an emergency kit?",
+    "Why is a home emergency kit important?",
+    "How can I prepare basic emergency supplies?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyagomba kuba mu gasanduku k'ubutabazi?",
+    "Agasanduku k'ubutabazi kamaze iki mu rugo?",
+    "Twategura dute ibikoresho by'ibanze by'ubutabazi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Agasanduku k'ibanze k'ubutabazi mu rugo gafasha mu bihe by'ibiza cyangwa impanuka. Kagomba kuba gasangwemo amazi, ibiribwa by'impeke zitabora, ibikoresho by'isuku, itara ry'amashanyarazi rito, n'imiti y'ibanze. Ni byiza ko buri muryango uhora witegura kugira ngo wirinde ingaruka zihuse z'impanuka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A basic home emergency kit helps during disasters or accidents. It usually contains safe water, non-perishable food, basic sanitation items, a flashlight, and first aid supplies. Every household should prepare such a kit to handle sudden emergency situations safely.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_19196478_q",
+   "label_rw": "Kwitonda mu gukoresha amazi abira n'amavuta ashyuha",
+   "label_en": "Safe handling of boiling liquids and hot oil",
+   "patterns_en": [
+    "How can you avoid burns from boiling water?",
+    "Should you pour water on burning oil?",
+    "What should you do to prevent pots from falling?"
+   ],
+   "patterns_rw": [
+    "Ni gute wakwirinda gushya n'amazi abira?",
+    "Ese wajugunya amazi ku mavuta afatiriye umuriro?",
+    "Ni iki wakora kugira ngo isafuriya itagwa?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gukoresha amazi abira n'amavuta ashyuha bisaba kwitonda cyane. Shyira amaboko y'amasafuriya kure y'inkengero z'ishyiga kugira ngo hatagira uyikubitaho. Koresha ibikoresho by'imbaho cyangwa bya silikoni. Ntugakoreshe amazi ku mavuta afatiriye umuriro kuko byongera ibyago.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Handling boiling liquids and hot oil requires great care. Turn pot handles away from the stove edge to prevent spills. Use wooden or silicone utensils. Never use water on burning oil because it increases the danger.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_c71d70af_q",
+   "label_rw": "Kumenya no kwirinda udukoko dusuma n'inzoka",
+   "label_en": "Recognizing and avoiding stinging insects and snakes",
+   "patterns_en": [
+    "What should you do if you encounter a snake?",
+    "How can you prevent insect stings?",
+    "What should you do if bitten by a snake?"
+   ],
+   "patterns_rw": [
+    "Wakora iki wahura n'inzoka?",
+    "Wakumira ute urumuri rw'udukoko dusuma?",
+    "Ni iki wakora urumwe n'inzoka?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Udukoko dusuma n'inzoka bishobora gutera uburozi bukomeye. Kugira ngo wirinde, ugomba kwitaza ahantu hihishe nka mu byatsi byinshi cyangwa munsi y'amabuye. Ntugakore ku nyamaswa cyangwa udukoko utazi. Niba uciwe n'inzoka cyangwa urumwe n'udukoko tw'uburozi, shakisha ubufasha bw'abaganga vuba.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Stinging insects and snakes can cause dangerous venomous bites and stings. To avoid them, stay away from hidden places like tall grass or under rocks. Never touch unknown animals or insects. If you are bitten by a snake or stung by venomous insects, seek medical help immediately.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_ad5ae5ca_q",
+   "label_rw": "Guterura no Kwikorera Abana",
+   "label_en": "Lifting and Carrying Children Safely",
+   "patterns_en": [
+    "How do you lift a child correctly?",
+    "How should you carry a child on your back?",
+    "What can you do to prevent back pain while lifting a child?"
+   ],
+   "patterns_rw": [
+    "Ni gute weterura umwana neza?",
+    "Wikorera ute umwana ku mugongo?",
+    "Ni iki wakora ngo wirinde kubabara umugongo mu gihe uteruye umwana?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Guterura umwana bisaba kunama ukoresha amavi ntabwo ari umugongo kugira ngo wirinde ububabare. Kwikorera umwana ku mugongo cyangwa imbere bisaba gukoresha igitambaro gifashe neza. Ibi birinda umwana kugwa kandi bigabanya umunaniro ku mubiri w'umubyeyi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Lifting a child requires bending the knees instead of the back to prevent injury. Carrying a child on the back or front usually requires a secure cloth wrap. This prevents the child from falling and reduces strain on the parent's body.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
   }
  ],
  "knowledge": [
@@ -24216,6 +24312,88 @@
    ],
    "auto": true,
    "taught": "2026-12-19"
+  },
+  {
+   "id": "ai16_f82c3f99",
+   "category": "safety",
+   "title_rw": "Uko wategura agasanduku k'ibanze k'ubutabazi mu rugo",
+   "title_en": "Basic emergency preparedness kit for homes",
+   "summary_rw": "Agasanduku k'ibanze k'ubutabazi mu rugo gafasha mu bihe by'ibiza cyangwa impanuka. Kagomba kuba gasangwemo amazi, ibiribwa by'impeke zitabora, ibikoresho by'isuku, itara ry'amashanyarazi rito, n'imiti y'ibanze. Ni byiza ko buri muryango uhora witegura kugira ngo wirinde ingaruka zihuse z'impanuka.",
+   "summary_en": "A basic home emergency kit helps during disasters or accidents. It usually contains safe water, non-perishable food, basic sanitation items, a flashlight, and first aid supplies. Every household should prepare such a kit to handle sudden emergency situations safely.",
+   "keywords": [
+    "ubutabazi",
+    "emergency",
+    "agasanduku",
+    "kit",
+    "umutekano",
+    "safety",
+    "ibanze",
+    "basic"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_19196478",
+   "category": "safety",
+   "title_rw": "Kwitonda mu gukoresha amazi abira n'amavuta ashyuha",
+   "title_en": "Safe handling of boiling liquids and hot oil",
+   "summary_rw": "Gukoresha amazi abira n'amavuta ashyuha bisaba kwitonda cyane. Shyira amaboko y'amasafuriya kure y'inkengero z'ishyiga kugira ngo hatagira uyikubitaho. Koresha ibikoresho by'imbaho cyangwa bya silikoni. Ntugakoreshe amazi ku mavuta afatiriye umuriro kuko byongera ibyago.",
+   "summary_en": "Handling boiling liquids and hot oil requires great care. Turn pot handles away from the stove edge to prevent spills. Use wooden or silicone utensils. Never use water on burning oil because it increases the danger.",
+   "keywords": [
+    "amazi",
+    "abira",
+    "amavuta",
+    "ishyiga",
+    "ubushye",
+    "umutekano",
+    "water",
+    "oil",
+    "stove",
+    "safety"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_c71d70af",
+   "category": "safety",
+   "title_rw": "Kumenya no kwirinda udukoko dusuma n'inzoka",
+   "title_en": "Recognizing and avoiding stinging insects and snakes",
+   "summary_rw": "Udukoko dusuma n'inzoka bishobora gutera uburozi bukomeye. Kugira ngo wirinde, ugomba kwitaza ahantu hihishe nka mu byatsi byinshi cyangwa munsi y'amabuye. Ntugakore ku nyamaswa cyangwa udukoko utazi. Niba uciwe n'inzoka cyangwa urumwe n'udukoko tw'uburozi, shakisha ubufasha bw'abaganga vuba.",
+   "summary_en": "Stinging insects and snakes can cause dangerous venomous bites and stings. To avoid them, stay away from hidden places like tall grass or under rocks. Never touch unknown animals or insects. If you are bitten by a snake or stung by venomous insects, seek medical help immediately.",
+   "keywords": [
+    "inzoka",
+    "snake",
+    "uburozi",
+    "venom",
+    "udukoko",
+    "insects",
+    "ubwirinzi",
+    "safety"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_ad5ae5ca",
+   "category": "safety",
+   "title_rw": "Guterura no Kwikorera Abana",
+   "title_en": "Lifting and Carrying Children Safely",
+   "summary_rw": "Guterura umwana bisaba kunama ukoresha amavi ntabwo ari umugongo kugira ngo wirinde ububabare. Kwikorera umwana ku mugongo cyangwa imbere bisaba gukoresha igitambaro gifashe neza. Ibi birinda umwana kugwa kandi bigabanya umunaniro ku mubiri w'umubyeyi.",
+   "summary_en": "Lifting a child requires bending the knees instead of the back to prevent injury. Carrying a child on the back or front usually requires a secure cloth wrap. This prevents the child from falling and reduces strain on the parent's body.",
+   "keywords": [
+    "umwana",
+    "child",
+    "guterura",
+    "lifting",
+    "umugongo",
+    "back",
+    "umutekano",
+    "safety"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
   }
  ]
 }
