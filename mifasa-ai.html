@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>MIFASA AI – Umufasha w'ubwenge buhangano mu Kinyarwanda na English | MIFASARW</title>
-  <meta name="description" content="Ganira na MIFASA AI, umufasha w'ubwenge buhangano (AI) wa MIFASARW mu Kinyarwanda na English: baza ibibazo, wige amagambo mashya, ubone amakuru n'ibisobanuro ku buntu.">
+  <meta name="description" content="Ganira na MIFASA AI, umufasha w'ubwenge buhangano (AI) wa MIFASARW mu Kinyarwanda, English no mu zindi ndimi: baza ibibazo, wige amagambo mashya, ubone amakuru n'ibisobanuro ku buntu.">
   <meta name="keywords" content="MIFASA AI, MIFASARW AI, AI mu Kinyarwanda, Kinyarwanda AI chatbot, umufasha w'ubwenge, ubwenge buhangano, Rwanda AI assistant, amakuru y'u Rwanda, Mizero Fabrice Samuel">
   <meta name="author" content="Mifasa Mizero Fabrice Samuel">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -45,7 +45,7 @@
         "inLanguage":["rw","en"],
         "isAccessibleForFree":true,
         "offers":{"@type":"Offer","price":"0","priceCurrency":"RWF"},
-        "description":"Umufasha w'ubwenge buhangano wa MIFASARW mu Kinyarwanda na English, ku buntu.",
+        "description":"Umufasha w'ubwenge buhangano wa MIFASARW: UI iri mu Kinyarwanda na English, kandi ushobora guhitamo ururimi AI isubizamo.",
         "creator":{"@type":"Person","name":"Mifasa Mizero Fabrice Samuel"},
         "isPartOf":{"@type":"WebSite","name":"MIFASARW","url":"https://mifasarw.neocities.org/"}
       },
@@ -59,7 +59,7 @@
       {
         "@type":"FAQPage",
         "mainEntity":[
-          {"@type":"Question","name":"MIFASA AI ni iki?","acceptedAnswer":{"@type":"Answer","text":"MIFASA AI ni umufasha w'ubwenge buhangano (AI) wa MIFASARW, wakozwe na Mifasa Mizero Fabrice Samuel. Usubiza mu Kinyarwanda no mu Cyongereza."}},
+          {"@type":"Question","name":"MIFASA AI ni iki?","acceptedAnswer":{"@type":"Answer","text":"MIFASA AI ni umufasha w'ubwenge buhangano (AI) wa MIFASARW, wakozwe na Mifasa Mizero Fabrice Samuel. UI iri mu Kinyarwanda no mu Cyongereza; ushobora guhitamo ururimi AI isubizamo, ariko ubushobozi n'ubwiza biratandukana bitewe n'ururimi."}},
           {"@type":"Question","name":"MIFASA AI ni ubuntu?","acceptedAnswer":{"@type":"Answer","text":"Yego, MIFASA AI ni ubuntu ku bantu bose. Nta konti cyangwa kwishyura bikenewe."}},
           {"@type":"Question","name":"MIFASA AI ishobora kwibeshya?","acceptedAnswer":{"@type":"Answer","text":"Yego. MIFASA AI ishobora kwibeshya, cyane cyane iyo isubije ibyo itari izi ikoresheje AI y'ubuntu yo hanze. Genzura amakuru y'ingenzi ku masoko yizewe."}},
           {"@type":"Question","name":"MIFASA AI ibika ibyo mbaza?","acceptedAnswer":{"@type":"Answer","text":"Amateka y'ikiganiro abikwa muri browser yawe. Iyo ikibazo kitazwi na MIFASA AI, kijya kuri serivisi y'ubuntu yo hanze kugira ngo gisubizwe, kandi ibibazo bikunze kubazwa bishobora kubikwa kugira ngo AI yige. Ntugashyiremo amakuru bwite."}}
@@ -203,7 +203,7 @@
     .msg{flex-shrink:0}
     .msg.bot{min-height:0}
   </style>
-<style>.prev{display:flex;align-items:center;gap:10px;margin:6px 18px 0}.prev[hidden]{display:none}.prev img{height:54px;border-radius:10px}.docchip{padding:8px 12px;border-radius:10px;background:rgba(127,127,127,.16);font:600 13px Poppins,sans-serif;max-width:68vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.docchip[hidden]{display:none}.copy.sp.speaking{color:var(--red);font-weight:700}.msg img.gen{max-width:min(100%,420px);display:block;margin:6px 0;border-radius:12px}#voice.rec{background:#e63946;color:#fff;animation:mpulse 1s infinite}@keyframes mpulse{50%{opacity:.55}}</style>
+<style>.prev{display:flex;align-items:center;gap:10px;margin:6px 18px 0}.prev[hidden],#customResponseLang[hidden]{display:none}.prev img{height:54px;border-radius:10px}.docchip{padding:8px 12px;border-radius:10px;background:rgba(127,127,127,.16);font:600 13px Poppins,sans-serif;max-width:68vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.docchip[hidden]{display:none}.copy.sp.speaking{color:var(--red);font-weight:700}.msg img.gen{max-width:min(100%,420px);display:block;margin:6px 0;border-radius:12px}#voice.rec{background:#e63946;color:#fff;animation:mpulse 1s infinite}@keyframes mpulse{50%{opacity:.55}}</style>
 <style id="mf-glow">
 /* ===== MIFASA AI – ubwiza bushya ===== */
 :root{--glow:0 10px 30px -12px rgba(230,57,70,.45);--r:18px}
@@ -301,6 +301,16 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
     <div class="sh"><span>MIFASA AI</span><button id="sideClose" type="button" aria-label="Funga">✕</button></div>
     <button class="sbtn" id="newChat" type="button" data-t="＋ Ikiganiro gishya|＋ New chat"></button>
     <button class="sbtn pro" id="newPro" type="button" data-t="✨ Pro chat|✨ Pro chat"></button>
+    <label class="slabel" for="responseLang" data-t="🌐 Ururimi rw'igisubizo|🌐 Answer language"></label>
+    <select class="sbtn" id="responseLang" aria-label="Ururimi rw'igisubizo">
+      <option value="auto" data-label-rw="Menya ururimi" data-label-en="Auto-detect">Menya ururimi</option>
+      <option value="rw">Kinyarwanda</option><option value="en">English</option><option value="sw">Kiswahili</option>
+      <option value="fr">Français</option><option value="es">Español</option><option value="ar">العربية</option>
+      <option value="pt">Português</option><option value="de">Deutsch</option><option value="zh">中文</option>
+      <option value="hi">हिन्दी</option><option value="ja">日本語</option><option value="it">Italiano</option>
+      <option value="tr">Türkçe</option><option value="other" data-label-rw="Urundi..." data-label-en="Other...">Urundi...</option>
+    </select>
+    <input class="sbtn" id="customResponseLang" type="text" maxlength="48" placeholder="Andika izina ry'ururimi..." aria-label="Andika izina ry'ururimi" hidden>
     <div class="slabel" data-t="Ibiganiro byawe|Your chats"></div>
     <div id="chatList"></div>
     <div class="slabel" data-t="Menya byinshi|Learn more"></div>
@@ -320,7 +330,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
     <section class="chat empty" id="chat" aria-label="MIFASA AI chat">
       <div class="intro">
         <h1><span class="hi">MIFASA AI</span><br><span id="hello">Nagufasha iki uyu munsi?</span></h1>
-        <p id="introTxt">MIFASA AI ni umufasha w'ubwenge wa MIFASARW. Usubiza mu Kinyarwanda no mu Cyongereza: amakuru mashya, ibisobanuro, amagambo mashya, imibare, no gusoma link. Ushaka kwandika code, koresha Pro chat. Ni ubuntu.</p>
+        <p id="introTxt">MIFASA AI ni umufasha w'ubwenge wa MIFASARW. UI iri mu Kinyarwanda no mu Cyongereza; ushobora no guhitamo ururimi AI isubizamo. Ubwiza bw'igisubizo buratandukana bitewe n'ururimi.</p>
       </div>
       <div id="messages" role="log" aria-live="polite"></div>
       <div class="quick" id="quick"></div>
@@ -337,7 +347,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
 
     <section class="info" aria-labelledby="whatH">
       <h2 id="whatH">MIFASA AI ni iki?</h2>
-      <p>MIFASA AI ni umufasha w'ubwenge buhangano (AI) wa <a href="https://mifasarw.neocities.org/">MIFASARW</a>, wakozwe na Mifasa Mizero Fabrice Samuel. Usubiza mu Kinyarwanda no mu Cyongereza, ku buntu, utiyandikishije.</p>
+      <p>MIFASA AI ni umufasha w'ubwenge buhangano (AI) wa <a href="https://mifasarw.neocities.org/">MIFASARW</a>, wakozwe na Mifasa Mizero Fabrice Samuel. UI iri mu Kinyarwanda no mu Cyongereza; ushobora guhitamo ururimi AI isubizamo, kandi ubuziranenge buratandukana bitewe n'ururimi.</p>
       <h3>Icyo ugufasha</h3>
       <ul>
         <li>Amakuru mashya y'u Rwanda n'isi, akusanywa na MIFASARW.</li>
@@ -351,7 +361,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
 
       <div class="faq">
         <h2>Ibibazo bikunze kubazwa</h2>
-        <details><summary>MIFASA AI ni iki?</summary><p>Ni umufasha w'ubwenge buhangano wa MIFASARW, wakozwe na Mifasa Mizero Fabrice Samuel. Usubiza mu Kinyarwanda no mu Cyongereza.</p></details>
+        <details><summary>MIFASA AI ni iki?</summary><p>Ni umufasha w'ubwenge buhangano wa MIFASARW, wakozwe na Mifasa Mizero Fabrice Samuel. UI iri mu Kinyarwanda no mu Cyongereza, kandi ushobora guhitamo ururimi AI isubizamo. Ubwiza bw'igisubizo buratandukana bitewe n'ururimi.</p></details>
         <details><summary>MIFASA AI ni ubuntu?</summary><p>Yego, ni ubuntu ku bantu bose. Nta konti cyangwa kwishyura bikenewe.</p></details>
         <details><summary>MIFASA AI ishobora kwibeshya?</summary><p>Yego. Cyane cyane iyo isubije ibyo itari izi ikoresheje AI y'ubuntu yo hanze. Genzura amakuru y'ingenzi ku masoko yizewe.</p></details>
         <details><summary>MIFASA AI ibika ibyo mbaza?</summary><p>Amateka y'ikiganiro abikwa muri browser yawe. Iyo ikibazo kitazwi na MIFASA AI, kijya kuri serivisi y'ubuntu yo hanze kugira ngo gisubizwe, kandi ibibazo bikunze kubazwa bishobora kubikwa kugira ngo AI yige. Ntugashyiremo amakuru bwite.</p></details>
@@ -370,7 +380,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
   </script>
   <script>try{var _l=new URLSearchParams(location.search).get("lang");if(_l==="rw"||_l==="en")localStorage.setItem("siteLang",_l)}catch(e){}</script>
   <script src="/mifasa-look.js?v=1"></script>
-  <script src="/script.js?v=20261114c"></script>
+  <script src="/script.js?v=20261220c"></script>
   <script src="/mifasa-files.js?v=1"></script>
   <script src="/mifasa-photo-match.js?v=2" defer></script>
   <script>
@@ -386,21 +396,21 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
       rw: { ph: "Baza MIFASA AI...", proPh: "Andika cyangwa ushyiremo code...", ready: "Niteguye", wait: "Iri gutegura...", think: "Iri gutekereza...", msgs: " ubutumwa", del: "Siba iki kiganiro", confirm: "Urashaka gusiba iki kiganiro?", rename: "Izina rishya ry'ikiganiro:",
             none: "Ntabwo nabonye igisubizo gihagije. Gerageza kubaza ukundi.", err: "Habaye ikibazo. Ongera ugerageze.", copy: "⧉ Kopora", copied: "✓ Byakoporowe",
             limit: "Pro chat igeze ku mupaka w'ubuntu by'agateganyo. Ongera ugerageze nyuma.", dayLimit: "Wakoresheje ubutumwa bwa Pro bwo uyu munsi kuri iki gikoresho. Ongera ejo.", routed: "💻 Ibi ni code: nabikuyemo Pro chat yayo (Gemini). Mushobora gukomeza kuganira hano.",
-            hello: "Nagufasha iki uyu munsi?", proHello: "✨ Pro chat", intro: "MIFASA AI ni umufasha w'ubwenge wa MIFASARW. Usubiza mu Kinyarwanda no mu Cyongereza: amakuru mashya, ibisobanuro, amagambo mashya, imibare, no gusoma link. Ushaka kwandika code, koresha Pro chat. Ni ubuntu.", proIntro: "Andika code, usabe guhindura cyangwa gukosora. Iki kiganiro kibuka code yawe, ushobora kuvuga uti \"add a button to this code\".",
+            hello: "Nagufasha iki uyu munsi?", proHello: "✨ Pro chat", intro: "MIFASA AI ni umufasha w'ubwenge wa MIFASARW. UI iri mu Kinyarwanda no mu Cyongereza; ushobora guhitamo ururimi AI isubizamo. Ubwiza bw'igisubizo buratandukana bitewe n'ururimi.", proIntro: "Andika code, usabe guhindura cyangwa gukosora. Iki kiganiro kibuka code yawe, ushobora kuvuga uti \"add a button to this code\".",
             note: "⚠️ MIFASA AI ni porogaramu, si umuntu: ishobora kwibeshya. Genzura amakuru y'ingenzi.", noVoice: "Ijwi ntirishyigikiwe na browser yawe. Gerageza Chrome cyangwa wandike ikibazo.", back: "MIFASARW", sub: "Umufasha w'ubwenge · Ubuntu",
             quick: [["📰 Amakuru mashya", "Amakuru mashya"], ["📖 Ijambo ry'umunsi", "Ijambo ry'umunsi"], ["💡 Ushobora gukora iki?", "Ushobora gukora iki"], ["🔤 Inyajwi", "Inyajwi z'Ikinyarwanda ni izihe"], ["🎲 Igisakuzo", "Igisakuzo"], ["🤖 AI ni iki?", "Sobanura ubwenge buhangano (AI)"]],
             pq: [["💻 Kora page ya HTML", "Kora page ya HTML ifite umutwe n'ibuto"], ["🐞 Shakira bug", "Mfasha gushaka bug muri code yanjye"], ["📘 Sobanura code", "Sobanura iyi code intambwe ku yindi"]] },
       en: { ph: "Ask MIFASA AI...", proPh: "Type or paste your code...", ready: "Ready", wait: "Starting...", think: "Thinking...", msgs: " messages", del: "Delete this chat", confirm: "Delete this chat?", rename: "New chat name:",
             none: "I couldn't find a good answer. Try rephrasing.", err: "Something went wrong. Please try again.", copy: "⧉ Copy", copied: "✓ Copied",
             limit: "Pro chat has hit its free limit for now. Please try again later.", dayLimit: "You've used today's Pro messages on this device. Try again tomorrow.", routed: "💻 This is code: I moved it to its own Pro chat (Gemini). Keep chatting here.",
-            hello: "How can I help you today?", proHello: "✨ Pro chat", intro: "MIFASA AI is MIFASARW's assistant. It answers in Kinyarwanda and English: fresh news, explanations, new words, maths, and it can read links. For code, use Pro chat. It's free.", proIntro: "Write code, ask for changes or fixes. This chat remembers your code, so you can say \"add a button to this code\".",
+            hello: "How can I help you today?", proHello: "✨ Pro chat", intro: "MIFASA AI is MIFASARW's assistant. Its interface is in Kinyarwanda and English, and you can select the answer language. Answer quality varies by language.", proIntro: "Write code, ask for changes or fixes. This chat remembers your code, so you can say \"add a button to this code\".",
             note: "⚠️ MIFASA AI is a program, not a person: it can make mistakes. Please double-check important information.", noVoice: "Voice input isn't supported by your browser. Try Chrome or type your question.", back: "MIFASARW", sub: "AI assistant · Free",
             quick: [["📰 Latest news", "Latest news"], ["📖 Word of the day", "Word of the day"], ["💡 What can you do?", "What can you do"], ["🔤 Vowels", "What are the five Kinyarwanda vowels"], ["🎲 Riddle", "Give me a riddle"], ["🤖 What is AI?", "What is artificial intelligence"]],
             pq: [["💻 Build an HTML page", "Build an HTML page with a heading and a button"], ["🐞 Find a bug", "Help me find a bug in my code"], ["📘 Explain code", "Explain this code step by step"]] }
     };
     var MORE = {
-      about: { rw: ["MIFASA AI ni iki?", "<p>MIFASA AI ni umufasha w'ubwenge wa MIFASARW mu Kinyarwanda na English. Ubanza ishakira igisubizo mu bumenyi bwayo n'amakuru ya MIFASARW; iyo itakibonye, yifashisha sisitemu z'ubwenge zikomeye zikorera hamwe, hanyuma ibyo zisubije bikayigisha kugira ngo ubutaha isubize ubwayo.</p><p>Ushobora gusaba amakuru, ibisobanuro, ijambo ry'umunsi, imibare, no gusoma link.</p>"],
-               en: ["What is MIFASA AI?", "<p>MIFASA AI is MIFASARW's assistant in Kinyarwanda and English. It first looks in its own knowledge and MIFASARW's news; if it can't find an answer, it draws on several powerful AI systems working together, and what they answer helps teach MIFASA AI so it can answer on its own next time.</p><p>Ask for news, explanations, the word of the day, maths, or have it read a link.</p>"] },
+      about: { rw: ["MIFASA AI ni iki?", "<p>MIFASA AI ni umufasha w'ubwenge wa MIFASARW. UI iri mu Kinyarwanda na English, kandi ushobora guhitamo ururimi AI isubizamo. Ubwiza bw'igisubizo buratandukana bitewe n'ururimi.</p><p>Ubanza ishakira igisubizo mu bumenyi bwayo n'amakuru ya MIFASARW; ushobora no gusaba ibisobanuro, ijambo ry'umunsi, imibare, no gusoma link.</p>"],
+               en: ["What is MIFASA AI?", "<p>MIFASA AI is MIFASARW's assistant. Its interface is in Kinyarwanda and English, and you can select the language for answers. Answer quality varies by language.</p><p>It first looks in its own knowledge and MIFASARW's news; you can also ask for explanations, the word of the day, maths, or have it read a link.</p>"] },
       pro: { rw: ["✨ Pro chat ni iki?", "<p>Pro chat ni ikiganiro cyihariye gikoresha ubwenge bw'ikoranabuhanga rikomeye, cyane cyane kuri code. Kibuka ibyavuzwe mbere (harimo code), bityo ushobora kuvuga uti \"add this button\" kigakomeza ku code imwe.</p><p>Iyo wandikiye code mu kiganiro gisanzwe, MIFASA AI ishobora kugushyiriraho Pro chat yayo ubwayo. Buri kiganiro gifite izina ryacyo mu rutonde rw'ibiganiro.</p>"],
               en: ["✨ What is Pro chat?", "<p>Pro chat is a dedicated chat powered by advanced AI systems, mainly for code. It remembers earlier messages (including your code), so you can say \"add this button\" and it keeps working on the same code.</p><p>If you write code in a normal chat, MIFASA AI may open a Pro chat for it automatically. Every chat gets its own name in your chat list.</p>"] },
       limits: { rw: ["⏱ Imipaka n'ubuzima bwite", "<p>Ubwenge bw'inyongera bufite imipaka y'ubutumwa ku munsi no ku munota, ikaba ihuriweho n'abantu bose bakoresha uru rubuga. Pro chat ifite umupaka wa " + PRO_PER_DAY + " ku munsi kuri iki gikoresho.</p><p>Ibiganiro bibikwa muri browser yawe gusa. Ubutumwa bwoherejwe kuri sisitemu z'inyongera bujya kuri izo serivisi, kandi ibibazo n'ibisubizo bishobora kubikwa kugira ngo MIFASA AI yige: ntugashyiremo amakuru bwite, amagambo y'ibanga cyangwa code y'ibanga.</p>"],
@@ -408,6 +418,15 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
     };
     function lang() { var l = window.currentLang; if (!l) { try { l = localStorage.getItem("siteLang"); } catch (e) {} } return l === "en" ? "en" : "rw"; }
     function t() { return T[lang()]; }
+    function responseLanguage() {
+      var select = $("responseLang");
+      if (!select || select.value === "auto") return "";
+      if (select.value === "other") {
+        var custom = $("customResponseLang").value.trim().slice(0, 48);
+        return /^[\p{L}\p{M}][\p{L}\p{M}\s'-]{1,47}$/u.test(custom) ? custom : "";
+      }
+      return select.value;
+    }
     function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
     function plain(html) { var d = document.createElement("div"); d.innerHTML = String(html || ""); return d.textContent || ""; }
 
@@ -541,7 +560,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
       var s = t(), pro = !!(cur && cur.pro);
       $("backTxt").textContent = s.back; input.placeholder = pro ? s.proPh : s.ph;
       $("clear").textContent = s.del; $("note").textContent = s.note; $("introTxt").textContent = pro ? s.proIntro : s.intro;
-      $("hello").textContent = pro ? s.proHello : s.hello; document.documentElement.lang = lang();
+      $("hello").textContent = pro ? s.proHello : s.hello; document.documentElement.lang = lang(); refreshResponseLangUI();
       Array.prototype.forEach.call(document.querySelectorAll("[data-t]"), function (e) { e.textContent = e.getAttribute("data-t").split("|")[lang() === "en" ? 1 : 0]; });
       quick.innerHTML = ""; (pro ? s.pq : [["🗓️ " + mfDailyText(lang() === "en"), mfDailyText(lang() === "en")]].concat(s.quick)).forEach(function (q) { var b = document.createElement("button"); b.type = "button"; b.textContent = q[0]; b.setAttribute("data-q", q[1]); quick.appendChild(b); });
       upd(); setReady();
@@ -555,9 +574,10 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
       if (!url) return { text: t().none, fail: 1 };
       if (s.n >= PRO_PER_DAY) return { text: t().dayLimit, fail: 1 };
       var h = cur.msgs.slice(0, -1).slice(-10).map(function (m) { return { role: m.r === "user" ? "user" : "model", text: m.t.slice(0, 30000) }; });   // this chat's own memory, incl. earlier code
+      var responseLang = responseLanguage();
       var ctl = new AbortController(), tm = setTimeout(function () { ctl.abort(); }, 150000);
       try {
-        var res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal, body: JSON.stringify({ q: q, lang: en ? "en" : "rw", history: h, mode: "code", owner: (window.MifasaOwner ? window.MifasaOwner.token() : "") || undefined }) });
+        var res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal, body: JSON.stringify({ q: q, lang: responseLang && responseLang !== "other" ? responseLang : en ? "en" : "rw", response_language: responseLang || undefined, history: h, mode: "code", owner: (window.MifasaOwner ? window.MifasaOwner.token() : "") || undefined }) });
         if (res.status === 429) return { text: t().limit, fail: 1 };
         if (!res.ok) return { text: t().err, fail: 1 };
         var d = await res.json(); if (!d || !d.text) return { text: t().err, fail: 1 };
@@ -598,7 +618,9 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
       var prompt = isImg ? q.replace(/^\/\w+\s*/, "") : q;
       if (isImg && prompt.length < 2) return { text: en ? "Write what picture you want, for example: /img a sunrise over Kigali" : "Andika ifoto ushaka, urugero: /img izuba rirasira i Kigali", fail: 1 };
       var h = cur.msgs.slice(0, -1).slice(-8).map(function (m) { return { role: m.r === "user" ? "user" : "model", text: m.t.slice(0, 12000) }; });
-      var body = { q: prompt, lang: en ? "en" : "rw", history: h };
+      var selectedLang = responseLanguage();
+      var body = { q: prompt, lang: selectedLang && selectedLang !== "other" ? selectedLang : en ? "en" : "rw", history: h };
+      body.response_language = responseLanguage() || undefined;
       if (isImg) body.mode = "image"; else if (cur.pro) body.mode = "code"; else if (img) body.auto = true;
       if (img) body.image = { mime: img.mime, data: img.data };
       if (img && !isImg && window.MifasaPhoto) { try { body.q = await window.MifasaPhoto.augment(body.q, img, en ? "en" : "rw"); } catch (e) {} }   /* izina rivuye mu nkuru, si mu isura */
@@ -657,7 +679,9 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
       var url = window.MIFASA_LLM_URL, en = lang() === "en";
       if (!url) return { text: t().none, fail: 1 };
       var h = cur.msgs.slice(0, -1).slice(-8).map(function (m) { return { role: m.r === "user" ? "user" : "model", text: m.t.slice(0, 6000) }; });
-      var body = { q: q, lang: en ? "en" : "rw", history: h };
+      var selectedLang = responseLanguage();
+      var body = { q: q, lang: selectedLang && selectedLang !== "other" ? selectedLang : en ? "en" : "rw", history: h };
+      body.response_language = responseLanguage() || undefined;
       if (cur.pro) body.mode = "code";
       if (d.kind === "pdf") body.doc = { mime: "application/pdf", name: d.name, data: d.data }; else body.file = { name: d.name, text: d.text };
       if (window.MifasaOwner && window.MifasaOwner.token()) body.owner = window.MifasaOwner.token();
@@ -733,6 +757,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
     window.mfChat = { push: push, draw: draw, upd: upd };
     async function send(q, forceIntent) {
       q = String(q || "").trim(); if (/^\/stop$/i.test(q)) { delete imgMem[cur.id]; delete docMem[cur.id]; draw("bot", lang() === "en" ? "OK, I forgot the picture and the file. Ask me anything." : "Nibagiwe ifoto na dosiye. Mbaza ibindi.", "text"); input.value = ""; grow(); return; }
+      if ($("responseLang").value === "other" && !responseLanguage()) { draw("bot", lang() === "en" ? "Enter a language name using letters, spaces, apostrophes or hyphens." : "Andika izina ry'ururimi ukoresheje inyuguti, imyanya, utwatuzo twa apostrophe cyangwa uturongo."); return; }
       var viaVoice = voiceSend; voiceSend = false;
       var img = attach, doc = docAttach, ctxImg = img || imgMem[cur.id], ctxDoc = doc || (!img ? docMem[cur.id] : null); if ((!q && !img && !doc) || busy) return;
       var isImg = /^\/(img|image|ifoto)\b/i.test(q);
@@ -755,6 +780,14 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
         } else if (mine.pro) {
           var o = await pro(q); wait.remove();
           if (cur === mine) { if (!o.fail) push("bot", o.text); draw("bot", o.text, "md"); }
+        } else if (responseLanguage()) {
+          var rh = mine.msgs.slice(0, -1).slice(-8).map(function (m) { return { role: m.r === "user" ? "user" : "model", text: m.t.slice(0, 12000) }; });
+          var ra = typeof window.mifasaLlmAnswer === "function" ? await window.mifasaLlmAnswer(q, { language: responseLanguage(), history: rh, context: [] }) : null;
+          wait.remove();
+          if (cur === mine) {
+            if (ra && ra.html) { push("bot", plain(ra.html)); draw("bot", ra.html, "html"); }
+            else draw("bot", t().none, "text");
+          }
         } else if (!brainReady()) {
           wait.remove(); draw("bot", lang() === "en" ? "MIFASA AI is still starting. Please try again in a moment." : "MIFASA AI iracyatangira. Ongera ugerageze mu kanya gato.", "text");
         } else {
@@ -805,6 +838,26 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
     });
     var ls = $("langSelect");
     if (ls) { ls.value = lang(); ls.addEventListener("change", function () { setTimeout(applyLang, 80); }); }
+    var responseLangSelect = $("responseLang"), customResponseLang = $("customResponseLang");
+    function refreshResponseLangUI() {
+      Array.prototype.forEach.call(responseLangSelect.querySelectorAll("option[data-label-rw]"), function (o) { o.textContent = o.getAttribute("data-label-" + lang()); });
+      customResponseLang.placeholder = lang() === "en" ? "Type a language name..." : "Andika izina ry'ururimi...";
+      responseLangSelect.setAttribute("aria-label", lang() === "en" ? "Answer language" : "Ururimi rw'igisubizo");
+      customResponseLang.setAttribute("aria-label", lang() === "en" ? "Type a language name" : "Andika izina ry'ururimi");
+    }
+    try {
+      var savedResponseLang = localStorage.getItem("mifasa_response_lang") || "auto";
+      if (Array.prototype.some.call(responseLangSelect.options, function (o) { return o.value === savedResponseLang; })) responseLangSelect.value = savedResponseLang;
+      customResponseLang.value = localStorage.getItem("mifasa_custom_response_lang") || "";
+    } catch (e) {}
+    customResponseLang.hidden = responseLangSelect.value !== "other";
+    responseLangSelect.addEventListener("change", function () {
+      customResponseLang.hidden = responseLangSelect.value !== "other";
+      try { localStorage.setItem("mifasa_response_lang", responseLangSelect.value); } catch (e) {}
+      if (responseLangSelect.value === "other") customResponseLang.focus();
+    });
+    customResponseLang.addEventListener("input", function () { try { localStorage.setItem("mifasa_custom_response_lang", customResponseLang.value.slice(0, 48)); } catch (e) {} });
+    refreshResponseLangUI();
 
     load(); cur = { id: "c" + Date.now(), title: "", pro: false, msgs: [] }; show();      // always start on a fresh chat; old chats live in the menu
     /* conversation carried over from the small chat on the home page (⤢) */

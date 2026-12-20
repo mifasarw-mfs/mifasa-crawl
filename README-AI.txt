@@ -1,5 +1,14 @@
 MIFASA: HUB + GOAL MENTOR + LEARNING LOOP (icyiciro cya 3, verisiyo 3)
 ======================================================================
+URURIMI RW'IBISUBIZO (mifasa-ai.html + Worker)
+  UI ya MIFASA AI iri mu Kinyarwanda na English. Mu menu ushobora guhitamo Auto,
+  Kinyarwanda, English, Kiswahili, Français, Español, العربية, Português, Deutsch,
+  中文, हिन्दी, 日本語, Italiano, Türkçe, cyangwa kwandika urundi rurimi.
+  Indimi zatoranyijwe zijya kuri AI yo kuri Worker; Auto ikoresha moteri isanzwe,
+  kandi iyo ikoresheje AI yo hanze isubiza mu rurimi rw'ikibazo. Ubwiza bw'igisubizo,
+  ubushakashatsi n'ijwi bishobora gutandukana bitewe n'ururimi; ntibivuze ko indimi
+  zose zageragejwe cyangwa ko serivisi ihora izisubiza neza.
+
 NEW in v3: URUZIGA RWO KWIGA (part 295 + worker-learn/)
   Buri gisubizo AI yo hanze itanze kibikwa, kugira ngo MIFASA irusheho kwihagararaho:
     q_raw        ibyo umukoresha yanditse (ibibazo by'ibanga ntibibikwa)
