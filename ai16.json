@@ -13364,6 +13364,78 @@
    ],
    "auto": true,
    "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_afad887b_q",
+   "label_rw": "Kubungabunga urusobe rw'ibinyabuzima mu buhinzi",
+   "label_en": "Agro-biodiversity conservation",
+   "patterns_en": [
+    "Why is agro-biodiversity conservation important?",
+    "What methods are used to conserve biodiversity in agriculture?",
+    "How does preserving agricultural biodiversity help soil and climate?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma kubungabunga urusobe rw'ibinyabuzima mu buhinzi ari ingenzi?",
+    "Ni ubuhe buryo bukoreshwa mu kubungabunga urusobe rw'ibinyabuzima?",
+    "Kubungabunga ubu butunzi bifasha bite ubutaka n'ikirere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kubungabunga urusobe rw'ibinyabuzima mu buhinzi bifasha mu kurinda ubwoko butandukanye bw'ibimera n'amatungo. Ibi bituma ubutaka bugumana ubuzima bwiza. Binatuma ubuhinzi bwihanganira ibibazo by'ikirere. Abahinzi bakoresha uburyo gakondo n'ubwa kijyambere kugira ngo basigasire uyu mutungo kamere.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Agro-biodiversity conservation helps protect various species of plants and livestock. This practice maintains soil health and resilience against climate challenges. Farmers use both traditional and modern methods to preserve this natural resource for future agricultural sustainability.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_c9d6c654_q",
+   "label_rw": "Amoko y'Imbuto zihanganira Amapfa",
+   "label_en": "Drought-Resistant Crop Varieties",
+   "patterns_en": [
+    "What are drought-resistant crop varieties?",
+    "How do these crop varieties help farmers?",
+    "Why is growing drought-resistant crops beneficial?"
+   ],
+   "patterns_rw": [
+    "Amoko y'imbuto zihanganira amapfa ni iki?",
+    "Ni gute izi mbuto zifasha abahinzi?",
+    "Kuki ubuhinzi bw'izi mbuto ari bwiza?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Amoko y'imbuto zihanganira amapfa ni ingenzi mu buhinzi. Ifasha abahinzi guhinga mu gihe cy'izuba ryinshi cyangwa ahatagera amazi ahagije. Ibi bituma umusaruro w'ubuhinzi udakorwaho cyane n'ibihe bibi. Ibyo bituma habaho umutekano w'ibiribwa mu bice bifite ibibazo by'amapfa.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Drought-resistant crop varieties are important in agriculture. They help farmers grow food during prolonged dry seasons or where water is scarce. This helps ensure agricultural yields are less affected by adverse weather. Consequently, it supports food security in regions prone to drought.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_c3717ee6_q",
+   "label_rw": "Uburyo bwo Gukora Ifumbire y'Imungu",
+   "label_en": "Vermicomposting Techniques",
+   "patterns_en": [
+    "What is vermicomposting?",
+    "How do earthworms create fertilizer?",
+    "Why is vermicomposting useful for farming?"
+   ],
+   "patterns_rw": [
+    "Ifumbire y'imungu ni iki?",
+    "Imungu zikora zite ifumbire?",
+    "Kuki gukora ifumbire y'imungu bifite akamaro mu buhinzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gukora ifumbire y'imungu ni uburyo bwo gukoresha imungu kugira ngo zihindure imyanda y'ibinyabuzima ifumbire ikungahaye ku ntungamubiri. Imungu zirya imyanda iboraze zigatanga ifumbire yongerera ubutaka ubuzima n'imyororokere y'ibihingwa. Ubu buryo bukoreshwa mu gucunga imyanda yo mu ngo no mu mirima.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Vermicomposting is the process of using earthworms to convert organic waste into nutrient-rich fertilizer. Worms consume decomposing matter and produce castings that improve soil structure and plant growth. This agricultural practice is commonly used for household and farm organic waste management.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
   }
  ],
  "knowledge": [
@@ -24391,6 +24463,65 @@
     "back",
     "umutekano",
     "safety"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_afad887b",
+   "category": "agriculture",
+   "title_rw": "Kubungabunga urusobe rw'ibinyabuzima mu buhinzi",
+   "title_en": "Agro-biodiversity conservation",
+   "summary_rw": "Kubungabunga urusobe rw'ibinyabuzima mu buhinzi bifasha mu kurinda ubwoko butandukanye bw'ibimera n'amatungo. Ibi bituma ubutaka bugumana ubuzima bwiza. Binatuma ubuhinzi bwihanganira ibibazo by'ikirere. Abahinzi bakoresha uburyo gakondo n'ubwa kijyambere kugira ngo basigasire uyu mutungo kamere.",
+   "summary_en": "Agro-biodiversity conservation helps protect various species of plants and livestock. This practice maintains soil health and resilience against climate challenges. Farmers use both traditional and modern methods to preserve this natural resource for future agricultural sustainability.",
+   "keywords": [
+    "ubuhinzi",
+    "agriculture",
+    "urusobe",
+    "biodiversity",
+    "ubutaka",
+    "soil",
+    "ikirere",
+    "climate"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_c9d6c654",
+   "category": "agriculture",
+   "title_rw": "Amoko y'Imbuto zihanganira Amapfa",
+   "title_en": "Drought-Resistant Crop Varieties",
+   "summary_rw": "Amoko y'imbuto zihanganira amapfa ni ingenzi mu buhinzi. Ifasha abahinzi guhinga mu gihe cy'izuba ryinshi cyangwa ahatagera amazi ahagije. Ibi bituma umusaruro w'ubuhinzi udakorwaho cyane n'ibihe bibi. Ibyo bituma habaho umutekano w'ibiribwa mu bice bifite ibibazo by'amapfa.",
+   "summary_en": "Drought-resistant crop varieties are important in agriculture. They help farmers grow food during prolonged dry seasons or where water is scarce. This helps ensure agricultural yields are less affected by adverse weather. Consequently, it supports food security in regions prone to drought.",
+   "keywords": [
+    "amapfa",
+    "ubuhinzi",
+    "imbuto",
+    "umusaruro",
+    "drought",
+    "agriculture",
+    "crops",
+    "yield"
+   ],
+   "auto": true,
+   "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_c3717ee6",
+   "category": "agriculture",
+   "title_rw": "Uburyo bwo Gukora Ifumbire y'Imungu",
+   "title_en": "Vermicomposting Techniques",
+   "summary_rw": "Gukora ifumbire y'imungu ni uburyo bwo gukoresha imungu kugira ngo zihindure imyanda y'ibinyabuzima ifumbire ikungahaye ku ntungamubiri. Imungu zirya imyanda iboraze zigatanga ifumbire yongerera ubutaka ubuzima n'imyororokere y'ibihingwa. Ubu buryo bukoreshwa mu gucunga imyanda yo mu ngo no mu mirima.",
+   "summary_en": "Vermicomposting is the process of using earthworms to convert organic waste into nutrient-rich fertilizer. Worms consume decomposing matter and produce castings that improve soil structure and plant growth. This agricultural practice is commonly used for household and farm organic waste management.",
+   "keywords": [
+    "vermicomposting",
+    "ifumbire",
+    "imungu",
+    "agriculture",
+    "ubuhinzi",
+    "organic",
+    "imyanda"
    ],
    "auto": true,
    "taught": "2026-12-20"
