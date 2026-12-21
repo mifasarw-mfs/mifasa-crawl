@@ -1,7 +1,27 @@
 {
  "day": "2026-12-21",
- "count": 19,
+ "count": 20,
  "articles": [
+  {
+   "id": "crawl_jpaykl",
+   "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+   "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+   "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T06:24:40.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c020/live/0317c580-fb24-11f1-b476-73bd23d0bc34.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c020/live/0317c580-fb24-11f1-b476-73bd23d0bc34.jpg",
+   "title_en": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+   "summary_en": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+   "share_id": "MN202612_jpaykl7lnn"
+  },
   {
    "id": "crawl_uf27jl",
    "title": "Ibitero bishasha ku kiraro ca Putin co muri Crimea vyahagaritse uruja n’uruza - niko Ukraine ivuga",
@@ -386,5 +406,5 @@
    "share_id": "MN202612_7yf8fz84wt"
   }
  ],
- "updated": "2026-12-21T06:24:30.914Z"
+ "updated": "2026-12-21T06:48:03.528Z"
 }
