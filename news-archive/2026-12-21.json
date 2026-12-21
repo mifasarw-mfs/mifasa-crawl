@@ -1,7 +1,407 @@
 {
  "day": "2026-12-21",
- "count": 63,
+ "count": 84,
  "articles": [
+  {
+   "id": "crawl_yjtoop",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T22:44:35.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "summary_en": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "share_id": "MN202612_yjtoopml5j"
+  },
+  {
+   "id": "crawl_5vc9kk",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T22:31:20.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+   "title_en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "summary_en": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "share_id": "MN202612_5vc9kk561e"
+  },
+  {
+   "id": "crawl_agw878",
+   "title": "SpaceX successfully catches booster after Starship rocket launch",
+   "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+   "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T22:13:31.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "SpaceX successfully catches booster after Starship rocket launch",
+   "summary_en": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+   "share_id": "MN202612_agw878svaa"
+  },
+  {
+   "id": "crawl_18ajvjl",
+   "title": "Football Daily",
+   "summary": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T21:12:00.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvhhkn.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvhhkn.jpg",
+   "title_en": "Football Daily",
+   "summary_en": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
+   "share_id": "MN202612_18ajvjld027"
+  },
+  {
+   "id": "crawl_dlwr2n",
+   "title": "Man City appeal hearing concludes with outcome expected in January",
+   "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T21:09:37.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
+   "title_en": "Man City appeal hearing concludes with outcome expected in January",
+   "summary_en": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+   "share_id": "MN202612_dlwr2nsqgd"
+  },
+  {
+   "id": "crawl_1qea7ty",
+   "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+   "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T20:47:06.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8783/live/4b296000-fd80-11f1-b462-6bbda1ac84cb.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8783/live/4b296000-fd80-11f1-b462-6bbda1ac84cb.png",
+   "title_en": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+   "summary_en": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
+   "share_id": "MN202612_1qea7ty258k"
+  },
+  {
+   "id": "crawl_11byq7",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T20:46:23.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+   "title_en": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "summary_en": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+   "share_id": "MN202612_11byq78x65"
+  },
+  {
+   "id": "crawl_p69zw7",
+   "title": "Banksy artwork covered by wooden box with portable toilet next to it",
+   "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
+   "link": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T19:33:03.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b12/live/343b5d30-fd76-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b12/live/343b5d30-fd76-11f1-857b-116d6e26972c.jpg",
+   "title_en": "Banksy artwork covered by wooden box with portable toilet next to it",
+   "summary_en": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
+   "share_id": "MN202612_p69zw72wd1"
+  },
+  {
+   "id": "crawl_1x2jceu",
+   "title": "Shamil Samuel Trésor IHIRWE: Building Rwanda’s Digital Influence",
+   "summary": "In a digital world where online presence can shape careers, businesses and reputations, Shamil Samuel Trésor IHIRWE, popularly known as IT Sam, is emerging as a key figure helping celebrities, entrepreneurs and public personalities transform their visibility into meaningful influence. Known for his expertise in social media branding, digital presence and IT solutions, Ihirwe has […] The post…",
+   "link": "https://taarifa.rw/2026/12/21/shamil-samuel-tresor-ihirwe-building-rwandas-digital-influence/",
+   "url": "https://taarifa.rw/2026/12/21/shamil-samuel-tresor-ihirwe-building-rwandas-digital-influence/",
+   "date": "2026-12-21T19:26:42.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Tech"
+   ],
+   "image": "https://taarifa.rw/wp-content/uploads/2026/12/JPGTT.avif",
+   "thumbnail": "https://taarifa.rw/wp-content/uploads/2026/12/JPGTT.avif",
+   "title_en": "Shamil Samuel Trésor IHIRWE: Building Rwanda’s Digital Influence",
+   "summary_en": "In a digital world where online presence can shape careers, businesses and reputations, Shamil Samuel Trésor IHIRWE, popularly known as IT Sam, is emerging as a key figure helping celebrities, entrepreneurs and public personalities transform their visibility into meaningful influence. Known for his expertise in social media branding, digital presence and IT solutions, Ihirwe has […] The post…",
+   "share_id": "MN202612_1x2jceubxpw"
+  },
+  {
+   "id": "crawl_1xvtbn8",
+   "title": "Rwanda, Sri Lanka Explore Cricket Cooperation",
+   "summary": "Rwanda and Sri Lanka are exploring opportunities to strengthen cooperation in sports, with particular attention to developing cricket through technical support, coaching and training programmes. The discussions were held between Rwanda’s Minister of Sports, Nelly Mukazayire, and Sri Lanka’s Minister of Foreign Affairs, Vijitha Herath, who is in the country on an official visit. The […] The post…",
+   "link": "https://taarifa.rw/2026/12/21/rwanda-sri-lanka-explore-cricket-cooperation/",
+   "url": "https://taarifa.rw/2026/12/21/rwanda-sri-lanka-explore-cricket-cooperation/",
+   "date": "2026-12-21T19:21:25.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "National"
+   ],
+   "title_en": "Rwanda, Sri Lanka Explore Cricket Cooperation",
+   "summary_en": "Rwanda and Sri Lanka are exploring opportunities to strengthen cooperation in sports, with particular attention to developing cricket through technical support, coaching and training programmes. The discussions were held between Rwanda’s Minister of Sports, Nelly Mukazayire, and Sri Lanka’s Minister of Foreign Affairs, Vijitha Herath, who is in the country on an official visit. The […] The post…",
+   "share_id": "MN202612_1xvtbn8j6oi"
+  },
+  {
+   "id": "crawl_11rd8zq",
+   "title": "Burnley under transfer embargo for late accounts",
+   "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T19:03:41.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e704/live/774cfc80-fd6e-11f1-9a65-0bf1ce1069b4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e704/live/774cfc80-fd6e-11f1-9a65-0bf1ce1069b4.jpg",
+   "title_en": "Burnley under transfer embargo for late accounts",
+   "summary_en": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
+   "share_id": "MN202612_11rd8zq56ec"
+  },
+  {
+   "id": "crawl_fx3m6w",
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+   "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T18:58:37.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "Two polar bears killed in Iceland after rare sighting in country",
+   "summary_en": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+   "share_id": "MN202612_fx3m6wwinq"
+  },
+  {
+   "id": "crawl_1nkm56s",
+   "title": "Warning over reduced Christmas pharmacy cover",
+   "summary": "There is no confirmed out-of-hours pharmacy cover for Christmas Day, Boxing Day or New Year's Day in Northern Ireland, Community Pharmacy Northern Ireland (CPNI) has said.",
+   "link": "https://www.bbc.co.uk/news/articles/crx22xvjz79qo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crx22xvjz79qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T18:41:45.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b9d/live/3f678a80-58f8-11f1-afe0-d7f70885c2dd.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b9d/live/3f678a80-58f8-11f1-afe0-d7f70885c2dd.png",
+   "title_en": "Warning over reduced Christmas pharmacy cover",
+   "summary_en": "There is no confirmed out-of-hours pharmacy cover for Christmas Day, Boxing Day or New Year's Day in Northern Ireland, Community Pharmacy Northern Ireland (CPNI) has said.",
+   "share_id": "MN202612_1nkm56sf1nm"
+  },
+  {
+   "id": "crawl_1x54kld",
+   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T18:35:49.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "summary_en": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+   "share_id": "MN202612_1x54kldxh27"
+  },
+  {
+   "id": "crawl_1h713a2",
+   "title": "BBC Women's Football Weekly",
+   "summary": "Why did Arsenal spend £850k to make Nick Cushing their new head coach?",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T18:34:00.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvh81w.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvh81w.jpg",
+   "title_en": "BBC Women's Football Weekly",
+   "summary_en": "Why did Arsenal spend £850k to make Nick Cushing their new head coach?",
+   "share_id": "MN202612_1h713a2q5tk"
+  },
+  {
+   "id": "crawl_jzscxr",
+   "title": "Winter storm threatens holiday travel in US",
+   "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
+   "link": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T18:03:26.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a7/live/34f0d2e0-fd68-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a7/live/34f0d2e0-fd68-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Winter storm threatens holiday travel in US",
+   "summary_en": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
+   "share_id": "MN202612_jzscxrp00t"
+  },
+  {
+   "id": "crawl_evy890",
+   "title": "Swansea agree fee for winger Ronald's Mexico move",
+   "summary": "The Brazilian bids farewell on social media to Swansea City ahead of move to Mexican side Club Necaxa.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T18:02:51.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2764/live/b35e1cb0-fd26-11f1-adc9-23e6e114da34.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2764/live/b35e1cb0-fd26-11f1-adc9-23e6e114da34.jpg",
+   "title_en": "Swansea agree fee for winger Ronald's Mexico move",
+   "summary_en": "The Brazilian bids farewell on social media to Swansea City ahead of move to Mexican side Club Necaxa.",
+   "share_id": "MN202612_evy890u7mq"
+  },
+  {
+   "id": "crawl_1g5wpjh",
+   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+   "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T17:59:27.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+   "title_en": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "summary_en": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+   "share_id": "MN202612_1g5wpjhpm0b"
+  },
+  {
+   "id": "crawl_19dt51g",
+   "title": "Rwanda: RIB 'yemeje' ko yataye muri yombi umunyamakuru w'imikino uzwi cyane Sam Karenzi",
+   "summary": "Sam Karenzi ni umwe mu banyamakuru b'imikino bazwi cyane mu Rwanda, akaba yari akunze kumvikana anenga ibyo abona ko bitagenda mu mikino, cyane cyane mu mupira w'amaguru.",
+   "link": "https://www.bbc.com/gahuza/articles/cj755n0d13xvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cj755n0d13xvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T17:11:23.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08d9/live/f68a8670-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08d9/live/f68a8670-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+   "title_rw": "Rwanda: RIB 'yemeje' ko yataye muri yombi umunyamakuru w'imikino uzwi cyane Sam Karenzi",
+   "summary_rw": "Sam Karenzi ni umwe mu banyamakuru b'imikino bazwi cyane mu Rwanda, akaba yari akunze kumvikana anenga ibyo abona ko bitagenda mu mikino, cyane cyane mu mupira w'amaguru.",
+   "share_id": "MN202612_19dt51gm1ia"
+  },
+  {
+   "id": "crawl_1udtm9p",
+   "title": "Greenland's PM says plan made in case he was seized by US",
+   "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+   "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T16:47:35.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
+   "title_en": "Greenland's PM says plan made in case he was seized by US",
+   "summary_en": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+   "share_id": "MN202612_1udtm9pmiqj"
+  },
   {
    "id": "crawl_1ppjqkw",
    "title": "Zigama CSS Posts FRW 44.25 Billion Profit, Targets FRW 50.1 Billion in 2027",
@@ -917,6 +1317,26 @@
    "share_id": "MN202612_15kknfldjwf"
   },
   {
+   "id": "crawl_vdc7py",
+   "title": "TV stars inspired by girl, 10, for Christmas song",
+   "summary": "Pete Wicks and Sam Thompson feature in their son, Christmassy, with 10-year-old Florrie.",
+   "link": "https://www.bbc.co.uk/news/articles/c8lydyw65y0no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c8lydyw65y0no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T05:45:19.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbe/live/e4e3e1e0-faf4-11f1-80c4-a99833a66197.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbe/live/e4e3e1e0-faf4-11f1-80c4-a99833a66197.jpg",
+   "title_en": "TV stars inspired by girl, 10, for Christmas song",
+   "summary_en": "Pete Wicks and Sam Thompson feature in their son, Christmassy, with 10-year-old Florrie.",
+   "share_id": "MN202612_vdc7py546s"
+  },
+  {
    "id": "crawl_ias23v",
    "title": "Four Seasons singer Frankie Valli has died aged 92",
    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
@@ -1280,5 +1700,5 @@
    "share_id": "MN202612_1924h5o30u2"
   }
  ],
- "updated": "2026-12-21T15:51:56.912Z"
+ "updated": "2026-12-21T22:46:46.016Z"
 }
