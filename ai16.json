@@ -13604,6 +13604,30 @@
    ],
    "auto": true,
    "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_095d5ab2_q",
+   "label_rw": "Urwego rw'uturemangingo tw'imitsi y'amazi y'umubiri",
+   "label_en": "The human lymphatic system",
+   "patterns_en": [
+    "What is the function of the human lymphatic system?",
+    "What fluid is transported through the lymphatic vessels?",
+    "What role does this system play in immunity?"
+   ],
+   "patterns_rw": [
+    "Urwego rw'imitsi y'amazi y'umubiri rukora iki?",
+    "Ni iki gitwara mu mitsi y'amazi y'umubiri?",
+    "Uruhare rw'uru rwego mu kurinda indwara ni uruhe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Urwego rw'imitsi y'amazi y'umubiri rufasha mu kurinda indwara. Rutwara amatembabazi yitwa lymph mu mubiri wose. Rufasha no mu gukuraho imicafu n'uburozi mu mubiri.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The human lymphatic system helps protect the body against diseases. It transports a fluid called lymph throughout the body. It also assists in removing waste products and toxins from the body.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-21"
   }
  ],
  "knowledge": [
@@ -24833,6 +24857,25 @@
    ],
    "auto": true,
    "taught": "2026-12-20"
+  },
+  {
+   "id": "ai16_095d5ab2",
+   "category": "science",
+   "title_rw": "Urwego rw'uturemangingo tw'imitsi y'amazi y'umubiri",
+   "title_en": "The human lymphatic system",
+   "summary_rw": "Urwego rw'imitsi y'amazi y'umubiri rufasha mu kurinda indwara. Rutwara amatembabazi yitwa lymph mu mubiri wose. Rufasha no mu gukuraho imicafu n'uburozi mu mubiri.",
+   "summary_en": "The human lymphatic system helps protect the body against diseases. It transports a fluid called lymph throughout the body. It also assists in removing waste products and toxins from the body.",
+   "keywords": [
+    "lymph",
+    "imitsi",
+    "ubwirinzi",
+    "umubiri",
+    "system",
+    "fluid",
+    "health"
+   ],
+   "auto": true,
+   "taught": "2026-12-21"
   }
  ]
 }
