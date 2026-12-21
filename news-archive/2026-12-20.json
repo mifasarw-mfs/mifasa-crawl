@@ -1,7 +1,87 @@
 {
  "day": "2026-12-20",
- "count": 62,
+ "count": 66,
  "articles": [
+  {
+   "id": "crawl_np6zdf",
+   "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+   "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T23:17:20.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1736/live/00df1b00-fcce-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1736/live/00df1b00-fcce-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "Man Utd players need to acknowledge relegation battle - Rooney",
+   "summary_en": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford.",
+   "share_id": "MN202612_np6zdfkaup"
+  },
+  {
+   "id": "crawl_7l5voy",
+   "title": "Slow Horses actor calls for better dementia support",
+   "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+   "link": "https://www.bbc.co.uk/news/videos/cw23jj3kxyd9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cw23jj3kxyd9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T22:37:03.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/3eec6b30-fad7-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/3eec6b30-fad7-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "Slow Horses actor calls for better dementia support",
+   "summary_en": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+   "share_id": "MN202612_7l5voy2is0"
+  },
+  {
+   "id": "crawl_5jqqi3",
+   "title": "State of play as European football enters winter break",
+   "summary": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T22:18:55.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d2f/live/d0d80390-fcaf-11f1-be28-a1b0fc90eb15.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d2f/live/d0d80390-fcaf-11f1-be28-a1b0fc90eb15.jpg",
+   "title_en": "State of play as European football enters winter break",
+   "summary_en": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
+   "share_id": "MN202612_5jqqi3mpvt"
+  },
+  {
+   "id": "crawl_1vwbrvk",
+   "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
+   "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+   "link": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T22:03:12.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9384/live/c1ad3c90-fad5-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9384/live/c1ad3c90-fad5-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
+   "summary_en": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+   "share_id": "MN202612_1vwbrvk4oce"
+  },
   {
    "id": "crawl_1tmeg7z",
    "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
@@ -1247,5 +1327,5 @@
    "share_id": "MN202612_56tdn96p4j"
   }
  ],
- "updated": "2026-12-20T21:41:04.506Z"
+ "updated": "2026-12-21T00:44:19.257Z"
 }
