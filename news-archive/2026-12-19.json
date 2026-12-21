@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "count": 78,
+ "count": 79,
  "articles": [
   {
    "id": "crawl_famfdz",
@@ -865,6 +865,26 @@
    "share_id": "MN202612_hf9cc728t1"
   },
   {
+   "id": "crawl_y5drb1",
+   "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+   "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+   "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T13:17:05.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc17/live/9543e470-fbab-11f1-9e45-9b61e08bd868.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc17/live/9543e470-fbab-11f1-9e45-9b61e08bd868.jpg",
+   "title_en": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+   "summary_en": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+   "share_id": "MN202612_y5drb16cez"
+  },
+  {
    "id": "crawl_xhm3yp",
    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
    "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
@@ -1570,5 +1590,5 @@
    "share_id": "MN202612_a431tovyai"
   }
  ],
- "updated": "2026-12-20T01:33:06.900Z"
+ "updated": "2026-12-21T15:06:20.614Z"
 }
