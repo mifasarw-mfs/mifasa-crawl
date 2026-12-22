@@ -1,7 +1,27 @@
 {
  "day": "2026-12-22",
- "count": 8,
+ "count": 9,
  "articles": [
+  {
+   "id": "crawl_az3bjg",
+   "title": "Amerika: Inama nshingamateka na Sena zemeje itegeko rigabanya ishorwa mu mahanga ry’udu ‘puces’ twa AI, inyuma y'ingorane za Nvidia",
+   "summary": "Abashingamateka n’abakenguzamateka barushiriza kugira amakenga ku bijanye n'uko Amerika yoshobora kugumana uburongozi imbere y'Ubushinwa mu bijanye n'ubuhinga bwo gukora utwo twuma.",
+   "link": "https://www.bbc.co.uk/gahuza/live/c6rrr59ql9llt?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/gahuza/live/c6rrr59ql9llt?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T04:01:53.525Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5883/live/289cae50-fdb9-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5883/live/289cae50-fdb9-11f1-857b-116d6e26972c.jpg",
+   "title_rw": "Amerika: Inama nshingamateka na Sena zemeje itegeko rigabanya ishorwa mu mahanga ry’udu ‘puces’ twa AI, inyuma y'ingorane za Nvidia",
+   "summary_rw": "Abashingamateka n’abakenguzamateka barushiriza kugira amakenga ku bijanye n'uko Amerika yoshobora kugumana uburongozi imbere y'Ubushinwa mu bijanye n'ubuhinga bwo gukora utwo twuma.",
+   "share_id": "MN202612_az3bjgzymi"
+  },
   {
    "id": "crawl_6epqcf",
    "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
@@ -163,5 +183,5 @@
    "share_id": "MN202612_1qt0ixstfem"
   }
  ],
- "updated": "2026-12-22T03:35:47.499Z"
+ "updated": "2026-12-22T04:05:36.528Z"
 }
