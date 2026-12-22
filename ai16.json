@@ -13676,6 +13676,78 @@
    ],
    "auto": true,
    "taught": "2026-12-22"
+  },
+  {
+   "id": "ai16_79246ce9_q",
+   "label_rw": "Ububumbyi mu Rwanda",
+   "label_en": "Pottery in Rwanda",
+   "patterns_en": [
+    "What material is used in Rwandan pottery?",
+    "What kind of items are usually made?",
+    "What is the cultural significance of pottery?"
+   ],
+   "patterns_rw": [
+    "Ububumbyi mu Rwanda bukoresha iki?",
+    "Ni ibiki bikoresho bikunze kubumbwa?",
+    "Ububumbyi bufite akahe kamaro mu muco?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ububumbyi ni umuco wa kera mu Rwanda. Ababumbyi bakoresha ibumba bakora ibikoresho bitandukanye nka inkono, imbabura, n'amasafuriya. Ubu bukorikori bwafashije mu buzima bwa buri munsi no mu mibereho y'abaturage.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Pottery is an ancient tradition in Rwanda. Potters use clay to make various household items such as pots, stoves, and cooking utensils. This craft has traditionally supported daily life and community livelihoods.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-22"
+  },
+  {
+   "id": "ai16_eac7817e_q",
+   "label_rw": "Guteka Urwagwa",
+   "label_en": "Traditional Rwandan Beer Brewing",
+   "patterns_en": [
+    "What is urwagwa made from?",
+    "What is the history of urwagwa in Rwanda?",
+    "How is traditional urwagwa beer brewed?"
+   ],
+   "patterns_rw": [
+    "Urwagwa rukorwa mu ki?",
+    "Amateka y'urwagwa mu Rwanda ameze ate?",
+    "Inzoga y'urwagwa itunganywa ite?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Urwagwa ni inzoga gakondo yo mu Rwanda ikorwa mu bitoke. Amateka agaragaza ko yari ingenzi mu birori n'inama z'abakuze. Igikorwa cyo kuyiteka gisaba guteka ibitoke, kubinyonga kugira ngo havmo umutobe, no kuwuvanga n'ifu y'amasaka. Uyu mutobe uratumburwa kugira ngo inzoga iboneke.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Urwagwa is a traditional Rwandan beer made from bananas. Historically, it has been important for ceremonies and community gatherings. The brewing process involves ripening and cooking bananas, extracting the juice, and mixing it with sorghum flour. The mixture is then left to ferment to produce the alcoholic beverage.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-22"
+  },
+  {
+   "id": "ai16_c6d8f56b_q",
+   "label_rw": "Umuco wo Guhamba mu Rwanda rwa Kera",
+   "label_en": "Traditional Rwandan Funeral Rites",
+   "patterns_en": [
+    "What was done during a death in traditional Rwanda?",
+    "How were words of comfort given?",
+    "How long did the mourning period usually last?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyakorwaga mu gihe cy'urupfu mu Rwanda rwa kera?",
+    "Amagambo yo guhumuriza yatangwaga ate?",
+    "Iminsi yo kunama yamamaraga iki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwa kera, abantu bapfuye bahambwaga mu cyubahiro. Imiryango yateranaga kugira ngo ihumurize abasizwe n'urupfu. Hari ibikorwa byo kwibuka no kunama byamamaraga iminsi runaka bitewe n'icyiciro cy'umuntu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, deceased individuals were buried with respect. Families gathered to comfort the bereaved. Mourning rituals and remembrance periods typically lasted for a specific duration depending on the person's status.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-22"
   }
  ],
  "knowledge": [
@@ -24961,6 +25033,66 @@
     "ball",
     "lane",
     "technique"
+   ],
+   "auto": true,
+   "taught": "2026-12-22"
+  },
+  {
+   "id": "ai16_79246ce9",
+   "category": "culture",
+   "title_rw": "Ububumbyi mu Rwanda",
+   "title_en": "Pottery in Rwanda",
+   "summary_rw": "Ububumbyi ni umuco wa kera mu Rwanda. Ababumbyi bakoresha ibumba bakora ibikoresho bitandukanye nka inkono, imbabura, n'amasafuriya. Ubu bukorikori bwafashije mu buzima bwa buri munsi no mu mibereho y'abaturage.",
+   "summary_en": "Pottery is an ancient tradition in Rwanda. Potters use clay to make various household items such as pots, stoves, and cooking utensils. This craft has traditionally supported daily life and community livelihoods.",
+   "keywords": [
+    "ububumbyi",
+    "ibumba",
+    "umuco",
+    "ubukorikori",
+    "pottery",
+    "clay",
+    "culture",
+    "crafts"
+   ],
+   "auto": true,
+   "taught": "2026-12-22"
+  },
+  {
+   "id": "ai16_eac7817e",
+   "category": "culture",
+   "title_rw": "Guteka Urwagwa",
+   "title_en": "Traditional Rwandan Beer Brewing",
+   "summary_rw": "Urwagwa ni inzoga gakondo yo mu Rwanda ikorwa mu bitoke. Amateka agaragaza ko yari ingenzi mu birori n'inama z'abakuze. Igikorwa cyo kuyiteka gisaba guteka ibitoke, kubinyonga kugira ngo havmo umutobe, no kuwuvanga n'ifu y'amasaka. Uyu mutobe uratumburwa kugira ngo inzoga iboneke.",
+   "summary_en": "Urwagwa is a traditional Rwandan beer made from bananas. Historically, it has been important for ceremonies and community gatherings. The brewing process involves ripening and cooking bananas, extracting the juice, and mixing it with sorghum flour. The mixture is then left to ferment to produce the alcoholic beverage.",
+   "keywords": [
+    "urwagwa",
+    "beer",
+    "ibitoke",
+    "bananas",
+    "umuco",
+    "culture",
+    "u rwanda",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-22"
+  },
+  {
+   "id": "ai16_c6d8f56b",
+   "category": "culture",
+   "title_rw": "Umuco wo Guhamba mu Rwanda rwa Kera",
+   "title_en": "Traditional Rwandan Funeral Rites",
+   "summary_rw": "Mu Rwanda rwa kera, abantu bapfuye bahambwaga mu cyubahiro. Imiryango yateranaga kugira ngo ihumurize abasizwe n'urupfu. Hari ibikorwa byo kwibuka no kunama byamamaraga iminsi runaka bitewe n'icyiciro cy'umuntu.",
+   "summary_en": "In traditional Rwanda, deceased individuals were buried with respect. Families gathered to comfort the bereaved. Mourning rituals and remembrance periods typically lasted for a specific duration depending on the person's status.",
+   "keywords": [
+    "umuco",
+    "culture",
+    "guhamba",
+    "funeral",
+    "ubuzima",
+    "rwanda",
+    "amateka",
+    "history"
    ],
    "auto": true,
    "taught": "2026-12-22"
