@@ -26,12 +26,7 @@ jobs:
       - name: 1. Guard - script.js must have no syntax error (blocks the deploy)
         run: node --check script.js
 
-      - name: 2. Crawl news (fast every run, slow sites once an hour)
-        continue-on-error: true
-        run: |
-          [ -f crawl.js ] || { echo "no crawl.js, skipped"; exit 0; }
-          node crawl.js --mode=fast
-          if [ "$(date -u +%M)" -lt 30 ]; then node crawl.js --mode=slow; fi
+      # Crawling is done only by crawl.yml (two crawlers committing the same files cause conflicts).
 
       - name: 3. Learn new words and answers (learn-daily.js)
         run: node learn-daily.js
