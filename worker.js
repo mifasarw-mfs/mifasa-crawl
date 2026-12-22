@@ -253,6 +253,7 @@ async function makeImage(env, prompt) {
 /* Never keep personal or sensitive messages: learn.js can turn logs into public answers. */
 const SENSITIVE = /@|(\d[\s-]?){7,}|password|ijambo ry.ibanga|mot de passe|nywila|\bpin\b|kwiyahura|kwiyica|suicid|want to die|kujiua|me tuer|\bhiv\b|sida\b|pregnan|ntwite|enceinte|mimba|\brape|gufatwa ku ngufu|viol[ée]e?\b|ubakwa/i;
 async function logQuestion(env, q) {
+  if (q.startsWith("[MIFASA-AGENT]")) return;
   if (SENSITIVE.test(q)) return;
   if (!env.RATE || env.LOG_QUESTIONS !== "1") return;
   const norm = q.toLowerCase().replace(/[^\p{L}\p{N} ']/gu, " ").replace(/\s+/g, " ").trim().slice(0, 140); if (norm.length < 4) return;
@@ -261,6 +262,7 @@ async function logQuestion(env, q) {
 }
 async function logAnswer(env, kind, q, a) {   // LOG_ANSWERS=1: bika ikibazo + igisubizo (text gusa, iminsi 30)
   if (!env.RATE || env.LOG_ANSWERS !== "1") return;
+  if (q.startsWith("[MIFASA-AGENT]")) return;
   if (SENSITIVE.test(q) || SENSITIVE.test(a)) return;
   const id = "ans:" + new Date().toISOString() + ":" + Math.random().toString(36).slice(2, 6);
   await env.RATE.put(id, JSON.stringify({ t: new Date().toISOString(), kind, q: q.slice(0, 600), a: a.slice(0, 2000) }), { expirationTtl: 30 * 86400 });
@@ -465,7 +467,7 @@ async function ytSearch(env, body, c) {
 /* ---------- /v1  (MIFASA AI API) ---------- */
 async function apiRoute(req, env, url, path) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: apiCors });
-  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "5.3", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
+  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "5.4", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
   const key = await apiAuth(env, req);
   if (!key) return apiErr("Invalid or missing MIFASA AI API key. Send it as 'Authorization: Bearer mfs_...'.", 401, "invalid_api_key", "authentication_error");
   if (path === "/v1/models" && req.method === "GET") return json({ object: "list", data: ["mifasa-ai", "mifasa-ai-pro"].map(id => ({ id, object: "model", created: 1767225600, owned_by: "mifasa" })) }, 200, apiCors);

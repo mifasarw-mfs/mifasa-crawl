@@ -1,0 +1,66 @@
+/* MIFASA agent, always on: the AI model understands normal sentences and picks tools.
+   Local text engine is used only for private messages or when the API fails. "agent off" / "agent" switch it. */
+(function () {
+  "use strict";
+  var on = true, history = [];
+  var ALLOW = /^(bara |ni saa ngahe$|shaka amakuru |ibuka |urutonde$|kora (ifoto|pdf|word|txt|table|videwo):|shushanya:)/i;
+  var PRIVATE = /kwiyahura|kwiyica|suicid|want to die|kill myself|kujiua|me tuer|password|ijambo ry.ibanga|mot de passe|nywila|(\d[\s-]?){7,}|@\w+\./i;
+  var RULES = "[MIFASA-AGENT] You are MIFASA Agent. Answer in the user's language. If something needed is missing, ask ONE short question. " +
+    "Reply ONLY with JSON: {\"say\":\"text for the user\",\"run\":[up to 3 commands]}. Commands: \"bara 2+2\", \"ni saa ngahe\", \"shushanya: PICTURE IN ENGLISH\" (AI draws it), , \"shaka amakuru WORDS\", " +
+    "\"ibuka TASK\", \"urutonde\", \"kora ifoto: TEXT\", \"kora pdf: TEXT\", \"kora word: TEXT\", \"kora table: a,b | c,d\", \"kora videwo: SENTENCES\". " +
+    "You write the file text yourself. Never claim you did something with no command. User: ";
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function text(s) { return { html: "🤖 " + esc(s).replace(/\n/g, "<br>") }; }
+
+  async function picture(prompt) {
+    try {
+      var res = await fetch(window.MIFASA_LLM_URL, { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ q: prompt.slice(0, 600), lang: "en", mode: "image" }) });
+      var d = res.ok ? await res.json() : {};
+      if (/^data:image\/[\w+]+;base64,[A-Za-z0-9+\/=]+$/.test(d.image || "")) return '<img src="' + d.image + '" alt="" style="max-width:100%"><br><a href="' + d.image + '" download="mifasa-ai.jpg">⬇ Download</a>';
+    } catch (e) {}
+    var card = window.MifasaStudio && window.MifasaStudio.answer("kora ifoto: " + prompt);
+    return "AI image not available; text card instead.<br>" + (card ? card.html : "");
+  }
+
+  /* Used only when the API fails: simple detection of "make me a file about X". */
+  function offline(s) {
+    var m = /\b(pdf|word|ifoto|photo|image|videwo|video)\b\s*(?:ya|ivuga|kuri|about|of|:|sur|ya kuhusu)?\s*([\s\S]*)/i.exec(s);
+    if (!m || !m[2].trim() || !/(kora|nkorera|ndashaka|mpa|make|create|give|cr[ée]e|fais|tengeneza|nitengenezee)/i.test(s)) return null;
+    return window.MifasaStudio && window.MifasaStudio.answer("kora " + m[1] + ": " + m[2].trim());
+  }
+
+  async function turn(q) {
+    var res = await fetch(window.MIFASA_LLM_URL, { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ q: RULES + q.slice(0, Math.max(300, 1480 - RULES.length)), lang: window.currentLang === "en" ? "en" : "rw", history: history.slice(-6) }) });
+    if (!res.ok) throw new Error("http " + res.status);
+    var raw = String((await res.json()).text || ""), plan;
+    try { plan = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1)); } catch (e) { plan = { say: raw }; }
+    if (!raw) throw new Error("empty");
+    var say = String(plan.say || ""), done = [];
+    var cmds = (Array.isArray(plan.run) ? plan.run : []).slice(0, 3);
+    for (var i = 0; i < cmds.length; i++) {
+      var cmd = String(cmds[i]).trim();
+      if (!ALLOW.test(cmd)) continue;
+      if (/^shushanya:/i.test(cmd)) { done.push(await picture(cmd.slice(10).trim())); continue; }
+      var r = (window.MifasaStudio && window.MifasaStudio.answer(cmd)) || (window.MifasaAgent && window.MifasaAgent.tool(cmd));
+      if (r) done.push(r.html);
+    }
+    history.push({ role: "user", text: q.slice(0, 700) }, { role: "model", text: (say + " " + JSON.stringify(plan.run || [])).slice(0, 700) });
+    return { html: [text(say || "OK").html].concat(done).join("<hr>") };
+  }
+
+  function install() {
+    var AI = window.MifasaAI; if (!AI) return;
+    var old = (AI.askAsync || AI.ask).bind(AI);
+    AI.askAsync = async function (q, n) {
+      var s = String(q).trim(), m = /^agent\s*(?::\s*([\s\S]*))?$/i.exec(s);
+      if (/^agent (off|stop)$/i.test(s)) { on = false; history = []; return text("Agent off."); }
+      if (m) { on = true; s = (m[1] || "").trim(); if (!s) return text("Agent on. Nkore iki? / What should I do? (agent off = stop)"); }
+      if (!on || PRIVATE.test(s)) return old(s, n);        // private or crisis messages never go to the model
+      if (!window.MIFASA_LLM_URL) return offline(s) || old(s, n);
+      try { return await turn(s); } catch (e) { return offline(s) || old(s, n); }
+    };
+  }
+  install();
+})();
