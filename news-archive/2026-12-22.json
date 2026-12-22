@@ -1,7 +1,47 @@
 {
  "day": "2026-12-22",
- "count": 39,
+ "count": 41,
  "articles": [
+  {
+   "id": "crawl_1uquqmu",
+   "title": "England superstar Bellingham honoured by hometown",
+   "summary": "The Real Madrid midfielder, who was born in Stourbridge, is praised as \"an inspiration\".",
+   "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T12:18:25.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6844/live/5fa446e0-fe01-11f1-b16b-6d56b4275ee4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6844/live/5fa446e0-fe01-11f1-b16b-6d56b4275ee4.jpg",
+   "title_en": "England superstar Bellingham honoured by hometown",
+   "summary_en": "The Real Madrid midfielder, who was born in Stourbridge, is praised as \"an inspiration\".",
+   "share_id": "MN202612_1uquqmunn3o"
+  },
+  {
+   "id": "crawl_gqcrfl",
+   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T11:56:42.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+   "title_en": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "summary_en": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+   "share_id": "MN202612_gqcrfl5nwf"
+  },
   {
    "id": "crawl_1s6q4uc",
    "title": "Legia Warsaw fans get suspended jail over Villa clashes",
@@ -792,5 +832,5 @@
    "share_id": "MN202612_1qt0ixstfem"
   }
  ],
- "updated": "2026-12-22T11:56:31.503Z"
+ "updated": "2026-12-22T12:28:33.132Z"
 }
