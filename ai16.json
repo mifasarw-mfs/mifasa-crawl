@@ -13628,6 +13628,54 @@
    ],
    "auto": true,
    "taught": "2026-12-21"
+  },
+  {
+   "id": "ai16_a310f43b_q",
+   "label_rw": "Amategeko ya Baseball",
+   "label_en": "Baseball Rules",
+   "patterns_en": [
+    "Why does a player run across the bases?",
+    "How many innings are in a standard baseball game?",
+    "What is the main objective of the batter?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma umukinnyi yiruka kuri bases?",
+    "Umukino wa baseball ugizwe n'uduce tumeze gute?",
+    "Uburyo bwo guconga umupira muri baseball bukorwa gute?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Muri Baseball, ikipe imwe irakubita umupira indi igashaka kuwufata. Umukinnyi ukubita umupira ahagarara mu buryo bwihariye kugira ngo awugeure kure bishoboka. Iyo amaze gukubita umupira, yiruka kuri bases enye kugira ngo atsinde amanota. Umukino ugizwe n'uduce twitwa innings icyenda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In baseball, one team bats while the other fields. The batter stands in a specific stance to hit the ball as far as possible. After hitting the ball, the player runs across four bases to score points. A standard game consists of nine innings.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-22"
+  },
+  {
+   "id": "ai16_dd635c2b_q",
+   "label_rw": "Uburyo bwo gukina Bowling n'imyitwarire ku kibuga",
+   "label_en": "Bowling techniques and lane etiquette",
+   "patterns_en": [
+    "What is the proper way to hold a bowling ball?",
+    "What are the etiquette rules on a bowling lane?",
+    "Why is avoiding the foul line important?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bwiza bwo gufata umupira wa bowling?",
+    "Ni iyihe myitwarire ikenewe ku kibuga cya bowling?",
+    "Kuki kutarenza umurongo w'aho utera ari ingenzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gukina bowling bisaba gufata umupira neza, gutera intambwe ziteguye, no kurekura umupira ugakorera mu nzira yagenwe. Imyitwarire myiza isaba kwubahiriza abakinnyi bari ku ruhande, gutegereza igihe cyawe cyo gutera, no kutarenza umurongo w'aho utera kugira ngo wirinde impanuka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Bowling involves proper grip, a balanced approach, and releasing the ball smoothly down the lane. Good lane etiquette requires respecting other players, waiting for your turn, and avoiding crossing the foul line to ensure safety and fair play.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-22"
   }
  ],
  "knowledge": [
@@ -24876,6 +24924,46 @@
    ],
    "auto": true,
    "taught": "2026-12-21"
+  },
+  {
+   "id": "ai16_a310f43b",
+   "category": "sports",
+   "title_rw": "Amategeko ya Baseball",
+   "title_en": "Baseball Rules",
+   "summary_rw": "Muri Baseball, ikipe imwe irakubita umupira indi igashaka kuwufata. Umukinnyi ukubita umupira ahagarara mu buryo bwihariye kugira ngo awugeure kure bishoboka. Iyo amaze gukubita umupira, yiruka kuri bases enye kugira ngo atsinde amanota. Umukino ugizwe n'uduce twitwa innings icyenda.",
+   "summary_en": "In baseball, one team bats while the other fields. The batter stands in a specific stance to hit the ball as far as possible. After hitting the ball, the player runs across four bases to score points. A standard game consists of nine innings.",
+   "keywords": [
+    "baseball",
+    "amategeko",
+    "rules",
+    "guconga",
+    "batting",
+    "stence",
+    "ikipe",
+    "team"
+   ],
+   "auto": true,
+   "taught": "2026-12-22"
+  },
+  {
+   "id": "ai16_dd635c2b",
+   "category": "sports",
+   "title_rw": "Uburyo bwo gukina Bowling n'imyitwarire ku kibuga",
+   "title_en": "Bowling techniques and lane etiquette",
+   "summary_rw": "Gukina bowling bisaba gufata umupira neza, gutera intambwe ziteguye, no kurekura umupira ugakorera mu nzira yagenwe. Imyitwarire myiza isaba kwubahiriza abakinnyi bari ku ruhande, gutegereza igihe cyawe cyo gutera, no kutarenza umurongo w'aho utera kugira ngo wirinde impanuka.",
+   "summary_en": "Bowling involves proper grip, a balanced approach, and releasing the ball smoothly down the lane. Good lane etiquette requires respecting other players, waiting for your turn, and avoiding crossing the foul line to ensure safety and fair play.",
+   "keywords": [
+    "bowling",
+    "umupira",
+    "kibuga",
+    "imyitwarire",
+    "uburyo",
+    "ball",
+    "lane",
+    "technique"
+   ],
+   "auto": true,
+   "taught": "2026-12-22"
   }
  ]
 }
