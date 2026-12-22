@@ -1,7 +1,467 @@
 {
  "day": "2026-12-22",
- "count": 9,
+ "count": 32,
  "articles": [
+  {
+   "id": "crawl_qv3bzl",
+   "title": "UK government borrows less than expected in November",
+   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T10:32:49.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+   "title_en": "UK government borrows less than expected in November",
+   "summary_en": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+   "share_id": "MN202612_qv3bzlw8gf"
+  },
+  {
+   "id": "crawl_1lepi84",
+   "title": "Eastern DR Congo: Thirty Years of Ignored Persecution Against Congolese Tutsi",
+   "summary": "From the mass displacement of 1996 and the Mudende and Nkamira massacres of 1997 to the latest drone strikes on Banyamulenge villages in South Kivu, the violent persecution of Congolese… The post Eastern DR Congo: Thirty Years of Ignored Persecution Against Congolese Tutsi appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/eastern-dr-congo-thirty-years-of-ignored-persecution-against-congolese-tutsi/",
+   "url": "https://www.ktpress.rw/2026/12/eastern-dr-congo-thirty-years-of-ignored-persecution-against-congolese-tutsi/",
+   "date": "2026-12-22T10:22:23.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Voices"
+   ],
+   "title_en": "Eastern DR Congo: Thirty Years of Ignored Persecution Against Congolese Tutsi",
+   "summary_en": "From the mass displacement of 1996 and the Mudende and Nkamira massacres of 1997 to the latest drone strikes on Banyamulenge villages in South Kivu, the violent persecution of Congolese… The post Eastern DR Congo: Thirty Years of Ignored Persecution Against Congolese Tutsi appeared first on KT PRESS .",
+   "share_id": "MN202612_1lepi84rteq"
+  },
+  {
+   "id": "crawl_djutc6",
+   "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+   "summary": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T10:12:36.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
+   "title_en": "Man Utd target Watkins has 'no interest' in Premier League return",
+   "summary_en": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+   "share_id": "MN202612_djutc6qspw"
+  },
+  {
+   "id": "crawl_vxhal6",
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+   "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T10:12:07.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+   "title_en": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "summary_en": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+   "share_id": "MN202612_vxhal6a720"
+  },
+  {
+   "id": "crawl_s6wgqy",
+   "title": "Imps lost £1.9m in League One title-winning season",
+   "summary": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T09:56:06.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58dc/live/e93f5d40-fde8-11f1-aeca-836e7cd560a6.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58dc/live/e93f5d40-fde8-11f1-aeca-836e7cd560a6.jpg",
+   "title_en": "Imps lost £1.9m in League One title-winning season",
+   "summary_en": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
+   "share_id": "MN202612_s6wgqyoe5k"
+  },
+  {
+   "id": "crawl_1n79bbm",
+   "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+   "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T09:37:14.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg",
+   "title_en": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+   "summary_en": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+   "share_id": "MN202612_1n79bbm18q8"
+  },
+  {
+   "id": "crawl_1kb419o",
+   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+   "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T09:13:47.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
+   "title_en": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "summary_en": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+   "share_id": "MN202612_1kb419owxqi"
+  },
+  {
+   "id": "crawl_li83s4",
+   "title": "Singapore jails man who punched passenger for reclining seat on flight",
+   "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+   "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T09:11:43.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg",
+   "title_en": "Singapore jails man who punched passenger for reclining seat on flight",
+   "summary_en": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+   "share_id": "MN202612_li83s4108y"
+  },
+  {
+   "id": "crawl_17ny5b0",
+   "title": "Bank of Kigali Named Rwanda’s Strongest Bank in 2026 Global Rankings",
+   "summary": "Bank of Kigali has been named Rwanda’s strongest bank in the 2026 World’s Strongest Banks Awards organised by The Global Banker, scoring 51.2 points and finishing seven points ahead of… The post Bank of Kigali Named Rwanda’s Strongest Bank in 2026 Global Rankings appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/bank-of-kigali-named-rwandas-strongest-bank-in-2026-global-rankings/",
+   "url": "https://www.ktpress.rw/2026/12/bank-of-kigali-named-rwandas-strongest-bank-in-2026-global-rankings/",
+   "date": "2026-12-22T08:55:47.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Economy",
+    "big-story"
+   ],
+   "title_en": "Bank of Kigali Named Rwanda’s Strongest Bank in 2026 Global Rankings",
+   "summary_en": "Bank of Kigali has been named Rwanda’s strongest bank in the 2026 World’s Strongest Banks Awards organised by The Global Banker, scoring 51.2 points and finishing seven points ahead of… The post Bank of Kigali Named Rwanda’s Strongest Bank in 2026 Global Rankings appeared first on KT PRESS .",
+   "share_id": "MN202612_17ny5b0gse2"
+  },
+  {
+   "id": "crawl_1w6i4xg",
+   "title": "SpaceX successfully catches booster after Starship rocket launch",
+   "summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
+   "link": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T08:53:39.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccea/live/91d3e240-fde0-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccea/live/91d3e240-fde0-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "SpaceX successfully catches booster after Starship rocket launch",
+   "summary_en": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
+   "share_id": "MN202612_1w6i4xgaq1e"
+  },
+  {
+   "id": "crawl_hcd836",
+   "title": "Neymar extends contract with Santos",
+   "summary": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T08:34:53.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72b/live/895b7c70-fddd-11f1-b2ba-512104b4ad08.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72b/live/895b7c70-fddd-11f1-b2ba-512104b4ad08.jpg",
+   "title_en": "Neymar extends contract with Santos",
+   "summary_en": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
+   "share_id": "MN202612_hcd83655hs"
+  },
+  {
+   "id": "crawl_4b1jfh",
+   "title": "Top for Christmas but will 2027 deliver for Boro?",
+   "summary": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they get the Premier League present they crave?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T08:33:12.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21e0/live/27f6a460-fd37-11f1-bbf3-2f61110603a9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21e0/live/27f6a460-fd37-11f1-bbf3-2f61110603a9.jpg",
+   "title_en": "Top for Christmas but will 2027 deliver for Boro?",
+   "summary_en": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they get the Premier League present they crave?",
+   "share_id": "MN202612_4b1jfhxit7"
+  },
+  {
+   "id": "crawl_1j1ebbb",
+   "title": "Dr Uwishema Eyes Neurology Transformation in Rwanda",
+   "summary": "Dr Olivier Uwishema, a Rwandan medical researcher whose scientific achievements have earned him international recognition, is pursuing a new mission to transform neurological healthcare in Rwanda by bringing home knowledge and expertise acquired abroad. With more than 200 research publications, scientific presentations in over 20 countries and several international awards, Uwishema is seeking to…",
+   "link": "https://taarifa.rw/2026/12/22/dr-uwishema-eyes-neurology-transformation-in-rwanda/",
+   "url": "https://taarifa.rw/2026/12/22/dr-uwishema-eyes-neurology-transformation-in-rwanda/",
+   "date": "2026-12-22T08:29:13.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Health"
+   ],
+   "title_en": "Dr Uwishema Eyes Neurology Transformation in Rwanda",
+   "summary_en": "Dr Olivier Uwishema, a Rwandan medical researcher whose scientific achievements have earned him international recognition, is pursuing a new mission to transform neurological healthcare in Rwanda by bringing home knowledge and expertise acquired abroad. With more than 200 research publications, scientific presentations in over 20 countries and several international awards, Uwishema is seeking to…",
+   "share_id": "MN202612_1j1ebbbwdwl"
+  },
+  {
+   "id": "crawl_gzvcrz",
+   "title": "IT Sam: Building Rwanda’s Digital Influence",
+   "summary": "In a digital world where online presence can shape careers, businesses and reputations, Shamil Samuel Trésor IHIRWE, popularly known as IT Sam,is emerging as a key figure helping celebrities, entrepreneurs and public personalities transform their visibility into meaningful influence. Known for his expertise in social media branding, digital presence and IT solutions, Ihirwe has built […] The post…",
+   "link": "https://taarifa.rw/2026/12/22/it-sam-building-rwandas-digital-influence/",
+   "url": "https://taarifa.rw/2026/12/22/it-sam-building-rwandas-digital-influence/",
+   "date": "2026-12-22T08:28:21.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Tech"
+   ],
+   "title_en": "IT Sam: Building Rwanda’s Digital Influence",
+   "summary_en": "In a digital world where online presence can shape careers, businesses and reputations, Shamil Samuel Trésor IHIRWE, popularly known as IT Sam,is emerging as a key figure helping celebrities, entrepreneurs and public personalities transform their visibility into meaningful influence. Known for his expertise in social media branding, digital presence and IT solutions, Ihirwe has built […] The post…",
+   "share_id": "MN202612_gzvcrzohal"
+  },
+  {
+   "id": "crawl_ifnzkr",
+   "title": "Rooney to star in new BBC football quiz show",
+   "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T08:00:07.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0319/live/7c7d2810-fd64-11f1-9a65-0bf1ce1069b4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0319/live/7c7d2810-fd64-11f1-9a65-0bf1ce1069b4.jpg",
+   "title_en": "Rooney to star in new BBC football quiz show",
+   "summary_en": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+   "share_id": "MN202612_ifnzkrfwzd"
+  },
+  {
+   "id": "crawl_kxhwzd",
+   "title": "India bans foreigners from joining anti-government protests",
+   "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+   "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T07:46:08.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
+   "title_en": "India bans foreigners from joining anti-government protests",
+   "summary_en": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+   "share_id": "MN202612_kxhwzdatg7"
+  },
+  {
+   "id": "crawl_zpdyqu",
+   "title": "Inside the fight to stop Ebola spreading in DR Congo",
+   "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+   "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T07:35:32.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/77b25790-fd7a-11f1-bba7-8df62552dfa9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/77b25790-fd7a-11f1-bba7-8df62552dfa9.jpg",
+   "title_en": "Inside the fight to stop Ebola spreading in DR Congo",
+   "summary_en": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+   "share_id": "MN202612_zpdyqu6jus"
+  },
+  {
+   "id": "crawl_fpunfx",
+   "title": "The teenager capped by three countries and tipped to replace Kane",
+   "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T07:31:03.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg",
+   "title_en": "The teenager capped by three countries and tipped to replace Kane",
+   "summary_en": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+   "share_id": "MN202612_fpunfxqmtn"
+  },
+  {
+   "id": "crawl_1qh88yf",
+   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T07:28:17.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4b/live/1accb570-fdd9-11f1-b2ba-512104b4ad08.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4b/live/1accb570-fdd9-11f1-b2ba-512104b4ad08.png",
+   "title_en": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "summary_en": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+   "share_id": "MN202612_1qh88yf15f9"
+  },
+  {
+   "id": "crawl_kd3rlg",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T07:18:25.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "summary_en": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "share_id": "MN202612_kd3rlgvp02"
+  },
+  {
+   "id": "crawl_kztyo6",
+   "title": "Uwarokotse Jenoside yongeye kubona umuryango we nyuma y'imyaka irenga 30",
+   "summary": "NTAWUKURIRYAYO Cyprien wavanywe mu Rwanda akiri uruhinja mu gihe cya Jenoside yakorewe Abatutsi mu 1994, yongeye guhura n’umuryango we nyuma y’imyaka myinshi yari amaze aba mu Butaliyani, aho (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/uwarokotse-jenoside-yongeye-kubona-umuryango-we-nyuma-y-imyaka-irenga-30",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/uwarokotse-jenoside-yongeye-kubona-umuryango-we-nyuma-y-imyaka-irenga-30",
+   "date": "2026-12-22T07:14:57.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-21_at_18.24_59_2_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-21_at_18.24_59_2_.jpg",
+   "title_rw": "Uwarokotse Jenoside yongeye kubona umuryango we nyuma y'imyaka irenga 30",
+   "summary_rw": "NTAWUKURIRYAYO Cyprien wavanywe mu Rwanda akiri uruhinja mu gihe cya Jenoside yakorewe Abatutsi mu 1994, yongeye guhura n’umuryango we nyuma y’imyaka myinshi yari amaze aba mu Butaliyani, aho (…)",
+   "share_id": "MN202612_kztyo6si1w"
+  },
+  {
+   "id": "crawl_1cy6awc",
+   "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+   "summary": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
+   "link": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T06:04:16.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d47/live/f6d3cdd0-fd46-11f1-846a-eb263a05727a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d47/live/f6d3cdd0-fd46-11f1-846a-eb263a05727a.jpg",
+   "title_en": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+   "summary_en": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
+   "share_id": "MN202612_1cy6awcz7d6"
+  },
+  {
+   "id": "crawl_16i52yq",
+   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T06:00:17.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
+   "title_en": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "summary_en": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "share_id": "MN202612_16i52yqxzfk"
+  },
   {
    "id": "crawl_az3bjg",
    "title": "Amerika: Inama nshingamateka na Sena zemeje itegeko rigabanya ishorwa mu mahanga ry’udu ‘puces’ twa AI, inyuma y'ingorane za Nvidia",
@@ -183,5 +643,5 @@
    "share_id": "MN202612_1qt0ixstfem"
   }
  ],
- "updated": "2026-12-22T04:05:36.528Z"
+ "updated": "2026-12-22T10:42:58.083Z"
 }
