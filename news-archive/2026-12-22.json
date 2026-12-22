@@ -1,7 +1,27 @@
 {
  "day": "2026-12-22",
- "count": 41,
+ "count": 43,
  "articles": [
+  {
+   "id": "crawl_s6dlg5",
+   "title": "Major Xbox outage stops some gamers from logging in and playing games",
+   "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T12:31:17.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+   "title_en": "Major Xbox outage stops some gamers from logging in and playing games",
+   "summary_en": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+   "share_id": "MN202612_s6dlg56hwz"
+  },
   {
    "id": "crawl_1uquqmu",
    "title": "England superstar Bellingham honoured by hometown",
@@ -21,6 +41,26 @@
    "title_en": "England superstar Bellingham honoured by hometown",
    "summary_en": "The Real Madrid midfielder, who was born in Stourbridge, is praised as \"an inspiration\".",
    "share_id": "MN202612_1uquqmunn3o"
+  },
+  {
+   "id": "crawl_r7xs7",
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T12:11:00.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+   "title_en": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "summary_en": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "share_id": "MN202612_r7xs74w85"
   },
   {
    "id": "crawl_gqcrfl",
@@ -832,5 +872,5 @@
    "share_id": "MN202612_1qt0ixstfem"
   }
  ],
- "updated": "2026-12-22T12:28:33.132Z"
+ "updated": "2026-12-22T12:45:23.320Z"
 }
