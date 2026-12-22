@@ -1,6 +1,6 @@
 {
  "day": "2026-12-21",
- "count": 93,
+ "count": 94,
  "articles": [
   {
    "id": "crawl_rg15e",
@@ -1316,6 +1316,28 @@
    "share_id": "MN202612_1e8ioza6las"
   },
   {
+   "id": "crawl_1vd155",
+   "title": "BK Pro League: Ouattara azarenza 20? Urugamba rw'uzayobora abatsinze ibitego byinshi mu bihanzwe amaso",
+   "summary": "Mu gihe amakipe yujuje imikino, abura itatu ngo asoze igice cya mbere cya BK Pro League 2026-2027 kigizwe n’imikino 17, kimwe mu bihanzwe amaso kuva mu minsi ya mbere ni uzasoza shampiyona afite (…)",
+   "link": "https://www.kigalitoday.com/imikino/football/article/bk-pro-league-ouattara-azarenza-20-urugamba-rw-uzayobora-abatsinze-ibitego-byinshi-mu-bihanzwe-amaso",
+   "url": "https://www.kigalitoday.com/imikino/football/article/bk-pro-league-ouattara-azarenza-20-urugamba-rw-uzayobora-abatsinze-ibitego-byinshi-mu-bihanzwe-amaso",
+   "date": "2026-12-21T08:56:58.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Football",
+    "Jean Jules Uwimana"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/fotogrid_20261215_213605945.jpg.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/fotogrid_20261215_213605945.jpg.jpg",
+   "title_rw": "BK Pro League: Ouattara azarenza 20? Urugamba rw'uzayobora abatsinze ibitego byinshi mu bihanzwe amaso",
+   "summary_rw": "Mu gihe amakipe yujuje imikino, abura itatu ngo asoze igice cya mbere cya BK Pro League 2026-2027 kigizwe n’imikino 17, kimwe mu bihanzwe amaso kuva mu minsi ya mbere ni uzasoza shampiyona afite (…)",
+   "share_id": "MN202612_1vd155kuef"
+  },
+  {
    "id": "crawl_171aksk",
    "title": "Analysis: Is Equity Bank’s EMMA About to Dethrone Mobile Money in Rwanda?",
    "summary": "Rwanda’s next financial contest is increasingly being fought on phones. Customers want to pay quickly, businesses want to reach more buyers, and creators want to earn from the audiences they build. I saw Equity Bank Rwanda’s push up close at an EMMA activation point this weekend. The bank has taken the platform straight to the […] The post Analysis: Is Equity Bank’s EMMA About to Dethrone Mobile…",
@@ -1880,5 +1902,5 @@
    "share_id": "MN202612_1924h5o30u2"
   }
  ],
- "updated": "2026-12-22T10:42:58.091Z"
+ "updated": "2026-12-22T17:42:50.142Z"
 }
