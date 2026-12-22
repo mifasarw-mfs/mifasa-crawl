@@ -1,7 +1,47 @@
 {
  "day": "2026-12-21",
- "count": 90,
+ "count": 92,
  "articles": [
+  {
+   "id": "crawl_rg15e",
+   "title": "Who has made Troy's Premier League team of the week?",
+   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T23:59:48.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png",
+   "title_en": "Who has made Troy's Premier League team of the week?",
+   "summary_en": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "share_id": "MN202612_rg15ec0j4"
+  },
+  {
+   "id": "crawl_azg5ov",
+   "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+   "summary": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T23:30:04.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e93/live/ced2b010-fd93-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e93/live/ced2b010-fd93-11f1-857b-116d6e26972c.jpg",
+   "title_en": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+   "summary_en": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
+   "share_id": "MN202612_azg5ovth65"
+  },
   {
    "id": "crawl_1ptdjhj",
    "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
@@ -1820,5 +1860,5 @@
    "share_id": "MN202612_1924h5o30u2"
   }
  ],
- "updated": "2026-12-21T23:24:47.541Z"
+ "updated": "2026-12-22T03:35:47.500Z"
 }
