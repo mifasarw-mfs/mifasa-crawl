@@ -1,7 +1,27 @@
 {
  "day": "2026-12-22",
- "count": 88,
+ "count": 90,
  "articles": [
+  {
+   "id": "crawl_5nq910",
+   "title": "Inside Trump's $25m deal to buy American Red Cross building",
+   "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+   "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T23:17:10.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Inside Trump's $25m deal to buy American Red Cross building",
+   "summary_en": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+   "share_id": "MN202612_5nq910mw42"
+  },
   {
    "id": "crawl_1lsjv7r",
    "title": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
@@ -21,6 +41,26 @@
    "title_en": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
    "summary_en": "Estimates suggest one in four pregnancies end in miscarriage - with some people not sharing their grief.",
    "share_id": "MN202612_1lsjv7rcrol"
+  },
+  {
+   "id": "crawl_lbmdy4",
+   "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+   "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
+   "link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T22:37:13.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8aa/live/f40d58f0-fe45-11f1-a1c3-f32b9e31c188.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8aa/live/f40d58f0-fe45-11f1-a1c3-f32b9e31c188.jpg",
+   "title_en": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+   "summary_en": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
+   "share_id": "MN202612_lbmdy4faey"
   },
   {
    "id": "crawl_iigavx",
@@ -1778,5 +1818,5 @@
    "share_id": "MN202612_1qt0ixstfem"
   }
  ],
- "updated": "2026-12-23T02:43:15.127Z"
+ "updated": "2026-12-23T09:08:26.277Z"
 }
