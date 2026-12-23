@@ -616,7 +616,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
     /* A picture request in normal words (rw, en, fr, sw): no command needed. */
     function wantsPicture(q) {
       var s = String(q).toLowerCase();
-      if (/\b(pdf|word|pptx|powerpoint|videwo|video|kohereza|upload|send|envoyer|kutuma)\b|^(uko|gute|how|comment|namna|jinsi)\b|^kora (ifoto|photo|image)\s*:/.test(s)) return false;
+      if (/\b(pdf|word|pptx|powerpoint|videwo|video|kohereza|upload|send|envoyer|kutuma)\b|^(uko|gute|how|comment|namna|jinsi)\b/.test(s)) return false;
       return /^\s*(shushanya|draw|dessine|chora)\b/.test(s) ||
         /(?:^|[\s,.!?])(kora|nkorera|unkorere|ndemera|nkuremera|shushanyiriza|mpa|ndashaka|make|create|generate|draw|give me|i want|cr[ée]e[rz]?|g[ée]n[èe]re|fais(?:-moi)?|tengeneza|nitengenezee)\s+(?:[^\s.?!]+\s+){0,2}?(ifoto|ishusho|photo|picture|image|logo|poster|picha)(?![a-zà-ÿ])/.test(s);
     }
@@ -1036,9 +1036,9 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 })();
 </script>
   <script src="/mifasa-lang-extra.js?v=2" defer></script>
-  <script src="/mifasa-studio.js?v=3" defer></script>
+  <script src="/mifasa-studio.js?v=4" defer></script>
   <script src="/mifasa-agent.js?v=3" defer></script>
-  <script src="/mifasa-chat-agent.js?v=3" defer></script>
-  <script src="/mifasa-pro.js?v=3" defer></script>
+  <script src="/mifasa-chat-agent.js?v=4" defer></script>
+  <script src="/mifasa-pro.js?v=4" defer></script>
 </body>
 </html>

@@ -20,7 +20,7 @@
   var PRIVATE = /kwiyahura|kwiyica|suicid|want to die|kill myself|kujiua|me tuer|password|ijambo ry.ibanga|mot de passe|nywila|(\d[\s-]?){7,}|@\w+\./i;
   var RULES = "[MIFASA-AGENT] You are MIFASA Agent. Answer in the user's language. If something needed is missing, ask ONE short question. " +
     "Reply ONLY with JSON: {\"say\":\"text for the user\",\"run\":[up to 3 commands]}. Commands: \"bara 2+2\", \"ni saa ngahe\", \"shushanya: PICTURE IN ENGLISH\" (AI draws it), , \"shaka amakuru WORDS\", " +
-    "\"ibuka TASK\", \"urutonde\", \"kora ifoto: TEXT\", \"kora pdf: TEXT\", \"kora word: TEXT\", \"kora table: a,b | c,d\", \"kora videwo: SENTENCES\", \"kora pptx: TITLE | point | point\". " +
+    "\"ibuka TASK\", \"urutonde\", \"kora pdf: TEXT\", \"kora word: TEXT\", \"kora table: a,b | c,d\", \"kora videwo: SENTENCES\", \"kora pptx: TITLE | point | point\". " +
     "You write the file text yourself. Never claim you did something with no command. User: ";
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function text(s) { return { html: "🤖 " + esc(s).replace(/\n/g, "<br>") }; }
@@ -43,6 +43,15 @@
     return window.MifasaStudio && window.MifasaStudio.answer("kora " + m[1] + ": " + m[2].trim());
   }
 
+  /* Models sometimes send broken JSON (code fences, doubled quotes, cut off). Never show it to the user. */
+  function parse(raw) {
+    var t = raw.replace(/```(json)?/gi, "").replace(/""(?=[^\s,:}\]])|(?<=[^\s:\[{,])""/g, '"').trim();
+    try { var j = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1)); if (j && typeof j === "object") return j; } catch (e) {}
+    if (!/"+(say|run)"+\s*:/.test(t)) return { say: raw };
+    var say = /"+say"+\s*:\s*"+([\s\S]*?)"+\s*(?:,\s*"+run|\}|$)/.exec(t), run = /"+run"+\s*:\s*\[([\s\S]*)/.exec(t);
+    return { say: say ? say[1] : "", run: run ? (run[1].match(/"[^"\n]{4,}"/g) || []).map(function (c) { return c.slice(1, -1); }) : [] };
+  }
+
   async function turn(q) {
     var ctl = new AbortController(), stop = stopButton(ctl), res;
     try {
@@ -51,14 +60,15 @@
     if (!res.ok) throw new Error("http " + res.status);
     var raw = String((await res.json()).text || ""), plan;
     } catch (e) { if (e.name === "AbortError") return text("Stopped. / Byahagaze."); throw e; } finally { stop.remove(); }
-    try { plan = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1)); } catch (e) { plan = { say: raw }; }
+    plan = parse(raw);
     if (!raw) throw new Error("empty");
     var say = String(plan.say || ""), done = [];
     var cmds = (Array.isArray(plan.run) ? plan.run : []).slice(0, 3);
     for (var i = 0; i < cmds.length; i++) {
       var cmd = String(cmds[i]).trim();
       if (!ALLOW.test(cmd)) continue;
-      if (/^shushanya:/i.test(cmd)) { done.push(await picture(cmd.slice(10).trim())); continue; }
+      var pic = /^(?:shushanya|kora ifoto)\s*:\s*([\s\S]+)$/i.exec(cmd);
+      if (pic) { done.push(await picture(pic[1].trim())); continue; }
       var r = (window.MifasaStudio && window.MifasaStudio.answer(cmd)) || (window.MifasaAgent && window.MifasaAgent.tool(cmd));
       if (r) done.push(r.html);
     }

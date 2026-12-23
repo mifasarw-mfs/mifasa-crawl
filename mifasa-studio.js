@@ -2,8 +2,8 @@
 (function () {
   "use strict";
   var JOBS = [];
-  var CMD = /^(?:kora|create|make|cr[ée]e[rz]?|tengeneza)\s+(?:an?\s+|une?\s+)?(ifoto|photo|image|picha|pdf|word|document|inyandiko|hati|txt|csv|table|imbonerahamwe|videwo|video|vid[ée]o|pptx|powerpoint)\s*:\s*([\s\S]+)$/i;
-  var KIND = { ifoto: "png", photo: "png", image: "png", picha: "png", pdf: "pdf", word: "doc", document: "doc", inyandiko: "doc", hati: "doc", txt: "txt", csv: "csv", table: "csv", imbonerahamwe: "csv", videwo: "video", pptx: "pptx", powerpoint: "pptx", video: "video", "vidéo": "video" };
+  var CMD = /^(?:kora|create|make|cr[ée]e[rz]?|tengeneza)\s+(?:an?\s+|une?\s+)?(ikarita|ifoto|photo|image|picha|pdf|word|document|inyandiko|hati|txt|csv|table|imbonerahamwe|videwo|video|vid[ée]o|pptx|powerpoint)\s*:\s*([\s\S]+)$/i;
+  var KIND = { ikarita: "png", ifoto: "png", photo: "png", image: "png", picha: "png", pdf: "pdf", word: "doc", document: "doc", inyandiko: "doc", hati: "doc", txt: "txt", csv: "csv", table: "csv", imbonerahamwe: "csv", videwo: "video", pptx: "pptx", powerpoint: "pptx", video: "video", "vidéo": "video" };
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
   var LOGO = window.Image ? new Image() : null;
