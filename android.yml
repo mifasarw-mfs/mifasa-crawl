@@ -1,52 +1,564 @@
-# Builds a real Android app (APK) of MIFASARW - free, no limit on a public repo, all in the browser (GitHub Actions).
-# How: GitHub -> Actions -> "mifasa-android" -> Run workflow -> when green, open the run -> Artifacts -> download MIFASARW-apk -> unzip -> install the .apk on the phone.
-# The app opens https://mifasarw.neocities.org inside the app, so every update of the website reaches the app at once (no new APK needed),
-# and the service worker (sw.js) gives the offline mode. Change SITE_URL / APP_ID below if needed.
+
 name: mifasa-android
+
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Build signed APK + Google Play AAB"
+        type: boolean
+        required: true
+        default: false
+
 permissions:
   contents: write
+
+concurrency:
+  group: mifasa-android
+  cancel-in-progress: false
+
 env:
   SITE_URL: https://mifasarw.neocities.org
   APP_ID: rw.mifasarw.app
   APP_NAME: MIFASARW
+  ONESIGNAL_DISABLE_LOCATION: "true"
+  CI: true
+
 jobs:
-  apk:
+  android:
+    name: MIFASARW Android v3
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
+
+    env:
+      ONESIGNAL_APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 20 }
-      - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: 17 }
-      - name: Make the Capacitor project
-        run: |
-          mkdir app && cd app
-          npm init -y >/dev/null
-          npm i @capacitor/core @capacitor/cli @capacitor/android @capacitor/assets >/dev/null
-          mkdir www && echo '<!doctype html><title>MIFASARW</title><meta http-equiv="refresh" content="0;url='$SITE_URL'">' > www/index.html
-          cat > capacitor.config.json <<JSON
-          { "appId": "$APP_ID", "appName": "$APP_NAME", "webDir": "www",
-            "server": { "url": "$SITE_URL", "androidScheme": "https",
-                        "allowNavigation": ["mifasarw.neocities.org", "*.youtube.com", "*.youtube-nocookie.com", "*.ytimg.com"] } }
-          JSON
-          npx cap add android
-      - name: App icon (uses icon-512.png from the repo if present)
-        run: |
-          cd app
-          if [ -f ../icon-512.png ]; then mkdir -p assets && cp ../icon-512.png assets/icon-only.png && cp ../icon-512.png assets/icon-foreground.png && echo "#000000" > /dev/null; npx capacitor-assets generate --android --iconBackgroundColor '#000000' --iconBackgroundColorDark '#000000' || true; fi
-      - name: Build APK
-        run: cd app/android && chmod +x gradlew && ./gradlew assembleDebug --no-daemon
-      - uses: actions/upload-artifact@v4
+      # 1. Download repository
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. Setup Node WITHOUT npm cache
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          name: MIFASARW-apk
-          path: app/android/app/build/outputs/apk/debug/*.apk
-      - name: Publish APK to a GitHub Release (public download link for the website)
+          node-version: 20
+
+      # 3. Java
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      # 4. Android SDK
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      # 5. Create project
+      - name: Create Capacitor project
+        run: |
+          set -euo pipefail
+
+          mkdir -p app
+          cd app
+
+          npm init -y
+
+          npm install --no-audit --no-fund \
+            @capacitor/core@7 \
+            @capacitor/cli@7 \
+            @capacitor/android@7 \
+            @capacitor/app@7 \
+            @capacitor/browser@7 \
+            @capacitor/camera@7 \
+            @capacitor/device@7 \
+            @capacitor/filesystem@7 \
+            @capacitor/haptics@7 \
+            @capacitor/local-notifications@7 \
+            @capacitor/network@7 \
+            @capacitor/preferences@7 \
+            @capacitor/share@7 \
+            @capacitor/status-bar@7 \
+            @capacitor/splash-screen@7 \
+            @onesignal/capacitor-plugin@1.2.0
+
+          npm install --no-audit --no-fund \
+            --save-dev @capacitor/assets@3
+
+          mkdir -p www
+
+          cat > www/index.html <<'HTML'
+          <!doctype html>
+          <html lang="rw">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width,initial-scale=1">
+            <meta name="theme-color" content="#e63946">
+            <title>MIFASARW</title>
+            <meta http-equiv="refresh"
+              content="0;url=https://mifasarw.neocities.org">
+          </head>
+          <body>
+            <p>Opening MIFASARW...</p>
+          </body>
+          </html>
+          HTML
+
+          cat > www/error.html <<'HTML'
+          <!doctype html>
+          <html lang="rw">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width,initial-scale=1">
+            <meta name="theme-color" content="#e63946">
+            <title>MIFASARW Offline</title>
+            <style>
+              * { box-sizing: border-box; }
+              body {
+                font-family: system-ui, sans-serif;
+                text-align: center;
+                padding: 15vh 24px;
+                background: #fff;
+                color: #171717;
+              }
+              h1 { color: #e63946; }
+              button {
+                background: #e63946;
+                color: white;
+                border: 0;
+                border-radius: 12px;
+                padding: 15px 24px;
+                font-weight: 700;
+                font-size: 16px;
+              }
+            </style>
+          </head>
+          <body>
+            <h1>📴 MIFASARW</h1>
+            <h2>Nta Internet!</h2>
+            <p>
+              Fungura internet wongere ugerageze.
+              <br>
+              Connect to the internet and retry.
+            </p>
+            <button onclick="location.href='https://mifasarw.neocities.org'">
+              Ongera ugerageze / Retry
+            </button>
+          </body>
+          </html>
+          HTML
+
+      # 6. Capacitor configuration
+      - name: Generate Capacitor configuration
+        run: |
+          set -euo pipefail
+          cd app
+
+          node <<'NODE'
+          const fs = require("fs");
+
+          const config = {
+            appId: process.env.APP_ID,
+            appName: process.env.APP_NAME,
+            webDir: "www",
+            backgroundColor: "#ffffff",
+
+            android: {
+              allowMixedContent: false
+            },
+
+            server: {
+              url: process.env.SITE_URL,
+              androidScheme: "https",
+              errorPath: "error.html",
+              allowNavigation: [
+                "mifasarw.neocities.org",
+                "*.youtube.com",
+                "*.youtube-nocookie.com",
+                "*.ytimg.com",
+                "api.open-meteo.com",
+                "open.er-api.com",
+                "*.onesignal.com"
+              ]
+            },
+
+            plugins: {
+              StatusBar: {
+                backgroundColor: "#e63946",
+                style: "LIGHT"
+              },
+
+              SplashScreen: {
+                launchShowDuration: 2000,
+                backgroundColor: "#ffffff",
+                showSpinner: false
+              },
+
+              LocalNotifications: {
+                iconColor: "#e63946"
+              }
+            }
+          };
+
+          fs.writeFileSync(
+            "capacitor.config.json",
+            JSON.stringify(config, null, 2)
+          );
+          NODE
+
+      # 7. Add Android
+      - name: Add Android platform
+        run: |
+          set -euo pipefail
+          cd app
+
+          npx cap add android
+
+          ONESIGNAL_DISABLE_LOCATION=true npx cap sync android
+
+      # 8. Android version and permissions
+      - name: Configure Android application
+        run: |
+          set -euo pipefail
+          cd app/android/app
+
+          python3 <<'PY'
+          from pathlib import Path
+          import os
+          import re
+
+          gradle = Path("build.gradle")
+          if not gradle.exists():
+              raise SystemExit("build.gradle not found")
+
+          content = gradle.read_text()
+
+          version = os.environ["GITHUB_RUN_NUMBER"]
+
+          content, a = re.subn(
+              r'versionCode\s+\d+',
+              f'versionCode {version}',
+              content,
+              count=1
+          )
+
+          content, b = re.subn(
+              r'versionName\s+"[^"]+"',
+              f'versionName "3.1.{version}"',
+              content,
+              count=1
+          )
+
+          if a != 1 or b != 1:
+              raise SystemExit("Could not configure versionCode/versionName")
+
+          gradle.write_text(content)
+
+          manifest = Path("src/main/AndroidManifest.xml")
+          xml = manifest.read_text()
+
+          permissions = [
+              "android.permission.INTERNET",
+              "android.permission.ACCESS_NETWORK_STATE",
+              "android.permission.POST_NOTIFICATIONS"
+          ]
+
+          for permission in permissions:
+              if permission not in xml:
+                  entry = f'<uses-permission android:name="{permission}" />'
+                  xml = re.sub(
+                      r'(<manifest\b[^>]*>)',
+                      r'\1\n    ' + entry,
+                      xml,
+                      count=1
+                  )
+
+          manifest.write_text(xml)
+          PY
+
+      # 8b. MIFASA Browser: a second icon inside the same app
+      - name: Add MIFASA Browser
+        run: |
+          set -euo pipefail
+          cp android-browser/BrowserActivity.java app/android/app/src/main/java/rw/mifasarw/app/
+          python3 <<'PY'
+          from pathlib import Path
+          m = Path("app/android/app/src/main/AndroidManifest.xml")
+          x = m.read_text()
+          activity = """<activity android:name=".BrowserActivity" android:label="MIFASA Browser" android:exported="true"
+              android:taskAffinity="rw.mifasarw.browser" android:windowSoftInputMode="adjustResize"
+              android:configChanges="orientation|screenSize|keyboardHidden|uiMode"
+              android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+              <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+          </activity>
+          </application>"""
+          assert "</application>" in x
+          m.write_text(x.replace("</application>", activity, 1))
+          PY
+
+      # 9. App icon
+      - name: Generate MIFASARW icon
+        run: |
+          set -euo pipefail
+          cd app
+
+          if [ -f ../icon-512.png ]; then
+            mkdir -p assets
+
+            cp ../icon-512.png assets/icon-only.png
+            cp ../icon-512.png assets/icon-foreground.png
+
+            npx capacitor-assets generate \
+              --android \
+              --iconBackgroundColor '#e63946' \
+              --iconBackgroundColorDark '#e63946'
+
+          else
+            echo "::warning::icon-512.png not found; default icon will be used"
+          fi
+
+          RES=android/app/src/main/res
+
+          mkdir -p "$RES/values"
+
+          cat > "$RES/values/ic_launcher_background.xml" <<'XML'
+          <?xml version="1.0" encoding="utf-8"?>
+          <resources>
+            <color name="ic_launcher_background">#e63946</color>
+          </resources>
+          XML
+
+          find "$RES" -type f -name '*.xml' -exec \
+            sed -i 's#@mipmap/ic_launcher_background#@color/ic_launcher_background#g' {} +
+
+      # 10. Validate
+      - name: Validate Android project
+        run: |
+          set -euo pipefail
+
+          cd app
+
+          test -f capacitor.config.json
+          test -f android/gradlew
+          test -f android/app/src/main/AndroidManifest.xml
+
+          chmod +x android/gradlew
+
+          echo "MIFASARW Android project ready"
+          echo "Version: 3.1.${GITHUB_RUN_NUMBER}"
+          echo "Package: ${APP_ID}"
+
+          if [ -n "${ONESIGNAL_APP_ID:-}" ]; then
+            echo "OneSignal App ID: configured"
+          else
+            echo "::warning::ONESIGNAL_APP_ID variable is missing"
+          fi
+
+      # 11. Choose build type
+      - name: Validate signing secrets
+        id: kind
+        env:
+          KS: ${{ secrets.KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_PASS: ${{ secrets.KEY_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          RELEASE: ${{ inputs.release }}
+        run: |
+          set -euo pipefail
+
+          if [ "$RELEASE" = "true" ]; then
+            for name in KS KS_PASS KEY_PASS KEY_ALIAS; do
+              if [ -z "${!name}" ]; then
+                echo "::error::$name is missing"
+                exit 1
+              fi
+            done
+
+            echo "release=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "release=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      # 12. Debug APK
+      - name: Build Debug APK
+        if: steps.kind.outputs.release != 'true'
+        run: |
+          set -euo pipefail
+
+          cd app/android
+
+          ./gradlew assembleDebug --no-daemon
+
+          mkdir -p ../dist
+
+          cp app/build/outputs/apk/debug/app-debug.apk \
+            ../dist/MIFASARW-debug.apk
+
+          test -s ../dist/MIFASARW-debug.apk
+
+      # 13. Unsigned release builds
+      - name: Build Release APK and AAB
+        if: steps.kind.outputs.release == 'true'
+        env:
+          ONESIGNAL_DISABLE_LOCATION: "true"
+        run: |
+          set -euo pipefail
+
+          cd app/android
+
+          ./gradlew assembleRelease bundleRelease --no-daemon
+
+          mkdir -p ../dist
+
+          cp app/build/outputs/apk/release/app-release-unsigned.apk \
+            ../dist/MIFASARW-unsigned.apk
+
+          cp app/build/outputs/bundle/release/app-release.aab \
+            ../dist/MIFASARW-unsigned.aab
+
+          test -s ../dist/MIFASARW-unsigned.apk
+          test -s ../dist/MIFASARW-unsigned.aab
+
+      # 14. Sign release
+      - name: Sign APK and AAB
+        if: steps.kind.outputs.release == 'true'
+        env:
+          KS_B64: ${{ secrets.KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_PASS: ${{ secrets.KEY_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          set -euo pipefail
+
+          cd app
+
+          SIGN_DIR="$RUNNER_TEMP/mifasa-signing"
+
+          mkdir -p "$SIGN_DIR"
+
+          KS="$SIGN_DIR/mifasa.jks"
+
+          echo "$KS_B64" | base64 --decode > "$KS"
+
+          test -s "$KS"
+
+          keytool -list \
+            -keystore "$KS" \
+            -storepass "$KS_PASS" \
+            -alias "$KEY_ALIAS"
+
+          BT=$(find "$ANDROID_HOME/build-tools" \
+            -mindepth 1 -maxdepth 1 -type d \
+            | sort -V | tail -1)
+
+          test -x "$BT/zipalign"
+          test -x "$BT/apksigner"
+
+          "$BT/zipalign" -f -p 4 \
+            dist/MIFASARW-unsigned.apk \
+            "$SIGN_DIR/aligned.apk"
+
+          "$BT/apksigner" sign \
+            --ks "$KS" \
+            --ks-pass env:KS_PASS \
+            --key-pass env:KEY_PASS \
+            --ks-key-alias "$KEY_ALIAS" \
+            --out dist/MIFASARW.apk \
+            "$SIGN_DIR/aligned.apk"
+
+          cp dist/MIFASARW-unsigned.aab dist/MIFASARW.aab
+
+          jarsigner \
+            -keystore "$KS" \
+            -storepass:env KS_PASS \
+            -keypass:env KEY_PASS \
+            dist/MIFASARW.aab \
+            "$KEY_ALIAS"
+
+          "$BT/apksigner" verify --verbose dist/MIFASARW.apk
+
+          jarsigner -verify dist/MIFASARW.aab
+
+          rm -rf "$SIGN_DIR"
+
+          rm -f dist/MIFASARW-unsigned.apk
+          rm -f dist/MIFASARW-unsigned.aab
+
+          test -s dist/MIFASARW.apk
+          test -s dist/MIFASARW.aab
+
+      # 15. Build information
+      - name: Generate build information
+        if: success()
+        run: |
+          set -euo pipefail
+
+          mkdir -p app/dist
+
+          cat > app/dist/build-info.txt <<EOF
+          MIFASARW Android v3.1
+          Package: ${APP_ID}
+          Website: ${SITE_URL}
+          Version: 3.1.${GITHUB_RUN_NUMBER}
+          Build: ${GITHUB_RUN_NUMBER}
+          Commit: ${GITHUB_SHA}
+          Build date: ${GITHUB_RUN_ID}
+          EOF
+
+          {
+            echo "## MIFASARW Android v3.1"
+            echo ""
+            echo "- Package: ${APP_ID}"
+            echo "- Version: 3.1.${GITHUB_RUN_NUMBER}"
+            echo "- Build: ${GITHUB_RUN_NUMBER}"
+            echo "- Website: ${SITE_URL}"
+            echo ""
+            echo "### Generated files"
+            for f in app/dist/*; do
+              [ -f "$f" ] || continue
+              echo "- $(basename "$f") ($(du -h "$f" | cut -f1))"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # 16. Upload artifacts
+      - name: Upload Android builds
+        uses: actions/upload-artifact@v4
+        with:
+          name: MIFASARW-Android-v3.1-${{ github.run_number }}
+          path: app/dist/*
+          if-no-files-found: error
+          retention-days: 30
+
+      # 17. Publish release
+      - name: Publish GitHub Releases
+        if: steps.kind.outputs.release == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp app/android/app/build/outputs/apk/debug/app-debug.apk MIFASARW.apk
-          gh release delete apk-latest --yes --cleanup-tag --repo "$GITHUB_REPOSITORY" || true
-          gh release create apk-latest MIFASARW.apk --repo "$GITHUB_REPOSITORY" --title "MIFASARW Android" --notes "Latest MIFASARW Android APK" --latest=false
+          set -euo pipefail
+
+          cd app/dist
+
+          gh release delete apk-latest \
+            --yes \
+            --cleanup-tag \
+            --repo "$GITHUB_REPOSITORY" || true
+
+          gh release create apk-latest \
+            MIFASARW.apk \
+            MIFASARW.aab \
+            build-info.txt \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "MIFASARW Android v3.1 - Latest" \
+            --notes "MIFASARW Android build #${GITHUB_RUN_NUMBER}" \
+            --latest=false
+
+          gh release create "build-${GITHUB_RUN_NUMBER}" \
+            MIFASARW.apk \
+            MIFASARW.aab \
+            build-info.txt \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "MIFASARW Android v3.1 Build ${GITHUB_RUN_NUMBER}" \
+            --notes "Archived MIFASARW Android v3.1 build" \
+            --latest=false
