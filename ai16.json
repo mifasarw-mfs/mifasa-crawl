@@ -13748,6 +13748,78 @@
    ],
    "auto": true,
    "taught": "2026-12-22"
+  },
+  {
+   "id": "ai16_4dc2ae78_q",
+   "label_rw": "Gukoresha amabuye mu Rwanda rwo hambere",
+   "label_en": "Traditional stone tool usage in early Rwanda",
+   "patterns_en": [
+    "What kind of tools were made from stones in early Rwanda?",
+    "How did stones help people in traditional Rwanda?",
+    "How did stone-working skills contribute to development?"
+   ],
+   "patterns_rw": [
+    "Ni ibihe bikoresho byakorwaga mu mabuye mu Rwanda rwo hambere?",
+    "Amabuye yafashaga iki abaturage bo mu Rwanda rwo hambere?",
+    "Ubuhanga bwo kubaza amabuye bwageze gute ku iterambere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abantu bakoreshaga amabuye mu mirimo itandukanye. Babazaga amabuye kugira ngo bakore ibikoresho byo gusya, gutema, no kubaka. Ubu bumenyi bwari bufite akamaro kanini mu mibereho yabo ya buri munsi no mu iterambere ry'ubuhinzi n'ubucuruzi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In early Rwanda, people used stones for various activities. They shaped stones to make tools for grinding, cutting, and building. This knowledge played a significant role in their daily lives and the development of agriculture and trade.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-23"
+  },
+  {
+   "id": "ai16_54a50f98_q",
+   "label_rw": "Uburyo bwo kuyobora amazi mu Rwanda rwo hambere",
+   "label_en": "Traditional water management in early Rwanda",
+   "patterns_en": [
+    "What water management methods were used in early Rwanda?",
+    "How did early Rwandans prevent soil erosion in fields?",
+    "How was crop irrigation done during dry periods in the past?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bwo kuyobora amazi bwakoreshwaga mu Rwanda rwo hambere?",
+    "Abanyarwanda bo hambere barwanyaga bate isuri mu mirima?",
+    "Ni gute bavomeraga imyaka mu gihe cy'izuba kera?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, Abanyarwanda bakoreshaga uburyo bwa gakondo bwo kuyobora amazi mu mirima no mu bishanga kugira ngo bahinga neza. Bafataga amazi y'imvura bakayaha inzira zo kunyura mu mirima kugira ngo atangiza ubutaka. Nanone bubakaga imibyimba no kuyobora utuyoboro tw'amazi yo kuhira imyaka mu gihe cy'izuba.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In early Rwanda, communities used traditional methods to manage water in fields and wetlands for agriculture. They directed rainwater runoff using small trenches to prevent soil erosion. They also built ridges and channeled water to irrigate crops during dry periods.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-23"
+  },
+  {
+   "id": "ai16_f75ca8af_q",
+   "label_rw": "Uburyo bwo kubaka inzira n'amayira mu Rwanda rwo hambere",
+   "label_en": "Traditional Rwandan road and path construction",
+   "patterns_en": [
+    "How were paths constructed in traditional Rwanda?",
+    "What was the role of umuganda in road building?",
+    "What did traditional paths connect?"
+   ],
+   "patterns_rw": [
+    "Ni gute inzira zubakwa mu Rwanda rwo hambere?",
+    "Uruhare rw'umuganda rwari uruhe mu kubaka amayira?",
+    "Amayira y'andereye yahuza iki n'iki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abaturage bubakaga inzira n'amayira hagamijwe koroshya urujya n'uruza rw'abantu n'amatungo. Izi nzira zakorwaga n'abaturage bitabiriye umuganda. Zasaga n'inzira z'ubutaka zihuza ingo, amasoko n'imisozi. Abayobozi b'inzego z'ibanze nabo bagiraga uruhare mu kuyobora iyi mirimo yo kubungabunga no gutunganya amayira.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In ancient Rwanda, communities constructed paths and roads to facilitate the movement of people and livestock. These paths were typically made through community labor known as umuganda. They consisted of dirt trails connecting households, markets, and hills. Local leaders played a role in overseeing the maintenance and clearing of these routes.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-23"
   }
  ],
  "knowledge": [
@@ -25096,6 +25168,64 @@
    ],
    "auto": true,
    "taught": "2026-12-22"
+  },
+  {
+   "id": "ai16_4dc2ae78",
+   "category": "rwanda",
+   "title_rw": "Gukoresha amabuye mu Rwanda rwo hambere",
+   "title_en": "Traditional stone tool usage in early Rwanda",
+   "summary_rw": "Mu Rwanda rwo hambere, abantu bakoreshaga amabuye mu mirimo itandukanye. Babazaga amabuye kugira ngo bakore ibikoresho byo gusya, gutema, no kubaka. Ubu bumenyi bwari bufite akamaro kanini mu mibereho yabo ya buri munsi no mu iterambere ry'ubuhinzi n'ubucuruzi.",
+   "summary_en": "In early Rwanda, people used stones for various activities. They shaped stones to make tools for grinding, cutting, and building. This knowledge played a significant role in their daily lives and the development of agriculture and trade.",
+   "keywords": [
+    "amabuye",
+    "stones",
+    "umuco",
+    "culture",
+    "amateka",
+    "history",
+    "u rwanda",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-23"
+  },
+  {
+   "id": "ai16_54a50f98",
+   "category": "rwanda",
+   "title_rw": "Uburyo bwo kuyobora amazi mu Rwanda rwo hambere",
+   "title_en": "Traditional water management in early Rwanda",
+   "summary_rw": "Mu Rwanda rwo hambere, Abanyarwanda bakoreshaga uburyo bwa gakondo bwo kuyobora amazi mu mirima no mu bishanga kugira ngo bahinga neza. Bafataga amazi y'imvura bakayaha inzira zo kunyura mu mirima kugira ngo atangiza ubutaka. Nanone bubakaga imibyimba no kuyobora utuyoboro tw'amazi yo kuhira imyaka mu gihe cy'izuba.",
+   "summary_en": "In early Rwanda, communities used traditional methods to manage water in fields and wetlands for agriculture. They directed rainwater runoff using small trenches to prevent soil erosion. They also built ridges and channeled water to irrigate crops during dry periods.",
+   "keywords": [
+    "amazi",
+    "water",
+    "ubuhinzi",
+    "agriculture",
+    "gakondo",
+    "traditional",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-23"
+  },
+  {
+   "id": "ai16_f75ca8af",
+   "category": "rwanda",
+   "title_rw": "Uburyo bwo kubaka inzira n'amayira mu Rwanda rwo hambere",
+   "title_en": "Traditional Rwandan road and path construction",
+   "summary_rw": "Mu Rwanda rwo hambere, abaturage bubakaga inzira n'amayira hagamijwe koroshya urujya n'uruza rw'abantu n'amatungo. Izi nzira zakorwaga n'abaturage bitabiriye umuganda. Zasaga n'inzira z'ubutaka zihuza ingo, amasoko n'imisozi. Abayobozi b'inzego z'ibanze nabo bagiraga uruhare mu kuyobora iyi mirimo yo kubungabunga no gutunganya amayira.",
+   "summary_en": "In ancient Rwanda, communities constructed paths and roads to facilitate the movement of people and livestock. These paths were typically made through community labor known as umuganda. They consisted of dirt trails connecting households, markets, and hills. Local leaders played a role in overseeing the maintenance and clearing of these routes.",
+   "keywords": [
+    "inzira",
+    "amayira",
+    "umuganda",
+    "u rwanda",
+    "paths",
+    "roads",
+    "transport"
+   ],
+   "auto": true,
+   "taught": "2026-12-23"
   }
  ]
 }
