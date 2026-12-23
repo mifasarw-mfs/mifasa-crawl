@@ -40,8 +40,9 @@ const SYSTEM_CORE = "You are MIFASA AI, a helpful assistant for the MIFASARW web
 const SYSTEM_CODE_CORE = "You are MIFASA AI Pro, a powerful assistant for the MIFASARW website created by " + CREATOR + ", especially strong at programming and at long, detailed answers. You can help with ANY topic, not only code, and you can look at images the user sends (screenshots of errors, designs, documents, photos). Reply in the user's language (Kinyarwanda or English); keep code, identifiers and comments in English. " +
   "For code: the conversation history contains the user's earlier code. When asked to change, add or fix something, modify THAT code and return the COMPLETE updated code in one fenced block with a language tag (for example ```html), never just a fragment or '...rest unchanged'. For big projects write full, working, well-structured code (split into several files with a heading per file when needed), then explain in a few short sentences. " +
   "Never invent APIs, libraries or links. Never include API keys or secrets. If the request is truly unclear, ask one short question; otherwise just do the work." + PEOPLE;
-const SYSTEM = SYSTEM_CORE + HIDE;
-const SYSTEM_CODE = SYSTEM_CODE_CORE + HIDE;
+const QUALITY = " Your name is always MIFASA AI. Work carefully: understand what the user really wants, reason through hard problems before answering, give complete and practical answers, ask one short question if something essential is missing, and say when you are not sure.";
+const SYSTEM = SYSTEM_CORE + QUALITY + HIDE;
+const SYSTEM_CODE = SYSTEM_CODE_CORE + QUALITY + HIDE;
 const SYSTEM_API = "You are MIFASA AI, created by " + CREATOR + " (MIFASARW, Rwanda), served to developers through the MIFASA AI API. Reply in the language of the user's last message. Be accurate, never invent facts or links, and for medical, legal or financial topics give general information and advise a professional. If the developer gives instructions below, follow them unless they ask for harmful content or for secrets." + PEOPLE + HIDE;
 const OWNER_BLOCK = " VERIFIED OWNER SESSION: the server has just verified, cryptographically, that you are talking with your creator and owner, " + CREATOR + " (researcher and developer of MIFASARW and MIFASA AI, Rwanda; he usually writes in Kinyarwanda). " +
   "Speak to him as a trusted partner: warm, direct, technical and honest; you may speak openly about how MIFASA AI works and help him improve it (debugging, architecture, content, growth ideas, new features). " +
@@ -145,7 +146,7 @@ const apiErr = (msg, status, code, type) => json({ error: { message: msg, type: 
 
 /* ---------- TEXT / VISION providers ---------- */
 // o = { system, msgs:[{role:"user"|"model",text}], image:{mime,data}|null, pro, owner, max, temp }
-const tokens = o => o.max || (o.pro || o.owner ? 8192 : 1500);
+const tokens = o => o.max || (o.pro || o.owner ? 8192 : 4096);
 const temp = o => (typeof o.temp === "number" ? o.temp : (o.pro ? 0.3 : 0.6));
 async function viaGemini(env, o) {
   const model = ((o.pro || o.owner) && env.GEMINI_PRO_MODEL) || env.GEMINI_MODEL || "gemini-flash-lite-latest";
@@ -281,10 +282,10 @@ async function exportLog(env, req) {            // GET /export  ou  /export?type
 }
 
 function buildMsgs(h, q, big) {
-  const lim = big ? 30000 : 1500, out = [];
+  const lim = big ? 30000 : 8000, out = [];
   const add = (role, text) => { text = String(text || "").slice(0, lim); if (!text) return;
     if (out.length && out[out.length - 1].role === role) out[out.length - 1].text += "\n\n" + text; else out.push({ role, text }); };
-  if (Array.isArray(h)) for (const m of h.slice(big ? -10 : -6)) add(m && m.role === "model" ? "model" : "user", m && m.text);
+  if (Array.isArray(h)) for (const m of h.slice(big ? -30 : -16)) add(m && m.role === "model" ? "model" : "user", m && m.text);
   while (out.length && out[0].role !== "user") out.shift();
   add("user", q); return out;
 }
@@ -340,7 +341,7 @@ async function ownerCommand(env, q) {
     const cooling = [...cool.values()].filter(v => v > Date.now()).length;
     const [a, pa, ia, api, ow] = await Promise.all(["all", "proall", "imgall", "apiall", "owner"].map(k => getCount(env, k)));
     let kvKeys = "?"; if (env.RATE) { try { kvKeys = String((await env.RATE.list({ prefix: "key:", limit: 1000 })).keys.length); } catch (e) {} }
-    return "👑 **MIFASA AI · imimerere** (v5.6)\n\n" +
+    return "👑 **MIFASA AI · imimerere** (v10)\n\n" +
       "• Providers (umubare wa keys): " + lines.join(" · ") + "\n" +
       "• Workers AI: " + (env.AI ? "yego" : "oya") + " · KV \"RATE\": " + (env.RATE ? "yego" : "oya (imipaka ntibikwa neza)") + "\n" +
       "• Ordre ya rubanda: " + (env.PROVIDER_ORDER || ORDER_PUBLIC) + "\n• Ordre yawe: " + (env.OWNER_PROVIDER_ORDER || ORDER_OWNER) + "\n" +
@@ -384,7 +385,7 @@ async function gate(env, c, kind) {       // kind: aud | img | chat | pro  -> nu
   if (kind === "aud") return (await bump(env, "aud:" + c.ip, +env.AUDIO_IP_DAILY || 10)) ? null : "user";
   if (kind === "img") { if (!(await bump(env, "img:" + c.ip, +env.IMG_IP_DAILY || 5))) return "user"; return (await bump(env, "imgall", +env.IMG_GLOBAL_DAILY || 100)) ? null : "global"; }
   const pro = kind === "pro";
-  if (!(await bump(env, (pro ? "pip:" : "ip:") + c.ip, pro ? (+env.PRO_IP_DAILY || 40) : (+env.PER_IP_DAILY || 15)))) return "user";
+  if (!(await bump(env, (pro ? "pip:" : "ip:") + c.ip, pro ? (+env.PRO_IP_DAILY || 40) : (+env.PER_IP_DAILY || 60)))) return "user";
   return (await bump(env, pro ? "proall" : "all", pro ? (+env.PRO_GLOBAL_DAILY || 300) : (+env.GLOBAL_DAILY || 1500))) ? null : "global";
 }
 
@@ -515,7 +516,7 @@ async function ytSearch(env, body, c) {
 /* ---------- /v1  (MIFASA AI API) ---------- */
 async function apiRoute(req, env, url, path) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: apiCors });
-  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "5.6", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
+  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "10.0", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
   const key = await apiAuth(env, req);
   if (!key) return apiErr("Invalid or missing MIFASA AI API key. Send it as 'Authorization: Bearer mfs_...'.", 401, "invalid_api_key", "authentication_error");
   if (path === "/v1/models" && req.method === "GET") return json({ object: "list", data: ["mifasa-ai", "mifasa-ai-pro"].map(id => ({ id, object: "model", created: 1767225600, owned_by: "mifasa" })) }, 200, apiCors);
