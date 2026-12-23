@@ -1,7 +1,47 @@
 {
  "day": "2026-12-22",
- "count": 86,
+ "count": 88,
  "articles": [
+  {
+   "id": "crawl_1lsjv7r",
+   "title": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
+   "summary": "Estimates suggest one in four pregnancies end in miscarriage - with some people not sharing their grief.",
+   "link": "https://www.bbc.co.uk/news/articles/crvg2x24j1y1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crvg2x24j1y1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T22:47:21.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c992/live/6722bd60-fd35-11f1-bbf3-2f61110603a9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c992/live/6722bd60-fd35-11f1-bbf3-2f61110603a9.jpg",
+   "title_en": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
+   "summary_en": "Estimates suggest one in four pregnancies end in miscarriage - with some people not sharing their grief.",
+   "share_id": "MN202612_1lsjv7rcrol"
+  },
+  {
+   "id": "crawl_iigavx",
+   "title": "Tech Life",
+   "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T22:30:00.000Z",
+   "source": "BBC Technology",
+   "category": "tech",
+   "lang": "en",
+   "keywords": [
+    "BBC Technology",
+    "tech"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
+   "title_en": "Tech Life",
+   "summary_en": "A fictional scenario tests international experts on how to handle an AI emergency.",
+   "share_id": "MN202612_iigavx9fej"
+  },
   {
    "id": "crawl_406cdq",
    "title": "The French General Who Knew in 1992 About the 1994 Genocide Against the Tutsi",
@@ -1738,5 +1778,5 @@
    "share_id": "MN202612_1qt0ixstfem"
   }
  ],
- "updated": "2026-12-22T22:28:19.915Z"
+ "updated": "2026-12-23T02:43:15.127Z"
 }
