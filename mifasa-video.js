@@ -59,8 +59,22 @@
   button.style.cssText = "flex:none;border:0;background:transparent;font-size:22px;padding:6px";
   button.onclick = function () { make(field.value.trim()); };
   send.parentNode.insertBefore(button, send);
+  /* "/video x" or a normal request such as "kora video y'inka" (rw, en, fr, sw). */
+  function videoPrompt(q) {
+    var m = /^\/video\b\s*([\s\S]*)/i.exec(q);
+    if (m) return m[1];
+    if (/^(uko|gute|how|comment|namna|jinsi)\b|youtube|kohereza|upload|^kora videwo\s*:/i.test(q)) return null;
+    return /(?:^|\s)(kora|wankorera|mwankorera|nkorere|unkorere|nkorera|unkorere|mpa|ndashaka|make|create|generate|cr[ée]e[rz]?|fais(?:-moi)?|tengeneza|nitengenezee)\s+(?:[^\s.?!]+\s+){0,2}?(videwo|video|vid[ée]o)(?![a-zà-ÿ])/i.test(q) ? q : null;
+  }
+  window.addEventListener("keydown", function (e) {   // Enter key
+    if (e.target !== field || e.key !== "Enter" || e.shiftKey || e.isComposing) return;
+    var p = videoPrompt(field.value.trim());
+    if (p !== null) { e.preventDefault(); e.stopImmediatePropagation(); make(p); }
+  }, true);
+  window.MifasaVideo = { make: make, prompt: videoPrompt };
   window.addEventListener("submit", function (e) {
-    var m = e.target === form && /^\/video\b\s*([\s\S]*)/i.exec(field.value.trim());
-    if (m) { e.preventDefault(); e.stopImmediatePropagation(); make(m[1]); }
+    if (e.target !== form) return;
+    var p = videoPrompt(field.value.trim());
+    if (p !== null) { e.preventDefault(); e.stopImmediatePropagation(); make(p); }
   }, true);
 })();
