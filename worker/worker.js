@@ -340,11 +340,12 @@ async function ownerCommand(env, q) {
     const cooling = [...cool.values()].filter(v => v > Date.now()).length;
     const [a, pa, ia, api, ow] = await Promise.all(["all", "proall", "imgall", "apiall", "owner"].map(k => getCount(env, k)));
     let kvKeys = "?"; if (env.RATE) { try { kvKeys = String((await env.RATE.list({ prefix: "key:", limit: 1000 })).keys.length); } catch (e) {} }
-    return "👑 **MIFASA AI · imimerere** (v5.2)\n\n" +
+    return "👑 **MIFASA AI · imimerere** (v5.6)\n\n" +
       "• Providers (umubare wa keys): " + lines.join(" · ") + "\n" +
       "• Workers AI: " + (env.AI ? "yego" : "oya") + " · KV \"RATE\": " + (env.RATE ? "yego" : "oya (imipaka ntibikwa neza)") + "\n" +
       "• Ordre ya rubanda: " + (env.PROVIDER_ORDER || ORDER_PUBLIC) + "\n• Ordre yawe: " + (env.OWNER_PROVIDER_ORDER || ORDER_OWNER) + "\n" +
       "• Uyu munsi: rubanda " + a + " · Pro " + pa + " · amashusho " + ia + " · API " + api + " · wowe " + ow + "\n" +
+      "• Video: Pollinations keys " + keysOf(env, "POLLINATIONS_API_KEY").length + " · storyboard " + (env.AI ? "yego" : "oya") + "\n" +
       "• API keys: ihamye (env) " + keysOf(env, "MIFASA_API_KEY").length + " · zakozwe (KV) " + kvKeys + "\n" +
       "• Keys ziruhutse ubu (limit/ikosa): " + cooling + "\n• Logs: ibibazo " + (env.LOG_QUESTIONS === "1" ? "bikwa" : "ntibikwa") + " · ibisubizo " + (env.LOG_ANSWERS === "1" ? "bikwa" : "ntibikwa");
   }
@@ -372,6 +373,12 @@ async function ownerCommand(env, q) {
 
 /* ---------- Gukora igisubizo (rubanda / owner / API /v1/chat) ---------- */
 async function gate(env, c, kind) {       // kind: aud | img | chat | pro  -> null iyo byemewe, cyangwa umubare w'imipaka
+  if (kind === "vid") {
+    if (c.owner) return (await bump(env, "owner", +env.OWNER_DAILY || 2000)) ? null : "owner";
+    if (c.api && !(await bump(env, "k:" + c.api.id, c.api.limit))) return "api";
+    if (!(await bump(env, "vid:" + c.ip, +env.VIDEO_IP_DAILY || 3))) return "user";
+    return (await bump(env, "vidall", +env.VIDEO_GLOBAL_DAILY || 30)) ? null : "global";
+  }
   if (c.owner) return (await bump(env, "owner", +env.OWNER_DAILY || 2000)) ? null : "owner";
   if (c.api) return (await bump(env, "k:" + c.api.id, c.api.limit)) && (await bump(env, "apiall", +env.API_GLOBAL_DAILY || 5000)) ? null : "api";
   if (kind === "aud") return (await bump(env, "aud:" + c.ip, +env.AUDIO_IP_DAILY || 10)) ? null : "user";
@@ -381,9 +388,50 @@ async function gate(env, c, kind) {       // kind: aud | img | chat | pro  -> nu
   return (await bump(env, pro ? "proall" : "all", pro ? (+env.PRO_GLOBAL_DAILY || 300) : (+env.GLOBAL_DAILY || 1500))) ? null : "global";
 }
 
+/* ---------- VIDEO: Pollinations (paid credits) -> fallback: 4-picture storyboard on Workers AI ---------- */
+const BAD_VIDEO = /\b(porn\w*|nude|naked|sex(ual|y)?|ubusambanyi|gore)\b/i;
+async function videoTask(env, raw, c) {
+  const h = c.h, prompt = raw.replace(/^\/video\s*/i, "").trim().slice(0, 500);
+  if (prompt.length < 3) return json({ error: "empty" }, 400, h);
+  if (BAD_VIDEO.test(prompt)) return json({ error: "not allowed" }, 400, h);
+  const why = await gate(env, c, "vid");
+  if (why) return json({ error: "limit", reason: why }, 429, h);
+
+  const keys = keysOf(env, "POLLINATIONS_API_KEY");
+  if (keys.length && await bump(env, "polvid", +env.POLLINATIONS_VIDEO_DAILY || 10)) {
+    const model = env.POLLINATIONS_VIDEO_MODEL || "alibaba/wan-2.2-fast";
+    for (const k of keys) {
+      try {
+        const r = await fetch("https://gen.pollinations.ai/video/" + encodeURIComponent(prompt) + "?model=" + encodeURIComponent(model),
+          { headers: { Authorization: "Bearer " + k }, signal: AbortSignal.timeout(60000) });
+        const ct = r.headers.get("content-type") || "";
+        if (r.ok && ct.startsWith("video/")) return new Response(r.body, { status: 200, headers: { ...h, "Content-Type": ct } });
+      } catch (e) { break; }   // too slow: go to the storyboard
+    }
+  }
+
+  if (!env.AI) return json({ error: "video not available" }, 503, h);
+  let scenes = [];
+  try {
+    const r = await chat(env, { system: "Turn the idea into a 4-scene storyboard. Output ONLY a JSON array of 4 objects {\"prompt\":\"detailed English image prompt, same characters and style in every scene\",\"caption\":\"max 8 words in the user's language\"}.", msgs: [{ role: "user", text: prompt }], pro: false, owner: c.owner, api: c.api, max: 700 });
+    const a = JSON.parse(r.text.slice(r.text.indexOf("["), r.text.lastIndexOf("]") + 1));
+    scenes = a.filter(x => x && x.prompt).slice(0, 4);
+  } catch (e) {}
+  if (!scenes.length) scenes = ["wide shot", "close-up", "side view", "final view at sunset"].map(v => ({ prompt: prompt + ", " + v, caption: prompt.slice(0, 60) }));
+  const made = await Promise.all(scenes.map(async x => {
+    try {
+      const r = await env.AI.run("@cf/black-forest-labs/flux-1-schnell", { prompt: String(x.prompt).slice(0, 2000), steps: 4 });
+      return r && r.image ? { image: "data:image/jpeg;base64," + r.image, caption: String(x.caption || "").slice(0, 80) } : null;
+    } catch (e) { return null; }
+  }));
+  const ready = made.filter(Boolean);
+  return ready.length ? json({ type: "storyboard", scenes: ready }, 200, h) : json({ error: "video not available" }, 503, h);
+}
+
 async function runTask(env, body, c) {      // c = { ip, h, owner, api }
   const h = c.h, pro = body.mode === "code", wantImg = body.mode === "image", big = pro || c.owner;
   let q = String(body.q || "").trim().slice(0, big ? 30000 : 6000), heard = "";
+  if (body.mode === "video" || /^\/video(\s|$)/i.test(q)) return videoTask(env, q, c);
   const lim = async kind => { const why = await gate(env, c, kind); return why ? json({ error: "limit", reason: why }, 429, h) : null; };
 
   if (body.audio) {
@@ -467,7 +515,7 @@ async function ytSearch(env, body, c) {
 /* ---------- /v1  (MIFASA AI API) ---------- */
 async function apiRoute(req, env, url, path) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: apiCors });
-  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "5.5", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
+  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "5.6", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
   const key = await apiAuth(env, req);
   if (!key) return apiErr("Invalid or missing MIFASA AI API key. Send it as 'Authorization: Bearer mfs_...'.", 401, "invalid_api_key", "authentication_error");
   if (path === "/v1/models" && req.method === "GET") return json({ object: "list", data: ["mifasa-ai", "mifasa-ai-pro"].map(id => ({ id, object: "model", created: 1767225600, owned_by: "mifasa" })) }, 200, apiCors);
@@ -476,7 +524,8 @@ async function apiRoute(req, env, url, path) {
   let body; try { body = await req.json(); } catch (e) { return apiErr("Body must be valid JSON", 400, "bad_json"); }
   if (!body || typeof body !== "object") return apiErr("Body must be a JSON object", 400, "bad_json");
 
-  if (path === "/v1/chat") return runTask(env, body, { ip: "api", h: apiCors, api: key });
+  if (path === "/v1/video") body.mode = "video";
+  if (path === "/v1/chat" || path === "/v1/video") return runTask(env, body, { ip: "api", h: apiCors, api: key });
 
   if (path === "/v1/chat/completions") {
     const arr = Array.isArray(body.messages) ? body.messages.slice(-40) : [];
@@ -529,6 +578,7 @@ export default {
     let body; try { body = await req.json(); } catch (e) { return json({ error: "bad json" }, 400, h); }
     if (!body || typeof body !== "object") return json({ error: "bad json" }, 400, h);
     const ip = req.headers.get("CF-Connecting-IP") || "x";
+    if (path === "/video") body.mode = "video";
 
     if (body.action === "owner_login") return ownerLogin(env, body.secret, ip, h);
     if (body.action === "yt_search") return ytSearch(env, body, { ip, h, owner: body.owner ? await checkOwner(env, body.owner) : false });
