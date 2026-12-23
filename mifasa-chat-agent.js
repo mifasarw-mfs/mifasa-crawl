@@ -57,7 +57,7 @@
     var ctl = new AbortController(), stop = stopButton(ctl), res;
     try {
     res = await fetch(window.MIFASA_LLM_URL, { method: "POST", signal: ctl.signal, headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ q: RULES + q.slice(0, Math.max(300, 1480 - RULES.length)), lang: window.currentLang === "en" ? "en" : "rw", history: history.slice(-6) }) });
+      body: JSON.stringify({ q: RULES + q.slice(0, Math.max(300, 6000 - RULES.length)), lang: window.currentLang === "en" ? "en" : "rw", history: history.slice(-6) }) });
     if (!res.ok) throw new Error("http " + res.status);
     var raw = String((await res.json()).text || ""), plan;
     } catch (e) { if (e.name === "AbortError") return text("Stopped. / Byahagaze."); throw e; } finally { stop.remove(); }
@@ -68,6 +68,8 @@
     for (var i = 0; i < cmds.length; i++) {
       var cmd = String(cmds[i]).trim();
       if (!ALLOW.test(cmd)) continue;
+      var vid = /^kora videwo\s*:\s*([\s\S]+)$/i.exec(cmd);
+      if (vid && window.MifasaVideo) { setTimeout(window.MifasaVideo.make, 300, vid[1].trim()); continue; }
       var pic = /^(?:shushanya|kora ifoto)\s*:\s*([\s\S]+)$/i.exec(cmd);
       if (pic) { done.push(await picture(pic[1].trim())); continue; }
       var r = (window.MifasaStudio && window.MifasaStudio.answer(cmd)) || (window.MifasaAgent && window.MifasaAgent.tool(cmd));
