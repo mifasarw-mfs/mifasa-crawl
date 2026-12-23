@@ -212,7 +212,16 @@ function orderFor(env, o) {
   return s.split(",").map(x => x.trim()).filter(x => PROV[x]);
 }
 async function chat(env, o) {
-  for (const p of orderFor(env, o)) { try { const r = await PROV[p](env, o); r.via = p; return r; } catch (e) { /* ikurikira */ } }
+  let order = orderFor(env, o);
+  const prev = o.who && stuck.get(o.who);
+  if (prev && prev.until > Date.now() && order.includes(prev.p)) order = [prev.p, ...order.filter(x => x !== prev.p)];
+  for (const p of order) {
+    try {
+      const r = await PROV[p](env, o); r.via = p;
+      if (o.who) { if (stuck.size > 5000) stuck.clear(); stuck.set(o.who, { p, until: Date.now() + 18e5 }); }
+      return r;
+    } catch (e) { /* ikurikira */ }
+  }
   throw new Error("all failed");
 }
 
@@ -429,6 +438,8 @@ async function videoTask(env, raw, c) {
   return ready.length ? json({ type: "storyboard", scenes: ready }, 200, h) : json({ error: "video not available" }, 503, h);
 }
 
+/* One provider per visitor: keep talking through the one that last answered (30 min), switch only when it fails. */
+const stuck = new Map();
 async function runTask(env, body, c) {      // c = { ip, h, owner, api }
   const h = c.h, pro = body.mode === "code", wantImg = body.mode === "image", big = pro || c.owner;
   let q = String(body.q || "").trim().slice(0, big ? 30000 : 6000), heard = "";
@@ -465,7 +476,7 @@ async function runTask(env, body, c) {      // c = { ip, h, owner, api }
     if (!pro && !image && q.length >= 8 && body.web !== false && !c.api && !cc.facts.some(f => /^- \((brain|knowledge)\)/.test(f))) web = await wikiContext(q, body.lang);
     const base = pro ? SYSTEM_CODE_CORE : (c.api ? SYSTEM_API.replace(HIDE, "") : SYSTEM_CORE);
     const sys = base + (c.owner ? OWNER_BLOCK : HIDE) + contextPrompt(cc, web, body.lang), msgs = buildMsgs(body.history, q, big);
-    const o = { system: sys, msgs, image, pro, owner: c.owner, api: c.api };
+    const o = { system: sys, msgs, image, pro, owner: c.owner, api: c.api, who: c.api ? "k:" + c.api.id : c.ip };
     const r = await chat(env, o);
     let text = r.text, cut = r.cut;
     // igisubizo kirekire cyane: komeza ubwacyo (kugeza inshuro 3) kugira ngo code nini itaca
@@ -516,7 +527,7 @@ async function ytSearch(env, body, c) {
 /* ---------- /v1  (MIFASA AI API) ---------- */
 async function apiRoute(req, env, url, path) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: apiCors });
-  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "10.0", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
+  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "10.1", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
   const key = await apiAuth(env, req);
   if (!key) return apiErr("Invalid or missing MIFASA AI API key. Send it as 'Authorization: Bearer mfs_...'.", 401, "invalid_api_key", "authentication_error");
   if (path === "/v1/models" && req.method === "GET") return json({ object: "list", data: ["mifasa-ai", "mifasa-ai-pro"].map(id => ({ id, object: "model", created: 1767225600, owned_by: "mifasa" })) }, 200, apiCors);
