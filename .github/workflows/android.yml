@@ -293,6 +293,9 @@ jobs:
           </application>"""
           assert "</application>" in x
           m.write_text(x.replace("</application>", activity, 1))
+          # Debug APK gets its own id, so it installs next to the MIFASARW already on the phone
+          g = Path("app/android/app/build.gradle")
+          g.write_text(g.read_text() + '\nandroid { buildTypes { debug { applicationIdSuffix ".test" } } }\n')
           PY
 
       # 9. App icon
