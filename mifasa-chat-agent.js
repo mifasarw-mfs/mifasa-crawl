@@ -30,6 +30,7 @@
       var res = await fetch(window.MIFASA_LLM_URL, { method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ q: prompt.slice(0, 600), lang: "en", mode: "image" }) });
       var d = res.ok ? await res.json() : {};
+      if (d.image && window.MifasaStudio && window.MifasaStudio.brand) d.image = await window.MifasaStudio.brand(d.image);
       if (/^data:image\/[\w+]+;base64,[A-Za-z0-9+\/=]+$/.test(d.image || "")) return '<img src="' + d.image + '" alt="" style="max-width:100%"><br><a href="' + d.image + '" download="mifasa-ai.jpg">⬇ Download</a>';
     } catch (e) {}
     var card = window.MifasaStudio && window.MifasaStudio.answer("kora ifoto: " + prompt);

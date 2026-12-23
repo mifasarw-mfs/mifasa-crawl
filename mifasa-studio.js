@@ -48,7 +48,7 @@
     do { g.font = "bold " + size + "px sans-serif"; lines = wrap(g, text, w - 100); size -= 4; } while (lines.length * size * 1.4 > h - 220 && size > 20);
     var y = (h - lines.length * size * 1.4) / 2 + size + (shift || 0);
     lines.forEach(function (l, i) { g.fillText(l, w / 2, y + i * size * 1.4, w - 60); });
-    g.font = "30px sans-serif"; g.fillStyle = "#f4c400"; g.fillText("MIFASARW", w / 2, h - 50);
+    g.font = "30px sans-serif"; g.fillStyle = "#f4c400"; g.fillText("MIFASA AI", w / 2, h - 50);
   }
   function save(blob, name) {
     var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name;
@@ -124,6 +124,28 @@
     var old = (AI.askAsync || AI.ask).bind(AI);
     AI.askAsync = async function (q, n) { return answer(q) || old(q, n); };
   }
-  window.MifasaStudio = { answer: answer, make: make, pdf: pdf };
+  /* Stamps "MIFASA AI" on an AI picture (bottom right). Returns the original if anything fails. */
+  function brand(src) {
+    return new Promise(function (ok) {
+      if (!window.Image) return ok(src);
+      var im = new Image();
+      im.onerror = function () { ok(src); };
+      im.onload = function () {
+        try {
+          var c = canvas(im.naturalWidth, im.naturalHeight), g = c.getContext("2d"), s = Math.max(16, Math.round(c.width * 0.035));
+          g.drawImage(im, 0, 0);
+          g.font = "bold " + s + "px sans-serif"; g.textAlign = "left"; g.textBaseline = "middle";
+          var icon = LOGO && LOGO.complete && LOGO.naturalWidth ? s * 1.3 : 0;
+          var w = g.measureText("MIFASA AI").width + icon + s * 1.2, h = s * 1.8, x = c.width - w - s * 0.6, y = c.height - h - s * 0.6;
+          g.fillStyle = "rgba(0,0,0,0.6)"; g.fillRect(x, y, w, h);
+          if (icon) g.drawImage(LOGO, x + s * 0.4, y + (h - s * 1.2) / 2, s * 1.2, s * 1.2);
+          g.fillStyle = "#fff"; g.fillText("MIFASA AI", x + s * 0.6 + icon, y + h / 2);
+          ok(c.toDataURL("image/jpeg", 0.92));
+        } catch (e) { ok(src); }
+      };
+      im.src = src;
+    });
+  }
+  window.MifasaStudio = { answer: answer, make: make, pdf: pdf, brand: brand };
   install();
 })();
