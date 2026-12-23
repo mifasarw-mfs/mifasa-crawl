@@ -613,10 +613,21 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
       loadImage(f).then(function (a) { attach = a; $("prevImg").src = a.url; prevBox.hidden = false; input.focus(); }).catch(function () { draw("bot", t().err, "text"); });
     });
     $("prevX").addEventListener("click", clearAttach);
+    /* A picture request in normal words (rw, en, fr, sw): no command needed. */
+    function wantsPicture(q) {
+      var s = String(q).toLowerCase();
+      if (/\b(pdf|word|pptx|powerpoint|videwo|video|kohereza|upload|send|envoyer|kutuma)\b|^(uko|gute|how|comment|namna|jinsi)\b|^kora (ifoto|photo|image)\s*:/.test(s)) return false;
+      return /^\s*(shushanya|draw|dessine|chora)\b/.test(s) ||
+        /(?:^|[\s,.!?])(kora|nkorera|unkorere|ndemera|nkuremera|shushanyiriza|mpa|ndashaka|make|create|generate|draw|give me|i want|cr[ée]e[rz]?|g[ée]n[èe]re|fais(?:-moi)?|tengeneza|nitengenezee)\s+(?:[^\s.?!]+\s+){0,2}?(ifoto|ishusho|photo|picture|image|logo|poster|picha)(?![a-zà-ÿ])/.test(s);
+    }
     async function media(q, img, isImg) {
       var url = window.MIFASA_LLM_URL, en = lang() === "en";
       if (!url) return { text: t().none, fail: 1 };
       var prompt = isImg ? q.replace(/^\/\w+\s*/, "") : q;
+      if (isImg && /(nk'iyi|nk’iyi|isa n|like this|similar|comme (ça|celle)|kama hii)/i.test(q)) {   // "one like this": add the last description
+        var seen = cur.msgs.slice(0, -1).filter(function (m) { return m.r !== "user"; }).pop();
+        if (seen) prompt += ". " + seen.t.slice(0, 500);
+      }
       if (isImg && prompt.length < 2) return { text: en ? "Write what picture you want, for example: /img a sunrise over Kigali" : "Andika ifoto ushaka, urugero: /img izuba rirasira i Kigali", fail: 1 };
       var h = cur.msgs.slice(0, -1).slice(-8).map(function (m) { return { role: m.r === "user" ? "user" : "model", text: m.t.slice(0, 12000) }; });
       var selectedLang = responseLanguage();
@@ -761,7 +772,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
       if ($("responseLang").value === "other" && !responseLanguage()) { draw("bot", lang() === "en" ? "Enter a language name using letters, spaces, apostrophes or hyphens." : "Andika izina ry'ururimi ukoresheje inyuguti, imyanya, utwatuzo twa apostrophe cyangwa uturongo."); return; }
       var viaVoice = voiceSend; voiceSend = false;
       var img = attach, doc = docAttach, ctxImg = img || imgMem[cur.id], ctxDoc = doc || (!img ? docMem[cur.id] : null); if ((!q && !img && !doc) || busy) return;
-      var isImg = /^\/(img|image|ifoto)\b/i.test(q);
+      var isImg = /^\/(img|image|ifoto)\b/i.test(q) || wantsPicture(q);
       if (!cur.pro && !ctxImg && !isImg && window.MIFASA_LLM_URL && CODE.test(q)) {      // code -> its own Pro chat
         if (cur.msgs.length) cur = { id: "c" + Date.now(), title: "", pro: true, msgs: [] }; else cur.pro = true;
         show(); draw("bot", t().routed, "text");

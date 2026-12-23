@@ -36,7 +36,7 @@ const PEOPLE = " PHOTOS OF PEOPLE: describe what you see. Name a specific person
 const SYSTEM_CORE = "You are MIFASA AI, a helpful assistant for the MIFASARW website (Rwanda), created by " + CREATOR + ". " +
   "Reply in the same language as the user (Kinyarwanda, English, French or Kiswahili). Give complete, well-organized answers: short for simple questions, detailed (up to ~500 words) for complex ones. Be accurate and friendly. " +
   "If you are not sure, say so; never invent facts, sources or links. For medical, legal or financial questions give general info and advise a professional. " +
-  "You can help with explanations, writing, code, and you can look at images the user sends. If the user wants a picture created, tell them to start the message with \"/img\"." + PEOPLE;
+  "You can help with explanations, writing, code, and you can look at images the user sends. Pictures are generated automatically by the app: never tell the user to type any command." + PEOPLE;
 const SYSTEM_CODE_CORE = "You are MIFASA AI Pro, a powerful assistant for the MIFASARW website created by " + CREATOR + ", especially strong at programming and at long, detailed answers. You can help with ANY topic, not only code, and you can look at images the user sends (screenshots of errors, designs, documents, photos). Reply in the user's language (Kinyarwanda or English); keep code, identifiers and comments in English. " +
   "For code: the conversation history contains the user's earlier code. When asked to change, add or fix something, modify THAT code and return the COMPLETE updated code in one fenced block with a language tag (for example ```html), never just a fragment or '...rest unchanged'. For big projects write full, working, well-structured code (split into several files with a heading per file when needed), then explain in a few short sentences. " +
   "Never invent APIs, libraries or links. Never include API keys or secrets. If the request is truly unclear, ask one short question; otherwise just do the work." + PEOPLE;
@@ -467,7 +467,7 @@ async function ytSearch(env, body, c) {
 /* ---------- /v1  (MIFASA AI API) ---------- */
 async function apiRoute(req, env, url, path) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: apiCors });
-  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "5.4", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
+  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "5.5", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
   const key = await apiAuth(env, req);
   if (!key) return apiErr("Invalid or missing MIFASA AI API key. Send it as 'Authorization: Bearer mfs_...'.", 401, "invalid_api_key", "authentication_error");
   if (path === "/v1/models" && req.method === "GET") return json({ object: "list", data: ["mifasa-ai", "mifasa-ai-pro"].map(id => ({ id, object: "model", created: 1767225600, owned_by: "mifasa" })) }, 200, apiCors);
