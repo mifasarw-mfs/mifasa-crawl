@@ -19,6 +19,7 @@
     ".top .ctl{display:flex;flex:none;gap:6px;margin-left:auto}.top .ctl select{max-width:64px}" +
     "#darkModeToggle{font-size:0!important;min-width:40px;min-height:36px}#darkModeToggle::before{content:'🌙';font-size:18px}body.dark-mode #darkModeToggle::before{content:'☀️'}" +
     ".top .nav>*{min-width:0}.top .ctl button{min-width:38px;padding-left:6px;padding-right:6px}@media(max-width:480px){.top{padding-left:8px;padding-right:8px}.top .nav,.top .ctl{gap:4px}.top .back{flex:0 0 auto}#backTxt{display:none}}" +
+    ".msg.bot{background:none!important;box-shadow:none!important;max-width:100%!important;font-size:15px}.msg.user{background:#8882!important;color:inherit!important;border-radius:20px!important;box-shadow:none!important}.msg.user a{color:inherit}" +
     "#messages{overflow-wrap:anywhere}#messages img,#messages video{max-width:100%;height:auto}#messages pre,#messages table{display:block;max-width:100%;overflow-x:auto}" +
     "#mfTools{display:flex;gap:6px;justify-content:center;padding:4px}#mfTools button,#mfAsk button{border:1px solid #8886;background:transparent;color:inherit;border-radius:16px;padding:6px 12px;font:inherit}" +
     "#mfAsk{position:fixed;left:10px;right:10px;bottom:calc(90px + env(safe-area-inset-bottom,0px));z-index:100;background:#1b1e28;color:#fff;border-radius:14px;padding:14px;text-align:center;box-shadow:0 8px 30px #0006}#mfAsk button{margin:8px 6px 0}";
