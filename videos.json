@@ -60,6 +60,25 @@
   },
   {
    "duration_estimate": "unknown",
+   "category": "Africa",
+   "tags": [
+    "africa",
+    "archive"
+   ],
+   "url": "https://archive.org/details/Perversi1965_2",
+   "title": "Perversion for Profit (Part II)",
+   "description": "Anti-pornography film produced by financier Charles Keating, linking pornography to the Communist conspiracy and the decline of Western civilization.",
+   "date": "2002-07-16",
+   "channel": "Internet Archive: Africa",
+   "channel_url": "https://archive.org/details/Perversi1965_2",
+   "license": "Public Domain",
+   "thumb": "https://archive.org/services/img/Perversi1965_2",
+   "credit": "Unknown",
+   "handle": "Internet Archive: Africa",
+   "source": "crawl"
+  },
+  {
+   "duration_estimate": "unknown",
    "category": "Education",
    "tags": [
     "education",
