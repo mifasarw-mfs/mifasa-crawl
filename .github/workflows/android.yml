@@ -277,6 +277,26 @@ jobs:
           manifest.write_text(xml)
           PY
 
+      # 8b. MIFASA Browser: a second icon inside the same app
+      - name: Add MIFASA Browser
+        run: |
+          set -euo pipefail
+          cp android-browser/BrowserActivity.java app/android/app/src/main/java/rw/mifasarw/app/
+          python3 <<'PY'
+          from pathlib import Path
+          m = Path("app/android/app/src/main/AndroidManifest.xml")
+          x = m.read_text()
+          activity = """<activity android:name=".BrowserActivity" android:label="MIFASA Browser" android:exported="true"
+              android:taskAffinity="rw.mifasarw.browser" android:windowSoftInputMode="adjustResize"
+              android:configChanges="orientation|screenSize|keyboardHidden|uiMode"
+              android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+              <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+          </activity>
+          </application>"""
+          assert "</application>" in x
+          m.write_text(x.replace("</application>", activity, 1))
+          PY
+
       # 9. App icon
       - name: Generate MIFASARW icon
         run: |
