@@ -51,9 +51,7 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      # 4. Android SDK
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+      # 4. Android SDK: already installed on ubuntu-latest (ANDROID_HOME)
 
       # 5. Create project
       - name: Create Capacitor project
