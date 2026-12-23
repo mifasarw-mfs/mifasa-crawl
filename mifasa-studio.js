@@ -2,10 +2,28 @@
 (function () {
   "use strict";
   var JOBS = [];
-  var CMD = /^(?:kora|create|make|cr[ée]e[rz]?|tengeneza)\s+(?:an?\s+|une?\s+)?(ifoto|photo|image|picha|pdf|word|document|inyandiko|hati|txt|csv|table|imbonerahamwe|videwo|video|vid[ée]o)\s*:\s*([\s\S]+)$/i;
-  var KIND = { ifoto: "png", photo: "png", image: "png", picha: "png", pdf: "pdf", word: "doc", document: "doc", inyandiko: "doc", hati: "doc", txt: "txt", csv: "csv", table: "csv", imbonerahamwe: "csv", videwo: "video", video: "video", "vidéo": "video" };
+  var CMD = /^(?:kora|create|make|cr[ée]e[rz]?|tengeneza)\s+(?:an?\s+|une?\s+)?(ifoto|photo|image|picha|pdf|word|document|inyandiko|hati|txt|csv|table|imbonerahamwe|videwo|video|vid[ée]o|pptx|powerpoint)\s*:\s*([\s\S]+)$/i;
+  var KIND = { ifoto: "png", photo: "png", image: "png", picha: "png", pdf: "pdf", word: "doc", document: "doc", inyandiko: "doc", hati: "doc", txt: "txt", csv: "csv", table: "csv", imbonerahamwe: "csv", videwo: "video", pptx: "pptx", powerpoint: "pptx", video: "video", "vidéo": "video" };
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
+  var LOGO = window.Image ? new Image() : null;
+  if (LOGO) LOGO.src = "/icon-512.png";
+  /* "Title | point | point": first part is the title slide. The library loads only when needed. */
+  function pptx(text, btn) {
+    function build() {
+      var P = new window.PptxGenJS(), parts = text.split(/\||\n/).map(function (s) { return s.trim(); }).filter(Boolean);
+      parts.forEach(function (part, i) {
+        var s = P.addSlide(); s.background = { color: i ? "FFFFFF" : "10233F" };
+        s.addText(part, { x: 0.6, y: 0.8, w: 8.8, h: 4, fontSize: i ? 28 : 40, bold: !i, color: i ? "10233F" : "FFFFFF", align: "center", fit: "shrink" });
+        s.addText("MIFASARW", { x: 0.6, y: 5.0, w: 8.8, h: 0.4, fontSize: 12, color: "C9A100", align: "center" });
+      });
+      P.writeFile({ fileName: "mifasa.pptx" });
+    }
+    if (window.PptxGenJS) return build();
+    var tag = document.createElement("script"); tag.src = "https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js";
+    tag.onload = build; tag.onerror = function () { tag.remove(); btn.textContent = "No internet, try again"; };
+    document.head.appendChild(tag);
+  }
   function canvas(w, h) { var c = document.createElement("canvas"); c.width = w; c.height = h; return c; }
   function wrap(g, text, max) {
     var lines = [];
@@ -20,7 +38,10 @@
     return lines;
   }
   function card(g, w, h, text, shift) {
-    g.fillStyle = "#10233f"; g.fillRect(0, 0, w, h);
+    var p = [["#10233f", "#1f6f8b"], ["#4a0d16", "#c1121f"], ["#0b3d2e", "#2a9d8f"], ["#2b1b4d", "#7b4fc4"]][text.length % 4], bg = g.createLinearGradient ? g.createLinearGradient(0, 0, w, h) : null;
+    if (bg) { bg.addColorStop(0, p[0]); bg.addColorStop(1, p[1]); }
+    g.fillStyle = bg || p[0]; g.fillRect(0, 0, w, h);
+    if (LOGO && LOGO.complete && LOGO.naturalWidth) g.drawImage(LOGO, w - 130, 40, 90, 90);
     g.fillStyle = "#f4c400"; g.fillRect(0, 0, w, 16);
     g.fillStyle = "#fff"; g.textAlign = "center";
     var size = 68, lines;
@@ -81,6 +102,7 @@
     if (k === "png") { var c = canvas(1080, 1080); card(c.getContext("2d"), 1080, 1080, t); c.toBlob(function (b) { save(b, "mifasa.png"); }); }
     else if (k === "pdf") save(pdf(t), "mifasa.pdf");
     else if (k === "video") video(t, btn);
+    else if (k === "pptx") pptx(t, btn);
     else if (k === "doc") save(new Blob(['\ufeff<html><head><meta charset="utf-8"></head><body><p>' + esc(t).replace(/\n/g, "</p><p>") + "</p></body></html>"], { type: "application/msword" }), "mifasa.doc");
     else if (k === "csv") save(new Blob(["\ufeff" + t.split(/\||\n/).map(function (r) {
       return r.split(",").map(function (v) { v = v.trim(); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; }).join(",");
