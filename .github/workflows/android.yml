@@ -1,3 +1,4 @@
+
 name: mifasa-android
 
 on:
@@ -399,7 +400,7 @@ jobs:
             }
             void go(String text) {
               String q = text.trim(); if (q.isEmpty()) return;
-              String url = q.matches("(?i)https?://.+") ? q : q.matches("[^\\s]+\\.[a-zA-Z]{2,}(/.*)?") ? "https://" + q : "https://www.google.com/search?q=" + Uri.encode(q);
+              String url = q.matches("(?i)https?://.+") ? q : q.matches("[^\\s]+\\.[a-zA-Z]{2,}(/.*)?") ? "https://" + q : HOME + "shakisha.html?q=" + Uri.encode(q);
               bar.clearFocus(); ((android.view.inputmethod.InputMethodManager) getSystemService(INPUT_METHOD_SERVICE)).hideSoftInputFromWindow(bar.getWindowToken(), 0);
               web.loadUrl(url);
             }
