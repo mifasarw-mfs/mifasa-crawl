@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-24T13:13:14.498Z",
+ "updated": "2026-12-24T18:56:33.434Z",
  "letters": {
   "a": {
-   "words": 1271,
-   "defined": 235
+   "words": 1284,
+   "defined": 236
   },
   "b": {
-   "words": 1452,
-   "defined": 170
+   "words": 1465,
+   "defined": 173
   },
   "c": {
-   "words": 1079,
+   "words": 1085,
    "defined": 316
   },
   "d": {
-   "words": 705,
-   "defined": 217
+   "words": 710,
+   "defined": 218
   },
   "e": {
-   "words": 537,
+   "words": 539,
    "defined": 171
   },
   "f": {
-   "words": 539,
+   "words": 542,
    "defined": 210
   },
   "g": {
-   "words": 551,
-   "defined": 85
+   "words": 553,
+   "defined": 87
   },
   "h": {
-   "words": 462,
+   "words": 463,
    "defined": 132
   },
   "i": {
-   "words": 1182,
+   "words": 1192,
    "defined": 112
   },
   "j": {
-   "words": 127,
+   "words": 128,
    "defined": 22
   },
   "k": {
-   "words": 512,
+   "words": 519,
    "defined": 23
   },
   "l": {
-   "words": 366,
-   "defined": 129
+   "words": 368,
+   "defined": 130
   },
   "m": {
-   "words": 796,
-   "defined": 152
+   "words": 799,
+   "defined": 154
   },
   "n": {
-   "words": 417,
+   "words": 418,
    "defined": 53
   },
   "o": {
-   "words": 260,
+   "words": 263,
    "defined": 73
   },
   "p": {
-   "words": 792,
+   "words": 798,
    "defined": 251
   },
   "q": {
@@ -70,27 +70,27 @@
    "defined": 17
   },
   "r": {
-   "words": 983,
+   "words": 988,
    "defined": 202
   },
   "s": {
-   "words": 1216,
-   "defined": 330
+   "words": 1222,
+   "defined": 331
   },
   "t": {
-   "words": 637,
-   "defined": 133
+   "words": 643,
+   "defined": 134
   },
   "u": {
-   "words": 705,
+   "words": 710,
    "defined": 33
   },
   "v": {
-   "words": 189,
+   "words": 191,
    "defined": 36
   },
   "w": {
-   "words": 431,
+   "words": 433,
    "defined": 77
   },
   "x": {
@@ -98,14 +98,14 @@
    "defined": 0
   },
   "y": {
-   "words": 436,
+   "words": 440,
    "defined": 13
   },
   "z": {
-   "words": 177,
+   "words": 179,
    "defined": 5
   }
  },
- "total": 15866,
- "defined": 3197
+ "total": 15976,
+ "defined": 3209
 }
