@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       release:
-        description: "Build signed APK & AAB"
+        description: "Build signed APK"
         type: boolean
         required: true
         default: false
@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  SITE_URL: https://neocities.org
+  SITE_URL: https://mifasarw.neocities.org
   APP_ID: rw.mifasarw.app
   APP_NAME: MIFASARW
   ONESIGNAL_DISABLE_LOCATION: "true"
@@ -25,7 +25,7 @@ env:
 
 jobs:
   android:
-    name: MIFASARW Android v5.0 (2027 Edition)
+    name: MIFASARW Android v5.2
     runs-on: ubuntu-latest
     timeout-minutes: 50
     env:
@@ -46,7 +46,7 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - name: Create lightweight Capacitor project
+      - name: Create Capacitor project
         run: |
           set -euo pipefail
           mkdir -p app
@@ -65,10 +65,30 @@ jobs:
             <meta charset="utf-8">
             <meta name="viewport" content="width=device-width,initial-scale=1">
             <title>MIFASARW</title>
-            <meta http-equiv="refresh" content="0;url=https://neocities.org">
+            <meta http-equiv="refresh" content="0;url=https://mifasarw.neocities.org">
           </head>
-          <body style="background:#ffffff;font-family:sans-serif;text-align:center;padding-top:40vh;">
-            <p style="color:#c1121f;font-weight:bold;">MIFASARW...</p>
+          <body><p>Opening MIFASARW...</p></body>
+          </html>
+          HTML
+
+          cat > www/error.html <<'HTML'
+          <!doctype html>
+          <html lang="rw">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width,initial-scale=1">
+            <title>MIFASARW Offline</title>
+            <style>
+              body { font-family: system-ui, sans-serif; text-align: center; padding: 15vh 24px; background: #fff; color: #171717; }
+              h1 { color: #e63946; }
+              button { background: #e63946; color: #fff; border: 0; border-radius: 12px; padding: 15px 24px; font-weight: 700; font-size: 16px; }
+            </style>
+          </head>
+          <body>
+            <h1>📴 MIFASARW</h1>
+            <h2>Nta Internet!</h2>
+            <p>Fungura internet wongere ugerageze.<br>Connect to the internet and retry.</p>
+            <button onclick="location.href='https://mifasarw.neocities.org'">Ongera ugerageze / Retry</button>
           </body>
           </html>
           HTML
@@ -88,10 +108,16 @@ jobs:
             server: {
               url: process.env.SITE_URL,
               androidScheme: "https",
+              errorPath: "error.html",
               allowNavigation: [
                 "mifasarw.neocities.org", "*.youtube.com", "*.youtube-nocookie.com",
-                "*.ytimg.com", "open-meteo.com", "er-api.com", "*.onesignal.com"
+                "*.ytimg.com", "api.open-meteo.com", "open.er-api.com", "*.onesignal.com"
               ]
+            },
+            plugins: {
+              StatusBar: { backgroundColor: "#e63946", style: "LIGHT" },
+              SplashScreen: { launchShowDuration: 2000, backgroundColor: "#ffffff", showSpinner: false },
+              LocalNotifications: { iconColor: "#e63946" }
             }
           };
           fs.writeFileSync("capacitor.config.json", JSON.stringify(config, null, 2));
@@ -116,7 +142,7 @@ jobs:
           content = gradle.read_text()
           version = os.environ["GITHUB_RUN_NUMBER"]
           content, a = re.subn(r'versionCode\s+\d+', f'versionCode {version}', content, count=1)
-          content, b = re.subn(r'versionName\s+"[^"]+"', f'versionName "5.0.{version}"', content, count=1)
+          content, b = re.subn(r'versionName\s+"[^"]+"', f'versionName "5.2.{version}"', content, count=1)
           if a != 1 or b != 1:
               raise SystemExit("Could not configure versionCode/versionName")
           gradle.write_text(content)
@@ -131,7 +157,7 @@ jobs:
           manifest.write_text(xml)
           PY
 
-      - name: Add MIFASA Browser v5.0 (2027 Next-Gen)
+      - name: Add MIFASA Browser
         run: |
           set -euo pipefail
           test -n "${ONESIGNAL_APP_ID:-}" || { echo "::error::ONESIGNAL_APP_ID variable is missing"; exit 1; }
@@ -180,342 +206,94 @@ jobs:
 
           import android.app.*;
           import android.content.*;
-          import android.content.res.Configuration;
-          import android.graphics.*;
-          import android.graphics.drawable.GradientDrawable;
+          import android.graphics.Color;
           import android.net.Uri;
           import android.os.*;
           import android.provider.MediaStore;
-          import android.text.*;
-          import android.util.*;
+          import android.util.Base64;
           import android.view.*;
           import android.view.inputmethod.EditorInfo;
           import android.webkit.*;
           import android.widget.*;
-          import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
-          import java.io.*;
+          import java.io.OutputStream;
           import java.util.*;
 
           public class BrowserActivity extends Activity {
-            static final String HOME = "https://neocities.org";
-            static final String YT_URL = "https://youtube.com/@mifasarw?si=1qEuM4fFU1Rk2gql";
-            static final String DESKTOP_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36";
-
-            WebView web;
-            final List<WebView> tabs = new ArrayList<>();
-            final Set<WebView> privateTabs = new HashSet<>();
-            FrameLayout holder;
-            SwipeRefreshLayout swipe;
-            LinearLayout ytBanner, findBar;
-            EditText bar, findInput;
-            TextView lockIcon;
-            ProgressBar load;
-            Button tabBtn;
-            ValueCallback<Uri[]> picker;
-            SharedPreferences store;
+            static final String HOME = "https://mifasarw.neocities.org/";
+            WebView web; final List<WebView> tabs = new ArrayList<>(); FrameLayout holder; boolean saver; EditText bar; ProgressBar load; ValueCallback<Uri[]> picker; SharedPreferences store;
             android.speech.tts.TextToSpeech tts;
-            String mobileUA;
-            boolean saver, isDark, adBlock = true, desktopMode = false;
-            int blockedCount = 0;
-
-            static final Set<String> AD_HOSTS = new HashSet<>(Arrays.asList(
-              "doubleclick.net", "googlesyndication.com", "googleadservices.com", "adnxs.com",
-              "yahoo.com", "taboola.com", "outbrain.com", "criteo.com", "pubmatic.com",
-              "rubiconproject.com", "openx.net", "amazon-adsystem.com", "scorecardresearch.com"
-            ));
-
-            int dp(int v) { return (int) TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, getResources().getDisplayMetrics()); }
+            boolean nextPrivate, night, adblock = true, desktop; final Set<WebView> priv = new HashSet<>(); TextView lock; Button count, media;
 
             public void onCreate(Bundle state) {
+              night = (getResources().getConfiguration().uiMode & 48) == 32;
+              setTheme(night ? android.R.style.Theme_DeviceDefault_NoActionBar : android.R.style.Theme_DeviceDefault_Light_NoActionBar);
               super.onCreate(state);
               store = getSharedPreferences("browser", 0);
-              adBlock = store.getBoolean("adblock", true);
-              isDark = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
-
-              int bgColor = isDark ? Color.parseColor("#0F1115") : Color.parseColor("#FFFFFF");
-              int barBg = isDark ? Color.parseColor("#1E222A") : Color.parseColor("#F1F3F4");
-              int textColor = isDark ? Color.parseColor("#F1F3F4") : Color.parseColor("#1F1F1F");
-              int hintColor = isDark ? Color.parseColor("#9AA0A6") : Color.parseColor("#5F6368");
-              int brandRed = Color.parseColor("#C1121F");
-
-              getWindow().setStatusBarColor(isDark ? Color.parseColor("#161920") : brandRed);
-
-              LinearLayout root = new LinearLayout(this);
-              root.setOrientation(LinearLayout.VERTICAL);
-              root.setBackgroundColor(bgColor);
-              root.setFitsSystemWindows(true);
-
-              // Top Header Container
-              LinearLayout topBar = new LinearLayout(this);
-              topBar.setOrientation(LinearLayout.HORIZONTAL);
-              topBar.setGravity(Gravity.CENTER_VERTICAL);
-              topBar.setPadding(dp(10), dp(8), dp(10), dp(8));
-              topBar.setBackgroundColor(bgColor);
-
-              // Pill Search Container with HTTPS Lock Icon
-              LinearLayout pillBox = new LinearLayout(this);
-              pillBox.setOrientation(LinearLayout.HORIZONTAL);
-              pillBox.setGravity(Gravity.CENTER_VERTICAL);
-              pillBox.setPadding(dp(12), dp(2), dp(12), dp(2));
-              GradientDrawable pill = new GradientDrawable();
-              pill.setColor(barBg);
-              pill.setCornerRadius(dp(24));
-              pillBox.setBackground(pill);
-
-              lockIcon = new TextView(this);
-              lockIcon.setText("🔒");
-              lockIcon.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
-              lockIcon.setPadding(0, 0, dp(6), 0);
-              lockIcon.setOnClickListener(v -> toast(adBlock ? "🛡️ Umutekano & AdBlock: ON (" + blockedCount + " byahagaritswe)" : "🔓 AdBlock: OFF"));
-
-              bar = new EditText(this);
-              bar.setSingleLine();
-              bar.setHint("Shakisha cyangwa andika aderesi...");
-              bar.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
-              bar.setTextColor(textColor);
-              bar.setHintTextColor(hintColor);
-              bar.setBackground(null);
-              bar.setImeOptions(EditorInfo.IME_ACTION_GO);
-              bar.setSelectAllOnFocus(true);
-              bar.setPadding(0, dp(8), 0, dp(8));
+              getWindow().setStatusBarColor(Color.rgb(193, 18, 31));
+              LinearLayout root = new LinearLayout(this); root.setOrientation(LinearLayout.VERTICAL); root.setFitsSystemWindows(true);
+              bar = new EditText(this); bar.setSingleLine(); bar.setHint("Shakisha cyangwa andika aderesi"); bar.setImeOptions(EditorInfo.IME_ACTION_GO); bar.setSelectAllOnFocus(true);
               bar.setOnEditorActionListener((v, id, e) -> { go(bar.getText().toString()); return true; });
-
-              pillBox.addView(lockIcon);
-              pillBox.addView(bar, new LinearLayout.LayoutParams(0, -2, 1));
-
-              // Quick AI Pill Button
-              Button aiQuick = new Button(this, null, android.R.attr.borderlessButtonStyle);
-              aiQuick.setText("✨ AI");
-              aiQuick.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
-              aiQuick.setTextColor(Color.WHITE);
-              aiQuick.setTypeface(null, Typeface.BOLD);
-              aiQuick.setPadding(dp(12), dp(6), dp(12), dp(6));
-              aiQuick.setMinWidth(0); aiQuick.setMinimumWidth(0);
-              aiQuick.setMinHeight(0); aiQuick.setMinimumHeight(0);
-              GradientDrawable aiBg = new GradientDrawable();
-              aiBg.setColor(brandRed);
-              aiBg.setCornerRadius(dp(20));
-              aiQuick.setBackground(aiBg);
-              aiQuick.setOnClickListener(v -> web.loadUrl(HOME + "mifasa-ai.html"));
-              LinearLayout.LayoutParams aiParams = new LinearLayout.LayoutParams(-2, -2);
-              aiParams.setMargins(dp(8), 0, 0, 0);
-
-              topBar.addView(pillBox, new LinearLayout.LayoutParams(0, -2, 1));
-              topBar.addView(aiQuick, aiParams);
-
-              // Find in Page Bar (Hidden by default)
-              findBar = new LinearLayout(this);
-              findBar.setOrientation(LinearLayout.HORIZONTAL);
-              findBar.setGravity(Gravity.CENTER_VERTICAL);
-              findBar.setBackgroundColor(barBg);
-              findBar.setPadding(dp(10), dp(4), dp(10), dp(4));
-              findBar.setVisibility(View.GONE);
-              findInput = new EditText(this);
-              findInput.setHint("Shakisha ku rupapuro...");
-              findInput.setSingleLine();
-              findInput.setTextColor(textColor);
-              findInput.setHintTextColor(hintColor);
-              findInput.setBackground(null);
-              findInput.addTextChangedListener(new TextWatcher() {
-                public void beforeTextChanged(CharSequence s, int a, int b, int c) {}
-                public void onTextChanged(CharSequence s, int a, int b, int c) { if (web != null) web.findAllAsync(s.toString()); }
-                public void afterTextChanged(Editable s) {}
-              });
-              Button fPrev = miniBtn("↑", textColor, v -> web.findNext(false));
-              Button fNext = miniBtn("↓", textColor, v -> web.findNext(true));
-              Button fClose = miniBtn("✕", brandRed, v -> { findBar.setVisibility(View.GONE); web.clearMatches(); });
-              findBar.addView(findInput, new LinearLayout.LayoutParams(0, -2, 1));
-              findBar.addView(fPrev); findBar.addView(fNext); findBar.addView(fClose);
-
-              // Progress Bar
               load = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
-              load.getProgressDrawable().setColorFilter(brandRed, PorterDuff.Mode.SRC_IN);
-
-              // SwipeRefresh + WebView Holder
               holder = new FrameLayout(this);
-              swipe = new SwipeRefreshLayout(this);
-              swipe.setColorSchemeColors(brandRed);
-              swipe.setOnRefreshListener(() -> { if (web != null) web.reload(); });
-              swipe.addView(holder);
-
-              // Smart YouTube Subscribe Prompt Banner
-              ytBanner = buildYouTubeBanner(isDark, brandRed);
-
-              // Divider Line
-              View divider = new View(this);
-              divider.setBackgroundColor(isDark ? Color.parseColor("#252A34") : Color.parseColor("#E0E0E0"));
-
-              // Modern Bottom Navigation Bar
               LinearLayout nav = new LinearLayout(this);
-              nav.setOrientation(LinearLayout.HORIZONTAL);
-              nav.setBackgroundColor(bgColor);
-              nav.setPadding(dp(4), dp(4), dp(4), dp(4));
-
-              button(nav, "←", textColor, v -> { if (web.canGoBack()) web.goBack(); });
-              button(nav, "→", textColor, v -> { if (web.canGoForward()) web.goForward(); });
-              button(nav, "⌂", textColor, v -> web.loadUrl(HOME));
-              tabBtn = button(nav, "[1]", textColor, v -> showTabs());
-              button(nav, "⋮", textColor, this::menu);
-
-              root.addView(topBar);
-              root.addView(findBar);
-              root.addView(load, new LinearLayout.LayoutParams(-1, dp(3)));
-              root.addView(swipe, new LinearLayout.LayoutParams(-1, 0, 1));
-              root.addView(ytBanner);
-              root.addView(divider, new LinearLayout.LayoutParams(-1, dp(1)));
-              root.addView(nav);
+              button(nav, "←", v -> { if (web.canGoBack()) web.goBack(); });
+              button(nav, "→", v -> { if (web.canGoForward()) web.goForward(); });
+              button(nav, "⌂", v -> web.loadUrl(HOME));
+            media = button(nav, "⬇️", v -> mediaList());
+            count = button(nav, "[1]", v -> showTabs());
+            button(nav, "⋮", this::menu);
+            LinearLayout top = new LinearLayout(this); top.setPadding(16, 8, 16, 8);
+            android.graphics.drawable.GradientDrawable pill = new android.graphics.drawable.GradientDrawable();
+            pill.setCornerRadius(60); pill.setColor(night ? 0xFF2B2B2B : 0xFFF0F0F0);
+            LinearLayout box = new LinearLayout(this); box.setBackground(pill); box.setPadding(28, 0, 8, 0); box.setGravity(Gravity.CENTER_VERTICAL);
+            lock = new TextView(this); bar.setBackground(null);
+            box.addView(lock); box.addView(bar, new LinearLayout.LayoutParams(0, -2, 1));
+            top.addView(box, new LinearLayout.LayoutParams(0, -2, 1));
+            Button ai = new Button(this); ai.setText("✨ AI"); ai.setTextColor(Color.WHITE); ai.setBackgroundColor(0xFFE63946);
+            ai.setOnClickListener(v -> web.loadUrl(HOME + "mifasa-ai.html")); top.addView(ai, new LinearLayout.LayoutParams(-2, -2));
+            androidx.swiperefreshlayout.widget.SwipeRefreshLayout pull = new androidx.swiperefreshlayout.widget.SwipeRefreshLayout(this);
+            pull.addView(holder); pull.setOnChildScrollUpCallback((p, c) -> web != null && web.getScrollY() > 0);
+            pull.setOnRefreshListener(() -> { web.reload(); pull.setRefreshing(false); });
+              root.addView(top); root.addView(load, new LinearLayout.LayoutParams(-1, 8));
+              root.addView(pull, new LinearLayout.LayoutParams(-1, 0, 1)); root.addView(nav);
               setContentView(root);
-
               Uri link = getIntent().getData();
-              for (String u : store.getString("tabs", "").split("\n")) if (!u.isEmpty()) newTab(u, false);
-              if (link != null) { if (tabs.size() < 10) newTab(link.toString(), false); else web.loadUrl(link.toString()); }
-              else if (tabs.isEmpty()) newTab(HOME, false);
+              for (String u : store.getString("tabs", "").split("\n")) if (!u.isEmpty()) newTab(u);
+              if (link != null) { if (tabs.size() < 8) newTab(link.toString()); else web.loadUrl(link.toString()); }
+              else if (tabs.isEmpty()) newTab(HOME);
               shared(getIntent());
               shortcuts();
-              scheduleYouTubePrompt();
+              youtubeLater(root);
+              if (getIntent().getBooleanExtra("yt", false)) subscribe();
             }
 
-            LinearLayout buildYouTubeBanner(boolean dark, int brandRed) {
-              LinearLayout box = new LinearLayout(this);
-              box.setOrientation(LinearLayout.HORIZONTAL);
-              box.setGravity(Gravity.CENTER_VERTICAL);
-              box.setPadding(dp(12), dp(8), dp(8), dp(8));
-              box.setBackgroundColor(dark ? Color.parseColor("#1D1618") : Color.parseColor("#FFF5F5"));
-              box.setVisibility(View.GONE);
-
-              TextView msg = new TextView(this);
-              msg.setText("▶️ Kora Subscribe kuri MIFASARW YouTube ubone amasomo ya AI & Tech!");
-              msg.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
-              msg.setTextColor(dark ? Color.parseColor("#F1F3F4") : Color.parseColor("#1F1F1F"));
-
-              Button subBtn = new Button(this, null, android.R.attr.borderlessButtonStyle);
-              subBtn.setText("Subscribe");
-              subBtn.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
-              subBtn.setTextColor(Color.WHITE);
-              subBtn.setTypeface(null, Typeface.BOLD);
-              subBtn.setPadding(dp(10), dp(4), dp(10), dp(4));
-              subBtn.setMinWidth(0); subBtn.setMinimumWidth(0);
-              subBtn.setMinHeight(0); subBtn.setMinimumHeight(0);
-              GradientDrawable bg = new GradientDrawable();
-              bg.setColor(Color.parseColor("#FF0000"));
-              bg.setCornerRadius(dp(16));
-              subBtn.setBackground(bg);
-              subBtn.setOnClickListener(v -> {
-                store.edit().putBoolean("yt_subscribed_clicked", true).apply();
-                ytBanner.setVisibility(View.GONE);
-                openYouTube();
-              });
-
-              Button close = miniBtn("✕", dark ? Color.GRAY : Color.DKGRAY, v -> {
-                store.edit().putLong("yt_dismissed_at", System.currentTimeMillis()).apply();
-                ytBanner.setVisibility(View.GONE);
-              });
-
-              box.addView(msg, new LinearLayout.LayoutParams(0, -2, 1));
-              box.addView(subBtn);
-              box.addView(close);
-              return box;
-            }
-
-            void scheduleYouTubePrompt() {
-              if (store.getBoolean("yt_subscribed_clicked", false)) return;
-              long lastDismiss = store.getLong("yt_dismissed_at", 0);
-              if (System.currentTimeMillis() - lastDismiss < 86400000L) return; // Once every 24h
-              new Handler(Looper.getMainLooper()).postDelayed(() -> {
-                if (!isFinishing() && ytBanner != null) ytBanner.setVisibility(View.VISIBLE);
-              }, 20000);
-            }
-
-            void openYouTube() {
-              Intent appIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(YT_URL)).setPackage("com.google.android.youtube");
-              try { startActivity(appIntent); } catch (Exception e) { newTab(YT_URL, false); }
-            }
-
-            Button miniBtn(String label, int color, View.OnClickListener act) {
-              Button b = new Button(this, null, android.R.attr.borderlessButtonStyle);
-              b.setText(label); b.setTextColor(color);
-              b.setMinWidth(0); b.setMinimumWidth(0);
-              b.setPadding(dp(8), dp(4), dp(8), dp(4));
-              b.setOnClickListener(act);
-              return b;
-            }
-
-            void updateTabCount() {
-              if (tabBtn != null) {
-                boolean priv = privateTabs.contains(web);
-                tabBtn.setText(priv ? "🕵️" : "[" + tabs.size() + "]");
-              }
-            }
-
-            void updateSecurityBadge(String url) {
-              if (lockIcon == null) return;
-              if (privateTabs.contains(web)) lockIcon.setText("🕵️");
-              else if (url != null && url.startsWith("https://")) lockIcon.setText("🔒");
-              else lockIcon.setText("⚠️");
-            }
-
-            void newTab(String start, boolean isPrivate) {
-              if (tabs.size() >= 10) { toast("Funga tab imwe mbere (Max 10)"); return; }
+            void newTab(String start) {
+              if (tabs.size() >= 8) { toast("Funga tab imwe mbere"); return; }
               final WebView w = new WebView(this);
               WebSettings s = w.getSettings();
-              s.setJavaScriptEnabled(true);
-              s.setDomStorageEnabled(!isPrivate);
-              s.setDatabaseEnabled(!isPrivate);
-              s.setCacheMode(isPrivate ? WebSettings.LOAD_NO_CACHE : WebSettings.LOAD_DEFAULT);
-              s.setAllowFileAccess(false);
-              s.setAllowContentAccess(false);
-              s.setBuiltInZoomControls(true);
-              s.setDisplayZoomControls(false);
-              s.setUseWideViewPort(true);
-              s.setLoadWithOverviewMode(true);
-              if (mobileUA == null) mobileUA = s.getUserAgentString();
-              if (desktopMode) s.setUserAgentString(DESKTOP_UA);
-              if (Build.VERSION.SDK_INT >= 29 && isDark) s.setForceDark(WebSettings.FORCE_DARK_AUTO);
-
-              if (isPrivate) privateTabs.add(w);
-
+              s.setJavaScriptEnabled(true); s.setDomStorageEnabled(true); s.setAllowFileAccess(false); s.setAllowContentAccess(false);
+              s.setBuiltInZoomControls(true); s.setDisplayZoomControls(false); s.setUseWideViewPort(true); s.setLoadWithOverviewMode(true);
               w.setWebViewClient(new WebViewClient() {
-                public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
-                  if (adBlock && request != null && request.getUrl() != null) {
-                    String host = request.getUrl().getHost();
-                    if (host != null) {
-                      for (String ad : AD_HOSTS) {
-                        if (host.equals(ad) || host.endsWith("." + ad)) {
-                          blockedCount++;
-                          return new WebResourceResponse("text/plain", "UTF-8", new ByteArrayInputStream(new byte[0]));
-                        }
-                      }
-                    }
-                  }
-                  return super.shouldInterceptRequest(view, request);
-                }
                 public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
                   String scheme = r.getUrl().getScheme();
                   if ("http".equals(scheme) || "https".equals(scheme)) return false;
                   if ("tel".equals(scheme) || "mailto".equals(scheme) || "whatsapp".equals(scheme)) open(new Intent(Intent.ACTION_VIEW, r.getUrl()));
                   return true;
                 }
-                public void doUpdateVisitedHistory(WebView v, String url, boolean reload) {
-                  if (v == web && !bar.hasFocus()) {
-                    bar.setText(url);
-                    updateSecurityBadge(url);
-                  }
-                  if (!reload && !privateTabs.contains(v)) save("history", url);
+                public void onPageStarted(WebView v, String url, android.graphics.Bitmap icon) { ((Set<?>) v.getTag()).clear(); badge(); }
+                @SuppressWarnings("unchecked")
+                public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) {
+                  String host = String.valueOf(r.getUrl().getHost()), path = String.valueOf(r.getUrl().getPath()).toLowerCase();
+                  if (adblock && !r.isForMainFrame() && host.matches("(.*\\.)?(doubleclick\\.net|googlesyndication\\.com|googleadservices\\.com|google-analytics\\.com|adnxs\\.com|taboola\\.com|outbrain\\.com)"))
+                    return new WebResourceResponse("text/plain", "utf-8", new java.io.ByteArrayInputStream(new byte[0]));
+                  if (path.matches(".*\\.(mp4|webm|mov|mp3|m4a|wav|ogg|aac|flac)")) { ((Set<String>) v.getTag()).add(r.getUrl().toString()); v.post(() -> badge()); }
+                  return null;
                 }
-                public void onPageFinished(WebView v, String url) {
-                  if (v == web) {
-                    swipe.setRefreshing(false);
-                    updateSecurityBadge(url);
-                  }
-                }
+                public void doUpdateVisitedHistory(WebView v, String url, boolean reload) { if (v == web && !bar.hasFocus()) bar.setText(url); if (v == web) secure(url); if (!reload && !priv.contains(v)) save("history", url); }
+                public void onPageFinished(WebView v, String url) { scan(v); }
               });
               w.setWebChromeClient(new WebChromeClient() {
-                public void onProgressChanged(WebView v, int p) {
-                  if (v != web) return;
-                  load.setProgress(p);
-                  load.setVisibility(p == 100 ? View.GONE : View.VISIBLE);
-                  if (p == 100) swipe.setRefreshing(false);
-                }
+                public void onProgressChanged(WebView v, int p) { if (v != web) return; load.setProgress(p); load.setVisibility(p == 100 ? View.GONE : View.VISIBLE); }
                 public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> cb, FileChooserParams params) {
                   if (picker != null) picker.onReceiveValue(null);
                   picker = cb;
@@ -525,104 +303,63 @@ jobs:
               });
               w.setDownloadListener((url, agent, disposition, mime, size) -> { if (url.startsWith("blob:")) blob(w, url); else download(url, agent, disposition, mime); });
               s.setBlockNetworkImage(saver);
-              tabs.add(w);
-              select(w);
-              w.loadUrl(start);
+              if (Build.VERSION.SDK_INT >= 33) s.setAlgorithmicDarkeningAllowed(true);
+              else if (Build.VERSION.SDK_INT >= 29 && night) s.setForceDark(WebSettings.FORCE_DARK_AUTO);
+              if (nextPrivate) { priv.add(w); s.setCacheMode(WebSettings.LOAD_NO_CACHE); nextPrivate = false; }
+              w.setTag(Collections.synchronizedSet(new LinkedHashSet<String>()));
+              w.setOnLongClickListener(v -> held(w));
+              tabs.add(w); select(w); w.loadUrl(start);
             }
-
-            void select(WebView w) {
-              web = w;
-              holder.removeAllViews();
-              holder.addView(w);
-              bar.clearFocus();
-              bar.setText(w.getUrl());
-              updateSecurityBadge(w.getUrl());
-              updateTabCount();
-              load.setVisibility(View.GONE);
-              swipe.setRefreshing(false);
-            }
-
+            void select(WebView w) { web = w; holder.removeAllViews(); holder.addView(w); bar.clearFocus(); bar.setText(w.getUrl()); load.setVisibility(View.GONE); secure(w.getUrl()); count.setText("[" + tabs.size() + "]"); badge(); }
             void showTabs() {
               String[] names = new String[tabs.size()];
-              for (int i = 0; i < names.length; i++) {
-                WebView item = tabs.get(i);
-                String t = item.getTitle();
-                String prefix = (item == web ? "● " : "") + (privateTabs.contains(item) ? "🕵️ " : "");
-                names[i] = prefix + (t == null || t.isEmpty() ? "Tab " + (i + 1) : t);
-              }
-              new AlertDialog.Builder(this).setTitle("Tabs (" + tabs.size() + "/10)").setItems(names, (d, i) -> select(tabs.get(i)))
-                .setPositiveButton("+ Tab nshya", (d, i) -> newTab(HOME, false))
-                .setNeutralButton("🕵️ Private Tab", (d, i) -> newTab(HOME, true))
-                .setNegativeButton("Funga iyi", (d, i) -> {
-                  if (tabs.size() > 1) {
-                    WebView old = web;
-                    tabs.remove(old);
-                    privateTabs.remove(old);
-                    select(tabs.get(tabs.size() - 1));
-                    old.destroy();
-                  }
-                }).show();
+              for (int i = 0; i < names.length; i++) { String t = tabs.get(i).getTitle(); names[i] = (tabs.get(i) == web ? "● " : "") + (t == null || t.isEmpty() ? "Tab " + (i + 1) : t); }
+              new AlertDialog.Builder(this).setTitle("Tabs").setItems(names, (d, i) -> select(tabs.get(i)))
+                .setPositiveButton("+ Tab nshya", (d, i) -> newTab(HOME))
+                .setNegativeButton("Funga iyi", (d, i) -> { if (tabs.size() > 1) { WebView old = web; tabs.remove(old); if (priv.remove(old)) old.clearCache(true); select(tabs.get(tabs.size() - 1)); old.destroy(); } }).show();
             }
-
-            void explain(String modePrompt, String dialogTitle) {
+            /* The page or shared text goes to MIFASA AI only after the person agrees. */
+            void explain() {
               new AlertDialog.Builder(this).setMessage("Inyandiko y'iyi paji izoherezwa kuri MIFASA AI. Wemera?")
                 .setNegativeButton("Oya", null).setPositiveButton("Yego", (d, i) ->
-                  web.evaluateJavascript("document.body.innerText.slice(0,4500)", value -> ask(value, modePrompt, dialogTitle))).show();
+                  web.evaluateJavascript("document.body.innerText.slice(0,4000)", value -> ask(value))).show();
             }
-
             void shared(Intent i) {
               if (!Intent.ACTION_SEND.equals(i.getAction())) return;
               String t = i.getStringExtra(Intent.EXTRA_TEXT);
               if (t == null) return;
-              String part = t.substring(0, Math.min(t.length(), 4500));
+              if (t.trim().matches("(?i)https?://\\S+")) { newTab(t.trim()); return; }
+              String part = t.substring(0, Math.min(t.length(), 4000));
               new AlertDialog.Builder(this).setMessage("Ibi byoherezwe kuri MIFASA AI ngo ibisobanure?")
-                .setNegativeButton("Oya", null).setPositiveButton("Yego", (d, w) -> ask(org.json.JSONObject.quote(part), "Sobanura muri make mu Kinyarwanda ibi: ", "✨ MIFASA AI")).show();
+                .setNegativeButton("Oya", null).setPositiveButton("Yego", (d, w) -> ask(org.json.JSONObject.quote(part))).show();
             }
-
-            void ask(String json, String instruction, String title) {
-              toast("MIFASA AI iri gutekereza…");
+            void ask(String json) {
+              try { talk(String.valueOf(new org.json.JSONTokener(json).nextValue()), "Sobanura muri make (TL;DR)"); } catch (Exception e) { toast("Byanze"); }
+            }
+            void talk(String context, String question) {
+              toast("MIFASA AI…");
               new Thread(() -> {
                 String answer = "MIFASA AI ntiyabashije gusubiza.";
-                String rawText = "";
                 try {
-                  rawText = String.valueOf(new org.json.JSONTokener(json).nextValue());
-                  java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL("https://workers.dev").openConnection();
+                  java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL("https://mifasa-llm.mifasarw.workers.dev/").openConnection();
                   c.setRequestMethod("POST"); c.setDoOutput(true); c.setConnectTimeout(15000); c.setReadTimeout(60000);
-                  c.setRequestProperty("Content-Type", "application/json"); c.setRequestProperty("Origin", "https://neocities.org");
-                  org.json.JSONObject body = new org.json.JSONObject().put("q", instruction + rawText).put("lang", "rw").put("web", false);
+                  c.setRequestProperty("Content-Type", "application/json"); c.setRequestProperty("Origin", "https://mifasarw.neocities.org");
+                  String q = question + ". Subiza mu Kinyarwanda ukurikije iyi nyandiko: " + context;
+                  org.json.JSONObject body = new org.json.JSONObject().put("q", q).put("lang", "rw").put("web", false);
                   try (OutputStream o = c.getOutputStream()) { o.write(body.toString().getBytes("UTF-8")); }
                   try (Scanner in = new Scanner(c.getInputStream(), "UTF-8").useDelimiter("\\A")) { answer = new org.json.JSONObject(in.next()).getString("text"); }
                 } catch (Exception e) { }
                 final String out = answer;
-                final String context = rawText;
-                runOnUiThread(() -> {
-                  if (isFinishing()) return;
-                  new AlertDialog.Builder(this).setTitle(title).setMessage(out)
-                    .setPositiveButton("Funga", null)
-                    .setNeutralButton("Baza ikindi kuri iyi paji", (d, w) -> askFollowUp(context)).show();
-                });
+                runOnUiThread(() -> { if (!isFinishing()) new AlertDialog.Builder(this).setTitle("MIFASA AI").setMessage(out).setPositiveButton("Funga", null)
+                  .setNeutralButton("Baza ikindi", (d, i) -> {
+                    EditText more = new EditText(this);
+                    new AlertDialog.Builder(this).setTitle("Ikibazo cyawe").setView(more).setNegativeButton("Oya", null).setPositiveButton("Ohereza", (x, y) -> {
+                      String keep = context + "\nIgisubizo cyabanje: " + out;
+                      talk(keep.substring(0, Math.min(keep.length(), 5000)), more.getText().toString());
+                    }).show();
+                  }).show(); });
               }).start();
             }
-
-            void askFollowUp(String pageContext) {
-              EditText qInput = new EditText(this);
-              qInput.setHint("Andika ikibazo cyawe kuri iyi paji...");
-              new AlertDialog.Builder(this).setTitle("💬 Baza MIFASA AI").setView(qInput)
-                .setNegativeButton("Reka", null)
-                .setPositiveButton("Ohereza", (d, w) -> {
-                  String q = qInput.getText().toString().trim();
-                  if (!q.isEmpty()) ask(org.json.JSONObject.quote(pageContext), "Ugendeye kuri iyi nyandiko, subiza mu Kinyarwanda iki kibazo: " + q + "\n\nInyandiko: ", "✨ Igisubizo cya AI");
-                }).show();
-            }
-
-            void toggleReaderMode() {
-              String js = "(function(){if(window.__mfReader){location.reload();return;}window.__mfReader=true;" +
-                "var t=document.body.innerText;document.body.innerHTML='<div style=\"max-width:680px;margin:20px auto;padding:20px;font-family:Georgia,serif;font-size:19px;line-height:1.7;background:#FAF6EE;color:#222;border-radius:12px;\">'+t.replace(/\\n+/g,'<br><br>')+'</div>';" +
-                "document.body.style.background='#EFE9DC';})();";
-              web.evaluateJavascript(js, null);
-              toast("📖 Reader Mode");
-            }
-
             void listen() {
               try {
                 startActivityForResult(new Intent(android.speech.RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
@@ -630,7 +367,6 @@ jobs:
                   .putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE, "rw-RW"), 3);
               } catch (Exception e) { toast("Telefone ntishyigikiye kumva ijwi"); }
             }
-
             void readAloud() {
               if (tts != null && tts.isSpeaking()) { tts.stop(); return; }
               web.evaluateJavascript("document.body.innerText.slice(0,3900)", json -> {
@@ -642,7 +378,6 @@ jobs:
                 });
               });
             }
-
             java.io.File folder() { java.io.File f = new java.io.File(getFilesDir(), "saved"); f.mkdirs(); return f; }
             void keep() {
               String t = String.valueOf(web.getTitle()).replaceAll("[^\\p{L}\\p{N} ]", "").trim();
@@ -660,20 +395,17 @@ jobs:
                   .setNegativeButton("Siba", (a, w) -> new java.io.File(folder(), names[i]).delete()).show();
               }).show();
             }
-
             void shortcuts() {
               if (Build.VERSION.SDK_INT < 25) return;
-              String[][] all = {
-                {"ai", "Baza AI", HOME + "mifasa-ai.html"},
-                {"yt", "YouTube @MIFASARW", YT_URL},
-                {"news", "Amakuru", HOME}
-              };
+              String[][] all = {{"ai", "Baza AI", HOME + "mifasa-ai.html"}, {"news", "Amakuru", HOME}, {"videos", "Videos", HOME + "videos.html"}};
               List<android.content.pm.ShortcutInfo> list = new ArrayList<>();
               for (String[] s : all) list.add(new android.content.pm.ShortcutInfo.Builder(this, s[0]).setShortLabel(s[1]).setActivity(getComponentName())
                 .setIntent(new Intent(Intent.ACTION_VIEW, Uri.parse(s[2]), this, BrowserActivity.class)).build());
+              list.add(new android.content.pm.ShortcutInfo.Builder(this, "yt").setShortLabel("Subscribe @MIFASARW").setActivity(getComponentName())
+                .setIntent(new Intent(Intent.ACTION_VIEW, null, this, BrowserActivity.class).putExtra("yt", true)).build());
               getSystemService(android.content.pm.ShortcutManager.class).setDynamicShortcuts(list);
             }
-
+            /* PDF, video and pictures made inside a page are "blob:" links: read them through the page, then save. */
             void blob(WebView w, String url) {
               w.evaluateJavascript("window.__mf='';fetch(" + org.json.JSONObject.quote(url) + ").then(r=>r.blob()).then(b=>{var f=new FileReader();f.onload=()=>window.__mf=f.result;f.readAsDataURL(b)})", null);
               poll(w, 0);
@@ -684,26 +416,18 @@ jobs:
                 else if (tries < 60) poll(w, tries + 1); else toast("Download yanze");
               }), 500);
             }
-
-            Button button(LinearLayout row, String text, int color, View.OnClickListener act) {
+            Button button(LinearLayout row, String text, View.OnClickListener act) {
               Button b = new Button(this, null, android.R.attr.borderlessButtonStyle);
-              b.setText(text);
-              b.setTextColor(color);
-              b.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
-              b.setOnClickListener(act);
-              b.setMinWidth(0); b.setMinimumWidth(0);
+              b.setText(text); b.setOnClickListener(act); b.setMinWidth(0); b.setMinimumWidth(0);
               row.addView(b, new LinearLayout.LayoutParams(0, -2, 1));
               return b;
             }
-
             void go(String text) {
               String q = text.trim(); if (q.isEmpty()) return;
               String url = q.matches("(?i)https?://.+") ? q : q.matches("[^\\s]+\\.[a-zA-Z]{2,}(/.*)?") ? "https://" + q : HOME + "shakisha.html?q=" + Uri.encode(q);
-              bar.clearFocus();
-              ((android.view.inputmethod.InputMethodManager) getSystemService(INPUT_METHOD_SERVICE)).hideSoftInputFromWindow(bar.getWindowToken(), 0);
+              bar.clearFocus(); ((android.view.inputmethod.InputMethodManager) getSystemService(INPUT_METHOD_SERVICE)).hideSoftInputFromWindow(bar.getWindowToken(), 0);
               web.loadUrl(url);
             }
-
             List<String> list(String key) { return new ArrayList<>(Arrays.asList(store.getString(key, "").split("\n"))); }
             void save(String key, String url) {
               List<String> l = list(key); l.remove(url); l.remove(""); l.add(0, url);
@@ -714,70 +438,83 @@ jobs:
               new AlertDialog.Builder(this).setTitle(title).setItems(l.toArray(new String[0]), (d, i) -> web.loadUrl(l.get(i)))
                 .setNeutralButton("Siba byose", (d, i) -> store.edit().remove(key).apply()).setPositiveButton("Funga", null).show();
             }
-
             void menu(View v) {
               PopupMenu m = new PopupMenu(this, v);
-              String[] items = {
-                "🔴 Subscribe YouTube @MIFASARW",
-                "✨ AI Incamake y'iyi paji (TL;DR)",
-                "📖 Reader Mode (Soma utuje)",
-                "🔍 Shakisha ku rupapuro",
-                "🕵️ Tab y'ibanga (Incognito)",
-                desktopMode ? "✅ Desktop Mode (ON)" : "🖥️ Desktop Mode",
-                adBlock ? "🛡️ AdBlocker: ON (" + blockedCount + ")" : "🛡️ AdBlocker: OFF",
-                saver ? "✅ Data saver (ON)" : "📉 Data saver (nta mafoto)",
-                "⭐ Bika iyi paji",
-                "📑 Bookmarks",
-                "🕒 History",
-                "🎤 Shakisha uvuga",
-                "🔊 Nsomere / Hagarika",
-                "📥 Bika usome offline",
-                "📂 Paji zabitswe",
-                "📤 Sangiza",
-                "🌐 Fungura muri Chrome"
-              };
+              String[] items = {"Bika iyi paji", "Bookmarks", "History", "Sangiza", "Fungura muri Chrome", "Tabs", "✨ TL;DR / Baza kuri iyi paji", "Data saver (nta mafoto)",
+                "Shakisha uvuga", "Nsomere / Hagarika", "Bika usome nta internet", "Paji zabitswe",
+                "🔴 Subscribe YouTube @MIFASARW", "🛡️ AdBlocker: ON/OFF", "🔍 Find in Page", "🖥️ Desktop Mode", "🕵️ Private Tab", "📖 Reader Mode"};
               for (int i = 0; i < items.length; i++) m.getMenu().add(0, i, i, items[i]);
               m.setOnMenuItemClickListener(x -> {
                 String url = web.getUrl(); if (url == null) url = HOME;
                 switch (x.getItemId()) {
-                  case 0: openYouTube(); break;
-                  case 1: explain("Kora incamake (TL;DR) mu ngingo z'ingenzi mu Kinyarwanda z'iyi nyandiko: ", "✨ AI Incamake"); break;
-                  case 2: toggleReaderMode(); break;
-                  case 3: findBar.setVisibility(View.VISIBLE); findInput.requestFocus(); break;
-                  case 4: newTab(HOME, true); break;
-                  case 5:
-                    desktopMode = !desktopMode;
-                    web.getSettings().setUserAgentString(desktopMode ? DESKTOP_UA : mobileUA);
-                    web.reload();
-                    toast(desktopMode ? "Desktop Mode: ON" : "Mobile Mode: ON");
-                    break;
-                  case 6:
-                    adBlock = !adBlock;
-                    store.edit().putBoolean("adblock", adBlock).apply();
-                    web.reload();
-                    toast(adBlock ? "🛡️ AdBlocker: ON" : "AdBlocker: OFF");
-                    break;
-                  case 7:
-                    saver = !saver;
-                    for (WebView t : tabs) t.getSettings().setBlockNetworkImage(saver);
-                    web.reload();
-                    toast(saver ? "Data saver: ON" : "Data saver: OFF");
-                    break;
-                  case 8: save("marks", url); toast("Byabitswe"); break;
-                  case 9: show("Bookmarks", "marks"); break;
-                  case 10: show("History", "history"); break;
-                  case 11: listen(); break;
-                  case 12: readAloud(); break;
-                  case 13: keep(); break;
-                  case 14: kept(); break;
-                  case 15: open(Intent.createChooser(new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, url), "Sangiza")); break;
+                  case 0: save("marks", url); toast("Byabitswe"); break;
+                  case 1: show("Bookmarks", "marks"); break;
+                  case 2: show("History", "history"); break;
+                  case 3: open(Intent.createChooser(new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, url), "Sangiza")); break;
+                  case 5: showTabs(); break;
+                  case 6: explain(); break;
+                  case 7: saver = !saver; for (WebView t : tabs) t.getSettings().setBlockNetworkImage(saver); web.reload(); toast(saver ? "Data saver: ON" : "Data saver: OFF"); break;
+                  case 8: listen(); break;
+                  case 9: readAloud(); break;
+                  case 10: keep(); break;
+                  case 11: kept(); break;
+                  case 12: subscribe(); break;
+                  case 13: adblock = !adblock; toast(adblock ? "AdBlocker: ON" : "AdBlocker: OFF"); web.reload(); break;
+                  case 14: find(); break;
+                  case 16: nextPrivate = true; newTab(HOME); nextPrivate = false; break;
+                  case 17: reader(); break;
+                  case 15: desktop = !desktop; web.getSettings().setUserAgentString(desktop ? "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36" : null); web.reload(); break;
                   default: open(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).setPackage("com.android.chrome"));
                 }
                 return true;
               });
               m.show();
             }
-
+            static final String YT = "https://youtube.com/@mifasarw?si=xTq-ELJp2sJL5Ouz";
+            void subscribe() {
+              store.edit().putBoolean("ytDone", true).apply();
+              try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(YT)).setPackage("com.google.android.youtube")); } catch (Exception e) { newTab(YT); }
+            }
+            void youtubeLater(LinearLayout root) {
+              if (store.getBoolean("ytDone", false) || System.currentTimeMillis() - store.getLong("ytLater", 0) < 86400000L) return;
+              root.postDelayed(() -> {
+                if (isFinishing() || store.getBoolean("ytDone", false)) return;
+                LinearLayout ad = new LinearLayout(this); ad.setPadding(24, 8, 8, 8); ad.setGravity(Gravity.CENTER_VERTICAL);
+                TextView msg = new TextView(this); msg.setText("Dushyigikire: kora Subscribe kuri YouTube @MIFASARW");
+                ad.addView(msg, new LinearLayout.LayoutParams(0, -2, 1));
+                Button yes = new Button(this); yes.setText("Subscribe"); yes.setTextColor(Color.WHITE); yes.setBackgroundColor(0xFFE63946);
+                yes.setOnClickListener(v -> { root.removeView(ad); subscribe(); }); ad.addView(yes, new LinearLayout.LayoutParams(-2, -2));
+                Button no = new Button(this, null, android.R.attr.borderlessButtonStyle); no.setText("✕");
+                no.setOnClickListener(v -> { root.removeView(ad); store.edit().putLong("ytLater", System.currentTimeMillis()).apply(); }); ad.addView(no, new LinearLayout.LayoutParams(-2, -2));
+                root.addView(ad, root.getChildCount() - 1);
+              }, 20000);
+            }
+            void secure(String url) { lock.setText(priv.contains(web) ? "🕵️" : url != null && url.startsWith("http:") ? "⚠️" : "🔒"); }
+            void badge() {
+              if (web == null) return;
+              int n = ((Set<?>) web.getTag()).size();
+              media.setText(n > 0 ? "⬇️" + n : "⬇️"); if (n > 0) media.setTextColor(0xFF2E9E44); else media.setTextColor(night ? Color.WHITE : Color.BLACK);
+            }
+            void mediaList() {
+              String[] found = ((Set<?>) web.getTag()).toArray(new String[0]);
+              new AlertDialog.Builder(this).setTitle("Media").setItems(found, (d, i) -> download(found[i], web.getSettings().getUserAgentString(), null, null))
+                .setPositiveButton("Ibyamanuwe", (d, i) -> downloads()).show();
+            }
+            boolean held(WebView w) {
+              WebView.HitTestResult hit = w.getHitTestResult(); String url = hit.getExtra(); int type = hit.getType();
+              if (url == null || (type != 7 && type != 5 && type != 8)) return false;
+              new AlertDialog.Builder(this).setItems(new String[]{"Fungura muri tab nshya", "Download", "Koporora link"}, (d, i) -> {
+                if (i == 0) newTab(url);
+                else if (i == 1) download(url, w.getSettings().getUserAgentString(), null, null);
+                else ((ClipboardManager) getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText("link", url));
+              }).show();
+              return true;
+            }
+            void find() {
+              EditText q = new EditText(this);
+              new AlertDialog.Builder(this).setTitle("Shakisha muri paji").setView(q).setPositiveButton("Shakisha", (d, i) -> web.findAllAsync(q.getText().toString()))
+                .setNegativeButton("Siba", (d, i) -> web.clearMatches()).show();
+            }
             void download(String url, String agent, String disposition, String mime) {
               if (Build.VERSION.SDK_INT < 29) { open(new Intent(Intent.ACTION_VIEW, Uri.parse(url))); return; }
               try {
@@ -789,21 +526,76 @@ jobs:
                   v.put(MediaStore.Downloads.MIME_TYPE, type);
                   Uri file = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
                   try (OutputStream out = getContentResolver().openOutputStream(file)) { out.write(Base64.decode(url.substring(comma + 1), Base64.DEFAULT)); }
+                  record(-1, v.getAsString(MediaStore.Downloads.DISPLAY_NAME), file.toString());
                 } else if (url.startsWith("http")) {
                   String name = URLUtil.guessFileName(url, disposition, mime);
                   DownloadManager.Request r = new DownloadManager.Request(Uri.parse(url));
                   r.addRequestHeader("User-Agent", agent);
                   r.setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED);
                   r.setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, name);
-                  ((DownloadManager) getSystemService(DOWNLOAD_SERVICE)).enqueue(r);
+                  record(((DownloadManager) getSystemService(DOWNLOAD_SERVICE)).enqueue(r), name, "");
                 } else { toast("Iyi file yifungurire muri Chrome (menu ⋮)"); return; }
-                toast("Download iratangiye…");
+                toast("Download…");
               } catch (Exception e) { toast("Download yanze"); }
             }
-
+            org.json.JSONArray saved() { try { return new org.json.JSONArray(store.getString("dl", "[]")); } catch (Exception e) { return new org.json.JSONArray(); } }
+            void record(long id, String name, String uri) {
+              try { store.edit().putString("dl", saved().put(new org.json.JSONObject().put("id", id).put("name", name).put("uri", uri)).toString()).apply(); } catch (Exception e) { }
+            }
+            String status(org.json.JSONObject item) {
+              long id = item.optLong("id");
+              if (id < 0) return "Successful";
+              try (android.database.Cursor c = ((DownloadManager) getSystemService(DOWNLOAD_SERVICE)).query(new DownloadManager.Query().setFilterById(id))) {
+                if (c == null || !c.moveToFirst()) return "Ntikiboneka";
+                long done = c.getLong(c.getColumnIndexOrThrow(DownloadManager.COLUMN_BYTES_DOWNLOADED_SO_FAR));
+                long total = c.getLong(c.getColumnIndexOrThrow(DownloadManager.COLUMN_TOTAL_SIZE_BYTES));
+                int state = c.getInt(c.getColumnIndexOrThrow(DownloadManager.COLUMN_STATUS));
+                String label = state == DownloadManager.STATUS_SUCCESSFUL ? "Successful" : state == DownloadManager.STATUS_FAILED ? "Failed" : total > 0 ? (done * 100 / total) + "%" : "Irategereje";
+                return label + String.format(Locale.US, " · %.1f MB", done / 1048576.0);
+              }
+            }
+            void downloads() {
+              org.json.JSONArray all = saved();
+              if (all.length() == 0) { toast("Nta byamanuwe"); return; }
+              ArrayAdapter<String> rows = new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, new ArrayList<String>());
+              AlertDialog box = new AlertDialog.Builder(this).setTitle("Downloads").setAdapter(rows, (d, i) -> item(i)).setPositiveButton("Funga", null).create();
+              Runnable refresh = new Runnable() {
+                public void run() {
+                  rows.setNotifyOnChange(false); rows.clear();
+                  for (int i = 0; i < all.length(); i++) rows.add(all.optJSONObject(i).optString("name") + "\n" + status(all.optJSONObject(i)));
+                  rows.notifyDataSetChanged();
+                  if (box.isShowing()) holder.postDelayed(this, 1000);
+                }
+              };
+              box.show(); refresh.run();
+            }
+            void item(int index) {
+              org.json.JSONArray all = saved(); org.json.JSONObject one = all.optJSONObject(index);
+              new AlertDialog.Builder(this).setTitle(one.optString("name"))
+                .setPositiveButton("Fungura", (d, i) -> {
+                  long id = one.optLong("id");
+                  Uri file = id < 0 ? Uri.parse(one.optString("uri")) : ((DownloadManager) getSystemService(DOWNLOAD_SERVICE)).getUriForDownloadedFile(id);
+                  if (file == null) { toast("Ntiraboneka"); return; }
+                  open(new Intent(Intent.ACTION_VIEW).setDataAndType(file, getContentResolver().getType(file)).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION));
+                })
+                .setNegativeButton("Siba ku rutonde", (d, i) -> { all.remove(index); store.edit().putString("dl", all.toString()).apply(); }).show();
+            }
+            @SuppressWarnings("unchecked")
+            void scan(WebView v) {
+              v.evaluateJavascript("Array.from(document.querySelectorAll('video,audio,source')).map(function(e){return e.currentSrc||e.src}).filter(function(u){return /^https?:.*[.](mp4|webm|mov|mp3|m4a|wav|ogg|aac|flac)([?#]|$)/i.test(u)})", json -> {
+                try {
+                  org.json.JSONArray found = new org.json.JSONArray(json);
+                  for (int i = 0; i < found.length(); i++) ((Set<String>) v.getTag()).add(found.getString(i));
+                  badge();
+                } catch (Exception e) { }
+              });
+            }
+            void reader() {
+              web.evaluateJavascript("(function(){var a=document.querySelector('article')||document.querySelector('main')||document.body;var t=a.innerText;document.head.innerHTML='<meta name=viewport content=width=device-width>';document.body.innerHTML='';document.body.style.cssText='max-width:40em;margin:auto;padding:20px;font:19px/1.7 serif;white-space:pre-wrap';document.body.textContent=t})()", null);
+              toast("Kanda ⟳ cyangwa ukurure hasi ngo usubire uko byari");
+            }
             void open(Intent i) { try { startActivity(i); } catch (Exception e) { toast("Nta app ibifungura"); } }
             void toast(String t) { Toast.makeText(this, t, Toast.LENGTH_SHORT).show(); }
-
             protected void onActivityResult(int code, int result, Intent data) {
               if (code == 3 && result == RESULT_OK && data != null) {
                 List<String> said = data.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS);
@@ -811,11 +603,11 @@ jobs:
               }
               if (code == 1 && picker != null) { picker.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(result, data)); picker = null; }
             }
-            protected void onNewIntent(Intent i) { super.onNewIntent(i); shared(i); if (i.getData() != null) web.loadUrl(i.getData().toString()); }
+            protected void onNewIntent(Intent i) { super.onNewIntent(i); shared(i); if (i.getData() != null) { if (tabs.size() < 8) newTab(i.getData().toString()); else web.loadUrl(i.getData().toString()); } if (i.getBooleanExtra("yt", false)) subscribe(); }
             protected void onPause() {
               super.onPause();
               StringBuilder all = new StringBuilder();
-              for (WebView t : tabs) if (t.getUrl() != null && !privateTabs.contains(t)) all.append(t.getUrl()).append("\n");
+              for (WebView t : tabs) if (t.getUrl() != null && !priv.contains(t)) all.append(t.getUrl()).append("\n");
               store.edit().putString("tabs", all.toString()).apply();
             }
             protected void onDestroy() { if (tts != null) tts.shutdown(); for (WebView t : tabs) t.destroy(); super.onDestroy(); }
@@ -829,21 +621,21 @@ jobs:
           x = m.read_text()
           activity = """<activity android:name=".BrowserActivity" android:label="MIFASA Browser" android:exported="true"
               android:launchMode="singleTask" android:taskAffinity="rw.mifasarw.browser" android:windowSoftInputMode="adjustResize"
-              android:configChanges="orientation|screenSize|keyboardHidden|uiMode"
-              android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+              android:configChanges="orientation|screenSize|keyboardHidden"
+              android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
               <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
-              <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https" android:host="mifasarw.neocities.org"/></intent-filter>
+              <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="http"/><data android:scheme="https"/></intent-filter>
               <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>
           </activity>
           <meta-data android:name="com.onesignal.suppressLaunchURLs" android:value="true"/>
           </application>"""
           assert "</application>" in x and "<application" in x
           x = x.replace("</application>", activity, 1)
-          x = x.replace("<application", '<queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>\n<application android:name=".App"', 1)
+          x = x.replace("<application", '<queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>\n<application android:name=".App" android:usesCleartextTraffic="true"', 1)
           m.write_text(x)
           g = Path("app/android/app/build.gradle")
           g.write_text(g.read_text()
-              + "\ndependencies { implementation 'com.onesignal:OneSignal:[5.1.0, 5.99.99]'\n  implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0' }\n"
+              + "\ndependencies { implementation 'com.onesignal:OneSignal:[5.1.0, 5.99.99]'\n implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0' }\n"
               + 'android { buildTypes { debug { applicationIdSuffix ".test" } } }\n')
           PY
 
@@ -898,7 +690,7 @@ jobs:
           mkdir -p ../dist
           cp app/build/outputs/apk/debug/app-debug.apk ../dist/MIFASARW-debug.apk
 
-      - name: Build and sign Release APK & AAB
+      - name: Build and sign Release APK
         if: steps.kind.outputs.release == 'true'
         env:
           KS_B64: ${{ secrets.KEYSTORE_BASE64 }}
@@ -909,7 +701,7 @@ jobs:
           set -euo pipefail
           cd app/android
           chmod +x gradlew
-          ./gradlew assembleRelease bundleRelease --no-daemon
+          ./gradlew assembleRelease --no-daemon
           mkdir -p ../dist
           KS="$RUNNER_TEMP/mifasa.jks"
           echo "$KS_B64" | base64 --decode > "$KS"
@@ -918,21 +710,19 @@ jobs:
           "$BT/apksigner" sign --ks "$KS" --ks-pass env:KS_PASS --key-pass env:KEY_PASS --ks-key-alias "$KEY_ALIAS" \
             --out ../dist/MIFASARW.apk "$RUNNER_TEMP/aligned.apk"
           "$BT/apksigner" verify --verbose ../dist/MIFASARW.apk
-          cp app/build/outputs/bundle/release/app-release.aab ../dist/MIFASARW.aab
-          jarsigner -keystore "$KS" -storepass "$KS_PASS" -keypass "$KEY_PASS" ../dist/MIFASARW.aab "$KEY_ALIAS"
           rm -f "$KS" "$RUNNER_TEMP/aligned.apk" ../dist/*.idsig
 
       - name: Generate build information
         run: |
           set -euo pipefail
-          printf 'MIFASARW Android v5.0\nPackage: %s\nWebsite: %s\nVersion: 5.0.%s\nCommit: %s\nBuild date: %s\n' \
+          printf 'MIFASARW Android v5.2\nPackage: %s\nWebsite: %s\nVersion: 5.2.%s\nCommit: %s\nBuild date: %s\n' \
             "$APP_ID" "$SITE_URL" "$GITHUB_RUN_NUMBER" "$GITHUB_SHA" "$(date -u +%F)" > app/dist/build-info.txt
-          { echo "## MIFASARW Android v5.0 (2027 Edition)"; echo; cat app/dist/build-info.txt; } >> "$GITHUB_STEP_SUMMARY"
+          { echo "## MIFASARW Android v5.2"; echo; cat app/dist/build-info.txt; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload Android builds
         uses: actions/upload-artifact@v4
         with:
-          name: MIFASARW-Android-v5.0-${{ github.run_number }}
+          name: MIFASARW-Android-v5.2-${{ github.run_number }}
           path: app/dist/*
           if-no-files-found: error
           retention-days: 30
@@ -945,7 +735,7 @@ jobs:
           set -euo pipefail
           cd app/dist
           gh release delete apk-latest --yes --cleanup-tag --repo "$GITHUB_REPOSITORY" || true
-          gh release create apk-latest MIFASARW.apk MIFASARW.aab build-info.txt --repo "$GITHUB_REPOSITORY" \
-            --title "MIFASARW Android v5.0 - Latest" --notes "MIFASARW Android build #${GITHUB_RUN_NUMBER}" --latest=false
-          gh release create "build-${GITHUB_RUN_NUMBER}" MIFASARW.apk MIFASARW.aab build-info.txt --repo "$GITHUB_REPOSITORY" \
-            --title "MIFASARW Android v5.0 Build ${GITHUB_RUN_NUMBER}" --notes "Archived MIFASARW Android v5.0 build" --latest=false
+          gh release create apk-latest MIFASARW.apk build-info.txt --repo "$GITHUB_REPOSITORY" \
+            --title "MIFASARW Android v5.2 - Latest" --notes "MIFASARW Android build #${GITHUB_RUN_NUMBER}" --latest=false
+          gh release create "build-${GITHUB_RUN_NUMBER}" MIFASARW.apk build-info.txt --repo "$GITHUB_REPOSITORY" \
+            --title "MIFASARW Android v5.2 Build ${GITHUB_RUN_NUMBER}" --notes "Archived MIFASARW Android v5.2 build" --latest=false
