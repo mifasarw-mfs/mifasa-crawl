@@ -13940,6 +13940,53 @@
    ],
    "auto": true,
    "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_0b12a302_q",
+   "label_rw": "Ubugeni bwo Kubaza Amabuye mu Rwanda",
+   "label_en": "Traditional Rwandan Stone Tool Making",
+   "patterns_en": [
+    "What kind of stone tools were made in ancient Rwanda?",
+    "How were stones used before the introduction of iron?",
+    "What is the historical significance of stone tool making in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ese amabuye yakoreshwaga mu ki mbere y'uko icyuma kizaho?",
+    "Ubugeni bwo kubaza amabuye bufite akahe kamaro mu mateka y'u Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abantu bakoreshaga amabuye kugira ngo bakore ibikoresho bitandukanye nk'imyando n'ibyuma byo gusenya cyangwa gutunganya ibindi bintu. Ibi bikoresho byari ingenzi cyane mu buzima bwa buri munsi no mu mibereho y'abakurambere bacu mbere y'uko icyuma kizaho.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In ancient Rwanda, people used stones to make various tools such as hammers and instruments for grinding or shaping other materials. These tools were very essential in daily life and for the survival of our ancestors before the introduction of iron.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_994d76c1_q",
+   "label_rw": "Ubunzi bw'Ibirago n'Uruhero mu Rwanda",
+   "label_en": "Traditional Rwandan Weaving of Mats and Screens",
+   "patterns_en": [
+    "What materials are used to weave mats and screens?",
+    "What is the importance of mat weaving in Rwanda?",
+    "Is this traditional craft still practiced in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni iki gikoreshwa mu kuboha ibirago n'uruhero?",
+    "Ese ubunzi bw'ibirago bufite akahe kamaro mu Rwanda?",
+    "Ubu buhanzi bw'umuco buracyakoreshwa mu Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubukozi bw'ibirago n'uruhero ni umuco nyarwanda w'igihe kirekire. Abanyarwanda bakoresha ibyatsi n'imigano batondeka neza kugira ngo bakore ibikoresho byo mu nzu. Ibi bikoresho bifite akamaro kanini mu buzima bwa buri munsi no mu mico nyarwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional weaving of mats and screens is a long-standing Rwandan cultural practice. Rwandans use grass and plant fibers carefully arranged to make household items. These objects play an important role in daily life and Rwandan culture.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
   }
  ],
  "knowledge": [
@@ -25441,6 +25488,46 @@
     "uburyo",
     "gahunda",
     "formule"
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_0b12a302",
+   "category": "culture",
+   "title_rw": "Ubugeni bwo Kubaza Amabuye mu Rwanda",
+   "title_en": "Traditional Rwandan Stone Tool Making",
+   "summary_rw": "Mu Rwanda rwo hambere, abantu bakoreshaga amabuye kugira ngo bakore ibikoresho bitandukanye nk'imyando n'ibyuma byo gusenya cyangwa gutunganya ibindi bintu. Ibi bikoresho byari ingenzi cyane mu buzima bwa buri munsi no mu mibereho y'abakurambere bacu mbere y'uko icyuma kizaho.",
+   "summary_en": "In ancient Rwanda, people used stones to make various tools such as hammers and instruments for grinding or shaping other materials. These tools were very essential in daily life and for the survival of our ancestors before the introduction of iron.",
+   "keywords": [
+    "amabuye",
+    "ibikoresho",
+    "umuco",
+    "u rwanda",
+    "amateka",
+    "stones",
+    "tools",
+    "culture"
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_994d76c1",
+   "category": "culture",
+   "title_rw": "Ubunzi bw'Ibirago n'Uruhero mu Rwanda",
+   "title_en": "Traditional Rwandan Weaving of Mats and Screens",
+   "summary_rw": "Ubukozi bw'ibirago n'uruhero ni umuco nyarwanda w'igihe kirekire. Abanyarwanda bakoresha ibyatsi n'imigano batondeka neza kugira ngo bakore ibikoresho byo mu nzu. Ibi bikoresho bifite akamaro kanini mu buzima bwa buri munsi no mu mico nyarwanda.",
+   "summary_en": "Traditional weaving of mats and screens is a long-standing Rwandan cultural practice. Rwandans use grass and plant fibers carefully arranged to make household items. These objects play an important role in daily life and Rwandan culture.",
+   "keywords": [
+    "ibirago",
+    "uruhero",
+    "ubunzi",
+    "umuco",
+    "mats",
+    "screens",
+    "weaving",
+    "rwanda"
    ],
    "auto": true,
    "taught": "2026-12-24"
