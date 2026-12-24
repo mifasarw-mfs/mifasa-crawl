@@ -13820,6 +13820,78 @@
    ],
    "auto": true,
    "taught": "2026-12-23"
+  },
+  {
+   "id": "ai16_405293de_q",
+   "label_rw": "Uburyo bwo gutera umupira muri Cricket",
+   "label_en": "Cricket bowling techniques and strategies",
+   "patterns_en": [
+    "What are the main bowling techniques used in cricket?",
+    "What is the primary goal of a bowler in cricket?",
+    "What factors are considered when developing bowling strategies?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bukoreshwa mu gutera umupira muri Cricket?",
+    "Intego nyamukuru y'uteracyumupira muri Cricket ni iyihe?",
+    "Ni iki gishingirwaho mu gushyiraho ingamba zo gutera umupira?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Muri Cricket, abateracyumupira bakoresha uburyo butandukanye nko gutera umupira wihuta cyangwa uca mu ruhande. Intego nyamukuru ni ugutsinda abakiriye umupira no kubuza ikipe ihanganye kubona amanota menshi. Abatoza n'abakinnyi bahuza ingamba zishingiye ku gihe n'imiterere y'ikibuga kugira ngo batsinde.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In cricket, bowlers use various techniques such as fast bowling or spin bowling. The main goal is to dismiss batters and restrict the opposing team from scoring many runs. Coaches and players combine strategies based on the match situation and pitch conditions to win.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_06292acf_q",
+   "label_rw": "Amategeko y'umukino wa Hockey yo ku buraza n'ibikoresho",
+   "label_en": "Ice hockey rules and equipment",
+   "patterns_en": [
+    "How many players are on an ice hockey team?",
+    "What is the puck in ice hockey?",
+    "What equipment do ice hockey players wear?"
+   ],
+   "patterns_rw": [
+    "Ni bangahe bakina mu ikipe ya hockey yo ku buraza?",
+    "Agapira k'umukino wa hockey kitwa iki?",
+    "Ni ibikoresho ki abakinnyi ba hockey bambara?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Umukino wa hockey yo ku buraza ukinirwa ku rubura n'amakipe abiri afite abakinnyi batandatu buri imwe. Abakinnyi bambara ibikoresho birinda impagarike birimo ingofero n'ibyo kurinda amaguru. Intego y'umukino ni ukwinjiza agapira gato kitwa puck mu izamu ry'ikipe ihanganye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Ice hockey is played on a rink by two teams with six players each. Players wear protective gear including helmets and pads. The objective of the game is to shoot a small hard disc called a puck into the opponent's net.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_1fadacf3_q",
+   "label_rw": "Inkomoko y'ubumenyi bwo gutwara amato y'icyapa n'ubwoko bw'a",
+   "label_en": "Sailing Fundamentals and Boat Types",
+   "patterns_en": [
+    "What is sailing?",
+    "How do sailors change direction?",
+    "What are the main types of sailboats?"
+   ],
+   "patterns_rw": [
+    "Gutwara ubwato bw'icyapa ni iki?",
+    "Abatwara amato bahindura bate icyerekezo?",
+    "Ni uwuhe bwoko bw'amato bw'ingenzi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gutwara ubwato bw'icyapa ni uburyo bwo kwimiza ubwato mu mazi hakoreshejwe imbaraga z'umuyaga ku byapa. Amayeri y'ibanze arimo guhindura icyerekezo hakoreshejwe umuyaga. Ubwoko bw'amato buzwi burimo amato matoya afunguye n'amato manini afite ibiremereye hasi kugira ngo adatemba. Abatwara amato bakoresha imigozi n'ibyapa kugira ngo bakoreshe umuyaga neza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Sailing is the art of moving a boat across water using wind power acting on sails. Basic maneuvers include tacking and jibbing to change direction. Common boat types include dinghies, which are small and open, and keelboats, which have heavy weighted keels for stability. Sailors use ropes called lines and control the sails to harness the wind effectively.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
   }
  ],
  "knowledge": [
@@ -25226,6 +25298,66 @@
    ],
    "auto": true,
    "taught": "2026-12-23"
+  },
+  {
+   "id": "ai16_405293de",
+   "category": "sports",
+   "title_rw": "Uburyo bwo gutera umupira muri Cricket",
+   "title_en": "Cricket bowling techniques and strategies",
+   "summary_rw": "Muri Cricket, abateracyumupira bakoresha uburyo butandukanye nko gutera umupira wihuta cyangwa uca mu ruhande. Intego nyamukuru ni ugutsinda abakiriye umupira no kubuza ikipe ihanganye kubona amanota menshi. Abatoza n'abakinnyi bahuza ingamba zishingiye ku gihe n'imiterere y'ikibuga kugira ngo batsinde.",
+   "summary_en": "In cricket, bowlers use various techniques such as fast bowling or spin bowling. The main goal is to dismiss batters and restrict the opposing team from scoring many runs. Coaches and players combine strategies based on the match situation and pitch conditions to win.",
+   "keywords": [
+    "cricket",
+    "gutera umupira",
+    "bowling",
+    "uburyo",
+    "techniques",
+    "ingamba",
+    "strategies",
+    "siporo"
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_06292acf",
+   "category": "sports",
+   "title_rw": "Amategeko y'umukino wa Hockey yo ku buraza n'ibikoresho",
+   "title_en": "Ice hockey rules and equipment",
+   "summary_rw": "Umukino wa hockey yo ku buraza ukinirwa ku rubura n'amakipe abiri afite abakinnyi batandatu buri imwe. Abakinnyi bambara ibikoresho birinda impagarike birimo ingofero n'ibyo kurinda amaguru. Intego y'umukino ni ukwinjiza agapira gato kitwa puck mu izamu ry'ikipe ihanganye.",
+   "summary_en": "Ice hockey is played on a rink by two teams with six players each. Players wear protective gear including helmets and pads. The objective of the game is to shoot a small hard disc called a puck into the opponent's net.",
+   "keywords": [
+    "hockey",
+    "uburaza",
+    "ice",
+    "puck",
+    "amategeko",
+    "rules",
+    "ibikoresho",
+    "equipment"
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_1fadacf3",
+   "category": "sports",
+   "title_rw": "Inkomoko y'ubumenyi bwo gutwara amato y'icyapa n'ubwoko bw'amato",
+   "title_en": "Sailing Fundamentals and Boat Types",
+   "summary_rw": "Gutwara ubwato bw'icyapa ni uburyo bwo kwimiza ubwato mu mazi hakoreshejwe imbaraga z'umuyaga ku byapa. Amayeri y'ibanze arimo guhindura icyerekezo hakoreshejwe umuyaga. Ubwoko bw'amato buzwi burimo amato matoya afunguye n'amato manini afite ibiremereye hasi kugira ngo adatemba. Abatwara amato bakoresha imigozi n'ibyapa kugira ngo bakoreshe umuyaga neza.",
+   "summary_en": "Sailing is the art of moving a boat across water using wind power acting on sails. Basic maneuvers include tacking and jibbing to change direction. Common boat types include dinghies, which are small and open, and keelboats, which have heavy weighted keels for stability. Sailors use ropes called lines and control the sails to harness the wind effectively.",
+   "keywords": [
+    "sailing",
+    "boat",
+    "wind",
+    "dinghy",
+    "keelboat",
+    "ubwato",
+    "umuyaga",
+    "icyapa"
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
   }
  ]
 }
