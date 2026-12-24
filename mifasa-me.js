@@ -7,20 +7,28 @@
     ready = ready || new Promise(function (ok, no) {
       var s = document.createElement("script"); s.src = CDN + "dist/face-api.js";
       s.onload = async function () {
+        var step = "engine";
         try {
+          try { await window.faceapi.tf.setBackend("webgl"); await window.faceapi.tf.ready(); }
+          catch (e) { await window.faceapi.tf.setBackend("cpu"); await window.faceapi.tf.ready(); }
+          step = "models";
           var n = window.faceapi.nets;
           await Promise.all([n.ssdMobilenetv1, n.faceLandmark68Net, n.faceRecognitionNet].map(function (x) { return x.loadFromUri(CDN + "model"); }));
           ok(window.faceapi);
-        } catch (e) { no(e); }
+        } catch (e) { no(new Error(step + ": " + (e && e.message || e))); }
       };
-      s.onerror = no; document.head.appendChild(s);
+      s.onerror = function () { no(new Error("library did not load: " + s.src)); }; document.head.appendChild(s);
     }).catch(function (e) { ready = null; throw e; });
     return ready;
   }
   async function faces(src) {
     var api = await lib(), im = new Image();
     await new Promise(function (ok, no) { im.onload = ok; im.onerror = no; im.src = src; });
-    return api.detectAllFaces(im).withFaceLandmarks().withFaceDescriptors();
+    /* Phone memory is small: look at a copy no larger than 640 px. */
+    var k = Math.min(1, 640 / Math.max(im.width, im.height)), c = document.createElement("canvas");
+    c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+    c.getContext("2d").drawImage(im, 0, 0, c.width, c.height);
+    return api.detectAllFaces(c).withFaceLandmarks().withFaceDescriptors();
   }
   /* img = {mime, data}. Returns the note for the AI, or "" (no match, or anything failed). */
   async function note(img) {

@@ -8,19 +8,19 @@
 <label><input type="checkbox" id="ok"> Iyi ni isura yanjye. / This is my own face.</label>
 <input type="file" id="files" accept="image/*" multiple>
 <p id="out" role="status"></p>
-<script src="/mifasa-me.js?v=1"></script>
+<script src="/mifasa-me.js?v=2"></script>
 <script>
 document.getElementById("files").onchange = async function () {
-  var out = document.getElementById("out"), list = [];
+  var out = document.getElementById("out"), list = [], errors = [];
   if (!document.getElementById("ok").checked) { out.textContent = "Banza wemeze ko ari isura yawe."; this.value = ""; return; }
   for (var f of Array.from(this.files).slice(0, 5)) {
     out.textContent = "… " + f.name;
     try {
       var url = URL.createObjectURL(f), found = await MifasaMe.faces(url); URL.revokeObjectURL(url);
       if (found.length === 1) list.push(Array.from(found[0].descriptor));
-    } catch (e) { out.textContent = "Byanze: reba internet."; return; }
+    } catch (e) { errors.push(f.name + " - " + (e && e.message || "photo did not open")); }
   }
-  if (!list.length) { out.textContent = "Nta foto irimo isura imwe yabonetse."; return; }
+  if (!list.length) { out.textContent = errors.length ? "Error: " + errors.join(" | ") : "Nta foto irimo isura imwe yabonetse."; return; }
   var a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([JSON.stringify({ name: "Mizero Mifasa Fabrice Samuel", faces: list })], { type: "application/json" }));
   a.download = "me-face.json"; a.textContent = "⬇ me-face.json (" + list.length + ")";
