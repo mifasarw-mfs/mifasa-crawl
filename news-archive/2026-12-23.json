@@ -1,6 +1,6 @@
 {
  "day": "2026-12-23",
- "count": 88,
+ "count": 89,
  "articles": [
   {
    "id": "crawl_1fxmh7i",
@@ -609,6 +609,26 @@
    "title_en": "Promes drug smuggling sentence extended",
    "summary_en": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
    "share_id": "MN202612_11mtu2olrha"
+  },
+  {
+   "id": "crawl_1862d9r",
+   "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+   "summary": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
+   "link": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T15:16:52.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b15/live/16323850-fee2-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b15/live/16323850-fee2-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+   "summary_en": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
+   "share_id": "MN202612_1862d9ruydp"
   },
   {
    "id": "crawl_176qmv",
@@ -1792,5 +1812,5 @@
    "share_id": "MN202612_1g0iyawburq"
   }
  ],
- "updated": "2026-12-24T01:42:04.918Z"
+ "updated": "2026-12-24T07:56:20.668Z"
 }
