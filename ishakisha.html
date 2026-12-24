@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ishakisha | MIFASARW</title>
+<meta name="description" content="Shakisha kuri MIFASARW">
+<link rel="canonical" href="https://mifasarw.neocities.org/ishakisha.html">
+<style>
+*{box-sizing:border-box}body{margin:0;padding:16px;min-height:100vh;font-family:system-ui,sans-serif;line-height:1.6;background:linear-gradient(135deg,#006400,#1e3a8a,#e63946)}
+.box{max-width:640px;margin:auto;background:#fff;color:#1c1d21;border-radius:16px;padding:20px;overflow-wrap:anywhere}
+h1{text-align:center;color:#e63946;font-size:22px;margin:0 0 14px}
+input,button{width:100%;font:inherit;padding:13px 16px;border-radius:12px}input{border:3px solid #e63946}
+button{margin-top:10px;border:0;background:#e63946;color:#fff;font-weight:700}
+.ai{background:#f4f4f7;border-radius:12px;padding:12px;margin-top:14px;white-space:pre-wrap}
+article{margin-top:18px}a{color:#1a4fd6}small{color:#666}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>🔍 MIFASA Search</h1>
+  <form action="ishakisha.html">
+    <input name="q" type="search" placeholder="Shakisha cyangwa ubaze…" maxlength="300" required>
+    <button>Shakisha None</button>
+  </form>
+  <div id="out" aria-live="polite"></div>
+</div>
+<script>
+(async function () {
+  var q = (new URLSearchParams(location.search).get("q") || "").trim(), out = document.getElementById("out");
+  if (!q) return;
+  document.querySelector("input").value = q;
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+  function link(title, url) { var a = el("a", title); a.href = url; a.rel = "noreferrer"; return a; }
+  function item(x) { if (!/^(https?:\/\/|\/)/.test(x.url)) return; var d = el("article"); d.append(link(x.title, x.url), el("div", x.snippet)); out.append(d); }
+  async function wiki(lang) {
+    var r = await fetch("https://" + lang + ".wikipedia.org/w/api.php?action=query&list=search&format=json&origin=*&srlimit=8&srsearch=" + encodeURIComponent(q));
+    return ((await r.json()).query.search || []).map(function (s) {
+      return { title: s.title, url: "https://" + lang + ".wikipedia.org/wiki/" + encodeURIComponent(s.title.replace(/ /g, "_")), snippet: new DOMParser().parseFromString(s.snippet, "text/html").body.textContent };
+    });
+  }
+  out.textContent = "Ndimo gushaka…";
+  var data = null, why = "";
+  try {
+    var r = await fetch("https://mifasa-llm.mifasarw.workers.dev", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ q: q, mode: "search", lang: "rw" }), signal: AbortSignal.timeout(30000) });
+    if (r.ok) data = await r.json(); else why = "AI: HTTP " + r.status;
+  } catch (e) { why = "AI: " + e.message; }
+  var results = (data && data.results) || [];
+  if (!results.length) {
+    try { results = (await wiki("rw")).concat(await wiki("en")).slice(0, 8); } catch (e) { why += " · Wikipedia: " + e.message; }
+  }
+  out.textContent = "";
+  var news = el("p"); news.append(link("📰 Shakisha mu nkuru za MIFASARW", "/search?q=" + encodeURIComponent(q) + "&page=1&sort=latest")); out.append(news);
+  if (data && data.text) out.append(el("div", "✨ MIFASA AI\n" + data.text, "ai"));
+  results.forEach(item);
+  if (!results.length) out.append(el("p", "Nta gisubizo cyabonetse. / No results."));
+  if (why) out.append(el("small", why));
+})();
+</script>
+</body>
+</html>
