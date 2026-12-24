@@ -1,4 +1,3 @@
-
 name: mifasa-android
 
 on:
@@ -323,7 +322,7 @@ jobs:
               newTab(link != null ? link.toString() : HOME);
             }
 
-            void newTab(String url) {
+            void newTab(String start) {
               if (tabs.size() >= 8) { toast("Funga tab imwe mbere"); return; }
               final WebView w = new WebView(this);
               WebSettings s = w.getSettings();
@@ -349,7 +348,7 @@ jobs:
               });
               w.setDownloadListener((url, agent, disposition, mime, size) -> { if (url.startsWith("blob:")) blob(w, url); else download(url, agent, disposition, mime); });
               w.getSettings().setBlockNetworkImage(saver);
-              tabs.add(w); select(w); w.loadUrl(url);
+              tabs.add(w); select(w); w.loadUrl(start);
             }
             void select(WebView w) { web = w; holder.removeAllViews(); holder.addView(w); bar.clearFocus(); bar.setText(w.getUrl()); load.setVisibility(View.GONE); }
             void showTabs() {
