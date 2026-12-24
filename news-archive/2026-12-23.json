@@ -1,6 +1,6 @@
 {
  "day": "2026-12-23",
- "count": 89,
+ "count": 92,
  "articles": [
   {
    "id": "crawl_1fxmh7i",
@@ -101,6 +101,26 @@
    "title_en": "I struggle to eat since having cancer - Christmas is daunting",
    "summary_en": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
    "share_id": "MN202612_1wvdw7r6sol"
+  },
+  {
+   "id": "crawl_1fxgwtz",
+   "title": "The complicated politics of Clint Eastwood",
+   "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+   "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T22:56:45.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fca6/live/5386cc90-ff6c-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fca6/live/5386cc90-ff6c-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "The complicated politics of Clint Eastwood",
+   "summary_en": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+   "share_id": "MN202612_1fxgwtz9hxx"
   },
   {
    "id": "crawl_167r23z",
@@ -1104,6 +1124,26 @@
    "share_id": "MN202612_12mmbr1f87v"
   },
   {
+   "id": "crawl_1p0dh8k",
+   "title": "Jansen returns to Gloucestershire for 2027",
+   "summary": "South Africa fast bowler Duan Jansen will return to Gloucestershire for 2027 in a new multi-format deal.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cxm224qevg5mo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxm224qevg5mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T10:34:01.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f74/live/86991eb0-feba-11f1-b629-6b90790b66f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f74/live/86991eb0-feba-11f1-b629-6b90790b66f4.jpg",
+   "title_en": "Jansen returns to Gloucestershire for 2027",
+   "summary_en": "South Africa fast bowler Duan Jansen will return to Gloucestershire for 2027 in a new multi-format deal.",
+   "share_id": "MN202612_1p0dh8k0q76"
+  },
+  {
    "id": "crawl_2og16o",
    "title": "Kenya Declares It’s Ebola Free",
    "summary": "The government of Kenya has said that the East African state is now Ebola Free, Taarifa Investigative Desk reliably reports. “Kenya is officially free of the Ebola Bundibugyo virus following the successful completion of the mandatory 42-day countdown, which began on 12th November 2026, without any new confirmed cases,” Said the country’s Ministry of Heath. […] The post Kenya Declares It’s Ebola…",
@@ -1810,7 +1850,27 @@
    "title_en": "Why TV prices are beating inflation",
    "summary_en": "When most things are getting more expensive, televisions have become better value. Why is that?",
    "share_id": "MN202612_1g0iyawburq"
+  },
+  {
+   "id": "crawl_qmou0y",
+   "title": "O Come All Ye Faithfuls: How to play The Traitors this Christmas",
+   "summary": "It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.",
+   "link": "https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T00:00:00.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/345a/live/ff5bd360-ff5f-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/345a/live/ff5bd360-ff5f-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "O Come All Ye Faithfuls: How to play The Traitors this Christmas",
+   "summary_en": "It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.",
+   "share_id": "MN202612_qmou0y9jds"
   }
  ],
- "updated": "2026-12-24T07:56:20.668Z"
+ "updated": "2026-12-24T15:10:51.675Z"
 }

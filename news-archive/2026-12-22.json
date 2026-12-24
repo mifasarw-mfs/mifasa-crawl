@@ -1,6 +1,6 @@
 {
  "day": "2026-12-22",
- "count": 90,
+ "count": 91,
  "articles": [
   {
    "id": "crawl_5nq910",
@@ -383,6 +383,27 @@
    "title_rw": "Stade Huye igiye kongera gukinirwaho amarushanwa nyuma y'umwaka urenga ivugururwa",
    "summary_rw": "Stade Mpuzamahanga ya Huye igiye kongera kwakira umukino w’irushanwa iryo ariryo ryose bwa mbere kuva muri Gicurasi 2025. Iyi stade yari imaze umwaka n’amezi atandatu iri kuvugururwa aho cyane (…)",
    "share_id": "MN202612_1294r0d2zq3"
+  },
+  {
+   "id": "crawl_1ujn3c2",
+   "title": "Gukemura inzitizi zikigaragara mu burezi bw'abana bafite ubumuga bigiye kongerwamo imbaraga",
+   "summary": "Guteza imbere uburezi budaheza bisaba ibirenze kwakira abana bafite ubumuga mu mashuri, kuko hakenewe no kuborohereza kubona ibikoresho by’ikoranabuhanga bibafasha kwiga, kubateganyiriza uburyo (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/gukemura-inzitizi-zikigaragara-mu-burezi-bw-abana-bafite-ubumuga-bigiye-kongerwamo-imbaraga",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/gukemura-inzitizi-zikigaragara-mu-burezi-bw-abana-bafite-ubumuga-bigiye-kongerwamo-imbaraga",
+   "date": "2026-12-22T17:57:00.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/kura_nawe_4_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/kura_nawe_4_.jpg",
+   "title_rw": "Gukemura inzitizi zikigaragara mu burezi bw'abana bafite ubumuga bigiye kongerwamo imbaraga",
+   "summary_rw": "Guteza imbere uburezi budaheza bisaba ibirenze kwakira abana bafite ubumuga mu mashuri, kuko hakenewe no kuborohereza kubona ibikoresho by’ikoranabuhanga bibafasha kwiga, kubateganyiriza uburyo (…)",
+   "share_id": "MN202612_1ujn3c2r3b4"
   },
   {
    "id": "crawl_vwe7pu",
@@ -1818,5 +1839,5 @@
    "share_id": "MN202612_1qt0ixstfem"
   }
  ],
- "updated": "2026-12-23T09:08:26.277Z"
+ "updated": "2026-12-24T15:10:51.677Z"
 }

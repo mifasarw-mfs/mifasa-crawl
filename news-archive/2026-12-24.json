@@ -1,7 +1,837 @@
 {
  "day": "2026-12-24",
- "count": 15,
+ "count": 57,
  "articles": [
+  {
+   "id": "crawl_1wyhpb6",
+   "title": "Ghana's police deploy drones to tackle festive-season pickpockets",
+   "summary": "The initiative is being tested to cut down on petty crime that often increases during the Christmas period.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T14:44:39.000Z",
+   "source": "BBC Africa",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "BBC Africa",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/441f/live/194408f0-ffa2-11f1-ac92-95e673322aa2.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/441f/live/194408f0-ffa2-11f1-ac92-95e673322aa2.png",
+   "title_en": "Ghana's police deploy drones to tackle festive-season pickpockets",
+   "summary_en": "The initiative is being tested to cut down on petty crime that often increases during the Christmas period.",
+   "share_id": "MN202612_1wyhpb6als0"
+  },
+  {
+   "id": "crawl_el5ch5",
+   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+   "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+   "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T14:22:48.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+   "title_en": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+   "summary_en": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+   "share_id": "MN202612_el5ch5y8xz"
+  },
+  {
+   "id": "crawl_1monjlw",
+   "title": "#9 IZARANZE 2026: Trump yatangaje ko 'bafashe' Perezida Nicolàs Maduro mu bitero bikaze Amerika yagabye kuri Venezuela",
+   "summary": "Abategetsi muri Amerika batangaje ko ibitero byabaye byari bigamije kurengera itsinda ry'abakomando ba Delta Force bari muri 'operation' yo gushimuta Perezida Maduro.",
+   "link": "https://www.bbc.com/gahuza/articles/c8j3y012greo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c8j3y012greo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T14:13:14.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/317f/live/4b0ba0b0-e8a0-11f0-aae2-2191c0e48a3b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/317f/live/4b0ba0b0-e8a0-11f0-aae2-2191c0e48a3b.jpg",
+   "title_rw": "#9 IZARANZE 2026: Trump yatangaje ko 'bafashe' Perezida Nicolàs Maduro mu bitero bikaze Amerika yagabye kuri Venezuela",
+   "summary_rw": "Abategetsi muri Amerika batangaje ko ibitero byabaye byari bigamije kurengera itsinda ry'abakomando ba Delta Force bari muri 'operation' yo gushimuta Perezida Maduro.",
+   "share_id": "MN202612_1monjlwfnvm"
+  },
+  {
+   "id": "crawl_1ecpkao",
+   "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+   "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T13:56:24.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png",
+   "title_en": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+   "summary_en": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+   "share_id": "MN202612_1ecpkaohhpa"
+  },
+  {
+   "id": "crawl_1hcmux5",
+   "title": "Southampton have done enough talking - Scienza",
+   "summary": "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T13:49:45.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3b0/live/b80abf60-ff98-11f1-9dfe-497ae87e6995.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3b0/live/b80abf60-ff98-11f1-9dfe-497ae87e6995.jpg",
+   "title_en": "Southampton have done enough talking - Scienza",
+   "summary_en": "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
+   "share_id": "MN202612_1hcmux5esbr"
+  },
+  {
+   "id": "crawl_knlih",
+   "title": "Giant airship company goes into administration",
+   "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T13:34:28.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "Giant airship company goes into administration",
+   "summary_en": "The company says it has been unable to secure the necessary funding to take it into production.",
+   "share_id": "MN202612_knlihkjyf"
+  },
+  {
+   "id": "crawl_2b07dx",
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T13:27:00.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "summary_en": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+   "share_id": "MN202612_2b07dxx5tv"
+  },
+  {
+   "id": "crawl_8pd0gj",
+   "title": "Tribe doubtful for South Africa Test after missing training",
+   "summary": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T13:26:21.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f4f/live/56d68fd0-ff98-11f1-9dfe-497ae87e6995.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f4f/live/56d68fd0-ff98-11f1-9dfe-497ae87e6995.jpg",
+   "title_en": "Tribe doubtful for South Africa Test after missing training",
+   "summary_en": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
+   "share_id": "MN202612_8pd0gj4be9"
+  },
+  {
+   "id": "crawl_1ancsv2",
+   "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+   "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+   "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T13:22:27.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a98f/live/d6c8b400-ff9a-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a98f/live/d6c8b400-ff9a-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+   "summary_en": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+   "share_id": "MN202612_1ancsv25dz0"
+  },
+  {
+   "id": "crawl_1q0nf83",
+   "title": "Rwanda – Egypt Conclude Joint Military Committee Talks",
+   "summary": "Rwanda and Egyptian armies have concluded discussions during the 4th meeting of the Rwanda – Egypt Joint Military Committee. The meeting was convened in the Capital Cairo on 23 December 2026. “Closing Session was co-chaired by Maj Gen Dr Ephrem RURANGWA, Military Health Service Chief of Staff and Maj Gen Ahmed Mohamed Omar, Director of […] The post Rwanda – Egypt Conclude Joint Military Committee…",
+   "link": "https://taarifa.rw/2026/12/24/rwanda-egypt-conclude-joint-military-committee-talks/",
+   "url": "https://taarifa.rw/2026/12/24/rwanda-egypt-conclude-joint-military-committee-talks/",
+   "date": "2026-12-24T13:14:54.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Uncategorized"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261224-151330.jpg?fit=679%2C403&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261224-151330.jpg?fit=679%2C403&ssl=1",
+   "title_en": "Rwanda – Egypt Conclude Joint Military Committee Talks",
+   "summary_en": "Rwanda and Egyptian armies have concluded discussions during the 4th meeting of the Rwanda – Egypt Joint Military Committee. The meeting was convened in the Capital Cairo on 23 December 2026. “Closing Session was co-chaired by Maj Gen Dr Ephrem RURANGWA, Military Health Service Chief of Staff and Maj Gen Ahmed Mohamed Omar, Director of […] The post Rwanda – Egypt Conclude Joint Military Committee…",
+   "share_id": "MN202612_1q0nf83jgvl"
+  },
+  {
+   "id": "crawl_c39wqg",
+   "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
+   "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T13:10:57.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+   "title_en": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
+   "summary_en": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+   "share_id": "MN202612_c39wqg5w46"
+  },
+  {
+   "id": "crawl_1bgkvqh",
+   "title": "Cholera, Hunger Strangling Bujumbura Population",
+   "summary": "Burundi citizens living within Bujumbura’s urban and rural communities are silently succumbing to hunger and the escalating cholera breakout. Government has been reluctant on intervening proportionally leaving poorly funded health centres struggling to fix the cholera outbreak. A local sources that spoke to independent media said several dozen cases of cholera have been reported in […] The post…",
+   "link": "https://taarifa.rw/2026/12/24/cholera-hunger-strangling-bujumbura-population/",
+   "url": "https://taarifa.rw/2026/12/24/cholera-hunger-strangling-bujumbura-population/",
+   "date": "2026-12-24T13:01:33.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Health"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261224-150053.jpg?fit=635%2C354&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261224-150053.jpg?fit=635%2C354&ssl=1",
+   "title_en": "Cholera, Hunger Strangling Bujumbura Population",
+   "summary_en": "Burundi citizens living within Bujumbura’s urban and rural communities are silently succumbing to hunger and the escalating cholera breakout. Government has been reluctant on intervening proportionally leaving poorly funded health centres struggling to fix the cholera outbreak. A local sources that spoke to independent media said several dozen cases of cholera have been reported in […] The post…",
+   "share_id": "MN202612_1bgkvqhdguf"
+  },
+  {
+   "id": "crawl_is55a6",
+   "title": "Farewell Thee Matinyarare",
+   "summary": "The South African Police Service on Tuesday confirmed the death of Benson Rutendo Matinyarare and another person who was travelling with him after they were shot by an unidentified assailant… The post Farewell Thee Matinyarare appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/farewell-thee-matinyarare/",
+   "url": "https://www.ktpress.rw/2026/12/farewell-thee-matinyarare/",
+   "date": "2026-12-24T13:00:14.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Voices"
+   ],
+   "title_en": "Farewell Thee Matinyarare",
+   "summary_en": "The South African Police Service on Tuesday confirmed the death of Benson Rutendo Matinyarare and another person who was travelling with him after they were shot by an unidentified assailant… The post Farewell Thee Matinyarare appeared first on KT PRESS .",
+   "share_id": "MN202612_is55a6usbg"
+  },
+  {
+   "id": "crawl_19t1ew5",
+   "title": "Barry to remain with England as Ipswich move off",
+   "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:59:24.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg",
+   "title_en": "Barry to remain with England as Ipswich move off",
+   "summary_en": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+   "share_id": "MN202612_19t1ew5tcar"
+  },
+  {
+   "id": "crawl_unnsz9",
+   "title": "Kinshasa Submerged After Torrential Downpour",
+   "summary": "Following heavy rains throughout Wednesday and Thursday, the DRC capital Kinshasa has been left submerged. Deaths have also been confirmed. Kinshasa “will not disappear,’ said Daniel Bumba the area Governor while appearing before a Provincial parliament. Bumba however, acknowledge that the city had been neglected and that the indicators were “in the red.” “it’s a […] The post Kinshasa Submerged…",
+   "link": "https://taarifa.rw/2026/12/24/kinshasa-submerged-after-torrential-downpour/",
+   "url": "https://taarifa.rw/2026/12/24/kinshasa-submerged-after-torrential-downpour/",
+   "date": "2026-12-24T12:45:58.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "DRC Special Edition"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261224-144511.jpg?fit=669%2C465&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261224-144511.jpg?fit=669%2C465&ssl=1",
+   "title_en": "Kinshasa Submerged After Torrential Downpour",
+   "summary_en": "Following heavy rains throughout Wednesday and Thursday, the DRC capital Kinshasa has been left submerged. Deaths have also been confirmed. Kinshasa “will not disappear,’ said Daniel Bumba the area Governor while appearing before a Provincial parliament. Bumba however, acknowledge that the city had been neglected and that the indicators were “in the red.” “it’s a […] The post Kinshasa Submerged…",
+   "share_id": "MN202612_unnsz9hpzn"
+  },
+  {
+   "id": "crawl_1hjvv3j",
+   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+   "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+   "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:35:23.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
+   "title_en": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+   "summary_en": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+   "share_id": "MN202612_1hjvv3jorkd"
+  },
+  {
+   "id": "crawl_1gkm78j",
+   "title": "Kenya Surgeons Successfully Remove 2Kg Tumor From Young Man",
+   "summary": "Kenya Surgeons have reported that they have succeeded in removing a 2.1kg tumor from a 20-year old man, giving him another chance to live. Doctors at Kenyatta National Hospital (KNH) performed the surgical operation which lasted for 11 hours. Timothy Masika Nyongesa before the surgery had been struggling to breathe, eat and speak because of […] The post Kenya Surgeons Successfully Remove 2Kg…",
+   "link": "https://taarifa.rw/2026/12/24/kenya-surgeons-successfully-remove-2kg-tumor-from-young-man/",
+   "url": "https://taarifa.rw/2026/12/24/kenya-surgeons-successfully-remove-2kg-tumor-from-young-man/",
+   "date": "2026-12-24T12:33:09.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Health"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/images-3.jpeg?fit=634%2C484&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/images-3.jpeg?fit=634%2C484&ssl=1",
+   "title_en": "Kenya Surgeons Successfully Remove 2Kg Tumor From Young Man",
+   "summary_en": "Kenya Surgeons have reported that they have succeeded in removing a 2.1kg tumor from a 20-year old man, giving him another chance to live. Doctors at Kenyatta National Hospital (KNH) performed the surgical operation which lasted for 11 hours. Timothy Masika Nyongesa before the surgery had been struggling to breathe, eat and speak because of […] The post Kenya Surgeons Successfully Remove 2Kg…",
+   "share_id": "MN202612_1gkm78j07gh"
+  },
+  {
+   "id": "crawl_x641iz",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:32:00.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+   "title_en": "Sale of Meta smart glasses banned in Netherlands",
+   "summary_en": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "share_id": "MN202612_x641izwxzt"
+  },
+  {
+   "id": "crawl_bhec5q",
+   "title": "Rwanda, Egypt Agree on Military Projects After Fourth Joint Defence Meeting",
+   "summary": "CAIRO – Rwanda and Egypt have agreed on a series of joint military projects, advancing a defence partnership that has gained momentum through reciprocal visits by senior military officials. The… The post Rwanda, Egypt Agree on Military Projects After Fourth Joint Defence Meeting appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/rwanda-egypt-agree-on-military-projects-after-fourth-joint-defence-meeting/",
+   "url": "https://www.ktpress.rw/2026/12/rwanda-egypt-agree-on-military-projects-after-fourth-joint-defence-meeting/",
+   "date": "2026-12-24T12:23:33.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "International",
+    "latestnews"
+   ],
+   "title_en": "Rwanda, Egypt Agree on Military Projects After Fourth Joint Defence Meeting",
+   "summary_en": "CAIRO – Rwanda and Egypt have agreed on a series of joint military projects, advancing a defence partnership that has gained momentum through reciprocal visits by senior military officials. The… The post Rwanda, Egypt Agree on Military Projects After Fourth Joint Defence Meeting appeared first on KT PRESS .",
+   "share_id": "MN202612_bhec5qksdo"
+  },
+  {
+   "id": "crawl_1egizd2",
+   "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+   "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+   "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:22:55.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
+   "title_en": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+   "summary_en": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+   "share_id": "MN202612_1egizd2bkh0"
+  },
+  {
+   "id": "crawl_1xn874g",
+   "title": "Quiz: Can you guess our EFL festive footballers XI?",
+   "summary": "Can you guess our EFL Festive Footballer XI?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:12:02.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg",
+   "title_en": "Quiz: Can you guess our EFL festive footballers XI?",
+   "summary_en": "Can you guess our EFL Festive Footballer XI?",
+   "share_id": "MN202612_1xn874g04j2"
+  },
+  {
+   "id": "crawl_s61b0r",
+   "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+   "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+   "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:08:05.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8a4/live/e4b13260-ff84-11f1-9fa0-6d7365de9e4a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8a4/live/e4b13260-ff84-11f1-9fa0-6d7365de9e4a.jpg",
+   "title_en": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+   "summary_en": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+   "share_id": "MN202612_s61b0ru7hl"
+  },
+  {
+   "id": "crawl_1s0e6ok",
+   "title": "Liverpool favour Fajardo as new technical director",
+   "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:01:03.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+   "title_en": "Liverpool favour Fajardo as new technical director",
+   "summary_en": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+   "share_id": "MN202612_1s0e6ok6436"
+  },
+  {
+   "id": "crawl_19tvdt3",
+   "title": "Norwich appoint Tomasson head coach in Clement's absence",
+   "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T12:00:35.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
+   "title_en": "Norwich appoint Tomasson head coach in Clement's absence",
+   "summary_en": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+   "share_id": "MN202612_19tvdt3nb7p"
+  },
+  {
+   "id": "crawl_1r2muz7",
+   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T11:59:46.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+   "title_en": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "summary_en": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "share_id": "MN202612_1r2muz7frg1"
+  },
+  {
+   "id": "crawl_14yv6xg",
+   "title": "Christmas supermoon shines in festive skies",
+   "summary": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T11:39:33.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7d4/live/f4e78ad0-ff8e-11f1-9dfe-497ae87e6995.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7d4/live/f4e78ad0-ff8e-11f1-9dfe-497ae87e6995.jpg",
+   "title_en": "Christmas supermoon shines in festive skies",
+   "summary_en": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018.",
+   "share_id": "MN202612_14yv6xgo3ea"
+  },
+  {
+   "id": "crawl_1jd2bct",
+   "title": "'I feel like an alien' says Zoella as she returns to YouTube",
+   "summary": "Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will \"have questions\".",
+   "link": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T11:35:53.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa6a/live/d72cb280-ff85-11f1-9fa0-6d7365de9e4a.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa6a/live/d72cb280-ff85-11f1-9fa0-6d7365de9e4a.png",
+   "title_en": "'I feel like an alien' says Zoella as she returns to YouTube",
+   "summary_en": "Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will \"have questions\".",
+   "share_id": "MN202612_1jd2bctv7tn"
+  },
+  {
+   "id": "crawl_1voi997",
+   "title": "Australian mainland set for first white Christmas in 20 years",
+   "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T11:29:05.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png",
+   "title_en": "Australian mainland set for first white Christmas in 20 years",
+   "summary_en": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+   "share_id": "MN202612_1voi997b5q1"
+  },
+  {
+   "id": "crawl_4mlvni",
+   "title": "Asking public to make their own way to hospital 'not something we take lightly'",
+   "summary": "The Northern Ireland Ambulance service said it has been experiencing a \"significant increase in demand\" in recent days.",
+   "link": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T11:22:05.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ea4/live/600d2e20-cf29-11ef-99b1-bd7a3c687a06.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ea4/live/600d2e20-cf29-11ef-99b1-bd7a3c687a06.jpg",
+   "title_en": "Asking public to make their own way to hospital 'not something we take lightly'",
+   "summary_en": "The Northern Ireland Ambulance service said it has been experiencing a \"significant increase in demand\" in recent days.",
+   "share_id": "MN202612_4mlvnies4c"
+  },
+  {
+   "id": "crawl_1w7q8ry",
+   "title": "Biggest supermoon of 2026 lights up night sky",
+   "summary": "December's full moon, the year's biggest and brightest, peaked in the early hours of Christmas Eve.",
+   "link": "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T11:17:16.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c676/live/f5314ec0-ff72-11f1-8061-f1fe7bbd3e63.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c676/live/f5314ec0-ff72-11f1-8061-f1fe7bbd3e63.jpg",
+   "title_en": "Biggest supermoon of 2026 lights up night sky",
+   "summary_en": "December's full moon, the year's biggest and brightest, peaked in the early hours of Christmas Eve.",
+   "share_id": "MN202612_1w7q8ryj58s"
+  },
+  {
+   "id": "crawl_1wni3j5",
+   "title": "Final supermoon of 2026 lights up sky across Scotland",
+   "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
+   "link": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T11:02:29.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3244/live/68fd1b20-ff84-11f1-9fa0-6d7365de9e4a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3244/live/68fd1b20-ff84-11f1-9fa0-6d7365de9e4a.jpg",
+   "title_en": "Final supermoon of 2026 lights up sky across Scotland",
+   "summary_en": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
+   "share_id": "MN202612_1wni3j5azzz"
+  },
+  {
+   "id": "crawl_tx2v0a",
+   "title": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
+   "summary": "Hospital de Faro thanked the singer's family for the \"gesture of recognition and affection\".",
+   "link": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T10:57:27.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/208005b0-ff7a-11f1-8061-f1fe7bbd3e63.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/208005b0-ff7a-11f1-8061-f1fe7bbd3e63.jpg",
+   "title_en": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
+   "summary_en": "Hospital de Faro thanked the singer's family for the \"gesture of recognition and affection\".",
+   "share_id": "MN202612_tx2v0avrh4"
+  },
+  {
+   "id": "crawl_1y0ne8",
+   "title": "Abahanzi 33 b'Abanyarwanda berekanye ibihangano bivuga ku mateka n'inkuru za Afurika",
+   "summary": "Abahanzi 33 b’Abanyarwanda bakora ibijyanye n’ubugeni n’ubuhanzi bugaragara (Visual Arts) berekanye ibihangano byibanda ku nkuru za Afurika, mu imurikabikorwa ryiswe Narratives of African Stories (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/abahanzi-33-b-abanyarwanda-berekanye-ibihangano-bivuga-ku-mateka-n-inkuru-za-afurika",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/abahanzi-33-b-abanyarwanda-berekanye-ibihangano-bivuga-ku-mateka-n-inkuru-za-afurika",
+   "date": "2026-12-24T10:52:41.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-24_at_11.19_14.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-24_at_11.19_14.jpg",
+   "title_rw": "Abahanzi 33 b'Abanyarwanda berekanye ibihangano bivuga ku mateka n'inkuru za Afurika",
+   "summary_rw": "Abahanzi 33 b’Abanyarwanda bakora ibijyanye n’ubugeni n’ubuhanzi bugaragara (Visual Arts) berekanye ibihangano byibanda ku nkuru za Afurika, mu imurikabikorwa ryiswe Narratives of African Stories (…)",
+   "share_id": "MN202612_1y0ne88ff2"
+  },
+  {
+   "id": "crawl_e52ul4",
+   "title": "Depite Alex Bahati wari uhagarariye u Rwanda muri EALA yitabye Imana",
+   "summary": "Inteko Ishinga Amategeko y’u Rwanda yatangaje inkuru y’akababaro y’urupfu rwa Capt. (Rtd) Hon. Alex Bahati, wari Umudepite uhagarariye u Rwanda mu Nteko Ishinga Amategeko y’Umuryango wa Afurika (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/depite-alex-bahati-wari-uhagarariye-u-rwanda-muri-eala-yitabye-imana",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/depite-alex-bahati-wari-uhagarariye-u-rwanda-muri-eala-yitabye-imana",
+   "date": "2026-12-24T10:09:05.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Tarib Abdul"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-24_12_07_46-ky5dddddsd511_640_480shar-50brig-20_jpg_640_480_.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-24_12_07_46-ky5dddddsd511_640_480shar-50brig-20_jpg_640_480_.png",
+   "title_rw": "Depite Alex Bahati wari uhagarariye u Rwanda muri EALA yitabye Imana",
+   "summary_rw": "Inteko Ishinga Amategeko y’u Rwanda yatangaje inkuru y’akababaro y’urupfu rwa Capt. (Rtd) Hon. Alex Bahati, wari Umudepite uhagarariye u Rwanda mu Nteko Ishinga Amategeko y’Umuryango wa Afurika (…)",
+   "share_id": "MN202612_e52ul45246"
+  },
+  {
+   "id": "crawl_1pxxhix",
+   "title": "'Right place for me' - winger Gassama extends Rangers stay",
+   "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T10:04:16.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg",
+   "title_en": "'Right place for me' - winger Gassama extends Rangers stay",
+   "summary_en": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
+   "share_id": "MN202612_1pxxhixpexj"
+  },
+  {
+   "id": "crawl_nzb1ow",
+   "title": "IRMCT yahagaritse burundu imfashanyo yagenerwa Abanyarwanda bane baba muri Niger",
+   "summary": "Iyo ngingo iriyamirizwa n'ishirahamwe \"Stand for our Parents\" rihurikiyemwo abana n'incuti z'abaciriwe imanza n'iyo Sentare, aho babona ko bishobora gutuma bisanga ata saganirizo basigaranye kiretse gusubizwa mu Rwanda.",
+   "link": "https://www.bbc.com/gahuza/articles/c63rrx4q9re1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c63rrx4q9re1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T09:21:10.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/94e1/live/829383a0-ff78-11f1-8061-f1fe7bbd3e63.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/94e1/live/829383a0-ff78-11f1-8061-f1fe7bbd3e63.jpg",
+   "title_rw": "IRMCT yahagaritse burundu imfashanyo yagenerwa Abanyarwanda bane baba muri Niger",
+   "summary_rw": "Iyo ngingo iriyamirizwa n'ishirahamwe \"Stand for our Parents\" rihurikiyemwo abana n'incuti z'abaciriwe imanza n'iyo Sentare, aho babona ko bishobora gutuma bisanga ata saganirizo basigaranye kiretse gusubizwa mu Rwanda.",
+   "share_id": "MN202612_nzb1ow3y5q"
+  },
+  {
+   "id": "crawl_15frp97",
+   "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
+   "summary": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
+   "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T09:11:00.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55af/live/785b7a30-ff7a-11f1-8061-f1fe7bbd3e63.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55af/live/785b7a30-ff7a-11f1-8061-f1fe7bbd3e63.png",
+   "title_en": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
+   "summary_en": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
+   "share_id": "MN202612_15frp97klq1"
+  },
+  {
+   "id": "crawl_1hvz140",
+   "title": "Rwanda Showcases African History, Culture Through 33 Artists",
+   "summary": "The Ministry of Youth and Arts has hosted the launch of the fourth edition of the Narratives of African Stories Exhibition, showcasing the creativity of 33 Rwandan visual artists whose works reflect Africa’s rich history, cultural heritage and identity. The exhibition brings together artists using visual art to tell African stories, preserve cultural values and […] The post Rwanda Showcases…",
+   "link": "https://taarifa.rw/2026/12/24/rwanda-showcases-african-history-culture-through-33-artists/",
+   "url": "https://taarifa.rw/2026/12/24/rwanda-showcases-african-history-culture-through-33-artists/",
+   "date": "2026-12-24T08:56:14.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Culture"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/download.webp?fit=996%2C663&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/download.webp?fit=996%2C663&ssl=1",
+   "title_en": "Rwanda Showcases African History, Culture Through 33 Artists",
+   "summary_en": "The Ministry of Youth and Arts has hosted the launch of the fourth edition of the Narratives of African Stories Exhibition, showcasing the creativity of 33 Rwandan visual artists whose works reflect Africa’s rich history, cultural heritage and identity. The exhibition brings together artists using visual art to tell African stories, preserve cultural values and […] The post Rwanda Showcases…",
+   "share_id": "MN202612_1hvz140d1by"
+  },
+  {
+   "id": "crawl_1pgcr3d",
+   "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
+   "summary": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T08:40:13.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10df/live/a8b50b60-febc-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10df/live/a8b50b60-febc-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
+   "summary_en": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
+   "share_id": "MN202612_1pgcr3dm0lj"
+  },
+  {
+   "id": "crawl_8rb22z",
+   "title": "EFL preview: Boro going up? McClaren going down?",
+   "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T08:26:09.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png",
+   "title_en": "EFL preview: Boro going up? McClaren going down?",
+   "summary_en": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+   "share_id": "MN202612_8rb22z71gp"
+  },
+  {
+   "id": "crawl_1k6ehih",
+   "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+   "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T07:57:18.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg",
+   "title_en": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+   "summary_en": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+   "share_id": "MN202612_1k6ehih6ex3"
+  },
   {
    "id": "crawl_1pxlo2v",
    "title": "RDC yemeza ko yubahiriza agateka ka muntu, mu gihe yagirizwa gupfunga abantu agasakisaki no kubahohotera",
@@ -267,6 +1097,26 @@
    "share_id": "MN202612_1qdd6z5dacv"
   },
   {
+   "id": "crawl_qljaan",
+   "title": "Watch: Santa's many faces and festivities around the world",
+   "summary": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
+   "link": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T02:57:57.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3af1/live/5f034340-ff72-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3af1/live/5f034340-ff72-11f1-857b-116d6e26972c.jpg",
+   "title_en": "Watch: Santa's many faces and festivities around the world",
+   "summary_en": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
+   "share_id": "MN202612_qljaanfxdp"
+  },
+  {
    "id": "crawl_1xgjp0h",
    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
    "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
@@ -307,5 +1157,5 @@
    "share_id": "MN202612_f4futy8ras"
   }
  ],
- "updated": "2026-12-24T07:56:20.667Z"
+ "updated": "2026-12-24T15:10:51.673Z"
 }
