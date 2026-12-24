@@ -6,37 +6,79 @@
 <meta name="description" content="Shakisha kuri MIFASARW">
 <link rel="canonical" href="https://mifasarw.neocities.org/ishakisha.html">
 <style>
-*{box-sizing:border-box}body{margin:0;padding:16px;min-height:100vh;font-family:system-ui,sans-serif;line-height:1.6;background:linear-gradient(135deg,#006400,#1e3a8a,#e63946)}
-.box{max-width:640px;margin:auto;background:#fff;color:#1c1d21;border-radius:16px;padding:20px;overflow-wrap:anywhere}
-h1{text-align:center;color:#e63946;font-size:22px;margin:0 0 14px}
-input,button{width:100%;font:inherit;padding:13px 16px;border-radius:12px}input{border:3px solid #e63946}
-button{margin-top:10px;border:0;background:#e63946;color:#fff;font-weight:700}
-.ai{background:#f4f4f7;border-radius:12px;padding:12px;margin-top:14px;white-space:pre-wrap}
-article{margin-top:18px}a{color:#1a4fd6}small{color:#666}
+:root{color-scheme:light dark;--bg:#fff;--fg:#1f2023;--mut:#5f6368;--line:#e3e4e8;--card:#f5f6f8;--link:#1a4fd6;--red:#c1121f}
+@media(prefers-color-scheme:dark){:root{--bg:#121316;--fg:#e8e8ea;--mut:#a3a6ad;--line:#2c2e35;--card:#1b1d22;--link:#8ab4ff;--red:#ff5964}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 14px 0;z-index:2}
+.box,main{max-width:680px;margin:auto}
+h1{margin:0 0 8px;font-size:21px;font-weight:800;color:var(--red)}h1 span{color:var(--fg);font-weight:400}
+body.home header{position:static;border:0;padding-top:22vh;text-align:center}body.home h1{font-size:36px;margin-bottom:20px}
+form{display:flex;gap:6px;border:1px solid var(--line);border-radius:30px;padding:4px 4px 4px 16px;background:var(--card)}
+input{flex:1;min-width:0;border:0;background:none;color:inherit;font:inherit;font-size:16px;outline:0}
+form:focus-within{border-color:var(--red)}button{border:0;font:inherit;cursor:pointer}
+form button{background:var(--red);color:#fff;border-radius:24px;padding:9px 18px;font-weight:700}
+nav{display:flex;gap:18px;margin-top:8px}nav button{background:none;color:var(--mut);padding:8px 2px;border-bottom:3px solid transparent}
+nav button.on{color:var(--red);border-color:var(--red)}body.home nav{display:none}
+main{padding:6px 14px 40px}.ai{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:14px 0;white-space:pre-wrap}
+article{margin:22px 0}.site{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:13px}
+.site i{width:26px;height:26px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-style:normal;font-weight:700;color:var(--red)}
+article a{display:block;color:var(--link);font-size:18px;text-decoration:none;margin:4px 0}article div.t{color:var(--mut)}small{color:var(--mut)}
 </style>
 </head>
-<body>
-<div class="box">
-  <h1>🔍 MIFASA Search</h1>
-  <form action="ishakisha.html">
-    <input name="q" type="search" placeholder="Shakisha cyangwa ubaze…" maxlength="300" required>
-    <button>Shakisha None</button>
-  </form>
-  <div id="out" aria-live="polite"></div>
-</div>
+<body class="home">
+<header><div class="box">
+  <h1>MIFASA <span>Search</span></h1>
+  <form action="ishakisha.html"><input name="q" type="search" placeholder="Shakisha cyangwa ubaze…" aria-label="Shakisha" maxlength="300" required><button>Shaka</button></form>
+  <nav><button type="button" class="on" id="all">Byose</button><button type="button" id="mine">MIFASARW</button></nav>
+</div></header>
+<main><div id="out" aria-live="polite"></div></main>
 <script>
 (async function () {
   var q = (new URLSearchParams(location.search).get("q") || "").trim(), out = document.getElementById("out");
   if (!q) return;
-  document.querySelector("input").value = q;
+  document.querySelector("input").value = q; document.body.className = ""; document.title = q + " - MIFASA Search";
   function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
   function link(title, url) { var a = el("a", title); a.href = url; a.rel = "noreferrer"; return a; }
-  function item(x) { if (!/^(https?:\/\/|\/)/.test(x.url)) return; var d = el("article"); d.append(link(x.title, x.url), el("div", x.snippet)); out.append(d); }
+  function item(x) { if (!/^(https?:\/\/|\/)/.test(x.url)) return; var u = new URL(x.url, "https://mifasarw.neocities.org/"), host = u.hostname.replace(/^www\./, "");
+    var d = el("article"), site = el("div", "", "site"); site.append(el("i", host.charAt(0).toUpperCase()), el("span", host));
+    d.append(site, link(x.title, x.url), el("div", x.snippet, "t")); if (/(^|\.)mifasarw\.neocities\.org$/.test(u.hostname)) d.dataset.mine = "1"; out.append(d); }
+  function tab(mine) {
+    document.getElementById("all").className = mine ? "" : "on"; document.getElementById("mine").className = mine ? "on" : "";
+    out.querySelectorAll("article").forEach(function (a) { a.hidden = mine && !a.dataset.mine; });
+    var ai = out.querySelector(".ai"); if (ai) ai.hidden = mine;
+  }
+  document.getElementById("all").onclick = function () { tab(false); };
+  document.getElementById("mine").onclick = function () { tab(true); };
   async function wiki(lang) {
     var r = await fetch("https://" + lang + ".wikipedia.org/w/api.php?action=query&list=search&format=json&origin=*&srlimit=8&srsearch=" + encodeURIComponent(q));
     return ((await r.json()).query.search || []).map(function (s) {
       return { title: s.title, url: "https://" + lang + ".wikipedia.org/wiki/" + encodeURIComponent(s.title.replace(/ /g, "_")), snippet: new DOMParser().parseFromString(s.snippet, "text/html").body.textContent };
     });
+  }
+  /* MIFASA's own pages and news, so these are found even without any API. */
+  async function own() {
+    var words = q.toLowerCase().split(/\s+/).filter(function (w) { return w.length > 1; });
+    var hit = function (t) { t = t.toLowerCase(); return words.every(function (w) { return t.indexOf(w) > -1; }); };
+    var found = [
+      { title: "MIFASARW - Amakuru", url: "/", snippet: "mifasarw amakuru news rwanda mifasa" },
+      { title: "MIFASA AI", url: "/mifasa-ai.html", snippet: "mifasa mifasarw ai assistant chat baza" },
+      { title: "MIFASARW Creators", url: "/creators.html", snippet: "mifasa mifasarw videos videwo creators youtube" }
+    ].filter(function (x) { return hit(x.title + " " + x.snippet); });
+    try {
+      var seen = {}, count = 0;
+      (function walk(o) {
+        if (!o || typeof o !== "object" || count >= 10) return;
+        var t = o.title || o.title_rw || o.title_en;
+        if (typeof t === "string") {
+          var id = o.share_id || o.id, desc = String(o.description || o.summary || "");
+          var url = id ? "/story.html?news=" + encodeURIComponent(id) : o.link || o.url;
+          if (url && !seen[url] && hit(t + " " + desc)) { seen[url] = 1; count++; found.push({ title: t, url: url, snippet: desc.slice(0, 160) }); }
+          return;
+        }
+        Object.values(o).forEach(walk);
+      })(await (await fetch("/crawl-news.json", { cache: "no-store" })).json());
+    } catch (e) {}
+    return found;
   }
   out.textContent = "Ndimo gushaka…";
   var data = null, why = "";
@@ -48,6 +90,7 @@ article{margin-top:18px}a{color:#1a4fd6}small{color:#666}
   if (!results.length) {
     try { results = (await wiki("rw")).concat(await wiki("en")).slice(0, 8); } catch (e) { why += " · Wikipedia: " + e.message; }
   }
+  results = (await own()).concat(results);
   out.textContent = "";
   var news = el("p"); news.append(link("📰 Shakisha mu nkuru za MIFASARW", "/search?q=" + encodeURIComponent(q) + "&page=1&sort=latest")); out.append(news);
   if (data && data.text) out.append(el("div", "✨ MIFASA AI\n" + data.text, "ai"));
