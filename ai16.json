@@ -13892,6 +13892,54 @@
    ],
    "auto": true,
    "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_06ca9ac1_q",
+   "label_rw": "Integralize muri Kalkulusu",
+   "label_en": "Integrals in Calculus",
+   "patterns_en": [
+    "What is an integral in calculus?",
+    "What are the main types of integrals?",
+    "How is integration related to differentiation?"
+   ],
+   "patterns_rw": [
+    "Integral ni iki muri kalkulusu?",
+    "Ni uwuhe bwoko bw'ingenzi bw'ama integral?",
+    "Integral ifitanye Isano iki na derivasiyo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Integral ni igitekerezo cy'ingenzi muri kalkulusu. Ifasha mu kubara ubuso, umubyimba, n'izindi ngingo zikomoka ku iteranya ry'uduce duto cyane. Ubwoko bubiri bw'ingenzi ni integral zifite iherezo n'izitagira iherezo. Gukora integral nibyo bitandukanya cyangwa se bihabanye no gukora derivasiyo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "An integral is a fundamental concept in calculus. It assigns numbers to functions in a way that describes displacement, area, volume, and other concepts that arise by combining infinitesimal data. The two main types are definite integrals and indefinite integrals. Integration is the reverse process of differentiation.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_7715cf31_q",
+   "label_rw": "Kombinesyo",
+   "label_en": "Combinations",
+   "patterns_en": [
+    "What is a combination in mathematics?",
+    "How do you calculate a combination of items?",
+    "Does the order of items matter in combinations?"
+   ],
+   "patterns_rw": [
+    "Kombinesyo ni iki mu ibaruramibare?",
+    "Ni gute habarwa kombinesyo y'ibintu runaka?",
+    "Gahunda y'ibintu iba ifite agaciro muri kombinesyo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kombinesyo ni uburyo bwo guhitamo ibintu mu tsinda rinini aho gahunda yabyo itari ngombwa. Mu ibaruramibare, ifasha kumenya uko ushobora guhuza ibintu bitandukanye. Ibarwa hakoreshejwe formule yihariye yerekana umubare w'ibyavvamo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A combination is a way of selecting items from a larger set where the order of selection does not matter. In mathematics, it helps determine how different items can be grouped together. It is calculated using a specific formula that shows the total possible outcomes.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
   }
  ],
  "knowledge": [
@@ -25355,6 +25403,44 @@
     "ubwato",
     "umuyaga",
     "icyapa"
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_06ca9ac1",
+   "category": "math",
+   "title_rw": "Integralize muri Kalkulusu",
+   "title_en": "Integrals in Calculus",
+   "summary_rw": "Integral ni igitekerezo cy'ingenzi muri kalkulusu. Ifasha mu kubara ubuso, umubyimba, n'izindi ngingo zikomoka ku iteranya ry'uduce duto cyane. Ubwoko bubiri bw'ingenzi ni integral zifite iherezo n'izitagira iherezo. Gukora integral nibyo bitandukanya cyangwa se bihabanye no gukora derivasiyo.",
+   "summary_en": "An integral is a fundamental concept in calculus. It assigns numbers to functions in a way that describes displacement, area, volume, and other concepts that arise by combining infinitesimal data. The two main types are definite integrals and indefinite integrals. Integration is the reverse process of differentiation.",
+   "keywords": [
+    "calculus",
+    "kalkulusu",
+    "integral",
+    "maths",
+    "imibare",
+    "area",
+    "ubuso"
+   ],
+   "auto": true,
+   "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_7715cf31",
+   "category": "math",
+   "title_rw": "Kombinesyo",
+   "title_en": "Combinations",
+   "summary_rw": "Kombinesyo ni uburyo bwo guhitamo ibintu mu tsinda rinini aho gahunda yabyo itari ngombwa. Mu ibaruramibare, ifasha kumenya uko ushobora guhuza ibintu bitandukanye. Ibarwa hakoreshejwe formule yihariye yerekana umubare w'ibyavvamo.",
+   "summary_en": "A combination is a way of selecting items from a larger set where the order of selection does not matter. In mathematics, it helps determine how different items can be grouped together. It is calculated using a specific formula that shows the total possible outcomes.",
+   "keywords": [
+    "kombinesyo",
+    "combinations",
+    "ibaruramibare",
+    "mathematics",
+    "uburyo",
+    "gahunda",
+    "formule"
    ],
    "auto": true,
    "taught": "2026-12-24"
