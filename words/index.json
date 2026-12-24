@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:31:12.908Z",
+ "updated": "2026-12-24T12:04:10.550Z",
  "letters": {
   "a": {
    "words": 1271,
@@ -7,11 +7,11 @@
   },
   "b": {
    "words": 1452,
-   "defined": 169
+   "defined": 170
   },
   "c": {
    "words": 1079,
-   "defined": 314
+   "defined": 316
   },
   "d": {
    "words": 705,
@@ -71,15 +71,15 @@
   },
   "r": {
    "words": 983,
-   "defined": 201
+   "defined": 202
   },
   "s": {
    "words": 1216,
-   "defined": 329
+   "defined": 330
   },
   "t": {
    "words": 637,
-   "defined": 132
+   "defined": 133
   },
   "u": {
    "words": 705,
@@ -107,5 +107,5 @@
   }
  },
  "total": 15866,
- "defined": 3160
+ "defined": 3166
 }
