@@ -636,6 +636,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
       if (isImg) body.mode = "image"; else if (cur.pro) body.mode = "code"; else if (img) body.auto = true;
       if (img) body.image = { mime: img.mime, data: img.data };
       if (img && !isImg && window.MifasaPhoto) { try { body.q = await window.MifasaPhoto.augment(body.q, img, en ? "en" : "rw"); } catch (e) {} }   /* izina rivuye mu nkuru, si mu isura */
+      if (img && !isImg && window.MifasaMe) body.q += await window.MifasaMe.note(img);
       if (window.MifasaOwner && window.MifasaOwner.token()) body.owner = window.MifasaOwner.token();
       var ctl = new AbortController(), tm = setTimeout(function () { ctl.abort(); }, 150000);
       try {
@@ -1043,5 +1044,6 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   <script src="/mifasa-pro.js?v=5" defer></script>
   <script src="/mifasa-video.js?v=3" defer></script>
   <script src="/mifasa-edit.js?v=1" defer></script>
+  <script src="/mifasa-me.js?v=1" defer></script>
 </body>
 </html>

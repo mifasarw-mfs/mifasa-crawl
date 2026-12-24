@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="rw">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Isura yanjye</title>
+<style>:root{color-scheme:light dark}body{font-family:system-ui,sans-serif;max-width:520px;margin:auto;padding:20px;line-height:1.6}input,button{font:inherit;margin:8px 0;display:block}</style></head>
+<body>
+<h1>Isura yanjye</h1>
+<p>Hitamo amafoto 3 kugeza 5 yawe bwite, buri foto irimo isura imwe gusa. / Choose 3 to 5 photos of yourself only.</p>
+<label><input type="checkbox" id="ok"> Iyi ni isura yanjye. / This is my own face.</label>
+<input type="file" id="files" accept="image/*" multiple>
+<p id="out" role="status"></p>
+<script src="/mifasa-me.js?v=1"></script>
+<script>
+document.getElementById("files").onchange = async function () {
+  var out = document.getElementById("out"), list = [];
+  if (!document.getElementById("ok").checked) { out.textContent = "Banza wemeze ko ari isura yawe."; this.value = ""; return; }
+  for (var f of Array.from(this.files).slice(0, 5)) {
+    out.textContent = "… " + f.name;
+    try {
+      var url = URL.createObjectURL(f), found = await MifasaMe.faces(url); URL.revokeObjectURL(url);
+      if (found.length === 1) list.push(Array.from(found[0].descriptor));
+    } catch (e) { out.textContent = "Byanze: reba internet."; return; }
+  }
+  if (!list.length) { out.textContent = "Nta foto irimo isura imwe yabonetse."; return; }
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({ name: "Mizero Mifasa Fabrice Samuel", faces: list })], { type: "application/json" }));
+  a.download = "me-face.json"; a.textContent = "⬇ me-face.json (" + list.length + ")";
+  out.textContent = ""; out.appendChild(a);
+};
+</script>
+</body></html>
