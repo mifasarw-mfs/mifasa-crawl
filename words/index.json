@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:50:12.737Z",
+ "updated": "2026-12-24T03:11:42.027Z",
  "letters": {
   "a": {
    "words": 1268,
@@ -31,11 +31,11 @@
   },
   "h": {
    "words": 461,
-   "defined": 128
+   "defined": 132
   },
   "i": {
    "words": 1179,
-   "defined": 105
+   "defined": 106
   },
   "j": {
    "words": 126,
@@ -107,5 +107,5 @@
   }
  },
  "total": 15830,
- "defined": 3133
+ "defined": 3138
 }
