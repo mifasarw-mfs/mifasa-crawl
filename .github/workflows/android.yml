@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       release:
-        description: "Build signed APK + Google Play AAB"
+        description: "Build signed APK"
         type: boolean
         required: true
         default: false
@@ -28,61 +28,39 @@ jobs:
     name: MIFASARW Android v3
     runs-on: ubuntu-latest
     timeout-minutes: 50
-
     env:
       ONESIGNAL_APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
 
     steps:
-      # 1. Download repository
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # 2. Setup Node WITHOUT npm cache
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      # 3. Java
       - name: Setup Java 21
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 21
 
-      # 4. Android SDK: already installed on ubuntu-latest (ANDROID_HOME)
-
-      # 5. Create project
       - name: Create Capacitor project
         run: |
           set -euo pipefail
-
           mkdir -p app
           cd app
-
           npm init -y
-
           npm install --no-audit --no-fund \
-            @capacitor/core@7 \
-            @capacitor/cli@7 \
-            @capacitor/android@7 \
-            @capacitor/app@7 \
-            @capacitor/browser@7 \
-            @capacitor/camera@7 \
-            @capacitor/device@7 \
-            @capacitor/filesystem@7 \
-            @capacitor/haptics@7 \
-            @capacitor/local-notifications@7 \
-            @capacitor/network@7 \
-            @capacitor/preferences@7 \
-            @capacitor/share@7 \
-            @capacitor/status-bar@7 \
-            @capacitor/splash-screen@7 \
+            @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 \
+            @capacitor/app@7 @capacitor/browser@7 @capacitor/camera@7 \
+            @capacitor/device@7 @capacitor/filesystem@7 @capacitor/haptics@7 \
+            @capacitor/local-notifications@7 @capacitor/network@7 \
+            @capacitor/preferences@7 @capacitor/share@7 \
+            @capacitor/status-bar@7 @capacitor/splash-screen@7 \
             @onesignal/capacitor-plugin@1.2.0
-
-          npm install --no-audit --no-fund \
-            --save-dev @capacitor/assets@3
-
+          npm install --no-audit --no-fund --save-dev @capacitor/assets@3
           mkdir -p www
 
           cat > www/index.html <<'HTML'
@@ -91,14 +69,10 @@ jobs:
           <head>
             <meta charset="utf-8">
             <meta name="viewport" content="width=device-width,initial-scale=1">
-            <meta name="theme-color" content="#e63946">
             <title>MIFASARW</title>
-            <meta http-equiv="refresh"
-              content="0;url=https://mifasarw.neocities.org">
+            <meta http-equiv="refresh" content="0;url=https://mifasarw.neocities.org">
           </head>
-          <body>
-            <p>Opening MIFASARW...</p>
-          </body>
+          <body><p>Opening MIFASARW...</p></body>
           </html>
           HTML
 
@@ -108,177 +82,131 @@ jobs:
           <head>
             <meta charset="utf-8">
             <meta name="viewport" content="width=device-width,initial-scale=1">
-            <meta name="theme-color" content="#e63946">
             <title>MIFASARW Offline</title>
             <style>
-              * { box-sizing: border-box; }
-              body {
-                font-family: system-ui, sans-serif;
-                text-align: center;
-                padding: 15vh 24px;
-                background: #fff;
-                color: #171717;
-              }
+              body { font-family: system-ui, sans-serif; text-align: center; padding: 15vh 24px; background: #fff; color: #171717; }
               h1 { color: #e63946; }
-              button {
-                background: #e63946;
-                color: white;
-                border: 0;
-                border-radius: 12px;
-                padding: 15px 24px;
-                font-weight: 700;
-                font-size: 16px;
-              }
+              button { background: #e63946; color: #fff; border: 0; border-radius: 12px; padding: 15px 24px; font-weight: 700; font-size: 16px; }
             </style>
           </head>
           <body>
             <h1>📴 MIFASARW</h1>
             <h2>Nta Internet!</h2>
-            <p>
-              Fungura internet wongere ugerageze.
-              <br>
-              Connect to the internet and retry.
-            </p>
-            <button onclick="location.href='https://mifasarw.neocities.org'">
-              Ongera ugerageze / Retry
-            </button>
+            <p>Fungura internet wongere ugerageze.<br>Connect to the internet and retry.</p>
+            <button onclick="location.href='https://mifasarw.neocities.org'">Ongera ugerageze / Retry</button>
           </body>
           </html>
           HTML
 
-      # 6. Capacitor configuration
       - name: Generate Capacitor configuration
         run: |
           set -euo pipefail
           cd app
-
           node <<'NODE'
           const fs = require("fs");
-
           const config = {
             appId: process.env.APP_ID,
             appName: process.env.APP_NAME,
             webDir: "www",
             backgroundColor: "#ffffff",
-
-            android: {
-              allowMixedContent: false
-            },
-
+            android: { allowMixedContent: false },
             server: {
               url: process.env.SITE_URL,
               androidScheme: "https",
               errorPath: "error.html",
               allowNavigation: [
-                "mifasarw.neocities.org",
-                "*.youtube.com",
-                "*.youtube-nocookie.com",
-                "*.ytimg.com",
-                "api.open-meteo.com",
-                "open.er-api.com",
-                "*.onesignal.com"
+                "mifasarw.neocities.org", "*.youtube.com", "*.youtube-nocookie.com",
+                "*.ytimg.com", "api.open-meteo.com", "open.er-api.com", "*.onesignal.com"
               ]
             },
-
             plugins: {
-              StatusBar: {
-                backgroundColor: "#e63946",
-                style: "LIGHT"
-              },
-
-              SplashScreen: {
-                launchShowDuration: 2000,
-                backgroundColor: "#ffffff",
-                showSpinner: false
-              },
-
-              LocalNotifications: {
-                iconColor: "#e63946"
-              }
+              StatusBar: { backgroundColor: "#e63946", style: "LIGHT" },
+              SplashScreen: { launchShowDuration: 2000, backgroundColor: "#ffffff", showSpinner: false },
+              LocalNotifications: { iconColor: "#e63946" }
             }
           };
-
-          fs.writeFileSync(
-            "capacitor.config.json",
-            JSON.stringify(config, null, 2)
-          );
+          fs.writeFileSync("capacitor.config.json", JSON.stringify(config, null, 2));
           NODE
 
-      # 7. Add Android
       - name: Add Android platform
         run: |
           set -euo pipefail
           cd app
-
           npx cap add android
+          npx cap sync android
 
-          ONESIGNAL_DISABLE_LOCATION=true npx cap sync android
-
-      # 8. Android version and permissions
       - name: Configure Android application
         run: |
           set -euo pipefail
           cd app/android/app
-
           python3 <<'PY'
           from pathlib import Path
-          import os
-          import re
+          import os, re
 
           gradle = Path("build.gradle")
-          if not gradle.exists():
-              raise SystemExit("build.gradle not found")
-
           content = gradle.read_text()
-
           version = os.environ["GITHUB_RUN_NUMBER"]
-
-          content, a = re.subn(
-              r'versionCode\s+\d+',
-              f'versionCode {version}',
-              content,
-              count=1
-          )
-
-          content, b = re.subn(
-              r'versionName\s+"[^"]+"',
-              f'versionName "3.1.{version}"',
-              content,
-              count=1
-          )
-
+          content, a = re.subn(r'versionCode\s+\d+', f'versionCode {version}', content, count=1)
+          content, b = re.subn(r'versionName\s+"[^"]+"', f'versionName "3.1.{version}"', content, count=1)
           if a != 1 or b != 1:
               raise SystemExit("Could not configure versionCode/versionName")
-
           gradle.write_text(content)
 
           manifest = Path("src/main/AndroidManifest.xml")
           xml = manifest.read_text()
-
-          permissions = [
-              "android.permission.INTERNET",
-              "android.permission.ACCESS_NETWORK_STATE",
-              "android.permission.POST_NOTIFICATIONS"
-          ]
-
-          for permission in permissions:
+          for name in ["INTERNET", "ACCESS_NETWORK_STATE", "POST_NOTIFICATIONS"]:
+              permission = f"android.permission.{name}"
               if permission not in xml:
                   entry = f'<uses-permission android:name="{permission}" />'
-                  xml = re.sub(
-                      r'(<manifest\b[^>]*>)',
-                      r'\1\n    ' + entry,
-                      xml,
-                      count=1
-                  )
-
+                  xml = re.sub(r'(<manifest\b[^>]*>)', r'\1\n    ' + entry, xml, count=1)
           manifest.write_text(xml)
           PY
 
-      # 8b. MIFASA Browser: a second icon inside the same app
       - name: Add MIFASA Browser
         run: |
           set -euo pipefail
-          cat > app/android/app/src/main/java/rw/mifasarw/app/BrowserActivity.java <<'JAVA'
+          test -n "${ONESIGNAL_APP_ID:-}" || { echo "::error::ONESIGNAL_APP_ID variable is missing"; exit 1; }
+          JAVA_DIR=app/android/app/src/main/java/rw/mifasarw/app
+
+          cat > "$JAVA_DIR/App.java" <<'JAVA'
+          package rw.mifasarw.app;
+
+          import android.app.*;
+          import android.content.Intent;
+          import android.net.Uri;
+          import android.os.*;
+          import com.onesignal.OneSignal;
+          import com.onesignal.notifications.INotificationClickListener;
+
+          public class App extends Application {
+            boolean asked;
+            public void onCreate() {
+              super.onCreate();
+              OneSignal.initWithContext(this, "__ONESIGNAL_ID__");
+              INotificationClickListener click = event -> {
+                String url = event.getNotification().getLaunchURL();
+                Intent i = new Intent(this, BrowserActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                if (url != null && url.startsWith("https://")) i.setData(Uri.parse(url));
+                startActivity(i);
+              };
+              OneSignal.getNotifications().addClickListener(click);
+              registerActivityLifecycleCallbacks(new ActivityLifecycleCallbacks() {
+                public void onActivityResumed(Activity a) {
+                  if (!asked && Build.VERSION.SDK_INT >= 33) { asked = true; a.requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 2); }
+                }
+                public void onActivityCreated(Activity a, Bundle b) {}
+                public void onActivityStarted(Activity a) {}
+                public void onActivityPaused(Activity a) {}
+                public void onActivityStopped(Activity a) {}
+                public void onActivitySaveInstanceState(Activity a, Bundle b) {}
+                public void onActivityDestroyed(Activity a) {}
+              });
+            }
+          }
+          JAVA
+          sed -i "s/__ONESIGNAL_ID__/${ONESIGNAL_APP_ID}/" "$JAVA_DIR/App.java"
+
+          cat > "$JAVA_DIR/BrowserActivity.java" <<'JAVA'
           package rw.mifasarw.app;
 
           import android.app.*;
@@ -298,6 +226,7 @@ jobs:
           public class BrowserActivity extends Activity {
             static final String HOME = "https://mifasarw.neocities.org/";
             WebView web; final List<WebView> tabs = new ArrayList<>(); FrameLayout holder; boolean saver; EditText bar; ProgressBar load; ValueCallback<Uri[]> picker; SharedPreferences store;
+            android.speech.tts.TextToSpeech tts;
 
             public void onCreate(Bundle state) {
               super.onCreate(state);
@@ -319,7 +248,11 @@ jobs:
               root.addView(holder, new LinearLayout.LayoutParams(-1, 0, 1)); root.addView(nav);
               setContentView(root);
               Uri link = getIntent().getData();
-              newTab(link != null ? link.toString() : HOME);
+              for (String u : store.getString("tabs", "").split("\n")) if (!u.isEmpty()) newTab(u);
+              if (link != null) { if (tabs.size() < 8) newTab(link.toString()); else web.loadUrl(link.toString()); }
+              else if (tabs.isEmpty()) newTab(HOME);
+              shared(getIntent());
+              shortcuts();
             }
 
             void newTab(String start) {
@@ -347,7 +280,7 @@ jobs:
                 }
               });
               w.setDownloadListener((url, agent, disposition, mime, size) -> { if (url.startsWith("blob:")) blob(w, url); else download(url, agent, disposition, mime); });
-              w.getSettings().setBlockNetworkImage(saver);
+              s.setBlockNetworkImage(saver);
               tabs.add(w); select(w); w.loadUrl(start);
             }
             void select(WebView w) { web = w; holder.removeAllViews(); holder.addView(w); bar.clearFocus(); bar.setText(w.getUrl()); load.setVisibility(View.GONE); }
@@ -358,11 +291,19 @@ jobs:
                 .setPositiveButton("+ Tab nshya", (d, i) -> newTab(HOME))
                 .setNegativeButton("Funga iyi", (d, i) -> { if (tabs.size() > 1) { WebView old = web; tabs.remove(old); select(tabs.get(tabs.size() - 1)); old.destroy(); } }).show();
             }
-            /* "Explain this page": only after the person agrees, the page text goes to MIFASA AI. */
+            /* The page or shared text goes to MIFASA AI only after the person agrees. */
             void explain() {
               new AlertDialog.Builder(this).setMessage("Inyandiko y'iyi paji izoherezwa kuri MIFASA AI. Wemera?")
                 .setNegativeButton("Oya", null).setPositiveButton("Yego", (d, i) ->
                   web.evaluateJavascript("document.body.innerText.slice(0,4000)", value -> ask(value))).show();
+            }
+            void shared(Intent i) {
+              if (!Intent.ACTION_SEND.equals(i.getAction())) return;
+              String t = i.getStringExtra(Intent.EXTRA_TEXT);
+              if (t == null) return;
+              String part = t.substring(0, Math.min(t.length(), 4000));
+              new AlertDialog.Builder(this).setMessage("Ibi byoherezwe kuri MIFASA AI ngo ibisobanure?")
+                .setNegativeButton("Oya", null).setPositiveButton("Yego", (d, w) -> ask(org.json.JSONObject.quote(part))).show();
             }
             void ask(String json) {
               toast("MIFASA AI…");
@@ -373,13 +314,56 @@ jobs:
                   java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL("https://mifasa-llm.mifasarw.workers.dev/").openConnection();
                   c.setRequestMethod("POST"); c.setDoOutput(true); c.setConnectTimeout(15000); c.setReadTimeout(60000);
                   c.setRequestProperty("Content-Type", "application/json"); c.setRequestProperty("Origin", "https://mifasarw.neocities.org");
-                  org.json.JSONObject body = new org.json.JSONObject().put("q", "Sobanura muri make mu Kinyarwanda iyi paji: " + text).put("lang", "rw").put("web", false);
+                  org.json.JSONObject body = new org.json.JSONObject().put("q", "Sobanura muri make mu Kinyarwanda ibi: " + text).put("lang", "rw").put("web", false);
                   try (OutputStream o = c.getOutputStream()) { o.write(body.toString().getBytes("UTF-8")); }
                   try (Scanner in = new Scanner(c.getInputStream(), "UTF-8").useDelimiter("\\A")) { answer = new org.json.JSONObject(in.next()).getString("text"); }
                 } catch (Exception e) { }
                 final String out = answer;
                 runOnUiThread(() -> { if (!isFinishing()) new AlertDialog.Builder(this).setTitle("MIFASA AI").setMessage(out).setPositiveButton("Funga", null).show(); });
               }).start();
+            }
+            void listen() {
+              try {
+                startActivityForResult(new Intent(android.speech.RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
+                  .putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE_MODEL, android.speech.RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+                  .putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE, "rw-RW"), 3);
+              } catch (Exception e) { toast("Telefone ntishyigikiye kumva ijwi"); }
+            }
+            void readAloud() {
+              if (tts != null && tts.isSpeaking()) { tts.stop(); return; }
+              web.evaluateJavascript("document.body.innerText.slice(0,3900)", json -> {
+                if (tts != null) tts.shutdown();
+                tts = new android.speech.tts.TextToSpeech(this, status -> {
+                  if (status != android.speech.tts.TextToSpeech.SUCCESS) { toast("Gusoma byanze"); return; }
+                  if (tts.setLanguage(new Locale("rw")) < 0) toast("Nta jwi ry'Ikinyarwanda riri muri telefone");
+                  try { tts.speak(String.valueOf(new org.json.JSONTokener(json).nextValue()), 0, null, "page"); } catch (Exception e) { toast("Gusoma byanze"); }
+                });
+              });
+            }
+            java.io.File folder() { java.io.File f = new java.io.File(getFilesDir(), "saved"); f.mkdirs(); return f; }
+            void keep() {
+              String t = String.valueOf(web.getTitle()).replaceAll("[^\\p{L}\\p{N} ]", "").trim();
+              String name = t.substring(0, Math.min(t.length(), 50)) + " " + System.currentTimeMillis() % 100000 + ".mht";
+              web.saveWebArchive(new java.io.File(folder(), name).getPath(), false, path -> toast(path != null ? "Byabitswe" : "Byanze"));
+            }
+            void kept() {
+              String[] names = folder().list();
+              if (names == null || names.length == 0) { toast("Nta paji zabitswe"); return; }
+              new AlertDialog.Builder(this).setTitle("Paji zabitswe").setItems(names, (d, i) -> {
+                WebView page = new WebView(this);
+                page.getSettings().setAllowFileAccess(true);
+                page.loadUrl(Uri.fromFile(new java.io.File(folder(), names[i])).toString());
+                new AlertDialog.Builder(this).setView(page).setPositiveButton("Funga", null)
+                  .setNegativeButton("Siba", (a, w) -> new java.io.File(folder(), names[i]).delete()).show();
+              }).show();
+            }
+            void shortcuts() {
+              if (Build.VERSION.SDK_INT < 25) return;
+              String[][] all = {{"ai", "Baza AI", HOME + "mifasa-ai.html"}, {"news", "Amakuru", HOME}, {"videos", "Videos", HOME + "videos.html"}};
+              List<android.content.pm.ShortcutInfo> list = new ArrayList<>();
+              for (String[] s : all) list.add(new android.content.pm.ShortcutInfo.Builder(this, s[0]).setShortLabel(s[1]).setActivity(getComponentName())
+                .setIntent(new Intent(Intent.ACTION_VIEW, Uri.parse(s[2]), this, BrowserActivity.class)).build());
+              getSystemService(android.content.pm.ShortcutManager.class).setDynamicShortcuts(list);
             }
             /* PDF, video and pictures made inside a page are "blob:" links: read them through the page, then save. */
             void blob(WebView w, String url) {
@@ -415,7 +399,8 @@ jobs:
             }
             void menu(View v) {
               PopupMenu m = new PopupMenu(this, v);
-              String[] items = {"Bika iyi paji", "Bookmarks", "History", "Sangiza", "Fungura muri Chrome", "Tabs", "Sobanura iyi paji", "Data saver (nta mafoto)"};
+              String[] items = {"Bika iyi paji", "Bookmarks", "History", "Sangiza", "Fungura muri Chrome", "Tabs", "Sobanura iyi paji", "Data saver (nta mafoto)",
+                "Shakisha uvuga", "Nsomere / Hagarika", "Bika usome nta internet", "Paji zabitswe"};
               for (int i = 0; i < items.length; i++) m.getMenu().add(0, i, i, items[i]);
               m.setOnMenuItemClickListener(x -> {
                 String url = web.getUrl(); if (url == null) url = HOME;
@@ -425,9 +410,13 @@ jobs:
                   case 2: show("History", "history"); break;
                   case 3: open(Intent.createChooser(new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, url), "Sangiza")); break;
                   case 5: showTabs(); break;
-                    case 6: explain(); break;
-                    case 7: saver = !saver; for (WebView t : tabs) t.getSettings().setBlockNetworkImage(saver); web.reload(); toast(saver ? "Data saver: ON" : "Data saver: OFF"); break;
-                    default: open(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).setPackage("com.android.chrome"));
+                  case 6: explain(); break;
+                  case 7: saver = !saver; for (WebView t : tabs) t.getSettings().setBlockNetworkImage(saver); web.reload(); toast(saver ? "Data saver: ON" : "Data saver: OFF"); break;
+                  case 8: listen(); break;
+                  case 9: readAloud(); break;
+                  case 10: keep(); break;
+                  case 11: kept(); break;
+                  default: open(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).setPackage("com.android.chrome"));
                 }
                 return true;
               });
@@ -458,90 +447,70 @@ jobs:
             void open(Intent i) { try { startActivity(i); } catch (Exception e) { toast("Nta app ibifungura"); } }
             void toast(String t) { Toast.makeText(this, t, Toast.LENGTH_SHORT).show(); }
             protected void onActivityResult(int code, int result, Intent data) {
+              if (code == 3 && result == RESULT_OK && data != null) {
+                List<String> said = data.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS);
+                if (said != null && !said.isEmpty()) go(said.get(0));
+              }
               if (code == 1 && picker != null) { picker.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(result, data)); picker = null; }
             }
-            protected void onNewIntent(Intent i) { super.onNewIntent(i); if (i.getData() != null) web.loadUrl(i.getData().toString()); }
-            protected void onDestroy() { for (WebView t : tabs) t.destroy(); super.onDestroy(); }
+            protected void onNewIntent(Intent i) { super.onNewIntent(i); shared(i); if (i.getData() != null) web.loadUrl(i.getData().toString()); }
+            protected void onPause() {
+              super.onPause();
+              StringBuilder all = new StringBuilder();
+              for (WebView t : tabs) if (t.getUrl() != null) all.append(t.getUrl()).append("\n");
+              store.edit().putString("tabs", all.toString()).apply();
+            }
+            protected void onDestroy() { if (tts != null) tts.shutdown(); for (WebView t : tabs) t.destroy(); super.onDestroy(); }
             public void onBackPressed() { if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
           }
           JAVA
+
           python3 <<'PY'
           from pathlib import Path
           m = Path("app/android/app/src/main/AndroidManifest.xml")
           x = m.read_text()
           activity = """<activity android:name=".BrowserActivity" android:label="MIFASA Browser" android:exported="true"
-              android:taskAffinity="rw.mifasarw.browser" android:windowSoftInputMode="adjustResize"
+              android:launchMode="singleTask" android:taskAffinity="rw.mifasarw.browser" android:windowSoftInputMode="adjustResize"
               android:configChanges="orientation|screenSize|keyboardHidden|uiMode"
               android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
               <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+              <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https" android:host="mifasarw.neocities.org"/></intent-filter>
+              <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>
           </activity>
+          <meta-data android:name="com.onesignal.suppressLaunchURLs" android:value="true"/>
           </application>"""
-          assert "</application>" in x
-          m.write_text(x.replace("</application>", activity, 1))
-          # Debug APK gets its own id, so it installs next to the MIFASARW already on the phone
+          assert "</application>" in x and "<application" in x
+          x = x.replace("</application>", activity, 1)
+          x = x.replace("<application", '<queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>\n<application android:name=".App"', 1)
+          m.write_text(x)
           g = Path("app/android/app/build.gradle")
-          g.write_text(g.read_text() + '\nandroid { buildTypes { debug { applicationIdSuffix ".test" } } }\n')
+          g.write_text(g.read_text()
+              + "\ndependencies { implementation 'com.onesignal:OneSignal:[5.1.0, 5.99.99]' }\n"
+              + 'android { buildTypes { debug { applicationIdSuffix ".test" } } }\n')
           PY
 
-      # 9. App icon
       - name: Generate MIFASARW icon
         run: |
           set -euo pipefail
           cd app
-
           if [ -f ../icon-512.png ]; then
             mkdir -p assets
-
             cp ../icon-512.png assets/icon-only.png
             cp ../icon-512.png assets/icon-foreground.png
-
-            npx capacitor-assets generate \
-              --android \
-              --iconBackgroundColor '#e63946' \
-              --iconBackgroundColorDark '#e63946'
-
+            npx capacitor-assets generate --android --iconBackgroundColor '#e63946' --iconBackgroundColorDark '#e63946'
           else
             echo "::warning::icon-512.png not found; default icon will be used"
           fi
-
           RES=android/app/src/main/res
-
           mkdir -p "$RES/values"
-
           cat > "$RES/values/ic_launcher_background.xml" <<'XML'
           <?xml version="1.0" encoding="utf-8"?>
           <resources>
             <color name="ic_launcher_background">#e63946</color>
           </resources>
           XML
+          find "$RES" -type f -name '*.xml' -exec sed -i 's#@mipmap/ic_launcher_background#@color/ic_launcher_background#g' {} +
 
-          find "$RES" -type f -name '*.xml' -exec \
-            sed -i 's#@mipmap/ic_launcher_background#@color/ic_launcher_background#g' {} +
-
-      # 10. Validate
-      - name: Validate Android project
-        run: |
-          set -euo pipefail
-
-          cd app
-
-          test -f capacitor.config.json
-          test -f android/gradlew
-          test -f android/app/src/main/AndroidManifest.xml
-
-          chmod +x android/gradlew
-
-          echo "MIFASARW Android project ready"
-          echo "Version: 3.1.${GITHUB_RUN_NUMBER}"
-          echo "Package: ${APP_ID}"
-
-          if [ -n "${ONESIGNAL_APP_ID:-}" ]; then
-            echo "OneSignal App ID: configured"
-          else
-            echo "::warning::ONESIGNAL_APP_ID variable is missing"
-          fi
-
-      # 11. Choose build type
       - name: Validate signing secrets
         id: kind
         env:
@@ -552,62 +521,26 @@ jobs:
           RELEASE: ${{ inputs.release }}
         run: |
           set -euo pipefail
-
           if [ "$RELEASE" = "true" ]; then
             for name in KS KS_PASS KEY_PASS KEY_ALIAS; do
-              if [ -z "${!name}" ]; then
-                echo "::error::$name is missing"
-                exit 1
-              fi
+              if [ -z "${!name}" ]; then echo "::error::$name is missing"; exit 1; fi
             done
-
             echo "release=true" >> "$GITHUB_OUTPUT"
           else
             echo "release=false" >> "$GITHUB_OUTPUT"
           fi
 
-      # 12. Debug APK
       - name: Build Debug APK
         if: steps.kind.outputs.release != 'true'
         run: |
           set -euo pipefail
-
           cd app/android
-
+          chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
-
           mkdir -p ../dist
+          cp app/build/outputs/apk/debug/app-debug.apk ../dist/MIFASARW-debug.apk
 
-          cp app/build/outputs/apk/debug/app-debug.apk \
-            ../dist/MIFASARW-debug.apk
-
-          test -s ../dist/MIFASARW-debug.apk
-
-      # 13. Unsigned release builds
-      - name: Build Release APK and AAB
-        if: steps.kind.outputs.release == 'true'
-        env:
-          ONESIGNAL_DISABLE_LOCATION: "true"
-        run: |
-          set -euo pipefail
-
-          cd app/android
-
-          ./gradlew assembleRelease bundleRelease --no-daemon
-
-          mkdir -p ../dist
-
-          cp app/build/outputs/apk/release/app-release-unsigned.apk \
-            ../dist/MIFASARW-unsigned.apk
-
-          cp app/build/outputs/bundle/release/app-release.aab \
-            ../dist/MIFASARW-unsigned.aab
-
-          test -s ../dist/MIFASARW-unsigned.apk
-          test -s ../dist/MIFASARW-unsigned.aab
-
-      # 14. Sign release
-      - name: Sign APK and AAB
+      - name: Build and sign Release APK
         if: steps.kind.outputs.release == 'true'
         env:
           KS_B64: ${{ secrets.KEYSTORE_BASE64 }}
@@ -616,98 +549,26 @@ jobs:
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: |
           set -euo pipefail
-
-          cd app
-
-          SIGN_DIR="$RUNNER_TEMP/mifasa-signing"
-
-          mkdir -p "$SIGN_DIR"
-
-          KS="$SIGN_DIR/mifasa.jks"
-
+          cd app/android
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon
+          mkdir -p ../dist
+          KS="$RUNNER_TEMP/mifasa.jks"
           echo "$KS_B64" | base64 --decode > "$KS"
+          BT=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)
+          "$BT/zipalign" -f -p 4 app/build/outputs/apk/release/app-release-unsigned.apk "$RUNNER_TEMP/aligned.apk"
+          "$BT/apksigner" sign --ks "$KS" --ks-pass env:KS_PASS --key-pass env:KEY_PASS --ks-key-alias "$KEY_ALIAS" \
+            --out ../dist/MIFASARW.apk "$RUNNER_TEMP/aligned.apk"
+          "$BT/apksigner" verify --verbose ../dist/MIFASARW.apk
+          rm -f "$KS" "$RUNNER_TEMP/aligned.apk" ../dist/*.idsig
 
-          test -s "$KS"
-
-          keytool -list \
-            -keystore "$KS" \
-            -storepass "$KS_PASS" \
-            -alias "$KEY_ALIAS"
-
-          BT=$(find "$ANDROID_HOME/build-tools" \
-            -mindepth 1 -maxdepth 1 -type d \
-            | sort -V | tail -1)
-
-          test -x "$BT/zipalign"
-          test -x "$BT/apksigner"
-
-          "$BT/zipalign" -f -p 4 \
-            dist/MIFASARW-unsigned.apk \
-            "$SIGN_DIR/aligned.apk"
-
-          "$BT/apksigner" sign \
-            --ks "$KS" \
-            --ks-pass env:KS_PASS \
-            --key-pass env:KEY_PASS \
-            --ks-key-alias "$KEY_ALIAS" \
-            --out dist/MIFASARW.apk \
-            "$SIGN_DIR/aligned.apk"
-
-          cp dist/MIFASARW-unsigned.aab dist/MIFASARW.aab
-
-          jarsigner \
-            -keystore "$KS" \
-            -storepass:env KS_PASS \
-            -keypass:env KEY_PASS \
-            dist/MIFASARW.aab \
-            "$KEY_ALIAS"
-
-          "$BT/apksigner" verify --verbose dist/MIFASARW.apk
-
-          jarsigner -verify dist/MIFASARW.aab
-
-          rm -rf "$SIGN_DIR"
-
-          rm -f dist/MIFASARW-unsigned.apk
-          rm -f dist/MIFASARW-unsigned.aab
-
-          test -s dist/MIFASARW.apk
-          test -s dist/MIFASARW.aab
-
-      # 15. Build information
       - name: Generate build information
-        if: success()
         run: |
           set -euo pipefail
+          printf 'MIFASARW Android v3.1\nPackage: %s\nWebsite: %s\nVersion: 3.1.%s\nCommit: %s\nBuild date: %s\n' \
+            "$APP_ID" "$SITE_URL" "$GITHUB_RUN_NUMBER" "$GITHUB_SHA" "$(date -u +%F)" > app/dist/build-info.txt
+          { echo "## MIFASARW Android v3.1"; echo; cat app/dist/build-info.txt; } >> "$GITHUB_STEP_SUMMARY"
 
-          mkdir -p app/dist
-
-          cat > app/dist/build-info.txt <<EOF
-          MIFASARW Android v3.1
-          Package: ${APP_ID}
-          Website: ${SITE_URL}
-          Version: 3.1.${GITHUB_RUN_NUMBER}
-          Build: ${GITHUB_RUN_NUMBER}
-          Commit: ${GITHUB_SHA}
-          Build date: ${GITHUB_RUN_ID}
-          EOF
-
-          {
-            echo "## MIFASARW Android v3.1"
-            echo ""
-            echo "- Package: ${APP_ID}"
-            echo "- Version: 3.1.${GITHUB_RUN_NUMBER}"
-            echo "- Build: ${GITHUB_RUN_NUMBER}"
-            echo "- Website: ${SITE_URL}"
-            echo ""
-            echo "### Generated files"
-            for f in app/dist/*; do
-              [ -f "$f" ] || continue
-              echo "- $(basename "$f") ($(du -h "$f" | cut -f1))"
-            done
-          } >> "$GITHUB_STEP_SUMMARY"
-
-      # 16. Upload artifacts
       - name: Upload Android builds
         uses: actions/upload-artifact@v4
         with:
@@ -716,35 +577,15 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-      # 17. Publish release
       - name: Publish GitHub Releases
         if: steps.kind.outputs.release == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-
           cd app/dist
-
-          gh release delete apk-latest \
-            --yes \
-            --cleanup-tag \
-            --repo "$GITHUB_REPOSITORY" || true
-
-          gh release create apk-latest \
-            MIFASARW.apk \
-            MIFASARW.aab \
-            build-info.txt \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "MIFASARW Android v3.1 - Latest" \
-            --notes "MIFASARW Android build #${GITHUB_RUN_NUMBER}" \
-            --latest=false
-
-          gh release create "build-${GITHUB_RUN_NUMBER}" \
-            MIFASARW.apk \
-            MIFASARW.aab \
-            build-info.txt \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "MIFASARW Android v3.1 Build ${GITHUB_RUN_NUMBER}" \
-            --notes "Archived MIFASARW Android v3.1 build" \
-            --latest=false
+          gh release delete apk-latest --yes --cleanup-tag --repo "$GITHUB_REPOSITORY" || true
+          gh release create apk-latest MIFASARW.apk build-info.txt --repo "$GITHUB_REPOSITORY" \
+            --title "MIFASARW Android v3.1 - Latest" --notes "MIFASARW Android build #${GITHUB_RUN_NUMBER}" --latest=false
+          gh release create "build-${GITHUB_RUN_NUMBER}" MIFASARW.apk build-info.txt --repo "$GITHUB_REPOSITORY" \
+            --title "MIFASARW Android v3.1 Build ${GITHUB_RUN_NUMBER}" --notes "Archived MIFASARW Android v3.1 build" --latest=false
