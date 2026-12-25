@@ -201,6 +201,24 @@ jobs:
           JAVA
           sed -i "s/__ONESIGNAL_ID__/${ONESIGNAL_APP_ID}/" "$JAVA_DIR/App.java"
 
+          mkdir -p app/android/app/src/main/assets
+          cat > app/android/app/src/main/assets/home.html <<'HOMEPAGE'
+          <!doctype html><html lang="rw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>MIFASARW</title>
+          <style>body{font-family:system-ui;margin:0;padding:20px;background:#fff;color:#171717}h1{color:#e63946;text-align:center}input{box-sizing:border-box;width:100%;padding:14px 18px;border-radius:30px;border:1px solid #8888;font-size:16px}
+          nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}nav a{background:#e63946;color:#fff;text-align:center;padding:16px 4px;border-radius:14px;text-decoration:none}li{margin:0 0 14px}ul{padding-left:18px}a{color:inherit}
+          @media(prefers-color-scheme:dark){body{background:#121212;color:#eee}}</style></head><body>
+          <h1>MIFASARW</h1>
+          <form action="/shakisha.html"><input name="q" placeholder="Shakisha..."></form>
+          <nav><a href="/mifasa-ai.html">✨ Baza AI</a><a href="/">📰 Amakuru</a><a href="/videos.html">🎬 Videos</a><a href="/sports.html">⚽ Imikino</a><a href="/politics.html">🏛️ Politiki</a><a href="/entertainment.html">🎵 Imyidagaduro</a></nav>
+          <h3>Amakuru ava kuzindi mbuga</h3><ul id="list"></ul>
+          <script>
+          function show(data){var items=Array.isArray(data)?data:(data.items||data.news||data.articles||[]),list=document.getElementById('list');list.textContent='';
+          items.slice(0,20).forEach(function(n){var url=n.link||n.url;if(!n.title||!/^https?:/.test(url))return;var li=document.createElement('li'),a=document.createElement('a');a.href=url;a.textContent=n.title;li.appendChild(a);list.appendChild(li)})}
+          try{show(JSON.parse(localStorage.getItem('appNews')||'[]'))}catch(e){}
+          fetch('/crawl-news.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){show(d);try{localStorage.setItem('appNews',JSON.stringify(d).length<1000000?JSON.stringify(d):'[]')}catch(e){}}).catch(function(){})
+          </script></body></html>
+          HOMEPAGE
+
           cat > "$JAVA_DIR/BrowserActivity.java" <<'JAVA'
           package rw.mifasarw.app;
 
@@ -220,6 +238,8 @@ jobs:
 
           public class BrowserActivity extends Activity {
             static final String HOME = "https://mifasarw.neocities.org/";
+            static final String APP = HOME + "app-home";
+            View full; WebChromeClient.CustomViewCallback fullDone;
             WebView web; final List<WebView> tabs = new ArrayList<>(); FrameLayout holder; boolean saver; EditText bar; ProgressBar load; ValueCallback<Uri[]> picker; SharedPreferences store;
             android.speech.tts.TextToSpeech tts;
             boolean nextPrivate, night, adblock = true, desktop; final Set<WebView> priv = new HashSet<>(); TextView lock; Button count, media;
@@ -238,7 +258,7 @@ jobs:
               LinearLayout nav = new LinearLayout(this);
               button(nav, "←", v -> { if (web.canGoBack()) web.goBack(); });
               button(nav, "→", v -> { if (web.canGoForward()) web.goForward(); });
-              button(nav, "⌂", v -> web.loadUrl(HOME));
+              button(nav, "⌂", v -> web.loadUrl(APP));
             media = button(nav, "⬇️", v -> mediaList());
             count = button(nav, "[1]", v -> showTabs());
             button(nav, "⋮", this::menu);
@@ -260,7 +280,7 @@ jobs:
               Uri link = getIntent().getData();
               for (String u : store.getString("tabs", "").split("\n")) if (!u.isEmpty()) newTab(u);
               if (link != null) { if (tabs.size() < 8) newTab(link.toString()); else web.loadUrl(link.toString()); }
-              else if (tabs.isEmpty()) newTab(HOME);
+              else if (tabs.isEmpty()) newTab(APP);
               shared(getIntent());
               shortcuts();
               youtubeLater(root);
@@ -284,6 +304,7 @@ jobs:
                 @SuppressWarnings("unchecked")
                 public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) {
                   String host = String.valueOf(r.getUrl().getHost()), path = String.valueOf(r.getUrl().getPath()).toLowerCase();
+                  if (APP.equals(r.getUrl().toString())) try { return new WebResourceResponse("text/html", "utf-8", getAssets().open("home.html")); } catch (java.io.IOException e) { }
                   if (adblock && !r.isForMainFrame() && host.matches("(.*\\.)?(doubleclick\\.net|googlesyndication\\.com|googleadservices\\.com|google-analytics\\.com|adnxs\\.com|taboola\\.com|outbrain\\.com)"))
                     return new WebResourceResponse("text/plain", "utf-8", new java.io.ByteArrayInputStream(new byte[0]));
                   if (path.matches(".*\\.(mp4|webm|mov|mp3|m4a|wav|ogg|aac|flac)")) { ((Set<String>) v.getTag()).add(r.getUrl().toString()); v.post(() -> badge()); }
@@ -294,6 +315,15 @@ jobs:
               });
               w.setWebChromeClient(new WebChromeClient() {
                 public void onProgressChanged(WebView v, int p) { if (v != web) return; load.setProgress(p); load.setVisibility(p == 100 ? View.GONE : View.VISIBLE); }
+                public void onShowCustomView(View view, CustomViewCallback done) {
+                  if (full != null) { done.onCustomViewHidden(); return; }
+                  full = view; fullDone = done; view.setBackgroundColor(Color.BLACK);
+                  ((ViewGroup) getWindow().getDecorView()).addView(view, new ViewGroup.LayoutParams(-1, -1));
+                  getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY);
+                  getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+                  setRequestedOrientation(android.content.pm.ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
+                }
+                public void onHideCustomView() { leaveFull(); }
                 public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> cb, FileChooserParams params) {
                   if (picker != null) picker.onReceiveValue(null);
                   picker = cb;
@@ -310,12 +340,20 @@ jobs:
               w.setOnLongClickListener(v -> held(w));
               tabs.add(w); select(w); w.loadUrl(start);
             }
+            void leaveFull() {
+              if (full == null) return;
+              ((ViewGroup) getWindow().getDecorView()).removeView(full); full = null;
+              getWindow().getDecorView().setSystemUiVisibility(0);
+              getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+              setRequestedOrientation(android.content.pm.ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED);
+              fullDone.onCustomViewHidden();
+            }
             void select(WebView w) { web = w; holder.removeAllViews(); holder.addView(w); bar.clearFocus(); bar.setText(w.getUrl()); load.setVisibility(View.GONE); secure(w.getUrl()); count.setText("[" + tabs.size() + "]"); badge(); }
             void showTabs() {
               String[] names = new String[tabs.size()];
               for (int i = 0; i < names.length; i++) { String t = tabs.get(i).getTitle(); names[i] = (tabs.get(i) == web ? "● " : "") + (t == null || t.isEmpty() ? "Tab " + (i + 1) : t); }
               new AlertDialog.Builder(this).setTitle("Tabs").setItems(names, (d, i) -> select(tabs.get(i)))
-                .setPositiveButton("+ Tab nshya", (d, i) -> newTab(HOME))
+                .setPositiveButton("+ Tab nshya", (d, i) -> newTab(APP))
                 .setNegativeButton("Funga iyi", (d, i) -> { if (tabs.size() > 1) { WebView old = web; tabs.remove(old); if (priv.remove(old)) old.clearCache(true); select(tabs.get(tabs.size() - 1)); old.destroy(); } }).show();
             }
             /* The page or shared text goes to MIFASA AI only after the person agrees. */
@@ -461,7 +499,7 @@ jobs:
                   case 12: subscribe(); break;
                   case 13: adblock = !adblock; toast(adblock ? "AdBlocker: ON" : "AdBlocker: OFF"); web.reload(); break;
                   case 14: find(); break;
-                  case 16: nextPrivate = true; newTab(HOME); nextPrivate = false; break;
+                  case 16: nextPrivate = true; newTab(APP); nextPrivate = false; break;
                   case 17: reader(); break;
                   case 15: desktop = !desktop; web.getSettings().setUserAgentString(desktop ? "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36" : null); web.reload(); break;
                   default: open(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).setPackage("com.android.chrome"));
@@ -611,7 +649,7 @@ jobs:
               store.edit().putString("tabs", all.toString()).apply();
             }
             protected void onDestroy() { if (tts != null) tts.shutdown(); for (WebView t : tabs) t.destroy(); super.onDestroy(); }
-            public void onBackPressed() { if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
+            public void onBackPressed() { if (full != null) leaveFull(); else if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
           }
           JAVA
 
@@ -619,7 +657,7 @@ jobs:
           from pathlib import Path
           m = Path("app/android/app/src/main/AndroidManifest.xml")
           x = m.read_text()
-          activity = """<activity android:name=".BrowserActivity" android:label="MIFASA Browser" android:exported="true"
+          activity = """<activity android:name=".BrowserActivity" android:label="MIFASARW" android:exported="true"
               android:launchMode="singleTask" android:taskAffinity="rw.mifasarw.browser" android:windowSoftInputMode="adjustResize"
               android:configChanges="orientation|screenSize|keyboardHidden"
               android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
@@ -630,6 +668,10 @@ jobs:
           <meta-data android:name="com.onesignal.suppressLaunchURLs" android:value="true"/>
           </application>"""
           assert "</application>" in x and "<application" in x
+          # Remove the old Capacitor icon, so only the browser icon remains
+          import re
+          x, n = re.subn(r'<intent-filter>\s*<action android:name="android.intent.action.MAIN"\s*/>\s*<category android:name="android.intent.category.LAUNCHER"\s*/>\s*</intent-filter>', '', x, count=1)
+          assert n == 1, "Old launcher icon not found"
           x = x.replace("</application>", activity, 1)
           x = x.replace("<application", '<queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>\n<application android:name=".App" android:usesCleartextTraffic="true"', 1)
           m.write_text(x)
