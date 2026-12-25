@@ -238,7 +238,7 @@ jobs:
 
           public class BrowserActivity extends Activity {
             static final String HOME = "https://mifasarw.neocities.org/";
-            static final String APP = HOME + "app-home";
+            static final String APP = HOME + "hub.html";
             View full; WebChromeClient.CustomViewCallback fullDone;
             WebView web; final List<WebView> tabs = new ArrayList<>(); FrameLayout holder; boolean saver; EditText bar; ProgressBar load; ValueCallback<Uri[]> picker; SharedPreferences store;
             android.speech.tts.TextToSpeech tts;
@@ -278,7 +278,7 @@ jobs:
               root.addView(pull, new LinearLayout.LayoutParams(-1, 0, 1)); root.addView(nav);
               setContentView(root);
               Uri link = getIntent().getData();
-              for (String u : store.getString("tabs", "").split("\n")) if (!u.isEmpty()) newTab(u);
+              for (String u : store.getString("tabs", "").split("\n")) if (u.startsWith("http")) newTab(u);
               if (link != null) { if (tabs.size() < 8) newTab(link.toString()); else web.loadUrl(link.toString()); }
               else if (tabs.isEmpty()) newTab(APP);
               shared(getIntent());
@@ -645,7 +645,7 @@ jobs:
             protected void onPause() {
               super.onPause();
               StringBuilder all = new StringBuilder();
-              for (WebView t : tabs) if (t.getUrl() != null && !priv.contains(t)) all.append(t.getUrl()).append("\n");
+              for (WebView t : tabs) if (t.getUrl() != null && t.getUrl().startsWith("http") && !priv.contains(t)) all.append(t.getUrl()).append("\n");
               store.edit().putString("tabs", all.toString()).apply();
             }
             protected void onDestroy() { if (tts != null) tts.shutdown(); for (WebView t : tabs) t.destroy(); super.onDestroy(); }

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="rw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>MIFASARW Hub</title>
+<style>
+:root{--bg:#f4f4f4;--card:#fff;--tx:#171717;--red:#e63946}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--card:#1f1f1f;--tx:#eee}}
+body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+#hello{margin:0 4px 8px;font-weight:700}
+.act{display:flex;gap:6px;padding:0 10px 10px}
+.act button{border:1px solid #8886}
+.ai{margin:0 10px 10px;white-space:pre-wrap}
+header{position:sticky;top:0;background:var(--bg);padding:10px;z-index:1}
+input{box-sizing:border-box;width:100%;padding:13px 18px;border:1px solid #8886;border-radius:30px;background:var(--card);color:var(--tx);font-size:16px}
+nav{display:flex;gap:6px;overflow-x:auto;margin-top:8px}
+button,nav a{border:0;border-radius:20px;padding:9px 11px;background:var(--card);color:var(--tx);white-space:nowrap;text-decoration:none;font-size:14px}
+button.on{background:var(--red);color:#fff}
+main{padding:10px;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+main.photos{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+article{background:var(--card);border-radius:14px;overflow:hidden}
+img,iframe,video{width:100%;aspect-ratio:16/9;object-fit:cover;border:0;display:block;background:#8883}
+h3{font-size:16px;margin:10px}small{display:block;margin:0 10px 10px;opacity:.7}
+.media{position:relative;aspect-ratio:16/9;background:#8883}
+.media span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#e63946;color:#fff;border-radius:30px;padding:8px 18px;pointer-events:none}
+a{color:inherit;text-decoration:none}
+footer{text-align:center;padding:20px}
+#join{position:fixed;inset:0;background:var(--bg);z-index:5;padding:15vh 24px;text-align:center}
+#join[hidden]{display:none}
+.dob{display:flex;gap:8px;max-width:320px;margin:auto}
+select{flex:1;min-width:0;padding:12px 6px;border-radius:12px;background:var(--card);color:var(--tx);font-size:15px}
+#join input,#join button{display:block;margin:12px auto;max-width:320px;width:100%;box-sizing:border-box}
+#join button{background:var(--red);color:#fff;padding:13px}
+</style>
+</head>
+<body>
+<div id="join" hidden>
+<h2>Iyandikishe kuri MIFASARW</h2>
+<input id="name" placeholder="Izina ryawe" maxlength="40">
+<p>Itariki y’amavuko</p>
+<div class="dob"><select id="d"><option value="">Umunsi</option></select><select id="m"><option value="">Ukwezi</option></select><select id="y"><option value="">Umwaka</option></select></div>
+<button id="go">Komeza</button>
+<p><small>Bibikwa muri telefone yawe gusa.</small></p>
+</div>
+<header>
+<p id="hello"></p>
+<input id="q" type="search" placeholder="Shakisha amakuru, amafoto, videos...">
+<nav id="tabs"><button class="on" data-t="all">Byose</button><button data-t="news">Amakuru</button><button data-t="photos">Amafoto</button><button data-t="videos">Videos</button><button data-t="saved">❤️ Nabitse</button><a href="mifasa-ai.html">✨ AI</a></nav>
+</header>
+<main id="list">Biraza...</main>
+<footer><button id="more">Reba ibindi</button> <button id="reset">Siba ibyo app yize</button></footer>
+<script>
+const $=id=>document.getElementById(id), safe=u=>/^https?:\/\//.test(u||'')?u:'';
+let playing=null,stop=null,news=[],videos=[],extra=[],tab='all',max=20,likes={},timer;
+let me=null;
+try{me=JSON.parse(localStorage.getItem('hubUser'))}catch(e){}
+function age(){
+  if(!me)return 0;
+  const b=new Date(me.born),n=new Date();
+  return n.getFullYear()-b.getFullYear()-(n.getMonth()<b.getMonth()||(n.getMonth()===b.getMonth()&&n.getDate()<b.getDate())?1:0);
+}
+$('join').hidden=!!me;
+const option=(id,value,text)=>$(id).add(new Option(text,value));
+for(let i=1;i<=31;i++)option('d',i,i);
+'Mutarama,Gashyantare,Werurwe,Mata,Gicurasi,Kamena,Nyakanga,Kanama,Nzeri,Ukwakira,Ugushyingo,Ukuboza'.split(',').forEach((n,i)=>option('m',i+1,n));
+for(let i=new Date().getFullYear();i>=1920;i--)option('y',i,i);
+$('go').onclick=()=>{
+  const name=$('name').value.trim(),d=+$('d').value,m=+$('m').value,y=+$('y').value,date=new Date(y,m-1,d);
+  /* Rejects empty, impossible (31 Gashyantare) and future dates. */
+  const born=d&&m&&y&&date.getDate()===d&&date<=new Date()?y+'-'+String(m).padStart(2,'0')+'-'+String(d).padStart(2,'0'):'';
+  if(!name||!born){alert('Andika izina n’itariki y’amavuko byuzuye.');return}
+  me={name,born};
+  try{localStorage.setItem('hubUser',JSON.stringify(me))}catch(e){}
+  $('join').hidden=true;greet();draw();
+};
+let saved=[],seen=0;
+try{saved=JSON.parse(localStorage.getItem('hubSaved'))||[];seen=+localStorage.getItem('hubSeen')||0;localStorage.setItem('hubSeen',Date.now())}catch(e){}
+function greet(){if(!me)return;const h=new Date().getHours();$('hello').textContent=(h<12?'Mwaramutse, ':h<18?'Mwiriwe, ':'Muraho, ')+me.name+' 👋'}
+greet();
+const key=x=>x.url||x.link;
+async function ask(x,out){
+  out.textContent='MIFASA AI iratekereza...';
+  try{
+    const r=await fetch('https://mifasa-llm.mifasarw.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q:'Sobanura muri make mu Kinyarwanda: '+x.title+'. '+(x.summary||x.description||''),lang:'rw',web:false})});
+    out.textContent=(await r.json()).text||'Nta gisubizo cyabonetse.';
+  }catch(e){out.textContent='MIFASA AI ntiboneka ubu. Ongera ugerageze.'}
+}
+function actions(box,x){
+  const row=el('div',box,{className:'act'}),out=el('p',box,{className:'ai'});
+  const has=()=>saved.some(s=>key(s)===key(x));
+  el('button',row,{textContent:has()?'❤️':'🤍',onclick:e=>{
+    saved=has()?saved.filter(s=>key(s)!==key(x)):[x,...saved].slice(0,100);
+    try{localStorage.setItem('hubSaved',JSON.stringify(saved))}catch(err){}
+    e.target.textContent=has()?'❤️':'🤍';
+  }});
+  el('button',row,{textContent:'📤 Sangiza',onclick:()=>{
+    if(navigator.share)navigator.share({title:x.title,url:key(x)}).catch(()=>{});
+    else location.href='https://wa.me/?text='+encodeURIComponent(x.title+' '+key(x));
+  }});
+  el('button',row,{textContent:'✨ Sobanura',onclick:()=>ask(x,out)});
+}
+const isAdult=v=>v.adult===true||/18\s*\+|imyaka\s*18\s*gusa|munsi y.imyaka\s*18|ibanga ry.urukundo/i.test([v.title,v.channel,v.description].join(' '));
+try{likes=JSON.parse(localStorage.getItem('hubLikes'))||{}}catch(e){}
+
+function learn(x){
+  [x.category,x.source].forEach(k=>{if(k)likes[k]=(likes[k]||0)+1});
+  try{localStorage.setItem('hubLikes',JSON.stringify(likes))}catch(e){}
+}
+/* Score: what the person opens, minus age. Every 4th card is simply the newest, for variety. */
+function rank(items){
+  const score=x=>Math.log(1+(likes[x.category]||0))*30+Math.log(1+(likes[x.source]||0))*15-Math.min((Date.now()-(Date.parse(x.date)||0))/36e5,240);
+  const best=[...items].sort((a,b)=>score(b)-score(a)), fresh=[...items].sort((a,b)=>(Date.parse(b.date)||0)-(Date.parse(a.date)||0)), used=new Set(), out=[];
+  while(out.length<items.length){
+    const from=out.length%4===3?fresh:best;
+    const x=from.find(i=>!used.has(i));used.add(x);out.push(x);
+  }
+  return out;
+}
+function el(tag,parent,props){const e=Object.assign(document.createElement(tag),props||{});parent.appendChild(e);return e}
+function picture(box,src){const i=el('img',box,{loading:'lazy',alt:'',referrerPolicy:'no-referrer'});i.onerror=()=>i.remove();i.src=src;return i}
+
+function card(x){
+  const box=el('article',$('list')), link=safe(x.url||x.link), img=safe(x.thumb||x.thumbnail||x.image);
+  if(tab==='photos'){const a=el('a',box,{href:link});picture(a,img);el('small',a,{textContent:x.title});a.onclick=()=>learn(x);return}
+  if(x.video){
+    const yt=link.match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{11})/), thumb=img||(yt?'https://i.ytimg.com/vi/'+yt[1]+'/hqdefault.jpg':'');
+    const media=el('div',box,{className:'media'});
+    const cover=()=>{media.textContent='';if(thumb&&!x.adult18)picture(media,thumb);el('span',media,{textContent:'▶'})};
+    cover();
+    const play=()=>{
+      if(playing===media)return;
+      if(x.adult18&&!confirm('Iyi videwo ni iy’abafite imyaka 18 kuzamura. Urakomeza?'))return;
+      if(!yt&&!/\.(mp4|webm)(\?|$)/i.test(link)){learn(x);location.href=link;return}
+      if(stop)stop();
+      learn(x);playing=media;stop=()=>{cover();playing=null};
+      media.textContent='';
+      if(yt)el('iframe',media,{allowFullscreen:true,allow:'autoplay; fullscreen',src:'https://www.youtube.com/embed/'+yt[1]+'?autoplay=1&rel=0'});
+      else el('video',media,{controls:true,autoplay:true,src:link});
+    };
+    media.onclick=play;
+    el('h3',box,{textContent:(x.adult18?'🔞 ':'')+x.title,onclick:play});
+  }else{
+    const a=el('a',box,{href:link});a.onclick=()=>learn(x);
+    if(img)picture(a,img);
+    el('h3',a,{textContent:x.title});
+  }
+  actions(box,x);
+  el('small',box,{textContent:[Date.parse(x.date)>seen&&seen?'🆕':'',x.source,(x.date||'').slice(0,10)].filter(Boolean).join(' · ')});
+}
+
+function draw(){
+  const words=$('q').value.toLowerCase().trim().split(/\s+/);
+  const match=x=>{const t=[x.title,x.title_en,x.title_rw,x.summary,x.summary_rw,x.description,x.category,(x.keywords||x.tags||[]).join(' ')].join(' ').toLowerCase();return words.every(w=>t.includes(w))};
+  let items=tab==='saved'?saved:tab==='news'?news:tab==='videos'?videos:tab==='photos'?news.filter(x=>x.image||x.thumbnail):news.concat(videos);
+  items=rank(items.filter(x=>match(x)&&(!x.adult18||age()>=18)));
+  if(tab==='photos')items=items.concat(extra);
+  $('list').textContent='';$('list').className=tab==='photos'?'photos':'';
+  shown=items;items.slice(0,max).forEach(card);
+  if(!items.length){
+    $('list').textContent='Nta cyabonetse. ';
+    const q=$('q').value.trim();
+    if(q){const out=el('p',$('list'),{className:'ai'});el('button',$('list'),{textContent:'✨ Baza MIFASA AI',onclick:()=>ask({title:q},out)})}
+  }
+  $('more').hidden=items.length<=max;
+}
+
+/* Extra photos from Wikimedia Commons when searching; each links to its author and licence page. */
+async function commons(){
+  extra=[];const q=$('q').value.trim();
+  if(tab!=='photos'||q.length<3||age()<18)return;
+  try{
+    const r=await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url&iiurlwidth=320&gsrsearch='+encodeURIComponent('filetype:bitmap '+q));
+    const d=await r.json();
+    extra=Object.values((d.query||{}).pages||{}).filter(p=>p.imageinfo).map(p=>({title:p.title.replace('File:','')+' · Wikimedia Commons',thumb:p.imageinfo[0].thumburl,url:p.imageinfo[0].descriptionurl}));
+    if(q===$('q').value.trim())draw();
+  }catch(e){}
+}
+
+$('q').oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>{max=20;extra=[];draw();commons()},400)};
+$('tabs').onclick=e=>{const t=e.target.dataset.t;if(!t)return;tab=t;max=20;document.querySelectorAll('#tabs button').forEach(b=>b.className=b.dataset.t===t?'on':'');draw();commons()};
+/* Adds the next cards without redrawing, so a playing video is not stopped. */
+let shown=[];
+$('more').onclick=()=>{const from=max;max+=20;shown.slice(from,max).forEach(card);$('more').hidden=shown.length<=max};
+new IntersectionObserver(e=>{if(e[0].isIntersecting&&!$('more').hidden)$('more').click()},{rootMargin:'600px'}).observe(document.querySelector('footer'));
+$('reset').onclick=()=>{likes={};try{localStorage.removeItem('hubLikes')}catch(e){}draw()};
+
+const get=f=>fetch(f,{cache:'no-cache'}).then(r=>r.json()).catch(()=>[]);
+get('crawl-news.json').then(d=>{news=d.items||d;if(!Array.isArray(news))news=[];draw()});
+get('videos.json').then(d=>{
+  /* Internet Archive entries are left out: the list holds old propaganda and adult-themed films. */
+  videos=(d.videos||[]).filter(v=>!/^Internet Archive/i.test(v.channel||'')).map(v=>({...v,video:true,source:v.channel,adult18:isAdult(v)}));
+  draw();
+});
+</script>
+</body>
+</html>
