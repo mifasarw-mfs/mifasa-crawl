@@ -25,7 +25,7 @@ env:
 
 jobs:
   android:
-    name: MIFASARW Android v5.2
+    name: MIFASARW Android v6.0
     runs-on: ubuntu-latest
     timeout-minutes: 50
     env:
@@ -142,7 +142,7 @@ jobs:
           content = gradle.read_text()
           version = os.environ["GITHUB_RUN_NUMBER"]
           content, a = re.subn(r'versionCode\s+\d+', f'versionCode {version}', content, count=1)
-          content, b = re.subn(r'versionName\s+"[^"]+"', f'versionName "5.2.{version}"', content, count=1)
+          content, b = re.subn(r'versionName\s+"[^"]+"', f'versionName "6.0.{version}"', content, count=1)
           if a != 1 or b != 1:
               raise SystemExit("Could not configure versionCode/versionName")
           gradle.write_text(content)
@@ -209,7 +209,7 @@ jobs:
           @media(prefers-color-scheme:dark){body{background:#121212;color:#eee}}</style></head><body>
           <h1>MIFASARW</h1>
           <form action="/shakisha.html"><input name="q" placeholder="Shakisha..."></form>
-          <nav><a href="/mifasa-ai.html">✨ Baza AI</a><a href="/">📰 Amakuru</a><a href="/videos.html">🎬 Videos</a><a href="/sports.html">⚽ Imikino</a><a href="/politics.html">🏛️ Politiki</a><a href="/entertainment.html">🎵 Imyidagaduro</a></nav>
+          <nav><a href="/mifasa-ai.html">✨ Baza AI</a><a href="/">📰 Amakuru</a><a href="/videos.html">🎬 Videos</a><a href="/sports.html">⚽ Imikino</a><a href="/politics.html">🏛️ Politiki</a><a href="/games.html">🎮 Udukino</a><a href="/entertainment.html">🎵 Imyidagaduro</a></nav>
           <h3>Amakuru ava kuzindi mbuga</h3><ul id="list"></ul>
           <script>
           function show(data){var items=Array.isArray(data)?data:(data.items||data.news||data.articles||[]),list=document.getElementById('list');list.textContent='';
@@ -242,13 +242,14 @@ jobs:
             View full; WebChromeClient.CustomViewCallback fullDone;
             WebView web; final List<WebView> tabs = new ArrayList<>(); FrameLayout holder; boolean saver; EditText bar; ProgressBar load; ValueCallback<Uri[]> picker; SharedPreferences store;
             android.speech.tts.TextToSpeech tts;
-            boolean nextPrivate, night, adblock = true, desktop; final Set<WebView> priv = new HashSet<>(); TextView lock; Button count, media;
+            final Map<WebView, String> waiting = new HashMap<>(); boolean nextPrivate, night, adblock = true, desktop; final Set<WebView> priv = new HashSet<>(); TextView lock; Button count, media;
 
             public void onCreate(Bundle state) {
               night = (getResources().getConfiguration().uiMode & 48) == 32;
               setTheme(night ? android.R.style.Theme_DeviceDefault_NoActionBar : android.R.style.Theme_DeviceDefault_Light_NoActionBar);
               super.onCreate(state);
               store = getSharedPreferences("browser", 0);
+              adblock = store.getBoolean("adblock", true); saver = store.getBoolean("saver", false); desktop = store.getBoolean("desktop", false);
               getWindow().setStatusBarColor(Color.rgb(193, 18, 31));
               LinearLayout root = new LinearLayout(this); root.setOrientation(LinearLayout.VERTICAL); root.setFitsSystemWindows(true);
               bar = new EditText(this); bar.setSingleLine(); bar.setHint("Shakisha cyangwa andika aderesi"); bar.setImeOptions(EditorInfo.IME_ACTION_GO); bar.setSelectAllOnFocus(true);
@@ -278,7 +279,8 @@ jobs:
               root.addView(pull, new LinearLayout.LayoutParams(-1, 0, 1)); root.addView(nav);
               setContentView(root);
               Uri link = getIntent().getData();
-              for (String u : store.getString("tabs", "").split("\n")) if (u.startsWith("http")) newTab(u);
+              for (String u : store.getString("tabs", "").split("\n")) if (u.startsWith("http")) newTab(u, false);
+              if (!tabs.isEmpty() && (link == null || tabs.size() >= 8)) select(tabs.get(tabs.size() - 1));
               if (link != null) { if (tabs.size() < 8) newTab(link.toString()); else web.loadUrl(link.toString()); }
               else if (tabs.isEmpty()) newTab(APP);
               shared(getIntent());
@@ -287,7 +289,8 @@ jobs:
               if (getIntent().getBooleanExtra("yt", false)) subscribe();
             }
 
-            void newTab(String start) {
+            void newTab(String start) { newTab(start, true); }
+            void newTab(String start, boolean now) {
               if (tabs.size() >= 8) { toast("Funga tab imwe mbere"); return; }
               final WebView w = new WebView(this);
               WebSettings s = w.getSettings();
@@ -304,7 +307,6 @@ jobs:
                 @SuppressWarnings("unchecked")
                 public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) {
                   String host = String.valueOf(r.getUrl().getHost()), path = String.valueOf(r.getUrl().getPath()).toLowerCase();
-                  if (APP.equals(r.getUrl().toString())) try { return new WebResourceResponse("text/html", "utf-8", getAssets().open("home.html")); } catch (java.io.IOException e) { }
                   if (adblock && !r.isForMainFrame() && host.matches("(.*\\.)?(doubleclick\\.net|googlesyndication\\.com|googleadservices\\.com|google-analytics\\.com|adnxs\\.com|taboola\\.com|outbrain\\.com)"))
                     return new WebResourceResponse("text/plain", "utf-8", new java.io.ByteArrayInputStream(new byte[0]));
                   if (path.matches(".*\\.(mp4|webm|mov|mp3|m4a|wav|ogg|aac|flac)")) { ((Set<String>) v.getTag()).add(r.getUrl().toString()); v.post(() -> badge()); }
@@ -312,6 +314,12 @@ jobs:
                 }
                 public void doUpdateVisitedHistory(WebView v, String url, boolean reload) { if (v == web && !bar.hasFocus()) bar.setText(url); if (v == web) secure(url); if (!reload && !priv.contains(v)) save("history", url); }
                 public void onPageFinished(WebView v, String url) { scan(v); }
+                public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
+                  if (!r.isForMainFrame() || !APP.equals(r.getUrl().toString())) return;
+                  try (java.io.InputStream in = getAssets().open("home.html")) {
+                    v.loadDataWithBaseURL(HOME, new Scanner(in, "UTF-8").useDelimiter("\\A").next(), "text/html", "utf-8", APP);
+                  } catch (java.io.IOException x) { }
+                }
               });
               w.setWebChromeClient(new WebChromeClient() {
                 public void onProgressChanged(WebView v, int p) { if (v != web) return; load.setProgress(p); load.setVisibility(p == 100 ? View.GONE : View.VISIBLE); }
@@ -333,12 +341,13 @@ jobs:
               });
               w.setDownloadListener((url, agent, disposition, mime, size) -> { if (url.startsWith("blob:")) blob(w, url); else download(url, agent, disposition, mime); });
               s.setBlockNetworkImage(saver);
+              if (desktop) s.setUserAgentString(DESKTOP);
               if (Build.VERSION.SDK_INT >= 33) s.setAlgorithmicDarkeningAllowed(true);
               else if (Build.VERSION.SDK_INT >= 29 && night) s.setForceDark(WebSettings.FORCE_DARK_AUTO);
               if (nextPrivate) { priv.add(w); s.setCacheMode(WebSettings.LOAD_NO_CACHE); nextPrivate = false; }
               w.setTag(Collections.synchronizedSet(new LinkedHashSet<String>()));
               w.setOnLongClickListener(v -> held(w));
-              tabs.add(w); select(w); w.loadUrl(start);
+              tabs.add(w); waiting.put(w, start); if (now) select(w);
             }
             void leaveFull() {
               if (full == null) return;
@@ -348,13 +357,13 @@ jobs:
               setRequestedOrientation(android.content.pm.ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED);
               fullDone.onCustomViewHidden();
             }
-            void select(WebView w) { web = w; holder.removeAllViews(); holder.addView(w); bar.clearFocus(); bar.setText(w.getUrl()); load.setVisibility(View.GONE); secure(w.getUrl()); count.setText("[" + tabs.size() + "]"); badge(); }
+            void select(WebView w) { String later = waiting.remove(w); if (later != null) w.loadUrl(later); web = w; holder.removeAllViews(); holder.addView(w); bar.clearFocus(); bar.setText(w.getUrl()); load.setVisibility(View.GONE); secure(w.getUrl()); count.setText("[" + tabs.size() + "]"); badge(); }
             void showTabs() {
               String[] names = new String[tabs.size()];
               for (int i = 0; i < names.length; i++) { String t = tabs.get(i).getTitle(); names[i] = (tabs.get(i) == web ? "● " : "") + (t == null || t.isEmpty() ? "Tab " + (i + 1) : t); }
               new AlertDialog.Builder(this).setTitle("Tabs").setItems(names, (d, i) -> select(tabs.get(i)))
                 .setPositiveButton("+ Tab nshya", (d, i) -> newTab(APP))
-                .setNegativeButton("Funga iyi", (d, i) -> { if (tabs.size() > 1) { WebView old = web; tabs.remove(old); if (priv.remove(old)) old.clearCache(true); select(tabs.get(tabs.size() - 1)); old.destroy(); } }).show();
+                .setNegativeButton("Funga iyi", (d, i) -> { if (tabs.size() > 1) { WebView old = web; tabs.remove(old); waiting.remove(old); if (priv.remove(old)) old.clearCache(true); select(tabs.get(tabs.size() - 1)); old.destroy(); } }).show();
             }
             /* The page or shared text goes to MIFASA AI only after the person agrees. */
             void explain() {
@@ -435,7 +444,7 @@ jobs:
             }
             void shortcuts() {
               if (Build.VERSION.SDK_INT < 25) return;
-              String[][] all = {{"ai", "Baza AI", HOME + "mifasa-ai.html"}, {"news", "Amakuru", HOME}, {"videos", "Videos", HOME + "videos.html"}};
+              String[][] all = {{"ai", "Baza AI", HOME + "mifasa-ai.html"}, {"news", "Amakuru", HOME}, {"videos", "Videos", HOME + "videos.html"}, {"games", "Udukino", HOME + "games.html"}};
               List<android.content.pm.ShortcutInfo> list = new ArrayList<>();
               for (String[] s : all) list.add(new android.content.pm.ShortcutInfo.Builder(this, s[0]).setShortLabel(s[1]).setActivity(getComponentName())
                 .setIntent(new Intent(Intent.ACTION_VIEW, Uri.parse(s[2]), this, BrowserActivity.class)).build());
@@ -491,23 +500,24 @@ jobs:
                   case 3: open(Intent.createChooser(new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, url), "Sangiza")); break;
                   case 5: showTabs(); break;
                   case 6: explain(); break;
-                  case 7: saver = !saver; for (WebView t : tabs) t.getSettings().setBlockNetworkImage(saver); web.reload(); toast(saver ? "Data saver: ON" : "Data saver: OFF"); break;
+                  case 7: saver = !saver; store.edit().putBoolean("saver", saver).apply(); for (WebView t : tabs) t.getSettings().setBlockNetworkImage(saver); web.reload(); toast(saver ? "Data saver: ON" : "Data saver: OFF"); break;
                   case 8: listen(); break;
                   case 9: readAloud(); break;
                   case 10: keep(); break;
                   case 11: kept(); break;
                   case 12: subscribe(); break;
-                  case 13: adblock = !adblock; toast(adblock ? "AdBlocker: ON" : "AdBlocker: OFF"); web.reload(); break;
+                  case 13: adblock = !adblock; store.edit().putBoolean("adblock", adblock).apply(); toast(adblock ? "AdBlocker: ON" : "AdBlocker: OFF"); web.reload(); break;
                   case 14: find(); break;
-                  case 16: nextPrivate = true; newTab(APP); nextPrivate = false; break;
+                  case 16: nextPrivate = true; newTab(APP); nextPrivate = false; toast("History ntibikwa, ariko cookies zisangiwe n'izindi tabs"); break;
                   case 17: reader(); break;
-                  case 15: desktop = !desktop; web.getSettings().setUserAgentString(desktop ? "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36" : null); web.reload(); break;
+                  case 15: desktop = !desktop; store.edit().putBoolean("desktop", desktop).apply(); for (WebView t : tabs) t.getSettings().setUserAgentString(desktop ? DESKTOP : null); web.reload(); break;
                   default: open(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).setPackage("com.android.chrome"));
                 }
                 return true;
               });
               m.show();
             }
+            static final String DESKTOP = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36";
             static final String YT = "https://youtube.com/@mifasarw?si=xTq-ELJp2sJL5Ouz";
             void subscribe() {
               store.edit().putBoolean("ytDone", true).apply();
@@ -645,7 +655,7 @@ jobs:
             protected void onPause() {
               super.onPause();
               StringBuilder all = new StringBuilder();
-              for (WebView t : tabs) if (t.getUrl() != null && t.getUrl().startsWith("http") && !priv.contains(t)) all.append(t.getUrl()).append("\n");
+              for (WebView t : tabs) { String u = waiting.containsKey(t) ? waiting.get(t) : t.getUrl(); if (u != null && u.startsWith("http") && !priv.contains(t)) all.append(u).append("\n"); }
               store.edit().putString("tabs", all.toString()).apply();
             }
             protected void onDestroy() { if (tts != null) tts.shutdown(); for (WebView t : tabs) t.destroy(); super.onDestroy(); }
@@ -757,14 +767,14 @@ jobs:
       - name: Generate build information
         run: |
           set -euo pipefail
-          printf 'MIFASARW Android v5.2\nPackage: %s\nWebsite: %s\nVersion: 5.2.%s\nCommit: %s\nBuild date: %s\n' \
+          printf 'MIFASARW Android v6.0\nPackage: %s\nWebsite: %s\nVersion: 6.0.%s\nCommit: %s\nBuild date: %s\n' \
             "$APP_ID" "$SITE_URL" "$GITHUB_RUN_NUMBER" "$GITHUB_SHA" "$(date -u +%F)" > app/dist/build-info.txt
-          { echo "## MIFASARW Android v5.2"; echo; cat app/dist/build-info.txt; } >> "$GITHUB_STEP_SUMMARY"
+          { echo "## MIFASARW Android v6.0"; echo; cat app/dist/build-info.txt; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload Android builds
         uses: actions/upload-artifact@v4
         with:
-          name: MIFASARW-Android-v5.2-${{ github.run_number }}
+          name: MIFASARW-Android-v6.0-${{ github.run_number }}
           path: app/dist/*
           if-no-files-found: error
           retention-days: 30
@@ -778,6 +788,6 @@ jobs:
           cd app/dist
           gh release delete apk-latest --yes --cleanup-tag --repo "$GITHUB_REPOSITORY" || true
           gh release create apk-latest MIFASARW.apk build-info.txt --repo "$GITHUB_REPOSITORY" \
-            --title "MIFASARW Android v5.2 - Latest" --notes "MIFASARW Android build #${GITHUB_RUN_NUMBER}" --latest=false
+            --title "MIFASARW Android v6.0 - Latest" --notes "MIFASARW Android build #${GITHUB_RUN_NUMBER}" --latest=false
           gh release create "build-${GITHUB_RUN_NUMBER}" MIFASARW.apk build-info.txt --repo "$GITHUB_REPOSITORY" \
-            --title "MIFASARW Android v5.2 Build ${GITHUB_RUN_NUMBER}" --notes "Archived MIFASARW Android v5.2 build" --latest=false
+            --title "MIFASARW Android v6.0 Build ${GITHUB_RUN_NUMBER}" --notes "Archived MIFASARW Android v6.0 build" --latest=false
