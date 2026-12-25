@@ -14083,6 +14083,54 @@
    ],
    "auto": true,
    "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_57907611_q",
+   "label_rw": "Uturere tw'iherero ry'Amajyaruguru n'Amajyepfo",
+   "label_en": "The Arctic and Antarctic Poles",
+   "patterns_en": [
+    "What are the coldest places on Earth?",
+    "What is the Arctic region made of?",
+    "Why do very few people live in the polar regions?"
+   ],
+   "patterns_rw": [
+    "Ni he hantu hakonje cyane ku isi?",
+    "Ikibanza cy'Amajyaruguru kigizwe n'iki?",
+    "Ni iki gituma abantu bake cyane baba mu turere tw'iherero?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Uturere tw'iherero ry'isi ni Amajyaruguru n'Amajyepfo. Igice cy'Amajyaruguru ni inyanja yuzuye urubura rw'amazi. Igice cy'Amajyepfo ni umugabane wa Antarctica wuzuye urubura rw'ubutaka. Iyi migabane yombi ni ahantu hakonje cyane ku isi. Abantu bake cyane nibo bahatura kubera imbeho nyinshi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The polar regions of the Earth are the Arctic and the Antarctic. The Arctic region is mainly a frozen ocean. The Antarctic region is the continent of Antarctica covered in thick land ice. Both regions are the coldest places on Earth. Very few people live there due to extreme cold.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_10a0cf73_q",
+   "label_rw": "Inzira z'Imisozi Zikomeye z'Isi",
+   "label_en": "Major Global Mountain Passes",
+   "patterns_en": [
+    "What is a mountain pass?",
+    "Which well-known pass connects Pakistan and Afghanistan?",
+    "What is the importance of mountain passes?"
+   ],
+   "patterns_rw": [
+    "Inzira y'imisozi ni iki?",
+    "Ni iyihe nzira izwi cyane ihuza Pakistan na Afghanistan?",
+    "Inzira z'imisozi zifite akahe kamaro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Inzira z'imisozi ni inzira zorohereza abantu n'ibinyabiziga kwambuka imisozi miremire. Urugero ruzwi ni inzira ya Khyber ihuza Pakistan na Afghanistan, ndetse n'iziri mu misozi ya Alpes mu Burayi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Mountain passes are routes that facilitate travel and transport across high mountain ranges. A well-known example is the Khyber Pass connecting Pakistan and Afghanistan, as well as passes located in the Alps in Europe.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
   }
  ],
  "knowledge": [
@@ -25703,6 +25751,45 @@
     "traditional",
     "u rwanda",
     "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_57907611",
+   "category": "world",
+   "title_rw": "Uturere tw'iherero ry'Amajyaruguru n'Amajyepfo",
+   "title_en": "The Arctic and Antarctic Poles",
+   "summary_rw": "Uturere tw'iherero ry'isi ni Amajyaruguru n'Amajyepfo. Igice cy'Amajyaruguru ni inyanja yuzuye urubura rw'amazi. Igice cy'Amajyepfo ni umugabane wa Antarctica wuzuye urubura rw'ubutaka. Iyi migabane yombi ni ahantu hakonje cyane ku isi. Abantu bake cyane nibo bahatura kubera imbeho nyinshi.",
+   "summary_en": "The polar regions of the Earth are the Arctic and the Antarctic. The Arctic region is mainly a frozen ocean. The Antarctic region is the continent of Antarctica covered in thick land ice. Both regions are the coldest places on Earth. Very few people live there due to extreme cold.",
+   "keywords": [
+    "arctic",
+    "antarctic",
+    "poles",
+    "ice",
+    "cold",
+    "uturere",
+    "imbeho",
+    "urubura"
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_10a0cf73",
+   "category": "world",
+   "title_rw": "Inzira z'Imisozi Zikomeye z'Isi",
+   "title_en": "Major Global Mountain Passes",
+   "summary_rw": "Inzira z'imisozi ni inzira zorohereza abantu n'ibinyabiziga kwambuka imisozi miremire. Urugero ruzwi ni inzira ya Khyber ihuza Pakistan na Afghanistan, ndetse n'iziri mu misozi ya Alpes mu Burayi.",
+   "summary_en": "Mountain passes are routes that facilitate travel and transport across high mountain ranges. A well-known example is the Khyber Pass connecting Pakistan and Afghanistan, as well as passes located in the Alps in Europe.",
+   "keywords": [
+    "imisozi",
+    "inzira",
+    "mountains",
+    "passes",
+    "khyber",
+    "alpes",
+    "ubwikorezi"
    ],
    "auto": true,
    "taught": "2026-12-25"
