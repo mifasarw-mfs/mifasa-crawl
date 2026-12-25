@@ -13987,6 +13987,102 @@
    ],
    "auto": true,
    "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_9c5860d1_q",
+   "label_rw": "Uburyo gakondo bwo kuhira n'imiyoborere y'amazi",
+   "label_en": "Traditional Rwandan irrigation and water management",
+   "patterns_en": [
+    "What methods were used to manage water?",
+    "How did communities cooperate in water management?",
+    "How did this help agriculture during dry seasons?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bwakoreshwaga mu kuyobora amazi?",
+    "Ni gute abaturage bafatanyaga mu micungire y'amazi?",
+    "Ese ibi byafashaga bite ubuhinzi mu gihe cy'izuba?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abahinzi bakoreshaga uburyo bwo kuyobora amazi y'imvura n'inzuzi kugira ngo bageze ku bihingwa byabo ubutubazi. Imiyoboro y'amazi yubakwaga mu mishanga y'umuryango cyangwa y'abaturage bose. Ibi byafashaga mu gihe cy'izuba kugira ngo imyaka idashira kandi bikongera umusaruro w'ubuhinzi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, farmers managed rainwater and river flows to deliver moisture to their crops. Water channels were built through community or family efforts. This helped sustain crops during dry spells and increased agricultural productivity.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_f0d85974_q",
+   "label_rw": "Ibizira n'imirire gakondo mu Rwanda",
+   "label_en": "Traditional Rwandan dietary taboos and nutrition",
+   "patterns_en": [
+    "What caused dietary taboos in traditional Rwanda?",
+    "What cultural values did milk and meat hold in nutrition?",
+    "How did dietary taboos help preserve livestock?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyatezaga ibizira mu mirire y'u Rwanda rwo hambere?",
+    "Ese amata n'inyama byari bifite izihe ndangagaciro mu mirire?",
+    "Ni gute ibizira byafashaga mu kubungabunga amatungo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, hari ibiribwa byaziraga kuribwa bitewe n'amoko cyangwa imiryango. Ibizira bimwe byari bigamije kurinda ubuzima cyangwa kubungabunga amatungo nka inka. Amata n'inyama byari bifite imigenzo yihariye mumirire.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, certain foods were taboo to consume based on clans or lineages. Some dietary taboos aimed to protect health or preserve livestock such as cattle. Milk and meat had specific cultural rules regarding nutrition.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_7a1e261f_q",
+   "label_rw": "Umuco wo kurahira no guhana amasezerano mu Rwanda rwo hamber",
+   "label_en": "Traditional Rwandan oath-taking and covenant ceremonies",
+   "patterns_en": [
+    "What was the purpose of covenant ceremonies in traditional Rwanda?",
+    "Why did people take solemn oaths in the past?",
+    "What consequences did a person face for breaking a sacred covenant?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyari kigamijwe mu guhana amasezerano mu Rwanda rwo hambere?",
+    "Ni izihe mpamvu zatumaga abantu bahana indahiro?",
+    "Ni iki cyabaga ku muntu wishe amasezerano y'ubumwe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, abantu baharaniraga gukomeza amasezerano bakoresheje imihango ikomeye y'indahiro. Abashaka guhana isezerano bakundaga kunywa amata hamwe cyangwa bagafatanya ibindi bimenyetso kugira ngo bereke abantu ko ibyo basezeranye ari ukuri. Guhemukira ayo masezerano byafatishwaga nk'icyaha gikomeye cyane cyashobora kuzana umuvumo ku muryango wose.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, people reinforced covenants and agreements through solemn oath-taking ceremonies. Parties entering into an agreement often drank milk together or shared specific symbolic tokens to publicly validate their commitment. Violating such sacred oaths was considered a severe transgression that was widely believed to bring a curse upon the offender and their entire family.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_684d3b9b_q",
+   "label_rw": "Uburyo gakondo bwo gutunganya uruhu",
+   "label_en": "Traditional Rwandan leather processing",
+   "patterns_en": [
+    "What was used to process leather in traditional Rwanda?",
+    "What were impuzu used for?",
+    "How was traditional Rwandan leather prepared?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyakoreshwaga mu gutunganya uruhu mu Rwanda rwo hambere?",
+    "Ese impuzu zakorishwaga iki?",
+    "Ni izihe ntambwe zafatishwaga mu gutunganya uruhu?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Rwanda rwo hambere, Abanyarwanda bakoreshaga ibiti n'amavuta y'inka kugira ngo batunganye uruhu rw'inka. Uruhu rutunganyijwe neza rwakoreshwaga mu gukora imyambaro yitwaga impuzu, inkweto, ndetse n'ibirago byo kwicaraho cyangwa kuraramo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In traditional Rwanda, people used plant extracts and cow butter to process cattle hides. Well-processed leather was used to make traditional clothing known as impuzu, as well as sandals and sleeping mats.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
   }
  ],
  "knowledge": [
@@ -25531,6 +25627,85 @@
    ],
    "auto": true,
    "taught": "2026-12-24"
+  },
+  {
+   "id": "ai16_9c5860d1",
+   "category": "rwanda",
+   "title_rw": "Uburyo gakondo bwo kuhira n'imiyoborere y'amazi",
+   "title_en": "Traditional Rwandan irrigation and water management",
+   "summary_rw": "Mu Rwanda rwo hambere, abahinzi bakoreshaga uburyo bwo kuyobora amazi y'imvura n'inzuzi kugira ngo bageze ku bihingwa byabo ubutubazi. Imiyoboro y'amazi yubakwaga mu mishanga y'umuryango cyangwa y'abaturage bose. Ibi byafashaga mu gihe cy'izuba kugira ngo imyaka idashira kandi bikongera umusaruro w'ubuhinzi.",
+   "summary_en": "In traditional Rwanda, farmers managed rainwater and river flows to deliver moisture to their crops. Water channels were built through community or family efforts. This helped sustain crops during dry spells and increased agricultural productivity.",
+   "keywords": [
+    "ubuhinzi",
+    "amazi",
+    "gakondo",
+    "imiyoboro",
+    "agriculture",
+    "water",
+    "traditional",
+    "irrigation"
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_f0d85974",
+   "category": "rwanda",
+   "title_rw": "Ibizira n'imirire gakondo mu Rwanda",
+   "title_en": "Traditional Rwandan dietary taboos and nutrition",
+   "summary_rw": "Mu Rwanda rwo hambere, hari ibiribwa byaziraga kuribwa bitewe n'amoko cyangwa imiryango. Ibizira bimwe byari bigamije kurinda ubuzima cyangwa kubungabunga amatungo nka inka. Amata n'inyama byari bifite imigenzo yihariye mumirire.",
+   "summary_en": "In traditional Rwanda, certain foods were taboo to consume based on clans or lineages. Some dietary taboos aimed to protect health or preserve livestock such as cattle. Milk and meat had specific cultural rules regarding nutrition.",
+   "keywords": [
+    "ibizira",
+    "imirire",
+    "gakondo",
+    "u rwanda",
+    "dietary",
+    "taboos",
+    "nutrition"
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_7a1e261f",
+   "category": "rwanda",
+   "title_rw": "Umuco wo kurahira no guhana amasezerano mu Rwanda rwo hambere",
+   "title_en": "Traditional Rwandan oath-taking and covenant ceremonies",
+   "summary_rw": "Mu Rwanda rwo hambere, abantu baharaniraga gukomeza amasezerano bakoresheje imihango ikomeye y'indahiro. Abashaka guhana isezerano bakundaga kunywa amata hamwe cyangwa bagafatanya ibindi bimenyetso kugira ngo bereke abantu ko ibyo basezeranye ari ukuri. Guhemukira ayo masezerano byafatishwaga nk'icyaha gikomeye cyane cyashobora kuzana umuvumo ku muryango wose.",
+   "summary_en": "In traditional Rwanda, people reinforced covenants and agreements through solemn oath-taking ceremonies. Parties entering into an agreement often drank milk together or shared specific symbolic tokens to publicly validate their commitment. Violating such sacred oaths was considered a severe transgression that was widely believed to bring a curse upon the offender and their entire family.",
+   "keywords": [
+    "amahoro",
+    "amasezerano",
+    "umuco",
+    "amateka",
+    "covenant",
+    "tradition",
+    "history",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_684d3b9b",
+   "category": "rwanda",
+   "title_rw": "Uburyo gakondo bwo gutunganya uruhu",
+   "title_en": "Traditional Rwandan leather processing",
+   "summary_rw": "Mu Rwanda rwo hambere, Abanyarwanda bakoreshaga ibiti n'amavuta y'inka kugira ngo batunganye uruhu rw'inka. Uruhu rutunganyijwe neza rwakoreshwaga mu gukora imyambaro yitwaga impuzu, inkweto, ndetse n'ibirago byo kwicaraho cyangwa kuraramo.",
+   "summary_en": "In traditional Rwanda, people used plant extracts and cow butter to process cattle hides. Well-processed leather was used to make traditional clothing known as impuzu, as well as sandals and sleeping mats.",
+   "keywords": [
+    "uruhu",
+    "leather",
+    "impuzu",
+    "clothing",
+    "gakondo",
+    "traditional",
+    "u rwanda",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-25"
   }
  ]
 }
