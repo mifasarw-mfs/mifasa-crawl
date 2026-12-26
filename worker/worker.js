@@ -521,9 +521,9 @@ async function runTask(env, body, c) {      // c = { ip, h, owner, api }
 
 /* ---------- LYRICS (owner only): Gemini hears the song and times each line ---------- */
 async function lyricsTask(env, body, c) {
-  const h = c.h, a = body.audio;
+  const h = c.h, a = body.audio, video = /^[\w-]{11}$/.test(body.video || "") ? body.video : "";
   if (!c.owner) return json({ error: "owner_only" }, 401, h);
-  if (!a || a.mime !== "audio/wav" || typeof a.data !== "string" || a.data.length < 100 || a.data.length > 8_500_000) return json({ error: "bad audio" }, 400, h);
+  if (!video && (!a || a.mime !== "audio/wav" || typeof a.data !== "string" || a.data.length < 100 || a.data.length > 8_500_000)) return json({ error: "bad audio" }, 400, h);
   if (!keysOf(env, "GEMINI_API_KEY").length) return json({ error: "no_gemini_key" }, 503, h);
   if (!(await bump(env, "owner", +env.OWNER_DAILY || 2000))) return json({ error: "limit", reason: "owner" }, 429, h);
   const words = String(body.words || "").trim().slice(0, 8000);
@@ -531,19 +531,25 @@ async function lyricsTask(env, body, c) {
     ? "These are the exact lyrics, one line per row. Do not change, translate or merge lines; only find when each line is sung, including repeats.\n\n" + words
     : "Write down the lyrics you hear, in the original language (often Kinyarwanda), one short line per sung phrase. Do not invent words you cannot hear.") +
     '\n\nReturn only a JSON array: [{"a": start_seconds, "b": end_seconds, "t": "line"}].';
-  const req = JSON.stringify({ contents: [{ role: "user", parts: [{ text: prompt }, { inline_data: { mime_type: a.mime, data: a.data } }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.1, maxOutputTokens: 8192 } });
-  try {
-    const lines = await tryKeys(keysOf(env, "GEMINI_API_KEY"),
-      k => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${env.GEMINI_AUDIO_MODEL || "gemini-flash-latest"}:generateContent`, { method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": k }, body: req }),
-      async r => {
-        const d = await r.json(), text = ((((d.candidates || [])[0] || {}).content || {}).parts || []).map(p => p.text || "").join("");
-        let list; try { list = JSON.parse(text); } catch (e) { return null; }
-        if (!Array.isArray(list)) return null;
-        list = list.map(x => ({ a: +x.a, b: +x.b, t: clip(x.t, 200) })).filter(x => x.a >= 0 && x.b > x.a && x.t).slice(0, 300);
-        return list.length ? list : null;
-      });
-    return json({ lines }, 200, h);
-  } catch (e) { return json({ error: "busy" }, 503, h); }
+  // a public YouTube video can be given to Gemini by its address: nothing to upload
+  const media = video ? { file_data: { file_uri: "https://www.youtube.com/watch?v=" + video } } : { inline_data: { mime_type: a.mime, data: a.data } };
+  const req = JSON.stringify({ contents: [{ role: "user", parts: [media, { text: prompt }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.1, maxOutputTokens: 16384 } });
+  const models = [...new Set([env.GEMINI_AUDIO_MODEL, "gemini-3.8-flash", "gemini-flash-latest", "gemini-flash-lite-latest"].filter(Boolean))];
+  let detail = "";
+  // own loop (not tryKeys): the owner gets to see why Google refused, and the chat keys are not put to rest
+  for (const model of models) for (const k of keysOf(env, "GEMINI_API_KEY")) {
+    try {
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": k }, body: req });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) { detail = model + " " + r.status + ": " + clip((d.error || {}).message, 160); continue; }
+      const text = ((((d.candidates || [])[0] || {}).content || {}).parts || []).filter(p => !p.thought).map(p => p.text || "").join("");
+      let list; try { list = JSON.parse(text); } catch (e) { list = null; }
+      if (Array.isArray(list)) list = list.map(x => ({ a: +x.a, b: +x.b, t: clip(x.t, 200) })).filter(x => x.a >= 0 && x.b > x.a && x.t).slice(0, 300);
+      if (list && list.length) return json({ lines: list }, 200, h);
+      detail = model + ": nta magambo yagarutse";
+    } catch (e) { detail = model + ": " + clip(e && e.message, 160); }
+  }
+  return json({ error: "busy", detail: detail.replace(/AIza[\w-]{10,}/g, "***") }, 503, h);
 }
 
 /* ---------- YOUTUBE SEARCH (for the photo search on the website) ---------- */
