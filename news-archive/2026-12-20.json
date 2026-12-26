@@ -1,6 +1,6 @@
 {
  "day": "2026-12-20",
- "count": 71,
+ "count": 72,
  "articles": [
   {
    "id": "crawl_a8f1bo",
@@ -61,6 +61,26 @@
    "title_en": "Slow Horses actor calls for better dementia support",
    "summary_en": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
    "share_id": "MN202612_7l5voy2is0"
+  },
+  {
+   "id": "crawl_tyz706",
+   "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+   "summary": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T22:21:59.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/723d/live/7affde80-fcc2-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/723d/live/7affde80-fcc2-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+   "summary_en": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break.",
+   "share_id": "MN202612_tyz706cihg"
   },
   {
    "id": "crawl_5jqqi3",
@@ -1427,5 +1447,5 @@
    "share_id": "MN202612_56tdn96p4j"
   }
  ],
- "updated": "2026-12-21T15:06:20.612Z"
+ "updated": "2026-12-26T20:22:54.999Z"
 }

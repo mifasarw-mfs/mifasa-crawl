@@ -1,6 +1,6 @@
 {
  "day": "2026-12-24",
- "count": 81,
+ "count": 82,
  "articles": [
   {
    "id": "crawl_1wzxh3w",
@@ -1637,7 +1637,27 @@
    "title_en": "US and China agree to extend trade truce by six months",
    "summary_en": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "share_id": "MN202612_f4futy8ras"
+  },
+  {
+   "id": "crawl_5wea2x",
+   "title": "Notable deaths 2026",
+   "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+   "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T00:09:06.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png",
+   "title_en": "Notable deaths 2026",
+   "summary_en": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+   "share_id": "MN202612_5wea2x76jr"
   }
  ],
- "updated": "2026-12-25T00:43:00.281Z"
+ "updated": "2026-12-26T20:22:54.996Z"
 }
