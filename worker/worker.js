@@ -230,7 +230,7 @@ async function transcribe(env, audio) {
   const bytes = unb64(audio.data), mime = audio.mime || "audio/webm";
   try {
     return await tryKeys(keysOf(env, "GROQ_API_KEY"), k => { const f = new FormData();
-      f.append("file", new Blob([bytes], { type: mime }), "voice." + (mime.includes("mp4") ? "m4a" : mime.includes("ogg") ? "ogg" : "webm"));
+      f.append("file", new Blob([bytes], { type: mime }), "voice." + (mime.includes("wav") ? "wav" : mime.includes("mp4") ? "m4a" : mime.includes("ogg") ? "ogg" : "webm"));
       f.append("model", "whisper-large-v3-turbo"); f.append("response_format", "json");
       return fetch("https://api.groq.com/openai/v1/audio/transcriptions", { method: "POST", headers: { Authorization: "Bearer " + k }, body: f }); },
       async r => { const d = await r.json(); return String(d.text || "").trim() || null; });
