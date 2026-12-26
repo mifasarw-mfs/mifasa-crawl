@@ -14251,6 +14251,102 @@
    ],
    "auto": true,
    "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_715979d1_q",
+   "label_rw": "Ibiti Kamere by'u Rwanda",
+   "label_en": "Indigenous Trees of Rwanda",
+   "patterns_en": [
+    "Which forests in Rwanda contain indigenous trees?",
+    "What is the importance of native trees in Rwanda?",
+    "Why are indigenous trees essential for the environment?"
+   ],
+   "patterns_rw": [
+    "Ni ayahe mashyamba yo mu Rwanda afite ibiti kamere?",
+    "Akamaro k'ibiti kamere mu Rwanda ni akahe?",
+    "Ni iki gituma ibiti kamere ari ingenzi ku bidukikije?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "U Rwanda rufite amoko menshi y'ibiti kamere atanga urusobe rw'ibinyabuzima. Ibi biti birinda ubutaka amasuri kandi bifasha mu iterambere ry'ibidukikije. Amashyamba ya Gishwati, Nyungwe na Mukura atuwe n'ibiti byinshi kamere bizwiho akamaro gakomeye mu buvuzi no mu kirere.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Rwanda has many species of indigenous trees that support biodiversity. These trees prevent soil erosion and help environmental conservation. The forests of Gishwati, Nyungwe, and Mukura host numerous native trees known for their importance in medicine and climate regulation.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_a6653827_q",
+   "label_rw": "Kurinda amasoko y'amazi",
+   "label_en": "Protection of Natural Springs",
+   "patterns_en": [
+    "Why is it important to protect natural springs?",
+    "How can we preserve water springs in Rwanda?",
+    "Why is spring water considered safe?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyatuma twita ku masoko y'amazi?",
+    "Ni gute twasigasira amasoko y'amazi mu Rwanda?",
+    "Kuki amazi y'isoko aba meza?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kurinda amasoko y'amazi mu Rwanda bifasha mu kubungabunga ubuzima no gutuma amazi meza aboneka. Abaturage basabwa kubungabunga ibidukikije bikikije isoko, gutera ibiti no kutayanduza kugira ngo amazi atangirika kandi akomeze kuba meza ku buzima bw'abantu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Protecting natural springs in Rwanda helps preserve health and ensures clean water availability. Communities are encouraged to maintain the surrounding environment, plant trees, and avoid pollution to keep the water safe and sustainable for public consumption.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_e700d55d_q",
+   "label_rw": "Kubungabunga Inzuzi",
+   "label_en": "Protection of River Ecosystems",
+   "patterns_en": [
+    "Why must we protect riverbanks?",
+    "What is the required buffer zone along rivers in Rwanda?",
+    "How can we prevent river water contamination?"
+   ],
+   "patterns_rw": [
+    "Kuki tugomba kubungabunga inkombe z'inzuzi?",
+    "Ni metero zingahe zisabwa ku nkombe z'inzuzi mu Rwanda?",
+    "Ni gute twarinda amazi y'inzuzi kwangirika?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kubungabunga ibidukikije byo ku nkombe z'inzuzi bifasha mu kurwanya isuri no gutanga amazi meza. Leta y'u Rwanda ishyiraho metero zirenga mirongo itandatu z'ubwirinzi ku nkomwe z'inzuzi nini n'ibiyaga kugira ngo ibidukikije bikomeze kuba byiza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Protecting river ecosystems helps prevent soil erosion and ensures clean water supply. The Government of Rwanda usually requires a buffer zone of at least sixty meters along major water bodies to preserve natural habitats.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_72e1171f_q",
+   "label_rw": "Guhinga Imigano mu Kwirinda Isuri n'Imbogko z'Ubutaka",
+   "label_en": "Bamboo Cultivation for Landslide Prevention",
+   "patterns_en": [
+    "How does bamboo prevent soil erosion?",
+    "Why are bamboo roots important for land stability?",
+    "Where are bamboo plants typically cultivated in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni gute imigano irinda isuri?",
+    "Kuki imizi y'imigano ari ingenzi ku butaka?",
+    "Ni he hantu hagezweho guhinga imigano mu Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imigano ifite imizi miremire kandi ikwirakwira cyane mu butaka. Iyi mizi ifasha mu gufata ubutaka bukomeye, bityo igakumira isuri n'imbogko z'ubutaka mu misozi n'inkengero z'inzuzi mu Rwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Bamboo features an extensive and deep root network that binds soil particles effectively. This natural anchoring helps prevent soil erosion and landslides on steep slopes and along riverbanks.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
   }
  ],
  "knowledge": [
@@ -26010,6 +26106,86 @@
     "proof",
     "logic",
     "theorem"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_715979d1",
+   "category": "environment",
+   "title_rw": "Ibiti Kamere by'u Rwanda",
+   "title_en": "Indigenous Trees of Rwanda",
+   "summary_rw": "U Rwanda rufite amoko menshi y'ibiti kamere atanga urusobe rw'ibinyabuzima. Ibi biti birinda ubutaka amasuri kandi bifasha mu iterambere ry'ibidukikije. Amashyamba ya Gishwati, Nyungwe na Mukura atuwe n'ibiti byinshi kamere bizwiho akamaro gakomeye mu buvuzi no mu kirere.",
+   "summary_en": "Rwanda has many species of indigenous trees that support biodiversity. These trees prevent soil erosion and help environmental conservation. The forests of Gishwati, Nyungwe, and Mukura host numerous native trees known for their importance in medicine and climate regulation.",
+   "keywords": [
+    "ibiti",
+    "trees",
+    "ibidukikije",
+    "environment",
+    "amashyamba",
+    "forests",
+    "u rwanda",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_a6653827",
+   "category": "environment",
+   "title_rw": "Kurinda amasoko y'amazi",
+   "title_en": "Protection of Natural Springs",
+   "summary_rw": "Kurinda amasoko y'amazi mu Rwanda bifasha mu kubungabunga ubuzima no gutuma amazi meza aboneka. Abaturage basabwa kubungabunga ibidukikije bikikije isoko, gutera ibiti no kutayanduza kugira ngo amazi atangirika kandi akomeze kuba meza ku buzima bw'abantu.",
+   "summary_en": "Protecting natural springs in Rwanda helps preserve health and ensures clean water availability. Communities are encouraged to maintain the surrounding environment, plant trees, and avoid pollution to keep the water safe and sustainable for public consumption.",
+   "keywords": [
+    "amasoko",
+    "amazi",
+    "ibidukikije",
+    "rwanda",
+    "springs",
+    "water",
+    "environment",
+    "protection"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_e700d55d",
+   "category": "environment",
+   "title_rw": "Kubungabunga Inzuzi",
+   "title_en": "Protection of River Ecosystems",
+   "summary_rw": "Kubungabunga ibidukikije byo ku nkombe z'inzuzi bifasha mu kurwanya isuri no gutanga amazi meza. Leta y'u Rwanda ishyiraho metero zirenga mirongo itandatu z'ubwirinzi ku nkomwe z'inzuzi nini n'ibiyaga kugira ngo ibidukikije bikomeze kuba byiza.",
+   "summary_en": "Protecting river ecosystems helps prevent soil erosion and ensures clean water supply. The Government of Rwanda usually requires a buffer zone of at least sixty meters along major water bodies to preserve natural habitats.",
+   "keywords": [
+    "inzuzi",
+    "rivers",
+    "ibidukikije",
+    "environment",
+    "isuri",
+    "erosion",
+    "u rwanda",
+    "rwanda"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_72e1171f",
+   "category": "environment",
+   "title_rw": "Guhinga Imigano mu Kwirinda Isuri n'Imbogko z'Ubutaka",
+   "title_en": "Bamboo Cultivation for Landslide Prevention",
+   "summary_rw": "Imigano ifite imizi miremire kandi ikwirakwira cyane mu butaka. Iyi mizi ifasha mu gufata ubutaka bukomeye, bityo igakumira isuri n'imbogko z'ubutaka mu misozi n'inkengero z'inzuzi mu Rwanda.",
+   "summary_en": "Bamboo features an extensive and deep root network that binds soil particles effectively. This natural anchoring helps prevent soil erosion and landslides on steep slopes and along riverbanks.",
+   "keywords": [
+    "imigano",
+    "bamboo",
+    "isuri",
+    "erosion",
+    "ubutaka",
+    "soil",
+    "imbogko",
+    "landslide"
    ],
    "auto": true,
    "taught": "2026-12-26"
