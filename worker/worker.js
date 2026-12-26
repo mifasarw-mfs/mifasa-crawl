@@ -552,6 +552,24 @@ async function lyricsTask(env, body, c) {
   return json({ error: "busy", detail: detail.replace(/AIza[\w-]{10,}/g, "***") }, 503, h);
 }
 
+/* ---------- NOTIFY (owner only): push to every app user through OneSignal. The key stays in Cloudflare. ---------- */
+async function notifyTask(env, body, c) {
+  const h = c.h;
+  if (!c.owner) return json({ error: "owner_only" }, 401, h);
+  if (!env.ONESIGNAL_APP_ID || !env.ONESIGNAL_REST_KEY) return json({ error: "not_set" }, 503, h);
+  const title = clip(body.title, 60), text = clip(body.text, 180), url = String(body.url || "").trim().slice(0, 500);
+  if (!title || !text) return json({ error: "empty" }, 400, h);
+  if (!(await bump(env, "notify", +env.NOTIFY_DAILY || 5))) return json({ error: "limit" }, 429, h);
+  const msg = { app_id: env.ONESIGNAL_APP_ID, target_channel: "push", included_segments: [env.ONESIGNAL_SEGMENT || "Total Subscriptions"], headings: { en: title }, contents: { en: text } };
+  if (/^https:\/\//.test(url)) msg.url = url;
+  try {
+    const r = await fetch("https://api.onesignal.com/notifications", { method: "POST", headers: { "Content-Type": "application/json", Authorization: "Key " + env.ONESIGNAL_REST_KEY }, body: JSON.stringify(msg) });
+    const d = await r.json().catch(() => ({}));
+    if (r.ok && d.id) return json({ ok: true }, 200, h);
+    return json({ error: "refused", detail: clip(r.status + " " + JSON.stringify(d.errors || ""), 200) }, 502, h);
+  } catch (e) { return json({ error: "refused" }, 502, h); }
+}
+
 /* ---------- YOUTUBE SEARCH (for the photo search on the website) ---------- */
 const ytMem = new Map();
 async function ytSearch(env, body, c) {
@@ -653,6 +671,7 @@ export default {
 
     if (body.action === "owner_login") return ownerLogin(env, body.secret, ip, h);
     if (body.action === "lyrics") return lyricsTask(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
+    if (body.action === "notify") return notifyTask(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "yt_search") return ytSearch(env, body, { ip, h, owner: body.owner ? await checkOwner(env, body.owner) : false });
 
     let owner = false;
