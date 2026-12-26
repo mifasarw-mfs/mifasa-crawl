@@ -14131,6 +14131,78 @@
    ],
    "auto": true,
    "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_14941459_q",
+   "label_rw": "Amategeko y'umukino wa Polo",
+   "label_en": "Rules of Polo",
+   "patterns_en": [
+    "How large is a polo field?",
+    "How long does each chukka of polo last?",
+    "What equipment do polo players use to hit the ball?"
+   ],
+   "patterns_rw": [
+    "Polo ikinirwa ku kibuga kingana iki?",
+    "Buri gace ka polo kamara iminota ingahe?",
+    "Abakinnyi ba polo bakoresha iki ngo batsinde?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Polo ni umukino wo ku farasi ukinirwa ku kibuga kinini cyane gifite uburebure bwa metero 274 n’ubugari bwa metero 183. Abakinnyi bane bageza umupira mu izamu ry'abanywanyi bakoresheje inkoni ndende. Umukino ugabanyijwemo uduce twitwa chukkas, dukunze kuba dutandatu, buri gace kamara iminota irindwi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Polo is a horseback team sport played on a large field about 274 meters long and 183 meters wide. Four players per team use long mallets to hit a ball into the opponents' goal. The match is usually divided into six periods called chukkas, each lasting seven minutes.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_97311cbe_q",
+   "label_rw": "Amategeko n'ibikoresho by'umukino wa Lacrosse",
+   "label_en": "Lacrosse rules and equipment",
+   "patterns_en": [
+    "What is the main equipment used in Lacrosse?",
+    "How are points scored in Lacrosse?",
+    "Why do players wear protective gear in Lacrosse?"
+   ],
+   "patterns_rw": [
+    "Ni iki gikoresho cy'ingenzi mu mukino wa Lacrosse?",
+    "Ni gute amanota atsindwa muri Lacrosse?",
+    "Ni izihe ntego z'ingenzi z'ibikoresho by'ubwirinzi muri uyu mukino?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Lacrosse ni umukino w'amakipe aho abakinnyi bakoresha inkoni ifite urusisiya ku mutwe kugira ngo bateremo agapira mu izamu ry'abanywanyi. Abakinnyi bambara ibikoresho by'ubwirinzi birimo ingofero n'imyenda irinda umubiri kugira ngo birinde imvune mu gihe cyo gukinana imbaraga.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Lacrosse is a team sport where players use a netted stick to catch, carry, and pass a ball into the opponent's goal. Players usually wear protective equipment including helmets and pads to prevent injuries during physical contact.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_9b96765d_q",
+   "label_rw": "Gutsinda no guhana umupira muri Netball",
+   "label_en": "Netball shooting and passing techniques",
+   "patterns_en": [
+    "What are the common passing techniques in netball?",
+    "How does a player shoot a goal in netball?",
+    "Which players are allowed to score goals on the court?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bwo guhana umupira bukoreshwa cyane muri Netball?",
+    "Ni gute umukinnyi atsinda igitego muri Netball?",
+    "Ni abahe bakinnyi bemerewe gutsinda igitego mu kibuga?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Muri Netball, abakinnyi bakoresha uburyo butandukanye bwo guhana umupira nko kuwuterera ku gatuza cyangwa hejuru y'umutwe kugira ngo ugere ku wo bakinana neza. Gutsinda igitego bisaba ko umukinnyi ahagarara neza, agashyira umupira hejuru y'amaboko, maze akawuterera mu kaseke k'intego yitondeye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In netball, players use various passing techniques such as chest passes or overhead passes to accurately move the ball to teammates. Shooting a goal requires the player to maintain a balanced stance, position the ball above their hands, and carefully release it into the goal ring.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
   }
  ],
  "knowledge": [
@@ -25793,6 +25865,66 @@
    ],
    "auto": true,
    "taught": "2026-12-25"
+  },
+  {
+   "id": "ai16_14941459",
+   "category": "sports",
+   "title_rw": "Amategeko y'umukino wa Polo",
+   "title_en": "Rules of Polo",
+   "summary_rw": "Polo ni umukino wo ku farasi ukinirwa ku kibuga kinini cyane gifite uburebure bwa metero 274 n’ubugari bwa metero 183. Abakinnyi bane bageza umupira mu izamu ry'abanywanyi bakoresheje inkoni ndende. Umukino ugabanyijwemo uduce twitwa chukkas, dukunze kuba dutandatu, buri gace kamara iminota irindwi.",
+   "summary_en": "Polo is a horseback team sport played on a large field about 274 meters long and 183 meters wide. Four players per team use long mallets to hit a ball into the opponents' goal. The match is usually divided into six periods called chukkas, each lasting seven minutes.",
+   "keywords": [
+    "polo",
+    "ifarasi",
+    "ikibuga",
+    "inkoni",
+    "imikino",
+    "horse",
+    "field",
+    "chukka"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_97311cbe",
+   "category": "sports",
+   "title_rw": "Amategeko n'ibikoresho by'umukino wa Lacrosse",
+   "title_en": "Lacrosse rules and equipment",
+   "summary_rw": "Lacrosse ni umukino w'amakipe aho abakinnyi bakoresha inkoni ifite urusisiya ku mutwe kugira ngo bateremo agapira mu izamu ry'abanywanyi. Abakinnyi bambara ibikoresho by'ubwirinzi birimo ingofero n'imyenda irinda umubiri kugira ngo birinde imvune mu gihe cyo gukinana imbaraga.",
+   "summary_en": "Lacrosse is a team sport where players use a netted stick to catch, carry, and pass a ball into the opponent's goal. Players usually wear protective equipment including helmets and pads to prevent injuries during physical contact.",
+   "keywords": [
+    "lacrosse",
+    "inkoni",
+    "agapira",
+    "uruhande",
+    "imvune",
+    "ibikoresho",
+    "amategeko",
+    "sport"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_9b96765d",
+   "category": "sports",
+   "title_rw": "Gutsinda no guhana umupira muri Netball",
+   "title_en": "Netball shooting and passing techniques",
+   "summary_rw": "Muri Netball, abakinnyi bakoresha uburyo butandukanye bwo guhana umupira nko kuwuterera ku gatuza cyangwa hejuru y'umutwe kugira ngo ugere ku wo bakinana neza. Gutsinda igitego bisaba ko umukinnyi ahagarara neza, agashyira umupira hejuru y'amaboko, maze akawuterera mu kaseke k'intego yitondeye.",
+   "summary_en": "In netball, players use various passing techniques such as chest passes or overhead passes to accurately move the ball to teammates. Shooting a goal requires the player to maintain a balanced stance, position the ball above their hands, and carefully release it into the goal ring.",
+   "keywords": [
+    "netball",
+    "gutsinda",
+    "shooting",
+    "guhana",
+    "passing",
+    "umupira",
+    "ball",
+    "imikino"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
   }
  ]
 }
