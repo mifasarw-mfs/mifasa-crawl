@@ -4,126 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_598b0120_q",
-   "label_rw": "Imigabane n'Inyanja",
-   "label_en": "Continents and Oceans",
-   "patterns_en": [
-    "How many continents are there on Earth?",
-    "What are the major oceans of the world?",
-    "Which is the largest continent?"
-   ],
-   "patterns_rw": [
-    "Ni imigabane ingahe iri ku Isi?",
-    "Ni izihe nyanja nini ziri ku Isi?",
-    "Ni uwuhe mugabane munini kurusha yose?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Isi igizwe n'imigabane irindwi n'inyanja eshanu nini. Imigabane ni Afrika, Aziya, Amerika y'Amajyaruguru, Amerika y'Epfo, Antagitika, Uburayi, na Ositaraliya. Inyanja nini ni Inyanja y'Amahoro, Inyanja ya Atalantika, Inyanja y'Abahinde, Inyanja y'Amajyaruguru, n'Inyanja y'Epfo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "The Earth is divided into seven continents and five major oceans. The continents are Africa, Asia, North America, South America, Antarctica, Europe, and Australia. The major oceans are the Pacific, Atlantic, Indian, Arctic, and Southern Oceans.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_4dd39d02_q",
-   "label_rw": "Ikirere n'Ubutaka bw'Isi",
-   "label_en": "World Climates and Ecosystems",
-   "patterns_en": [
-    "What are the major climate types on Earth?",
-    "How do ecosystems adapt to specific climates?",
-    "What causes variations in world climates?"
-   ],
-   "patterns_rw": [
-    "Ni ubuhe bwoko bw'ikirere buzwi cyane ku Isi?",
-    "Ese ibinyabuzima byagenewe bite ubwoko bw'ikirere?",
-    "Ni iki gitera gutandukana kw'ibirere ku Isi?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Isi igizwe n'ubwoko bw'ikirere butandukanye nk'ishyamba ry'imvura, ubutayu, na savana, buri kimwe gifite ibinyabuzima byacyo bwite bijyanye n'ubushyuhe n'imvura bihaho. Ibi bidukikije bifasha mu kurengera ubuzima bw'Isi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "The Earth features diverse climate types such as rainforests, deserts, and savannas, each supporting unique life forms adapted to specific temperature and precipitation patterns. These ecosystems sustain global life.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_5d5fa9af_q",
-   "label_rw": "Imiryango y'Indimi z'Isi",
-   "label_en": "Major Language Families of the World",
-   "patterns_en": [
-    "What is the largest language family in the world?",
-    "Which languages belong to the Niger-Congo family?",
-    "What defines a language family?"
-   ],
-   "patterns_rw": [
-    "Ni uwuhe muryango w'indimi munini ku isi?",
-    "Umuryango wa Niger-Congo ugaragaramo izihe ndimi?",
-    "Imiryango y'indimi isobanura iki?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Imiryango y'indimi z'isi ni amatsinda y'indimi zikomoka ku rurimi rumwe rw'ibanze. Umuryango munini kurusha yose ni uwa Indo-Uburengerazuba n'Uburayi, mu gihe Niger-Congo irimo indimi nyinshi zo muri Afurika yo munsi ya Sahara harimo n'Ikinyarwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "World language families are groups of languages that share a common ancestral origin. The largest family by number of native speakers is Indo-European, while the Niger-Congo family contains the majority of languages spoken in Sub-Saharan Africa, including Kinyarwanda.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_5bd5b2be_q",
-   "label_rw": "Imbibi z'Igihe ku Isi",
-   "label_en": "Global Time Zones",
-   "patterns_en": [
-    "Why is the Earth divided into different time zones?",
-    "How many major time zones are there on Earth?",
-    "Where does the starting point for global time originate?"
-   ],
-   "patterns_rw": [
-    "Kuki isi igabanyijemo imibibi y'igihe itandukanye?",
-    "Imibibi y'igihe ku isi ni ingahe?",
-    "Ni heheho isoko y'igihe cy'isi itangirira?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Isi igabanyijemo imibibi y'igihe 24 bitewe n'aho igeze mu kuzunguruka kwayo ku zuba. Ibi bifasha abaturage ku isi hose guhuza amasaha agendanye n'umunsi n'ijoro. Umurongo w'isoko y'igihe utangirira i Greenwich mu Bwongereza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "The Earth is divided into 24 major time zones based on its rotation relative to the sun. This system helps people worldwide coordinate their daily schedules with day and night. The prime meridian for universal time starts in Greenwich, England.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_9faff9f9_q",
-   "label_rw": "Guhinduranya Imbuto mu Murima",
-   "label_en": "Crop Rotation",
-   "patterns_en": [
-    "What is crop rotation in agriculture?",
-    "What are the benefits of practicing crop rotation?",
-    "How does this method help control pests?"
-   ],
-   "patterns_rw": [
-    "Guhinduranya imbuto bisobanura iki mu buhinzi?",
-    "Ni izihe nyungu zo guhinduranya imbuto mu murima?",
-    "Ubu buryo bufasha gute mu kurwanya udukoko?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Guhinduranya imbuto ni uburyo bwo gutera ubwoko butandukanye bw'ibihingwa mu murima umwe uko ibihe bihunze. Bifasha mu kongera intungamubiri mu butaka, kurwanya udukoko n'indwara, no kongera umusaruro w'ubuhinzi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Crop rotation is the practice of growing different types of crops in the same area across sequential seasons. It helps improve soil fertility, manage pests and diseases, and increase overall agricultural productivity.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
    "id": "ai16_71368aea_q",
    "label_rw": "Gukora Ifumbire y'Imborera",
    "label_en": "Composting and Organic Fertilizer",
@@ -14347,109 +14227,153 @@
    ],
    "auto": true,
    "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_398ab70f_q",
+   "label_rw": "Ubucuruzi bw'Amasezerano y'Igihe Kizaza n'Uburenganzira",
+   "label_en": "Options and Futures Trading",
+   "patterns_en": [
+    "What are futures contracts?",
+    "How do options work in financial trading?",
+    "Why do investors use these contracts?"
+   ],
+   "patterns_rw": [
+    "Amasezerano y'igihe kizaza ni iki?",
+    "Uburenganzira mu bucuruzi bw'imari bukora gute?",
+    "Kuki abashoramari bakoresha aya masezerano?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Amasezerano y'igihe kizaza n'uburenganzira ni ubwoko bw'ibicuruzwa by'imari. Abashoramari bayakoresha kugira ngo bagure cyangwa bagurishe umutungo ku giciro cyemejwe mbere, mu gihe kizaza. Aya masezerano afasha abashoramari kwirinda ibyago byo guhindagurika kw'ibiciro ku isoko ry'imari.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Options and futures are types of financial derivatives. Investors use them to buy or sell an asset at a predetermined price at a specified time in the future. These contracts help investors manage the risks of price fluctuations in financial markets.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_206a6e90_q",
+   "label_rw": "Ubumenyi bw'Imari ku Bakora Imirimo yigenga",
+   "label_en": "Financial Literacy for Freelancers",
+   "patterns_en": [
+    "What is essential for freelancers in financial management?",
+    "Why is separating personal and business funds important?",
+    "How can a freelancer prepare for low-income periods?"
+   ],
+   "patterns_rw": [
+    "Ni iki cy'ingenzi ku bakora imirimo yigenga mu micungire y'imari?",
+    "Kuki gutandukanya amafaranga y'akazi n'ay'umuntu ku giti cye bifite akamaro?",
+    "Ni gute umuntu yakwitegura igihe nta kazi afite?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Abakora imirimo yigenga bagomba gucunga neza amafaranga yabo kuko aza mu bihe bitandukanye. Bagomba guteganya amafaranga y'iminsi y'akaga, kwishyura imisoro, no kwizigamira ku za bukuru. Gufata budget no gutandukanya amafaranga y'umuntu ku giti cye n'ay'akazi bifasha mu iterambere ry'ubucuruzi bwabo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Freelancers need good money management skills because their income usually fluctuates. They should save for emergencies, handle taxes, and plan for retirement. Creating a budget and separating personal funds from business accounts helps ensure financial stability.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_67dde124_q",
+   "label_rw": "Inguzanyo z'Imishinga mishya y'Ubucuruzi",
+   "label_en": "Venture Debt Financing",
+   "patterns_en": [
+    "What is venture debt financing?",
+    "Who typically provides venture debt to startups?",
+    "Why do startups use venture debt?"
+   ],
+   "patterns_rw": [
+    "Inguzanyo y'imishinga mishya y'ubucuruzi ni iki?",
+    "Ni bande batanga inguzanyo z'imishinga mishya?",
+    "Kuki abashoramari bahitamo venture debt?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Inguzanyo z'imishinga mishya y'ubucuruzi ni ubwoko bw'inguzanyo buhabwa ibigo bitangira bikiri bito bifite amahirwe yo gukura cyane. Zifasha abashoramari kudatanga imigabane yabo yose ku bandi. Iyi nguzanyo ikunze gutangwa n'abashoramari cyangwa amabanki yihariye, kandi akenshi iza hamwe n'uburenganzira bwo kugura imigabane y'ikigo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Venture debt financing is a type of loan provided to early-stage, high-growth startup companies. It helps founders avoid giving up too much equity in their businesses. This form of debt is typically offered by specialized lenders or venture debt funds, and it often includes warrants to purchase equity in the company.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_7276bb46_q",
+   "label_rw": "Kwikingira uburyarya n'ibikorwa by'uburiganya mu mari",
+   "label_en": "Financial Self-Defense against Scams",
+   "patterns_en": [
+    "How can I protect myself against financial scams?",
+    "What information should I never share about my account?",
+    "What should I do before investing my money?"
+   ],
+   "patterns_rw": [
+    "Ni gute nakwirinda uburiganya mu mari?",
+    "Amakuru ki ntari mukwiye guha abandi kuri konti yanjye?",
+    "Nakoriki mbere yo gushora amafaranga yanjye?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kwikingira uburyarya mu mari bisaba kutagira uwo uha amakuru y'ibanga nka PIN cyangwa amagambo y'ibanga ya konti yawe. Abatekamutwe bakoresha amayeri yo kubeshya kugira ngo bibe amafaranga. Ugomba kwitonda mbere yo gushora amafaranga yawe ahantu hatazwi cyangwa ku muntu utazi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial self-defense requires never sharing private financial information such as PINs or account passwords. Scammers often use deceptive tricks to steal money. You should always exercise caution before investing your funds in unfamiliar places or with unknown individuals.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_cecfeed4_q",
+   "label_rw": "Guteza imbere uburyo bwo kugabanya ibyago mu mitungo",
+   "label_en": "Asset Allocation Strategies",
+   "patterns_en": [
+    "What is asset allocation?",
+    "Why is risk management important in investing?",
+    "How do different asset classes work together?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyitwa asset allocation?",
+    "Kuki kugabanya ibyago mu ishoramari ari ngombwa?",
+    "Ni gute ibyiciro by'imitungo bitandukanye mu ishoramari?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Guteza imbere uburyo bwo kugabanya ibyago mu mitungo ni uburyo bwo kugabanya ibyago mu ishoramari. Bishyira imari mu byiciro bitandukanye nka stock, bond, n'umutungo utimukanwa. Ibi bifasha kwirinda ko igihombo cyose cyagwira hamwe mu gihe isoko ryaguye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Asset allocation strategies are investment approaches used to manage risk. They typically divide investments among different asset categories such as stocks, bonds, and real estate. This diversification helps protect an investment portfolio from significant losses if one market sector declines.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_4c59eba1_q",
+   "label_rw": "Gitegura Umurage w'Imari",
+   "label_en": "Financial Legacy Planning",
+   "patterns_en": [
+    "What is financial legacy planning?",
+    "Why is making a will important?",
+    "How can assets be transferred without disputes?"
+   ],
+   "patterns_rw": [
+    "Ni iki gisobanuro cyo gitegura umurage w'imari?",
+    "Kuki gukora testament ari ngombwa?",
+    "Ni gute umutungo ushobora guhererekanywa nta makimbirane?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gitegura umurage w'imari bifasha umuntu gutegura uko ibintu bye bizakoreshwa n'abamukurikirana igihe atakiriho. Bitangira no gukora Isezerano ryanditse cyangwa Testament, no gushyiraho abazungura mu buryo bwemewe n'amategeko kugira ngo umutungo utazateza amakimbirane mu muryango.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial legacy planning helps a person organize how their assets will be managed and distributed after they pass away. It usually involves making a will and designating legal beneficiaries to ensure smooth asset transfer and prevent family disputes.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_598b0120",
-   "category": "World",
-   "title_rw": "Imigabane n'Inyanja",
-   "title_en": "Continents and Oceans",
-   "summary_rw": "Isi igizwe n'imigabane irindwi n'inyanja eshanu nini. Imigabane ni Afrika, Aziya, Amerika y'Amajyaruguru, Amerika y'Epfo, Antagitika, Uburayi, na Ositaraliya. Inyanja nini ni Inyanja y'Amahoro, Inyanja ya Atalantika, Inyanja y'Abahinde, Inyanja y'Amajyaruguru, n'Inyanja y'Epfo.",
-   "summary_en": "The Earth is divided into seven continents and five major oceans. The continents are Africa, Asia, North America, South America, Antarctica, Europe, and Australia. The major oceans are the Pacific, Atlantic, Indian, Arctic, and Southern Oceans.",
-   "keywords": [
-    "imigabane",
-    "inyanja",
-    "isi",
-    "afrika",
-    "continents",
-    "oceans",
-    "earth",
-    "geography"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_4dd39d02",
-   "category": "World",
-   "title_rw": "Ikirere n'Ubutaka bw'Isi",
-   "title_en": "World Climates and Ecosystems",
-   "summary_rw": "Isi igizwe n'ubwoko bw'ikirere butandukanye nk'ishyamba ry'imvura, ubutayu, na savana, buri kimwe gifite ibinyabuzima byacyo bwite bijyanye n'ubushyuhe n'imvura bihaho. Ibi bidukikije bifasha mu kurengera ubuzima bw'Isi.",
-   "summary_en": "The Earth features diverse climate types such as rainforests, deserts, and savannas, each supporting unique life forms adapted to specific temperature and precipitation patterns. These ecosystems sustain global life.",
-   "keywords": [
-    "ikirere",
-    "climate",
-    "ubutaka",
-    "ecosystem",
-    "ishyamba",
-    "forest",
-    "ubutayu",
-    "desert"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_5d5fa9af",
-   "category": "World",
-   "title_rw": "Imiryango y'Indimi z'Isi",
-   "title_en": "Major Language Families of the World",
-   "summary_rw": "Imiryango y'indimi z'isi ni amatsinda y'indimi zikomoka ku rurimi rumwe rw'ibanze. Umuryango munini kurusha yose ni uwa Indo-Uburengerazuba n'Uburayi, mu gihe Niger-Congo irimo indimi nyinshi zo muri Afurika yo munsi ya Sahara harimo n'Ikinyarwanda.",
-   "summary_en": "World language families are groups of languages that share a common ancestral origin. The largest family by number of native speakers is Indo-European, while the Niger-Congo family contains the majority of languages spoken in Sub-Saharan Africa, including Kinyarwanda.",
-   "keywords": [
-    "indimi",
-    "languages",
-    "imiryango",
-    "families",
-    "afurika",
-    "africa",
-    "amateka",
-    "history"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_5bd5b2be",
-   "category": "World",
-   "title_rw": "Imbibi z'Igihe ku Isi",
-   "title_en": "Global Time Zones",
-   "summary_rw": "Isi igabanyijemo imibibi y'igihe 24 bitewe n'aho igeze mu kuzunguruka kwayo ku zuba. Ibi bifasha abaturage ku isi hose guhuza amasaha agendanye n'umunsi n'ijoro. Umurongo w'isoko y'igihe utangirira i Greenwich mu Bwongereza.",
-   "summary_en": "The Earth is divided into 24 major time zones based on its rotation relative to the sun. This system helps people worldwide coordinate their daily schedules with day and night. The prime meridian for universal time starts in Greenwich, England.",
-   "keywords": [
-    "igihe",
-    "isi",
-    "amasaha",
-    "greenwich",
-    "time",
-    "zones",
-    "earth",
-    "world"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_9faff9f9",
-   "category": "agriculture",
-   "title_rw": "Guhinduranya Imbuto mu Murima",
-   "title_en": "Crop Rotation",
-   "summary_rw": "Guhinduranya imbuto ni uburyo bwo gutera ubwoko butandukanye bw'ibihingwa mu murima umwe uko ibihe bihunze. Bifasha mu kongera intungamubiri mu butaka, kurwanya udukoko n'indwara, no kongera umusaruro w'ubuhinzi.",
-   "summary_en": "Crop rotation is the practice of growing different types of crops in the same area across sequential seasons. It helps improve soil fertility, manage pests and diseases, and increase overall agricultural productivity.",
-   "keywords": [
-    "ubuhinzi",
-    "agriculture",
-    "ubutaka",
-    "soil",
-    "umusaruro",
-    "yield",
-    "ibihe",
-    "seasons"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
   {
    "id": "ai16_71368aea",
    "category": "agriculture",
@@ -26186,6 +26110,124 @@
     "soil",
     "imbogko",
     "landslide"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_398ab70f",
+   "category": "finance",
+   "title_rw": "Ubucuruzi bw'Amasezerano y'Igihe Kizaza n'Uburenganzira",
+   "title_en": "Options and Futures Trading",
+   "summary_rw": "Amasezerano y'igihe kizaza n'uburenganzira ni ubwoko bw'ibicuruzwa by'imari. Abashoramari bayakoresha kugira ngo bagure cyangwa bagurishe umutungo ku giciro cyemejwe mbere, mu gihe kizaza. Aya masezerano afasha abashoramari kwirinda ibyago byo guhindagurika kw'ibiciro ku isoko ry'imari.",
+   "summary_en": "Options and futures are types of financial derivatives. Investors use them to buy or sell an asset at a predetermined price at a specified time in the future. These contracts help investors manage the risks of price fluctuations in financial markets.",
+   "keywords": [
+    "imari",
+    "ubucuruzi",
+    "amasezerano",
+    "isoko",
+    "finance",
+    "trading",
+    "futures",
+    "options"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_206a6e90",
+   "category": "finance",
+   "title_rw": "Ubumenyi bw'Imari ku Bakora Imirimo yigenga",
+   "title_en": "Financial Literacy for Freelancers",
+   "summary_rw": "Abakora imirimo yigenga bagomba gucunga neza amafaranga yabo kuko aza mu bihe bitandukanye. Bagomba guteganya amafaranga y'iminsi y'akaga, kwishyura imisoro, no kwizigamira ku za bukuru. Gufata budget no gutandukanya amafaranga y'umuntu ku giti cye n'ay'akazi bifasha mu iterambere ry'ubucuruzi bwabo.",
+   "summary_en": "Freelancers need good money management skills because their income usually fluctuates. They should save for emergencies, handle taxes, and plan for retirement. Creating a budget and separating personal funds from business accounts helps ensure financial stability.",
+   "keywords": [
+    "finance",
+    "freelancer",
+    "ubumenyi",
+    "budget",
+    "imisoro",
+    "savings",
+    "imari"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_67dde124",
+   "category": "finance",
+   "title_rw": "Inguzanyo z'Imishinga mishya y'Ubucuruzi",
+   "title_en": "Venture Debt Financing",
+   "summary_rw": "Inguzanyo z'imishinga mishya y'ubucuruzi ni ubwoko bw'inguzanyo buhabwa ibigo bitangira bikiri bito bifite amahirwe yo gukura cyane. Zifasha abashoramari kudatanga imigabane yabo yose ku bandi. Iyi nguzanyo ikunze gutangwa n'abashoramari cyangwa amabanki yihariye, kandi akenshi iza hamwe n'uburenganzira bwo kugura imigabane y'ikigo.",
+   "summary_en": "Venture debt financing is a type of loan provided to early-stage, high-growth startup companies. It helps founders avoid giving up too much equity in their businesses. This form of debt is typically offered by specialized lenders or venture debt funds, and it often includes warrants to purchase equity in the company.",
+   "keywords": [
+    "inguzanyo",
+    "ubucuruzi",
+    "imishinga",
+    "startup",
+    "venture",
+    "debt",
+    "financing",
+    "finance"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_7276bb46",
+   "category": "finance",
+   "title_rw": "Kwikingira uburyarya n'ibikorwa by'uburiganya mu mari",
+   "title_en": "Financial Self-Defense against Scams",
+   "summary_rw": "Kwikingira uburyarya mu mari bisaba kutagira uwo uha amakuru y'ibanga nka PIN cyangwa amagambo y'ibanga ya konti yawe. Abatekamutwe bakoresha amayeri yo kubeshya kugira ngo bibe amafaranga. Ugomba kwitonda mbere yo gushora amafaranga yawe ahantu hatazwi cyangwa ku muntu utazi.",
+   "summary_en": "Financial self-defense requires never sharing private financial information such as PINs or account passwords. Scammers often use deceptive tricks to steal money. You should always exercise caution before investing your funds in unfamiliar places or with unknown individuals.",
+   "keywords": [
+    "uburiganya",
+    "amafaranga",
+    "konti",
+    "amabanga",
+    "scams",
+    "finance",
+    "security"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_cecfeed4",
+   "category": "finance",
+   "title_rw": "Guteza imbere uburyo bwo kugabanya ibyago mu mitungo",
+   "title_en": "Asset Allocation Strategies",
+   "summary_rw": "Guteza imbere uburyo bwo kugabanya ibyago mu mitungo ni uburyo bwo kugabanya ibyago mu ishoramari. Bishyira imari mu byiciro bitandukanye nka stock, bond, n'umutungo utimukanwa. Ibi bifasha kwirinda ko igihombo cyose cyagwira hamwe mu gihe isoko ryaguye.",
+   "summary_en": "Asset allocation strategies are investment approaches used to manage risk. They typically divide investments among different asset categories such as stocks, bonds, and real estate. This diversification helps protect an investment portfolio from significant losses if one market sector declines.",
+   "keywords": [
+    "ishoramari",
+    "investment",
+    "ibyago",
+    "risk",
+    "imitungo",
+    "assets",
+    "isoko",
+    "market"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_4c59eba1",
+   "category": "finance",
+   "title_rw": "Gitegura Umurage w'Imari",
+   "title_en": "Financial Legacy Planning",
+   "summary_rw": "Gitegura umurage w'imari bifasha umuntu gutegura uko ibintu bye bizakoreshwa n'abamukurikirana igihe atakiriho. Bitangira no gukora Isezerano ryanditse cyangwa Testament, no gushyiraho abazungura mu buryo bwemewe n'amategeko kugira ngo umutungo utazateza amakimbirane mu muryango.",
+   "summary_en": "Financial legacy planning helps a person organize how their assets will be managed and distributed after they pass away. It usually involves making a will and designating legal beneficiaries to ensure smooth asset transfer and prevent family disputes.",
+   "keywords": [
+    "umurage",
+    "imari",
+    "testament",
+    "umutungo",
+    "legacy",
+    "finance",
+    "will",
+    "assets"
    ],
    "auto": true,
    "taught": "2026-12-26"
