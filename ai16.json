@@ -14203,6 +14203,54 @@
    ],
    "auto": true,
    "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_ed18c2f6_q",
+   "label_rw": "Indangamibare z'Icyerekezo",
+   "label_en": "Vectors in Mathematics",
+   "patterns_en": [
+    "What is a vector?",
+    "What are vectors used for?",
+    "Can vectors be added together?"
+   ],
+   "patterns_rw": [
+    "Indangamibare z'icyerekezo ni iki?",
+    "Zikoreshwa mu ki?",
+    "Ese zishobora guteranywa?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Indangamibare z'icyerekezo ni ingano zifite uburebure n'icyerekezo. Zifashishwa mu mibare n'ubumenyi bw'ibirere kugira ngo zerekane ingendo cyangwa imbaraga ziri mu cyerekezo runaka. Zishobora guteranywa cyangwa gukuba n'imibare isanzwe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Vectors are mathematical objects that have both magnitude and direction. They are used in mathematics and physics to represent movements or forces in a specific direction. Vectors can be added together or multiplied by scalars.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_a08c9fb7_q",
+   "label_rw": "Ubumenyi bw'Ireme n'Ubwenge mu Mibare",
+   "label_en": "Mathematical Proofs and Logic",
+   "patterns_en": [
+    "What is a mathematical proof?",
+    "Why are proofs important in mathematics?",
+    "How does logic apply to mathematical statements?"
+   ],
+   "patterns_rw": [
+    "Ubumenyi bw'ireme mu mibare bisobanura iki?",
+    "Kuki ibizamini by'imibare bikenewe?",
+    "Amategeko y'ubwenge akoreshwa ate mu mibare?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubumenyi bw'ireme mu mibare ni uburyo bwo kugaragaza ko icyegeranyo cyangwa ihame ari ukuri nta gushidikanya. Bituruka ku bitekerezo byemewe n'amategeko y'ubwenge. Mu mibare, guhamya ibintu bifasha abashakashatsi kwemeza ibitekerezo bishya no kubaka ubumenyi bufite ireme.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Mathematical proof is a deductive argument for a mathematical statement, showing that the stated claims logically follow from accepted axioms. Proofs are fundamental for establishing new theorems and ensuring the reliability of mathematical knowledge.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
   }
  ],
  "knowledge": [
@@ -25922,6 +25970,46 @@
     "umupira",
     "ball",
     "imikino"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_ed18c2f6",
+   "category": "math",
+   "title_rw": "Indangamibare z'Icyerekezo",
+   "title_en": "Vectors in Mathematics",
+   "summary_rw": "Indangamibare z'icyerekezo ni ingano zifite uburebure n'icyerekezo. Zifashishwa mu mibare n'ubumenyi bw'ibirere kugira ngo zerekane ingendo cyangwa imbaraga ziri mu cyerekezo runaka. Zishobora guteranywa cyangwa gukuba n'imibare isanzwe.",
+   "summary_en": "Vectors are mathematical objects that have both magnitude and direction. They are used in mathematics and physics to represent movements or forces in a specific direction. Vectors can be added together or multiplied by scalars.",
+   "keywords": [
+    "indangamibare",
+    "vectors",
+    "icyerekezo",
+    "direction",
+    "uburebure",
+    "magnitude",
+    "imibare",
+    "mathematics"
+   ],
+   "auto": true,
+   "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_a08c9fb7",
+   "category": "math",
+   "title_rw": "Ubumenyi bw'Ireme n'Ubwenge mu Mibare",
+   "title_en": "Mathematical Proofs and Logic",
+   "summary_rw": "Ubumenyi bw'ireme mu mibare ni uburyo bwo kugaragaza ko icyegeranyo cyangwa ihame ari ukuri nta gushidikanya. Bituruka ku bitekerezo byemewe n'amategeko y'ubwenge. Mu mibare, guhamya ibintu bifasha abashakashatsi kwemeza ibitekerezo bishya no kubaka ubumenyi bufite ireme.",
+   "summary_en": "Mathematical proof is a deductive argument for a mathematical statement, showing that the stated claims logically follow from accepted axioms. Proofs are fundamental for establishing new theorems and ensuring the reliability of mathematical knowledge.",
+   "keywords": [
+    "imbare",
+    "ubwenge",
+    "ihame",
+    "gutanga",
+    "math",
+    "proof",
+    "logic",
+    "theorem"
    ],
    "auto": true,
    "taught": "2026-12-26"
