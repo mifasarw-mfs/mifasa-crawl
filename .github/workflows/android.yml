@@ -175,16 +175,22 @@ jobs:
 
           public class App extends Application {
             boolean asked;
+            void remember(String key, String title) {
+              String when = new java.text.SimpleDateFormat("yyyy-MM-dd HH:mm", java.util.Locale.US).format(new java.util.Date());
+              getSharedPreferences("notify", 0).edit().putString(key, when + " · " + (title == null ? "" : title)).apply();
+            }
             public void onCreate() {
               super.onCreate();
               OneSignal.initWithContext(this, "__ONESIGNAL_ID__");
               INotificationClickListener click = event -> {
-                String url = event.getNotification().getLaunchURL();
+                remember("last_open", event.getNotification().getTitle());
+              String url = event.getNotification().getLaunchURL();
                 Intent i = new Intent(this, BrowserActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
                 if (url != null && url.startsWith("https://")) i.setData(Uri.parse(url));
                 startActivity(i);
               };
               OneSignal.getNotifications().addClickListener(click);
+            OneSignal.getNotifications().addForegroundLifecycleListener(event -> remember("last_seen", event.getNotification().getTitle()));
               registerActivityLifecycleCallbacks(new ActivityLifecycleCallbacks() {
                 public void onActivityResumed(Activity a) {
                   if (!asked && Build.VERSION.SDK_INT >= 33) { asked = true; a.requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 2); }
@@ -272,11 +278,8 @@ jobs:
             top.addView(box, new LinearLayout.LayoutParams(0, -2, 1));
             Button ai = new Button(this); ai.setText("✨ AI"); ai.setTextColor(Color.WHITE); ai.setBackgroundColor(0xFFE63946);
             ai.setOnClickListener(v -> web.loadUrl(HOME + "mifasa-ai.html")); top.addView(ai, new LinearLayout.LayoutParams(-2, -2));
-            androidx.swiperefreshlayout.widget.SwipeRefreshLayout pull = new androidx.swiperefreshlayout.widget.SwipeRefreshLayout(this);
-            pull.addView(holder); pull.setOnChildScrollUpCallback((p, c) -> web != null && web.getScrollY() > 0);
-            pull.setOnRefreshListener(() -> { web.reload(); pull.setRefreshing(false); });
               root.addView(top); root.addView(load, new LinearLayout.LayoutParams(-1, 8));
-              root.addView(pull, new LinearLayout.LayoutParams(-1, 0, 1)); root.addView(nav);
+              root.addView(holder, new LinearLayout.LayoutParams(-1, 0, 1)); root.addView(nav);
               setContentView(root);
               Uri link = getIntent().getData();
               for (String u : store.getString("tabs", "").split("\n")) if (u.startsWith("http")) newTab(u, false);
@@ -485,11 +488,51 @@ jobs:
               new AlertDialog.Builder(this).setTitle(title).setItems(l.toArray(new String[0]), (d, i) -> web.loadUrl(l.get(i)))
                 .setNeutralButton("Siba byose", (d, i) -> store.edit().remove(key).apply()).setPositiveButton("Funga", null).show();
             }
+          /* Owner: the same token that /owner on mifasa-ai.html saves. Only read on our own site. */
+          void ifOwner(Runnable yes, Runnable no) {
+            String url = web == null ? null : web.getUrl();
+            if (url == null || !url.startsWith(HOME)) { no.run(); return; }
+            web.evaluateJavascript("(function(){try{var o=JSON.parse(localStorage.getItem('mifasa_owner_v1'));return !!(o&&typeof o.t==='string'&&o.exp>Date.now())}catch(e){return false}})()",
+              r -> { if (isFinishing()) return; if ("true".equals(r)) yes.run(); else no.run(); });
+          }
+          void notifyStatus() {
+            ifOwner(() -> {
+              com.onesignal.user.subscriptions.IPushSubscription push = com.onesignal.OneSignal.getUser().getPushSubscription();
+              SharedPreferences seen = getSharedPreferences("notify", 0);
+              String id = push.getId();
+              String text = "Uruhushya rwa telefone: " + (com.onesignal.OneSignal.getNotifications().getPermission() ? "✅ Rwemewe" : "❌ Rwanzwe")
+                + "\nKwakira imenyesha: " + (push.getOptedIn() ? "✅ Biri ON" : "❌ Biri OFF")
+                + "\nKwiyandikisha kuri OneSignal: " + (id == null || id.isEmpty() ? "❌ Ntibirakorwa" : "✅ " + id)
+                + "\nIriheruka kwakirwa app ifunguye: " + seen.getString("last_seen", "nta na rimwe")
+                + "\nIriheruka gukandwaho: " + seen.getString("last_open", "nta na rimwe");
+              new AlertDialog.Builder(this).setTitle("🔔 Imenyesha (Owner)").setMessage(text)
+                .setPositiveButton("Funga", null)
+                .setNeutralButton("Ongera urebe", (d, i) -> notifyStatus())
+                .setNegativeButton("Fungura Settings", (d, i) -> notifySettings()).show();
+            }, () -> toast("Banza winjire muri Owner mode kuri paji ya MIFASA AI (/owner)"));
+          }
+          void notifySettings() {
+            Intent i = Build.VERSION.SDK_INT >= 26
+              ? new Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, getPackageName())
+              : new Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getPackageName()));
+            open(i);
+          }
+          boolean warned;
+          /* Each time the owner comes back to the app, warn once if notifications are off. */
+          void checkNotify() {
+            if (warned) return;
+            ifOwner(() -> {
+              if (!com.onesignal.OneSignal.getNotifications().getPermission() || !com.onesignal.OneSignal.getUser().getPushSubscription().getOptedIn()) {
+                warned = true; toast("⚠️ Imenyesha rirafunze. Reba menu ⋮ → Imenyesha");
+              }
+            }, () -> {});
+          }
+          protected void onResume() { super.onResume(); if (holder != null) holder.postDelayed(this::checkNotify, 5000); }
             void menu(View v) {
               PopupMenu m = new PopupMenu(this, v);
               String[] items = {"Bika iyi paji", "Bookmarks", "History", "Sangiza", "Fungura muri Chrome", "Tabs", "✨ TL;DR / Baza kuri iyi paji", "Data saver (nta mafoto)",
                 "Shakisha uvuga", "Nsomere / Hagarika", "Bika usome nta internet", "Paji zabitswe",
-                "🔴 Subscribe YouTube @MIFASARW", "🛡️ AdBlocker: ON/OFF", "🔍 Find in Page", "🖥️ Desktop Mode", "🕵️ Private Tab", "📖 Reader Mode"};
+                "🔴 Subscribe YouTube @MIFASARW", "🛡️ AdBlocker: ON/OFF", "🔍 Find in Page", "🖥️ Desktop Mode", "🕵️ Private Tab", "📖 Reader Mode", "🔔 Imenyesha (Owner)", "🔄 Refresh", "🎬 MIFASA Studio"};
               for (int i = 0; i < items.length; i++) m.getMenu().add(0, i, i, items[i]);
               m.setOnMenuItemClickListener(x -> {
                 String url = web.getUrl(); if (url == null) url = HOME;
@@ -510,6 +553,9 @@ jobs:
                   case 14: find(); break;
                   case 16: nextPrivate = true; newTab(APP); nextPrivate = false; toast("History ntibikwa, ariko cookies zisangiwe n'izindi tabs"); break;
                   case 17: reader(); break;
+                  case 18: notifyStatus(); break;
+                  case 19: web.reload(); break;
+                  case 20: web.loadUrl(HOME + "studio.html"); break;
                   case 15: desktop = !desktop; store.edit().putBoolean("desktop", desktop).apply(); for (WebView t : tabs) t.getSettings().setUserAgentString(desktop ? DESKTOP : null); web.reload(); break;
                   default: open(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).setPackage("com.android.chrome"));
                 }
@@ -640,7 +686,7 @@ jobs:
             }
             void reader() {
               web.evaluateJavascript("(function(){var a=document.querySelector('article')||document.querySelector('main')||document.body;var t=a.innerText;document.head.innerHTML='<meta name=viewport content=width=device-width>';document.body.innerHTML='';document.body.style.cssText='max-width:40em;margin:auto;padding:20px;font:19px/1.7 serif;white-space:pre-wrap';document.body.textContent=t})()", null);
-              toast("Kanda ⟳ cyangwa ukurure hasi ngo usubire uko byari");
+              toast("Kanda menu ⋮ → Refresh ngo usubire uko byari");
             }
             void open(Intent i) { try { startActivity(i); } catch (Exception e) { toast("Nta app ibifungura"); } }
             void toast(String t) { Toast.makeText(this, t, Toast.LENGTH_SHORT).show(); }
@@ -687,7 +733,7 @@ jobs:
           m.write_text(x)
           g = Path("app/android/app/build.gradle")
           g.write_text(g.read_text()
-              + "\ndependencies { implementation 'com.onesignal:OneSignal:[5.1.0, 5.99.99]'\n implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0' }\n"
+              + "\ndependencies { implementation 'com.onesignal:OneSignal:[5.1.0, 5.99.99]' }\n"
               + 'android { buildTypes { debug { applicationIdSuffix ".test" } } }\n')
           PY
 
