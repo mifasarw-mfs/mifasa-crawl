@@ -519,6 +519,33 @@ async function runTask(env, body, c) {      // c = { ip, h, owner, api }
   } catch (e) { return json({ error: "busy" }, 429, h); }
 }
 
+/* ---------- LYRICS (owner only): Gemini hears the song and times each line ---------- */
+async function lyricsTask(env, body, c) {
+  const h = c.h, a = body.audio;
+  if (!c.owner) return json({ error: "owner_only" }, 401, h);
+  if (!a || a.mime !== "audio/wav" || typeof a.data !== "string" || a.data.length < 100 || a.data.length > 8_500_000) return json({ error: "bad audio" }, 400, h);
+  if (!keysOf(env, "GEMINI_API_KEY").length) return json({ error: "no_gemini_key" }, 503, h);
+  if (!(await bump(env, "owner", +env.OWNER_DAILY || 2000))) return json({ error: "limit", reason: "owner" }, 429, h);
+  const words = String(body.words || "").trim().slice(0, 8000);
+  const prompt = "This audio is a song by the user. " + (words
+    ? "These are the exact lyrics, one line per row. Do not change, translate or merge lines; only find when each line is sung, including repeats.\n\n" + words
+    : "Write down the lyrics you hear, in the original language (often Kinyarwanda), one short line per sung phrase. Do not invent words you cannot hear.") +
+    '\n\nReturn only a JSON array: [{"a": start_seconds, "b": end_seconds, "t": "line"}].';
+  const req = JSON.stringify({ contents: [{ role: "user", parts: [{ text: prompt }, { inline_data: { mime_type: a.mime, data: a.data } }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.1, maxOutputTokens: 8192 } });
+  try {
+    const lines = await tryKeys(keysOf(env, "GEMINI_API_KEY"),
+      k => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${env.GEMINI_AUDIO_MODEL || "gemini-flash-latest"}:generateContent`, { method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": k }, body: req }),
+      async r => {
+        const d = await r.json(), text = ((((d.candidates || [])[0] || {}).content || {}).parts || []).map(p => p.text || "").join("");
+        let list; try { list = JSON.parse(text); } catch (e) { return null; }
+        if (!Array.isArray(list)) return null;
+        list = list.map(x => ({ a: +x.a, b: +x.b, t: clip(x.t, 200) })).filter(x => x.a >= 0 && x.b > x.a && x.t).slice(0, 300);
+        return list.length ? list : null;
+      });
+    return json({ lines }, 200, h);
+  } catch (e) { return json({ error: "busy" }, 503, h); }
+}
+
 /* ---------- YOUTUBE SEARCH (for the photo search on the website) ---------- */
 const ytMem = new Map();
 async function ytSearch(env, body, c) {
@@ -619,6 +646,7 @@ export default {
     if (path === "/video") body.mode = "video";
 
     if (body.action === "owner_login") return ownerLogin(env, body.secret, ip, h);
+    if (body.action === "lyrics") return lyricsTask(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "yt_search") return ytSearch(env, body, { ip, h, owner: body.owner ? await checkOwner(env, body.owner) : false });
 
     let owner = false;
