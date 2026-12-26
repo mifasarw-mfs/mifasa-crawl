@@ -1,7 +1,390 @@
 {
  "day": "2026-12-26",
- "count": 4,
+ "count": 23,
  "articles": [
+  {
+   "id": "crawl_8mklqc",
+   "title": "Rwanda: Umunyamakuru Sam Karenzi yarekuwe nyuma y'iminsi itanu afunzwe",
+   "summary": "Ifatwa rya Karenzi mu mpera y'icyumweru gishize ryarakwirakwiriye cyane ku mbuga nkoranyambaga, aho abenshi barihuje n'amagambo yavuze ku ikipe ya APR FC y'igisirikare cy'u Rwanda.",
+   "link": "https://www.bbc.com/gahuza/articles/c9j33082yvv7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c9j33082yvv7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T10:21:30.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cb0/live/3a5afde0-0106-11f2-857b-116d6e26972c.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2cb0/live/3a5afde0-0106-11f2-857b-116d6e26972c.png",
+   "title_rw": "Rwanda: Umunyamakuru Sam Karenzi yarekuwe nyuma y'iminsi itanu afunzwe",
+   "summary_rw": "Ifatwa rya Karenzi mu mpera y'icyumweru gishize ryarakwirakwiriye cyane ku mbuga nkoranyambaga, aho abenshi barihuje n'amagambo yavuze ku ikipe ya APR FC y'igisirikare cy'u Rwanda.",
+   "share_id": "MN202612_8mklqcdi76"
+  },
+  {
+   "id": "crawl_hbz70w",
+   "title": "FRN Unblock Access To Minembwe",
+   "summary": "The FRN rebels have unblocked a route between Minembwe and Bukavu, via Rurambo after heavy fighting on Friday which dislodged government troops and their allies from the route. According to the rebels this successful seizure of the route potentially brings an end to nearly two years of the humanitarian blockade which aimed at chocking residents […] The post FRN Unblock Access To Minembwe appeared…",
+   "link": "https://taarifa.rw/2026/12/26/frn-unblock-access-to-minembwe/",
+   "url": "https://taarifa.rw/2026/12/26/frn-unblock-access-to-minembwe/",
+   "date": "2026-12-26T09:40:22.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "DRC Special Edition"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261226-113931.jpg?fit=720%2C341&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261226-113931.jpg?fit=720%2C341&ssl=1",
+   "title_en": "FRN Unblock Access To Minembwe",
+   "summary_en": "The FRN rebels have unblocked a route between Minembwe and Bukavu, via Rurambo after heavy fighting on Friday which dislodged government troops and their allies from the route. According to the rebels this successful seizure of the route potentially brings an end to nearly two years of the humanitarian blockade which aimed at chocking residents […] The post FRN Unblock Access To Minembwe appeared…",
+   "share_id": "MN202612_hbz70wtv72"
+  },
+  {
+   "id": "crawl_w7bjo9",
+   "title": "ICC Judge Squeezed By US Sanctions",
+   "summary": "Alapini-Gansou, a judge from Benin and second vice-president of the International Criminal Court (ICC) says life has become very difficult living under sanctions slapped on her and the institution. The US administration issued an executive order outlawing Alapini-Gansou and other colleagues serving at the ICC. The order also pulls out the ICC from American banking […] The post ICC Judge Squeezed…",
+   "link": "https://taarifa.rw/2026/12/26/icc-judge-squeezed-by-us-sanctions/",
+   "url": "https://taarifa.rw/2026/12/26/icc-judge-squeezed-by-us-sanctions/",
+   "date": "2026-12-26T09:04:25.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Crime"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261226-110321.jpg?fit=720%2C743&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/Screenshot_20261226-110321.jpg?fit=720%2C743&ssl=1",
+   "title_en": "ICC Judge Squeezed By US Sanctions",
+   "summary_en": "Alapini-Gansou, a judge from Benin and second vice-president of the International Criminal Court (ICC) says life has become very difficult living under sanctions slapped on her and the institution. The US administration issued an executive order outlawing Alapini-Gansou and other colleagues serving at the ICC. The order also pulls out the ICC from American banking […] The post ICC Judge Squeezed…",
+   "share_id": "MN202612_w7bjo97z93"
+  },
+  {
+   "id": "crawl_fhbjk6",
+   "title": "How to follow the Premier League on the BBC this weekend",
+   "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T08:39:06.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90d4/live/5ecb1430-fe1d-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90d4/live/5ecb1430-fe1d-11f1-857b-116d6e26972c.jpg",
+   "title_en": "How to follow the Premier League on the BBC this weekend",
+   "summary_en": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
+   "share_id": "MN202612_fhbjk62uhw"
+  },
+  {
+   "id": "crawl_plgrcn",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T08:34:20.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "title_en": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "summary_en": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "share_id": "MN202612_plgrcn9nth"
+  },
+  {
+   "id": "crawl_7d8168",
+   "title": "Why Donnarumma is struggling - and what Man City should do",
+   "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T08:28:00.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
+   "title_en": "Why Donnarumma is struggling - and what Man City should do",
+   "summary_en": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+   "share_id": "MN202612_7d816840jy"
+  },
+  {
+   "id": "crawl_jfcfe5",
+   "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+   "summary": "Joe Hart has seen and done it all, winning trophies in England and Scotland and representing his country at major tournaments. He tells Kelly Somers about his highs and lows.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T08:27:40.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27d5/live/0762f7f0-f95c-11f1-b36e-f5b06db2f034.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27d5/live/0762f7f0-f95c-11f1-b36e-f5b06db2f034.jpg",
+   "title_en": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+   "summary_en": "Joe Hart has seen and done it all, winning trophies in England and Scotland and representing his country at major tournaments. He tells Kelly Somers about his highs and lows.",
+   "share_id": "MN202612_jfcfe54csr"
+  },
+  {
+   "id": "crawl_co9iey",
+   "title": "New US Controls On Chips Will Disrupt Global Supply Chain – China Warns",
+   "summary": "The international supply chain is headed for disruptions following new US export restrictions on Chips, Beijing has warned. President Trump said on Thursday, “I’ll sign it” after Congress passed the legislation earlier in the week. It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking […] The post New US Controls On…",
+   "link": "https://taarifa.rw/2026/12/26/new-us-controls-on-chips-will-disrupt-global-supply-chain-china-warns/",
+   "url": "https://taarifa.rw/2026/12/26/new-us-controls-on-chips-will-disrupt-global-supply-chain-china-warns/",
+   "date": "2026-12-26T08:16:57.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Business"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/images-4.jpeg?fit=784%2C391&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/images-4.jpeg?fit=784%2C391&ssl=1",
+   "title_en": "New US Controls On Chips Will Disrupt Global Supply Chain – China Warns",
+   "summary_en": "The international supply chain is headed for disruptions following new US export restrictions on Chips, Beijing has warned. President Trump said on Thursday, “I’ll sign it” after Congress passed the legislation earlier in the week. It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking […] The post New US Controls On…",
+   "share_id": "MN202612_co9ieydnrs"
+  },
+  {
+   "id": "crawl_35ydi5",
+   "title": "Amerika: Ibihuhusi vyasize abantu ibihumbi ata muyagankuba n'ingendo zirahungabana ku musi wa Noheli",
+   "summary": "Uburaruko bushira ubuseruko ni ho hasinzikaye cane, aho ingendo z’indege zirenga 2.700 zabaye zirigizwa inyuma, izindi 400 na zo zirahagarikwa.",
+   "link": "https://www.bbc.com/gahuza/articles/cq200ne4zdkeo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cq200ne4zdkeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T07:41:02.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+   "title_rw": "Amerika: Ibihuhusi vyasize abantu ibihumbi ata muyagankuba n'ingendo zirahungabana ku musi wa Noheli",
+   "summary_rw": "Uburaruko bushira ubuseruko ni ho hasinzikaye cane, aho ingendo z’indege zirenga 2.700 zabaye zirigizwa inyuma, izindi 400 na zo zirahagarikwa.",
+   "share_id": "MN202612_35ydi5r9yz"
+  },
+  {
+   "id": "crawl_1qgabkq",
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T07:05:51.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
+   "title_en": "Al Jazeera network banned from operating in Pakistan",
+   "summary_en": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "share_id": "MN202612_1qgabkq381k"
+  },
+  {
+   "id": "crawl_3yptfe",
+   "title": "#7 IZARANZE 2026: Aimable Karasira, washinje FPR-Inkotanyi ubwicanyi, yari muntu ki?",
+   "summary": "Nk'umunyeshuri w'umuhanga ariko wabonekaga nk'utandukanye n'abandi kuri kaminuza, yari afite byinshi arwana na byo, byaje kumenyekana imyaka myinshi nyuma mu rubanza rwe.",
+   "link": "https://www.bbc.com/gahuza/articles/clyp60drdygo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/clyp60drdygo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T06:56:11.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f2c/live/29d5e0d0-49ef-11f1-ac78-2112837ce2aa.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f2c/live/29d5e0d0-49ef-11f1-ac78-2112837ce2aa.jpg",
+   "title_rw": "#7 IZARANZE 2026: Aimable Karasira, washinje FPR-Inkotanyi ubwicanyi, yari muntu ki?",
+   "summary_rw": "Nk'umunyeshuri w'umuhanga ariko wabonekaga nk'utandukanye n'abandi kuri kaminuza, yari afite byinshi arwana na byo, byaje kumenyekana imyaka myinshi nyuma mu rubanza rwe.",
+   "share_id": "MN202612_3yptfelzo8"
+  },
+  {
+   "id": "crawl_guftj1",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T06:27:25.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "summary_en": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "share_id": "MN202612_guftj17qxn"
+  },
+  {
+   "id": "crawl_1fpchm8",
+   "title": "The reasons behind Liverpool's curious running stats",
+   "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T06:25:23.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+   "title_en": "The reasons behind Liverpool's curious running stats",
+   "summary_en": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+   "share_id": "MN202612_1fpchm84f0u"
+  },
+  {
+   "id": "crawl_1deub06",
+   "title": "Imvo n'imvano: Ivyiyumviro n'ibibazo ku kiganiro c'akaga Abanyamulenge barimwo mu Minembwe, muri RDCongo",
+   "summary": "Uretse ivyiyumviro vy'abahinga n'abantu batandukanye, mbega Abanyamulenge bo ubwabo bokora iki ngo bave muri ako kaga?",
+   "link": "https://www.bbc.com/gahuza/articles/c6pqq915n4rvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c6pqq915n4rvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T06:16:58.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f240/live/7c17bc90-00f3-11f2-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f240/live/7c17bc90-00f3-11f2-b462-6bbda1ac84cb.jpg",
+   "title_rw": "Imvo n'imvano: Ivyiyumviro n'ibibazo ku kiganiro c'akaga Abanyamulenge barimwo mu Minembwe, muri RDCongo",
+   "summary_rw": "Uretse ivyiyumviro vy'abahinga n'abantu batandukanye, mbega Abanyamulenge bo ubwabo bokora iki ngo bave muri ako kaga?",
+   "share_id": "MN202612_1deub06n7h0"
+  },
+  {
+   "id": "crawl_77gyi4",
+   "title": "Unlicensed betting sponsors to be banned from Premier League",
+   "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T06:07:10.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
+   "title_en": "Unlicensed betting sponsors to be banned from Premier League",
+   "summary_en": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+   "share_id": "MN202612_77gyi4cxvu"
+  },
+  {
+   "id": "crawl_17ypctr",
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T05:23:39.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+   "title_en": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "summary_en": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "share_id": "MN202612_17ypctri9al"
+  },
+  {
+   "id": "crawl_vuzf2i",
+   "title": "Japan's defence minister admits communication failures over soldier's death",
+   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T05:10:00.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
+   "title_en": "Japan's defence minister admits communication failures over soldier's death",
+   "summary_en": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "share_id": "MN202612_vuzf2isbjc"
+  },
+  {
+   "id": "crawl_g22fsj",
+   "title": "Uburusiya bwagavye ibitero i Kyiv inyuma y'ukurangira kw'agahengwe ka Noheli",
+   "summary": "Umukuru w’igisagara ca Kyiv, Vitaly Klitschko, yatangaje ko muri ico gisagara hariko humvikana uguturika, asaba abanyagihugu guhungira mu bibanza bibakingira.",
+   "link": "https://www.bbc.com/gahuza/articles/cv1jj0n9j4yeo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cv1jj0n9j4yeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T04:34:50.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+   "title_rw": "Uburusiya bwagavye ibitero i Kyiv inyuma y'ukurangira kw'agahengwe ka Noheli",
+   "summary_rw": "Umukuru w’igisagara ca Kyiv, Vitaly Klitschko, yatangaje ko muri ico gisagara hariko humvikana uguturika, asaba abanyagihugu guhungira mu bibanza bibakingira.",
+   "share_id": "MN202612_g22fsjvc9d"
+  },
+  {
+   "id": "crawl_j038li",
+   "title": "Rescuers search for survivors after deadly Ecuador landslides",
+   "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+   "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T03:50:18.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+   "title_en": "Rescuers search for survivors after deadly Ecuador landslides",
+   "summary_en": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+   "share_id": "MN202612_j038lizvok"
+  },
   {
    "id": "crawl_11gwr7l",
    "title": "Cockroaches, memes and cricket: What got India talking in 2026",
@@ -87,5 +470,5 @@
    "share_id": "MN202612_1xgtj9u2ru8"
   }
  ],
- "updated": "2026-12-26T03:30:12.661Z"
+ "updated": "2026-12-26T10:29:30.251Z"
 }
