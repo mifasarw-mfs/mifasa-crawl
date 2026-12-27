@@ -349,6 +349,7 @@ jobs:
               });
               w.setDownloadListener((url, agent, disposition, mime, size) -> { if (url.startsWith("blob:")) blob(w, url); else download(url, agent, disposition, mime); });
               s.setBlockNetworkImage(saver);
+              s.setMediaPlaybackRequiresUserGesture(false);
               if (desktop) s.setUserAgentString(DESKTOP);
               if (Build.VERSION.SDK_INT >= 33) s.setAlgorithmicDarkeningAllowed(true);
               else if (Build.VERSION.SDK_INT >= 29 && night) s.setForceDark(WebSettings.FORCE_DARK_AUTO);
