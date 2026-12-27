@@ -4,54 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_825a3cef_q",
-   "label_rw": "Uburyo bwo Kuhira Imirima",
-   "label_en": "Irrigation Methods",
-   "patterns_en": [
-    "What are the common irrigation methods?",
-    "Why is irrigation important?",
-    "How is water delivered to crops?"
-   ],
-   "patterns_rw": [
-    "Ni ubuhe buryo bwo kuhira bukoreshwa cyane?",
-    "Kuki kuhira imirima ari ingenzi?",
-    "Ni gute amazi agezwa ku bihingwa?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Uburyo bwo kuhira imirima bufasha abahinzi guha ibihingwa amazi ahagije mu gihe cy'amapfa. Hari uburyo bwinshi nko kunyunyiza amazi cyangwa kuyayobora mu mirongo. Ibi bituma umusaruro wiyongera.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Irrigation methods help farmers provide sufficient water to crops during dry periods. There are various techniques such as sprinkler and furrow irrigation. These methods help increase agricultural yields.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_88f61e21_q",
-   "label_rw": "Guhitamo no Kubika Imbuto",
-   "label_en": "Seed Selection and Storage",
-   "patterns_en": [
-    "How do you select good seeds?",
-    "Where is the best place to store seeds?",
-    "Why do seeds need proper care?"
-   ],
-   "patterns_rw": [
-    "Ni gute wahitamo imbuto nziza?",
-    "Ni he hantu heza ho kubika imbuto?",
-    "Kuki imbuto zikeneye kwitabwaho?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Guhitamo imbuto nziza ni ngombwa mu buhinzi. Abahinzi bagomba guhitamo imbuto zifite ubuziranenge kandi zitanduye indwara. Kubika imbuto neza mu hantu humye kandi hakonje bituma zitangirika kandi zigera mu gihe cy'ihinga ziri nzima.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Selecting good seeds is essential in agriculture. Farmers should choose high-quality and disease-free seeds. Storing seeds properly in a dry and cool place prevents damage and ensures they remain viable for the planting season.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
    "id": "ai16_654118bf_q",
    "label_rw": "Isuri mu Rwanda",
    "label_en": "Soil Erosion in Rwanda",
@@ -14371,49 +14323,57 @@
    ],
    "auto": true,
    "taught": "2026-12-27"
+  },
+  {
+   "id": "ai16_277b7d06_q",
+   "label_rw": "Amateka y'Imbyino n'Indirimbo Gakondo z'u Rwanda",
+   "label_en": "The History of Rwandan Traditional Music and Dance",
+   "patterns_en": [
+    "What is the significance of traditional dance in Rwanda?",
+    "What was the role of Intore in Rwandan history?",
+    "When were traditional songs typically performed?"
+   ],
+   "patterns_rw": [
+    "Imbyino gakondo zifite akahe kamaro mu Rwanda?",
+    "Ni iki cyaranze Intore mu mateka y'u Rwanda?",
+    "Indirimbo gakondo zakoreshwaga mu bihe ki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Imbyino n'indirimbo gakondo z'u Rwanda zifite amateka maremare. Zahoze zifashishwa mu birori no mu bihe by'ingenzi by'ubwami. Intore nazo zari zifite akamaro kadasanzwe mu muco nyarwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Traditional music and dance in Rwanda have a long history. They were historically used in ceremonies and important royal events. Intore dancers also held a special place in Rwandan culture.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-27"
+  },
+  {
+   "id": "ai16_0beb45e0_q",
+   "label_rw": "Ubwami bwa Ankole",
+   "label_en": "The Kingdom of Ankole",
+   "patterns_en": [
+    "Where was the Kingdom of Ankole located?",
+    "Who ruled the Kingdom of Ankole?",
+    "When was the Kingdom of Ankole abolished?"
+   ],
+   "patterns_rw": [
+    "Ubwami bwa Ankole bwahoze he?",
+    "Ni bande bategetse Ubwami bwa Ankole?",
+    "Ubwami bwa Ankole bwakuweho ryari?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubwami bwa Ankole bwahoze ari ubwami gakondo mu Burengerazuba bwa Uganda y'ubu. Bwategekwidwe n'Abahinda bafite inkomoko ku Bami ba Bachwezi. Ubwami bwaje guhagarikwa na Leta ya Uganda mu mwaka w'1967.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Kingdom of Ankole was a traditional kingdom located in present-day southwestern Uganda. It was ruled by the Bahinda dynasty who traced their lineage to the Bachwezi rulers. The kingdom was abolished by the government of Uganda in 1967.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-27"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_825a3cef",
-   "category": "agriculture",
-   "title_rw": "Uburyo bwo Kuhira Imirima",
-   "title_en": "Irrigation Methods",
-   "summary_rw": "Uburyo bwo kuhira imirima bufasha abahinzi guha ibihingwa amazi ahagije mu gihe cy'amapfa. Hari uburyo bwinshi nko kunyunyiza amazi cyangwa kuyayobora mu mirongo. Ibi bituma umusaruro wiyongera.",
-   "summary_en": "Irrigation methods help farmers provide sufficient water to crops during dry periods. There are various techniques such as sprinkler and furrow irrigation. These methods help increase agricultural yields.",
-   "keywords": [
-    "kuhira",
-    "ubuhinzi",
-    "amazi",
-    "umusaruro",
-    "imirima",
-    "irrigation",
-    "agriculture",
-    "water"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_88f61e21",
-   "category": "agriculture",
-   "title_rw": "Guhitamo no Kubika Imbuto",
-   "title_en": "Seed Selection and Storage",
-   "summary_rw": "Guhitamo imbuto nziza ni ngombwa mu buhinzi. Abahinzi bagomba guhitamo imbuto zifite ubuziranenge kandi zitanduye indwara. Kubika imbuto neza mu hantu humye kandi hakonje bituma zitangirika kandi zigera mu gihe cy'ihinga ziri nzima.",
-   "summary_en": "Selecting good seeds is essential in agriculture. Farmers should choose high-quality and disease-free seeds. Storing seeds properly in a dry and cool place prevents damage and ensures they remain viable for the planting season.",
-   "keywords": [
-    "imbuto",
-    "ubuhinzi",
-    "seeds",
-    "agriculture",
-    "kubika",
-    "storage",
-    "guhitamo",
-    "selection"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
   {
    "id": "ai16_654118bf",
    "category": "environment",
@@ -26227,6 +26187,46 @@
     "ubumenyi",
     "science",
     "alfred wegener"
+   ],
+   "auto": true,
+   "taught": "2026-12-27"
+  },
+  {
+   "id": "ai16_277b7d06",
+   "category": "history",
+   "title_rw": "Amateka y'Imbyino n'Indirimbo Gakondo z'u Rwanda",
+   "title_en": "The History of Rwandan Traditional Music and Dance",
+   "summary_rw": "Imbyino n'indirimbo gakondo z'u Rwanda zifite amateka maremare. Zahoze zifashishwa mu birori no mu bihe by'ingenzi by'ubwami. Intore nazo zari zifite akamaro kadasanzwe mu muco nyarwanda.",
+   "summary_en": "Traditional music and dance in Rwanda have a long history. They were historically used in ceremonies and important royal events. Intore dancers also held a special place in Rwandan culture.",
+   "keywords": [
+    "imbyino",
+    "indirimbo",
+    "gakondo",
+    "umuco",
+    "rwanda",
+    "intore",
+    "dance",
+    "music"
+   ],
+   "auto": true,
+   "taught": "2026-12-27"
+  },
+  {
+   "id": "ai16_0beb45e0",
+   "category": "history",
+   "title_rw": "Ubwami bwa Ankole",
+   "title_en": "The Kingdom of Ankole",
+   "summary_rw": "Ubwami bwa Ankole bwahoze ari ubwami gakondo mu Burengerazuba bwa Uganda y'ubu. Bwategekwidwe n'Abahinda bafite inkomoko ku Bami ba Bachwezi. Ubwami bwaje guhagarikwa na Leta ya Uganda mu mwaka w'1967.",
+   "summary_en": "The Kingdom of Ankole was a traditional kingdom located in present-day southwestern Uganda. It was ruled by the Bahinda dynasty who traced their lineage to the Bachwezi rulers. The kingdom was abolished by the government of Uganda in 1967.",
+   "keywords": [
+    "ankole",
+    "uganda",
+    "ubwami",
+    "kingdom",
+    "abahinda",
+    "bahinda",
+    "history",
+    "amateka"
    ],
    "auto": true,
    "taught": "2026-12-27"
