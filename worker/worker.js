@@ -570,6 +570,29 @@ async function notifyTask(env, body, c) {
   } catch (e) { return json({ error: "refused" }, 502, h); }
 }
 
+/* ---------- PHOTO -> DRAWING: fixed, non-realistic, clothed styles only. No free prompt, no second face, nothing is logged. ---------- */
+const STYLES = { cartoon: "a friendly 3D animated cartoon", comic: "a clean comic-book illustration", sketch: "a pencil sketch drawing", paint: "a soft watercolor painting" };
+async function styleTask(env, body, c) {
+  const h = c.h, look = Object.hasOwn(STYLES, body.style) ? STYLES[body.style] : "";
+  if (!look || !okImg(body.image)) return json({ error: "bad image" }, 400, h);
+  if (!keysOf(env, "GEMINI_API_KEY").length) return json({ error: "no_gemini_key" }, 503, h);
+  if (await gate(env, c, "img")) return json({ error: "limit" }, 429, h);
+  const prompt = "Redraw this photo as " + look + ". It must clearly look like a drawing, not a photograph. Keep the same people, faces, pose, clothing and background. Do not remove, shorten or change clothing, do not change bodies or ages, and do not add people, text, logos or objects. If the photo shows nudity or sexual content, do not produce an image.";
+  const req = JSON.stringify({ contents: [{ role: "user", parts: [{ inline_data: { mime_type: body.image.mime, data: body.image.data } }, { text: prompt }] }], generationConfig: { responseModalities: ["TEXT", "IMAGE"] } });
+  const model = env.IMG_EDIT_MODEL || "gemini-3.1-flash-image";
+  let detail = "";
+  for (const k of keysOf(env, "GEMINI_API_KEY")) {
+    try {
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": k }, body: req });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) { detail = model + " " + r.status + ": " + clip((d.error || {}).message, 160); continue; }
+      for (const p of ((((d.candidates || [])[0] || {}).content || {}).parts) || []) { const i = p.inlineData || p.inline_data; if (i && i.data && !p.thought) return json({ image: `data:${i.mimeType || i.mime_type || "image/png"};base64,${i.data}` }, 200, h); }
+      return json({ error: "refused" }, 422, h);
+    } catch (e) { detail = model + ": " + clip(e && e.message, 160); }
+  }
+  return json({ error: "refused", detail: detail.replace(/AIza[\w-]{10,}/g, "***") }, 502, h);
+}
+
 /* ---------- YOUTUBE SEARCH (for the photo search on the website) ---------- */
 const ytMem = new Map();
 async function ytSearch(env, body, c) {
@@ -672,6 +695,11 @@ export default {
     if (body.action === "owner_login") return ownerLogin(env, body.secret, ip, h);
     if (body.action === "lyrics") return lyricsTask(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "notify") return notifyTask(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
+    if (body.action === "style") {
+      const owner = body.owner ? await checkOwner(env, body.owner) : false;
+      if (body.owner && !owner) return json({ error: "owner_invalid" }, 401, h);
+      return styleTask(env, body, { ip, h, owner });
+    }
     if (body.action === "yt_search") return ytSearch(env, body, { ip, h, owner: body.owner ? await checkOwner(env, body.owner) : false });
 
     let owner = false;
