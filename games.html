@@ -1,0 +1,80 @@
+<!doctype html><html lang="rw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>Udukino | MIFASARW</title>
+<style>
+body{margin:0 auto;max-width:420px;padding:12px;font-family:system-ui,sans-serif;text-align:center}
+button,a.b{font-size:16px;padding:11px 15px;margin:3px;border:0;border-radius:12px;background:#c1121f;color:#fff;text-decoration:none;display:inline-block}
+canvas{width:100%;max-width:360px;background:#0f172a;border-radius:12px;touch-action:none}
+.g{display:grid;gap:6px;margin:12px 0}.g button{margin:0;aspect-ratio:1;font-size:30px;background:#334155}
+</style></head><body>
+<a class="b" href="hub.html">⌂ Ahabanza</a>
+<h2>🎮 Udukino</h2>
+<nav><button onclick="snake()">🐍 Inzoka</button><button onclick="xo()">❌⭕ XO</button><button onclick="memory()">🧠 Ibuka</button><button onclick="merge()">🔢 2048</button></nav>
+<p id="info">Hitamo umukino.</p><div id="area"></div>
+<script src="lang.js"></script>
+<script>
+const area=document.getElementById('area'),info=document.getElementById('info');let timer;
+function start(html,text){clearInterval(timer);area.innerHTML=html;info.textContent=text}
+function best(k,v,low){let b=0;try{b=+localStorage.getItem(k)||0;if(v&&(!b||(low?v<b:v>b)))localStorage.setItem(k,b=v)}catch(e){}return b}
+function grid(n,size){const g=document.createElement('div');g.className='g';g.style.gridTemplateColumns='repeat('+n+',1fr)';area.appendChild(g);return Array.from({length:size},()=>g.appendChild(document.createElement('button')))}
+function snake(){
+  start('<canvas width="300" height="300"></canvas><div><button>◀</button><button>▲</button><button>▼</button><button>▶</button></div>','Kurura urutoki cyangwa ukande imyambi.');
+  const c=area.querySelector('canvas'),x=c.getContext('2d');let s=[[7,7]],d=[1,0],next=d,food=[11,7],score=0,from;
+  const turn=(a,b)=>{if(a!==-d[0]||b!==-d[1])next=[a,b]};
+  [[-1,0],[0,-1],[0,1],[1,0]].forEach((v,i)=>area.querySelectorAll('button')[i].onclick=()=>turn(...v));
+  c.onpointerdown=e=>from=[e.clientX,e.clientY];
+  c.onpointerup=e=>{if(!from)return;const a=e.clientX-from[0],b=e.clientY-from[1];Math.abs(a)>Math.abs(b)?turn(Math.sign(a),0):turn(0,Math.sign(b))};
+  const has=p=>s.some(q=>q[0]===p[0]&&q[1]===p[1]);
+  timer=setInterval(()=>{
+    d=next;const h=[s[0][0]+d[0],s[0][1]+d[1]];
+    if(h[0]<0||h[1]<0||h[0]>14||h[1]>14||has(h)){clearInterval(timer);info.textContent='Watsinzwe! Amanota: '+score+' · Menshi: '+best('snake',score);return}
+    s.unshift(h);
+    if(h[0]===food[0]&&h[1]===food[1]){score++;do food=[Math.random()*15|0,Math.random()*15|0];while(has(food)&&s.length<225)}else s.pop();
+    x.clearRect(0,0,300,300);x.fillStyle='#f59e0b';x.fillRect(food[0]*20,food[1]*20,19,19);x.fillStyle='#22c55e';s.forEach(p=>x.fillRect(p[0]*20,p[1]*20,19,19));
+    info.textContent='Amanota: '+score;
+  },170);
+}
+function xo(){
+  start('','Ni wowe ❌. Tangira!');const b=grid(3,9),v=Array(9).fill('');let over=false;
+  const L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+  const put=(i,p)=>{v[i]=p;b[i].textContent=p;
+    if(L.some(l=>l.every(j=>v[j]===p))){over=true;info.textContent=p==='❌'?'Watsinze! 🎉':'Telefone iratsinze.'}
+    else if(v.every(Boolean)){over=true;info.textContent='Muranganyije.'}};
+  const finish=p=>{for(const l of L){const e=l.filter(j=>!v[j]);if(e.length===1&&l.filter(j=>v[j]===p).length===2)return e[0]}};
+  b.forEach((k,i)=>k.onclick=()=>{if(over||v[i])return;put(i,'❌');if(over)return;
+    const free=v.map((a,j)=>a?-1:j).filter(j=>j>=0);
+    put(finish('⭕')??finish('❌')??(!v[4]?4:free[Math.random()*free.length|0]),'⭕')});
+}
+function memory(){
+  start('','Shaka amashusho asa.');const cards=[...'🦁🐘🦍🦒🐄🐓🍌🥑'],all=cards.concat(cards);
+  for(let i=all.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[all[i],all[j]]=[all[j],all[i]]}
+  const b=grid(4,16);let open=[],found=0,tries=0;
+  b.forEach((k,i)=>k.onclick=()=>{
+    if(open.length===2||k.textContent)return;k.textContent=all[i];open.push(i);if(open.length<2)return;
+    tries++;const[p,q]=open;
+    if(all[p]===all[q]){open=[];if(++found===8)info.textContent='Watsinze mu nshuro '+tries+'! Nke cyane: '+best('memory',tries,true)}
+    else setTimeout(()=>{b[p].textContent=b[q].textContent='';open=[]},700);
+  });
+}
+/* 2048: swipe or use the arrows; equal numbers join. */
+function merge(){
+  start('','Kurura urutoki: imibare ingana irahura. Gera kuri 2048!');
+  const b=grid(4,16),g=area.querySelector('.g'),v=Array(16).fill(0);let score=0,from,over=false;
+  g.style.touchAction='none';
+  const add=()=>{const free=v.map((x,i)=>x?-1:i).filter(i=>i>=0);if(free.length)v[free[Math.random()*free.length|0]]=Math.random()<.9?2:4};
+  const draw=()=>b.forEach((k,i)=>{k.textContent=v[i]||'';k.style.fontSize=v[i]>999?'22px':'28px';k.style.background=v[i]?'hsl('+(40-Math.log2(v[i])*9+360)%360+' 75% 42%)':'#334155'});
+  /* the four cells of line n, listed from the side the tiles move to */
+  const line=(n,dir)=>[0,1,2,3].map(k=>dir==='l'?n*4+k:dir==='r'?n*4+3-k:dir==='u'?k*4+n:(3-k)*4+n);
+  const slid=a=>{const t=a.filter(Boolean),out=[];for(let i=0;i<t.length;i++){if(t[i]===t[i+1]){out.push(t[i]*2);score+=t[i]*2;i++}else out.push(t[i])}while(out.length<4)out.push(0);return out};
+  const move=dir=>{if(over)return;let moved=false;
+    for(let n=0;n<4;n++){const c=line(n,dir),next=slid(c.map(i=>v[i]));c.forEach((i,k)=>{if(v[i]!==next[k]){v[i]=next[k];moved=true}})}
+    if(!moved)return;add();draw();
+    const stuck=v.every(Boolean)&&v.every((x,i)=>(i%4===3||x!==v[i+1])&&(i>11||x!==v[i+4]));over=stuck;
+    info.textContent=(stuck?'Umukino urangiye! ':v.includes(2048)?'Watsinze! 🎉 ':'')+'Amanota: '+score+' · Menshi: '+best('2048',score)};
+  g.onpointerdown=e=>from=[e.clientX,e.clientY];
+  g.onpointerup=e=>{if(!from)return;const x=e.clientX-from[0],y=e.clientY-from[1];from=null;if(Math.max(Math.abs(x),Math.abs(y))<20)return;move(Math.abs(x)>Math.abs(y)?(x>0?'r':'l'):(y>0?'d':'u'))};
+  const row=area.appendChild(document.createElement('div'));
+  [['◀','l'],['▲','u'],['▼','d'],['▶','r']].forEach(([t,d])=>{const k=row.appendChild(document.createElement('button'));k.textContent=t;k.onclick=()=>move(d)});
+  add();add();draw();
+}
+
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>

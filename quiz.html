@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="rw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ikibazo cy'umunsi | MIFASARW</title>
+<style>
+body{margin:0 auto;max-width:480px;padding:14px;font-family:system-ui,sans-serif;background:#12141b;color:#eee;text-align:center}
+a{color:#ff8f98;font-weight:700;text-decoration:none}
+button{box-sizing:border-box;display:block;width:100%;margin:8px 0;padding:13px;border-radius:14px;border:1px solid #8886;background:#1b1e28;color:#eee;font:600 16px system-ui;cursor:pointer}
+button.ok{background:#1f8f4e}button.no{background:#b3262f}button.go{background:#e63946;border:0}
+</style></head><body>
+<a href="hub.html">⌂ Ahabanza</a>
+<h2>🧠 Ikibazo cy'umunsi</h2>
+<p id="info"></p><h3 id="q"></h3><div id="a"></div><p id="msg" role="status"></p>
+<script>
+/* New questions every day without any update: the date is the seed, so everybody gets the same five. */
+const $=id=>document.getElementById(id);
+const day=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Kigali'}).format(new Date());
+let seed=[...day].reduce((h,c)=>Math.imul(h^c.charCodeAt(0),16777619)>>>0,2166136261);
+const rnd=n=>{seed=(seed+0x6D2B79F5)>>>0;let t=seed;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)%n};
+const mix=a=>{for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+function number(q,right){const set=new Set([right]);while(set.size<4){const x=right+(rnd(2)?1:-1)*(1+rnd(10));if(x>=0)set.add(x)}return{q,right:String(right),options:mix([...set].map(String))}}
+const MADE=[
+  ()=>{const a=12+rnd(80),b=12+rnd(80);return number(a+' + '+b+' = ?',a+b)},
+  ()=>{const a=3+rnd(10),b=3+rnd(10);return number(a+' × '+b+' = ?',a*b)},
+  ()=>{const a=1+rnd(20),d=2+rnd(8);return number('Ni uwuhe mubare ukurikira? '+[0,1,2,3].map(i=>a+d*i).join(', ')+', …',a+d*4)},
+  ()=>{const a=2+rnd(8),b=2+rnd(8),c=1+rnd(20);return number(a+' × '+b+' − '+c+' + '+c+' × 2 = ?',a*b+c)}
+];
+/* Facts that do not change: [question, right answer, wrong, wrong, wrong] */
+const FACTS=[
+  ['Umurwa mukuru w’u Rwanda ni uwuhe?','Kigali','Huye','Musanze','Rubavu'],
+  ['U Rwanda rwabonye ubwigenge mu mwaka wa?','1962','1959','1973','1994'],
+  ['Umusozi muremure mu Rwanda ni uwuhe?','Karisimbi','Muhabura','Bisoke','Sabyinyo'],
+  ['Pariki y’Akagera iri mu yihe Ntara?','Iburasirazuba','Amajyaruguru','Amajyepfo','Iburengerazuba'],
+  ['Ikiyaga gitandukanya u Rwanda na Congo ni ikihe?','Kivu','Muhazi','Burera','Ruhondo'],
+  ['U Rwanda rufite uturere tungahe?','30','27','35','12'],
+  ['Inyanja nini kurusha izindi ni iyihe?','Pasifika','Atalantika','Iy’u Buhinde','Arigitika'],
+  ['Ni uwuhe mubumbe wegereye izuba kurusha iyindi?','Mercure','Venus','Isi','Mars'],
+  ['Umwaka usimbuka (leap year) ugira iminsi ingahe?','366','365','364','360'],
+  ['Igihugu kinini muri Afurika mu buso ni ikihe?','Algeria','Sudani','Nigeria','Misiri'],
+  ['Amazi abira kuri degere zingahe (ku nyanja)?','100°C','50°C','90°C','120°C'],
+  ['Ifaranga rikoreshwa mu Rwanda ni irihe?','Franc','Shilingi','Dolari','Naira'],
+  ['Icyumweru kigira iminsi ingahe?','7','5','6','8'],
+  ['Isaha imwe igira iminota ingahe?','60','30','90','100'],
+  ['Ikilometero kimwe kingana na metero zingahe?','1000','100','500','10000'],
+  ['Inyabutatu (triangle) igira impande zingahe?','3','4','5','6'],
+  ['Umubumbe munini kurusha iyindi ni uwuhe?','Jupiter','Saturne','Isi','Neptune'],
+  ['Izuba rirasira he?','Iburasirazuba','Iburengerazuba','Amajyaruguru','Amajyepfo'],
+  ['Umurwa mukuru wa Kenya ni uwuhe?','Nairobi','Mombasa','Kampala','Arusha'],
+  ['Umurwa mukuru wa Uganda ni uwuhe?','Kampala','Entebbe','Nairobi','Jinja'],
+  ['Umurwa mukuru w’u Bufaransa ni uwuhe?','Paris','Lyon','Londres','Bruxelles'],
+  ['Misiri iri ku wuhe mugabane?','Afurika','Aziya gusa','Uburayi','Amerika'],
+  ['Umuntu mukuru asanzwe agira amenyo angahe?','32','28','36','24'],
+  ['Ni ikihe gice cy’umubiri gisunika amaraso?','Umutima','Ibihaha','Umwijima','Impyiko'],
+  ['Ibimera bifata uwuhe mwuka kugira ngo bikore ibyokurya?','CO₂','Oxygène','Azote','Hydrogène'],
+  ['Kimwe cya kabiri cya 500 ni angahe?','250','200','150','300'],
+  ['Umwaka ugira amezi angahe?','12','10','11','13'],
+  ['Clavier na souris ni ibikoresho by’iki?','Mudasobwa','Imodoka','Radiyo','Firigo']
+];
+const qs=mix([...MADE]).slice(0,3).map(f=>f()).concat(mix([...FACTS]).slice(0,2).map(([q,right,...w])=>({q,right,options:mix([right,...w])})));
+const get=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const set=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let i=0,score=0;
+function end(points,streak){
+  $('q').textContent='Amanota yawe: '+points+' / 5';$('info').textContent=day+' · 🔥 Iminsi ikurikirana: '+streak;$('a').textContent='';$('msg').textContent='Ibibazo bishya bizaza ejo.';
+  const b=document.createElement('button');b.className='go';b.textContent='📤 Sangiza inshuti';
+  b.onclick=()=>{const url=location.href.split('?')[0],text='Nabonye '+points+'/5 mu kibazo cy’umunsi cya MIFASARW. Wowe wabona angahe?';
+    if(navigator.share)navigator.share({text,url}).catch(()=>{});else location.href='https://wa.me/?text='+encodeURIComponent(text+' '+url)};
+  $('a').appendChild(b);
+}
+function show(){
+  const x=qs[i];$('info').textContent='Ikibazo '+(i+1)+' / 5';$('q').textContent=x.q;$('a').textContent='';$('msg').textContent='';
+  x.options.forEach(o=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>{
+    [...$('a').children].forEach(c=>{c.disabled=true;if(c.textContent===x.right)c.className='ok'});
+    if(o===x.right)score++;else b.className='no';
+    const n=document.createElement('button');n.className='go';n.textContent=i<4?'Komeza':'Reba amanota';
+    n.onclick=()=>{if(++i<5)return show();
+      const old=get('mfQuiz'),before=new Date(Date.parse(day)-864e5).toISOString().slice(0,10),streak=old&&old.day===before?old.streak+1:1;
+      set('mfQuiz',{day,score,streak});end(score,streak)};
+    $('a').appendChild(n);
+  };$('a').appendChild(b)});
+}
+const last=get('mfQuiz');
+if(last&&last.day===day)end(last.score,last.streak);else show();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>

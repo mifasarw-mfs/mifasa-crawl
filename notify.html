@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="rw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ohereza imenyesha | MIFASARW</title>
+<style>
+body{margin:0 auto;max-width:480px;padding:14px;font-family:system-ui,sans-serif;background:#12141b;color:#eee}
+a{color:#ff8f98;font-weight:700;text-decoration:none}
+input,textarea,button{box-sizing:border-box;width:100%;margin:6px 0;padding:12px;border-radius:12px;border:1px solid #8886;font:16px system-ui;background:#1b1e28;color:#eee}
+button{background:#e63946;border:0;color:#fff;font-weight:700}button:disabled{opacity:.4}
+</style></head><body>
+<a href="hub.html">⌂ Ahabanza</a>
+<h2>📣 Ohereza imenyesha ku bakoresha</h2>
+<form id="f">
+  <input id="title" maxlength="60" required placeholder="Umutwe: Indirimbo nshya!">
+  <textarea id="text" maxlength="180" rows="3" required placeholder="Ubutumwa bugufi"></textarea>
+  <input id="link" type="url" placeholder="Link (https://...) - si ngombwa">
+  <button id="send">📣 Ohereza kuri bose</button>
+</form>
+<p id="msg" role="status"></p>
+<script>
+const $=id=>document.getElementById(id);
+const ERR={owner_only:'Banza winjire muri Owner mode: MIFASA AI, andika /owner.',owner_invalid:'Owner mode yarangiye. Ongera winjire.',not_set:'Muri Cloudflare shyiramo ONESIGNAL_APP_ID na ONESIGNAL_REST_KEY.',limit:'Umaze kohereza menshi uyu munsi.',empty:'Andika umutwe n’ubutumwa.'};
+$('f').onsubmit=async e=>{
+  e.preventDefault();
+  let token='';try{const o=JSON.parse(localStorage.getItem('mifasa_owner_v1'));if(o.exp>Date.now())token=o.t}catch(x){}
+  if(!token){$('msg').textContent=ERR.owner_only;return}
+  if(!confirm('Iri menyesha rirajya ku bakoresha BOSE kandi ntirisubirwaho:\n\n'+$('title').value+'\n'+$('text').value))return;
+  $('send').disabled=true;$('msg').textContent='Ndimo kohereza...';
+  try{
+    const r=await fetch('https://mifasa-llm.mifasarw.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'notify',owner:token,title:$('title').value,text:$('text').value,url:$('link').value})});
+    const d=await r.json();
+    if(d.ok){$('msg').textContent='✅ Ryoherejwe.';$('f').reset()}
+    else $('msg').textContent=(ERR[d.error]||'Byanze.')+(d.detail?' ['+d.detail+']':'');
+  }catch(x){$('msg').textContent='Ikibazo cya internet: reba muri OneSignal niba ryagiye mbere yo kongera kohereza.'}
+  $('send').disabled=false;
+};
+</script></body></html>

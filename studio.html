@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="rw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>MIFASA Studio</title>
+<style>
+:root{--bg:#f5f6fa;--card:#fff;--tx:#171923;--red:#e63946}
+@media(prefers-color-scheme:dark){:root{--bg:#12141b;--card:#1b1e28;--tx:#eceef4}}
+body{margin:0 auto;max-width:720px;padding:12px;font-family:system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+a{color:var(--red);font-weight:700;text-decoration:none}
+.card{background:var(--card);border-radius:16px;padding:12px;margin:12px 0}
+button,.file{border:0;border-radius:99px;padding:10px 14px;margin:3px;background:var(--red);color:#fff;font:600 14px system-ui;cursor:pointer;display:inline-block}
+button:disabled{opacity:.4}
+.stage{position:relative;background:#000;border-radius:12px;overflow:hidden}
+video{width:100%;max-height:60vh;display:block}
+#over{position:absolute;left:4%;right:4%;bottom:14%;text-align:center;pointer-events:none;color:#fff;font:700 18px/1.4 system-ui;text-shadow:0 0 4px #000,0 2px 4px #000;white-space:pre-wrap}
+.row{display:flex;gap:6px;margin:6px 0;align-items:center}
+input,select,textarea{box-sizing:border-box;border:1px solid #8886;border-radius:10px;padding:9px;background:var(--card);color:var(--tx);font-size:15px}
+.row{flex-wrap:wrap;border-top:1px solid #8884;padding-top:8px}.row .t{width:76px}.row .x{order:3;flex:1 0 100%;resize:vertical;font:15px system-ui}.row button{margin-left:auto}
+</style></head><body>
+<a href="mifasa-ai.html">← MIFASA AI</a>
+<h2>🎬 MIFASA Studio</h2>
+<div class="card">
+  <label class="file">📂 Fungura video cyangwa audio<input id="file" type="file" accept="video/*,audio/*" hidden></label>
+  <div class="stage"><video id="v" controls playsinline></video><div id="over"></div></div>
+  <label>Umuvuduko <select id="rate"><option>0.5</option><option selected>1</option><option>1.5</option><option>2</option></select></label>
+</div>
+<div class="card">
+  <h3>💬 Captions</h3>
+  <button id="add">＋ Caption aha</button>
+  <button id="auto">✨ Captions zikora</button>
+  <label class="file">⬆ SRT/VTT<input id="imp" type="file" accept=".srt,.vtt,text/vtt" hidden></label>
+  <button id="srt">⬇ SRT</button>
+  <button id="burn">🔥 Video irimo captions</button>
+  <div class="row">
+    <label>Ingano <select id="size"><option value="0.8">Nto</option><option value="1" selected>Isanzwe</option><option value="1.4">Nini</option></select></label>
+    <label>Ibara <select id="color"><option value="#ffffff">Umweru</option><option value="#ffe600">Umuhondo</option><option value="#4dff88">Icyatsi</option></select></label>
+    <label>Aho zijya <select id="pos"><option value="bottom">Hasi</option><option value="top">Hejuru</option></select></label>
+  </div>
+  <div class="row">
+    <label>🌍 <select id="to"><option>Kinyarwanda</option><option>English</option><option>Kiswahili</option><option>Français</option></select></label>
+    <button id="tr">Hindura ururimi</button><button id="undo" hidden>↩ Subiza uko byari</button>
+  </div>
+  <p id="status" role="status"></p>
+  <div id="list"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id),v=$('v'),API='https://mifasa-llm.mifasarw.workers.dev/';
+let caps=[],file=null,busy=false;
+const say=t=>$('status').textContent=t;
+const save=()=>{if(file)try{localStorage.setItem('mfCaps:'+file.name,JSON.stringify(caps))}catch(e){}};
+const now=()=>{const c=caps.find(c=>v.currentTime>=c.a&&v.currentTime<c.b);return c?c.t:''};
+v.ontimeupdate=()=>$('over').textContent=now();
+function style(){const o=$('over');o.style.color=$('color').value;o.style.fontSize=18*$('size').value+'px';o.style.top=$('pos').value==='top'?'6%':'auto';o.style.bottom=$('pos').value==='top'?'auto':'14%';
+  ['size','color','pos'].forEach(k=>{try{localStorage.setItem('mfCap_'+k,$(k).value)}catch(e){}})}
+['size','color','pos'].forEach(k=>{try{const x=localStorage.getItem('mfCap_'+k);if(x)$(k).value=x}catch(e){}$(k).onchange=style});style();
+let before=null;
+$('undo').onclick=()=>{if(busy||!before)return;caps=before;before=null;$('undo').hidden=true;save();draw()};
+/* [MIFASA-AGENT] tells the Worker not to keep these lines in its logs. */
+$('tr').onclick=async()=>{
+  if(busy||!caps.length)return say(busy?'Tegereza...':'Nta captions ziraho.');
+  if(!confirm('Amagambo ya captions azoherezwa kuri MIFASA AI. Wemera?'))return;
+  busy=true;const to=$('to').value,done=[],mine=file;
+  try{
+    for(let i=0;i<caps.length;i+=25){
+      say('Ndimo guhindura... '+Math.round(i/caps.length*100)+'%');
+      const part=caps.slice(i,i+25),q='[MIFASA-AGENT] Translate each numbered subtitle line into '+to+'. Return exactly '+part.length+' lines, same numbers, format "1| text". No other words.\n'+part.map((c,k)=>(k+1)+'| '+c.t.replace(/\s+/g,' ')).join('\n');
+      const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q,web:false,owner:ownerToken()})});
+      if(!r.ok)throw new Error(r.status===429?'Umupaka ugezweho cyangwa seriveri irahuze.':'Seriveri yanze ('+r.status+').');
+      const got={};String((await r.json()).text||'').split('\n').forEach(l=>{const m=/^\s*(\d+)\s*\|\s*(.+)$/.exec(l);if(m)got[m[1]]=m[2].trim()});
+      part.forEach((c,k)=>{if(!got[k+1])throw new Error('Igisubizo nticyuzuye. Ongera ugerageze.');done.push({a:c.a,b:c.b,t:got[k+1]})});
+    }
+    if(file===mine){before=caps;caps=done;$('undo').hidden=false;save();draw();say('Byahinduwe. Banza ubisome urebe ko ari byo.')}
+  }catch(e){say(e.message||'Byanze.')}
+  busy=false;
+};
+$('rate').onchange=e=>v.playbackRate=+e.target.value;
+$('file').onchange=e=>{const f=e.target.files[0];if(!f)return;file=f;URL.revokeObjectURL(v.src);v.src=URL.createObjectURL(f);
+  before=null;$('undo').hidden=true;try{caps=JSON.parse(localStorage.getItem('mfCaps:'+f.name))||[]}catch(x){caps=[]}draw();say(f.name)};
+function draw(){
+  caps.sort((x,y)=>x.a-y.a);const L=$('list');L.textContent='';
+  caps.forEach((c,i)=>{const r=document.createElement('div');r.className='row';
+    const field=(cls,val,set)=>{const n=document.createElement(cls==='x'?'textarea':'input');if(cls==='x')n.rows=2;n.className=cls;n.value=val;n.onchange=()=>{set(n.value);save();draw()};r.appendChild(n)};
+    field('t',c.a.toFixed(1),x=>c.a=+x||0);field('t',c.b.toFixed(1),x=>c.b=+x||c.a+2);field('x',c.t,x=>c.t=x);
+    const d=document.createElement('button');d.textContent='✕';d.setAttribute('aria-label','Siba');d.onclick=()=>{caps.splice(i,1);save();draw()};r.appendChild(d);L.appendChild(r)});
+}
+$('add').onclick=()=>{if(!file)return say('Banza ufungure video.');v.pause();const a=v.currentTime;caps.push({a,b:a+3,t:'Andika hano'});save();draw()};
+const stamp=s=>{const ms=Math.round(s*1000),p=(n,l=2)=>String(n).padStart(l,'0');return p(ms/36e5|0)+':'+p((ms/6e4|0)%60)+':'+p((ms/1000|0)%60)+','+p(ms%1000,3)};
+const toSrt=()=>caps.map((c,i)=>(i+1)+'\n'+stamp(c.a)+' --> '+stamp(c.b)+'\n'+c.t+'\n').join('\n');
+function fromSrt(text){
+  const secs=s=>s.replace(',','.').split(':').reduce((t,x)=>t*60+ +x,0);
+  return text.replace(/\r/g,'').split(/\n\n+/).map(block=>{const l=block.split('\n'),i=l.findIndex(x=>x.includes('-->'));if(i<0)return null;
+    const [a,b]=l[i].split('-->').map(x=>secs(x.trim().split(' ')[0]));return{a,b,t:l.slice(i+1).join('\n').trim()}}).filter(c=>c&&c.t&&c.b>c.a);
+}
+function download(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)}
+$('srt').onclick=()=>caps.length?download(new Blob([toSrt()],{type:'text/plain'}),'captions.srt'):say('Nta captions ziraho.');
+$('imp').onchange=async e=>{const f=e.target.files[0];if(!f)return;caps=fromSrt(await f.text());save();draw();say(caps.length+' captions');e.target.value=''};
+function ownerToken(){try{const o=JSON.parse(localStorage.getItem('mifasa_owner_v1'));if(o&&o.exp>Date.now())return o.t}catch(e){}}
+/* 16 kHz mono WAV, base64 */
+function wav(data){const b=new DataView(new ArrayBuffer(44+data.length*2)),s=(o,t)=>[...t].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));
+  s(0,'RIFF');b.setUint32(4,36+data.length*2,true);s(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);b.setUint32(24,16000,true);b.setUint32(28,32000,true);b.setUint16(32,2,true);b.setUint16(34,16,true);s(36,'data');b.setUint32(40,data.length*2,true);
+  data.forEach((x,i)=>b.setInt16(44+i*2,Math.max(-1,Math.min(1,x))*32767,true));
+  const u=new Uint8Array(b.buffer);let t='';for(let i=0;i<u.length;i+=32768)t+=String.fromCharCode(...u.subarray(i,i+32768));return btoa(t)}
+$('auto').onclick=async()=>{
+  if(!file||busy)return say(file?'Tegereza...':'Banza ufungure video.');
+  if(file.size>80e6||v.duration>120)return say('Captions zikora: video itarenze iminota 2 na 80 MB.');
+  if(!confirm('Ijwi ry’iyi video rizoherezwa kuri MIFASA AI. Wemera?'))return;
+  if(caps.length&&!confirm('Captions zisanzweho zizasimburwa. Urakomeza?'))return;
+  busy=true;say('Ndimo gutegura ijwi...');
+  try{
+    const ac=new AudioContext(),buf=await ac.decodeAudioData(await file.arrayBuffer());ac.close();
+    const off=new OfflineAudioContext(1,Math.ceil(buf.duration*16000),16000),src=off.createBufferSource();src.buffer=buf;src.connect(off.destination);src.start();
+    const pcm=(await off.startRendering()).getChannelData(0),step=16000*20,out=[];
+    for(let i=0;i<pcm.length;i+=step){
+      say('Ndimo kumva... '+Math.round(i/pcm.length*100)+'%');
+      const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({audio:{mime:'audio/wav',data:wav(pcm.subarray(i,i+step))},transcribe_only:true,owner:ownerToken()})});
+      if(r.status===422)continue;
+      if(r.status===401){localStorage.removeItem('mifasa_owner_v1');throw new Error('Owner mode yarangiye. Ongera ukande.')}
+      if(!r.ok)throw new Error(r.status===429?'Umupaka w’uyu munsi ugezweho.':'Seriveri yanze ('+r.status+').');
+      const t=(await r.json()).heard;
+      if(t){const w=t.split(/\s+/),a=i/16000,len=Math.min(step,pcm.length-i)/16000;
+        for(let k=0;k<w.length;k+=8)out.push({a:a+len*k/w.length,b:a+len*Math.min(k+8,w.length)/w.length,t:w.slice(k,k+8).join(' ')})}
+    }
+    if(out.length){caps=out;save();draw();say('Byarangiye. Kosora amakosa mbere yo kubika.')}else say('Nta magambo numvise.');
+  }catch(e){say(e.message||'Byanze.')}
+  busy=false;
+};
+/* Records the video again with captions drawn on it; takes as long as the video. */
+$('burn').onclick=()=>{
+  if(!file||!v.videoWidth||busy)return say(busy?'Tegereza...':'Banza ufungure video.');
+  if(!window.MediaRecorder||!v.captureStream)return say('Iyi telefone ntibishyigikira. Koresha ⬇ SRT.');
+  busy=true;const c=document.createElement('canvas'),k=Math.min(1,720/v.videoWidth);c.width=v.videoWidth*k;c.height=v.videoHeight*k;
+  const x=c.getContext('2d'),stream=c.captureStream(30);v.captureStream().getAudioTracks().forEach(t=>stream.addTrack(t));
+  const rec=new MediaRecorder(stream),parts=[];rec.ondataavailable=e=>parts.push(e.data);
+  rec.onstop=()=>{busy=false;const type=rec.mimeType||'video/webm';download(new Blob(parts,{type}),'mifasa-captions.'+(type.includes('mp4')?'mp4':'webm'));say('Byarangiye.')};
+  const frame=()=>{x.drawImage(v,0,0,c.width,c.height);const size=Math.round(c.width/20*$('size').value),top=$('pos').value==='top';x.font='700 '+size+'px system-ui';x.textAlign='center';x.lineWidth=size/6;x.strokeStyle='#000';x.fillStyle=$('color').value;
+    const lines=[];now().split(/\s+/).forEach(w=>{const l=lines.length?lines[lines.length-1]+' '+w:w;if(lines.length&&x.measureText(l).width<c.width*.9)lines[lines.length-1]=l;else lines.push(w)});
+    lines.forEach((l,i)=>{const y=top?c.height*.06+(i+1)*size*1.3:c.height*.88-(lines.length-1-i)*size*1.3;x.strokeText(l,c.width/2,y);x.fillText(l,c.width/2,y)});
+    if(!v.ended&&!v.paused)requestAnimationFrame(frame);else if(rec.state==='recording')rec.stop()};
+  v.currentTime=0;v.playbackRate=1;say('Ndimo gukora video... ntufunge iyi paji.');
+  v.play().then(()=>{rec.start();frame()}).catch(()=>{busy=false;say('Byanze gukina video.')});
+};
+</script></body></html>

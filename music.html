@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="rw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Umuziki | MIFASARW</title>
+<style>
+body{margin:0 auto;max-width:560px;padding:12px;font-family:system-ui,sans-serif;background:#12141b;color:#eee;text-align:center}
+a{color:#ff8f98;font-weight:700;text-decoration:none}
+button{border:0;border-radius:99px;padding:10px 14px;margin:3px;background:#e63946;color:#fff;font:600 14px system-ui;cursor:pointer}
+#songs button{display:block;width:100%;text-align:left;background:#1b1e28;border-radius:14px}
+#songs button.on{background:#e63946}
+#player{aspect-ratio:16/9;margin:8px 0;background:#000;border-radius:14px;overflow:hidden}
+#player:empty{display:none}
+iframe{width:100%;height:100%;border:0}audio{width:100%;margin-top:40px}
+#lyrics{height:38vh;overflow-y:auto;background:#1b1e28;border-radius:14px;padding:12px}
+#lyrics p{margin:10px 0;opacity:.45;font-size:18px;white-space:pre-wrap;cursor:pointer}
+#lyrics p.on{opacity:1;color:#ffe600;font-weight:700;font-size:22px}
+.row{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:8px 0}.row input{box-sizing:border-box;border-radius:8px;padding:8px;font:15px system-ui;width:80px}.row input.w{order:3;width:100%}
+textarea{box-sizing:border-box;width:100%;border-radius:10px;padding:10px;font:15px system-ui}
+details{margin:14px 0;text-align:left}
+</style></head><body>
+<a href="hub.html">⌂ Ahabanza</a>
+<h2>🎵 Umuziki wa MIFASA</h2>
+<div id="player"></div>
+<p id="now">Hitamo indirimbo.</p>
+<label><input id="cont" type="checkbox" checked> ⏭ Komeza ku ndirimbo ikurikira</label>
+<div id="lyrics" hidden></div>
+<p id="note"></p>
+<div><button id="share" hidden>📤 Sangiza indirimbo</button></div>
+<div id="songs">Biraza...</div>
+<details id="maker" hidden><summary>👑 Amagambo y'indirimbo (AI + gukosora)</summary>
+  <p><b>✨ AI:</b> ku ndirimbo iri kuri YouTube, kanda buto gusa (video igomba kuba Public). Dosiye yo muri telefone ikenewe gusa ku yindi ndirimbo cyangwa niba YouTube yanze. Niwandika amagambo hasi, AI ishyiraho ibihe gusa. Iyo ahari ubusa, AI yumva ikayandika.</p>
+  <input id="songfile" type="file" accept="audio/*,video/*"><button id="ai">✨ AI ihuze amagambo</button>
+  <p>Andika amagambo, umurongo umwe ku wundi. Kanda ▶ Tangira, hanyuma ukande “Umurongo” igihe buri murongo utangiye kuririmbwa.</p>
+  <textarea id="words" rows="7"></textarea>
+  <button id="show">👁 Erekana aya magambo</button><br><button id="begin">▶ Tangira</button><button id="tap" disabled>⏱ Umurongo</button>
+  <p id="msg" role="status"></p>
+  <h4>✎ Kosora</h4>
+  <p>Umubare ni isegonda umurongo utangiriraho. ⏱ ushyiraho igihe indirimbo igezeho.</p>
+  <div id="edit"></div>
+  <button id="addline">＋ Umurongo</button><button id="copy">📋 Koporora</button><button id="save">⬇ Bika dosiye</button>
+</details>
+<script src="music.js"></script>
+</body></html>

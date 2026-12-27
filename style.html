@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="rw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hindura ifoto igishushanyo | MIFASA AI</title>
+<style>
+body{margin:0 auto;max-width:480px;padding:14px;font-family:system-ui,sans-serif;background:#12141b;color:#eee;text-align:center}
+a{color:#ff8f98;font-weight:700;text-decoration:none}
+.btn,select{box-sizing:border-box;display:block;width:100%;margin:8px 0;padding:12px;border-radius:12px;border:0;font:700 16px system-ui;background:#e63946;color:#fff;cursor:pointer}
+select{background:#1b1e28}.btn:disabled{opacity:.4}img{max-width:100%;border-radius:14px;margin:8px 0}label.c{display:block;text-align:left;margin:10px 0}
+</style></head><body>
+<a href="mifasa-ai.html">← MIFASA AI</a>
+<h2>🎨 Ifoto yawe mu gishushanyo</h2>
+<label class="btn">📷 Hitamo ifoto<input id="file" type="file" accept="image/*" hidden></label>
+<img id="src" alt="Ifoto wahisemo" hidden>
+<select id="style"><option value="cartoon">Cartoon ya 3D</option><option value="comic">Comic</option><option value="sketch">Igishushanyo cy'ikaramu</option><option value="paint">Irangi ry'amazi</option></select>
+<label class="c"><input id="ok" type="checkbox"> Iyi foto ni iyanjye, cyangwa mfite uruhushya rw'abayiriho. Nemera ko yoherezwa kuri AI yo hanze.</label>
+<button class="btn" id="go" disabled>✨ Hindura</button>
+<p id="msg" role="status"></p>
+<img id="out" alt="Igishushanyo cyakozwe" hidden>
+<a id="dl" class="btn" download="mifasa-art.png" hidden>⬇ Bika</a>
+<script>
+const $=id=>document.getElementById(id);let photo=null,busy=false;
+const ready=()=>$('go').disabled=busy||!photo||!$('ok').checked;
+$('ok').onchange=ready;
+/* Smaller JPEG copy: faster to send, and it drops the location data stored in the original. */
+$('file').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{const img=await createImageBitmap(f,{imageOrientation:'from-image'}),k=Math.min(1,1024/Math.max(img.width,img.height)),c=document.createElement('canvas');
+    c.width=img.width*k;c.height=img.height*k;c.getContext('2d').drawImage(img,0,0,c.width,c.height);photo=c.toDataURL('image/jpeg',.85);
+    $('src').src=photo;$('src').hidden=false;$('ok').checked=false;$('out').hidden=$('dl').hidden=true;$('msg').textContent=''}
+  catch(x){$('msg').textContent='Iyo foto yanze gufunguka.'}
+  ready();
+};
+const ERR={limit:'Ugeze ku mupaka w’uyu munsi. Ongera ejo.',no_gemini_key:'Muri Cloudflare nta GEMINI_API_KEY ihari.',refused:'AI yanze iyi foto cyangwa ntiboneka.',owner_invalid:'Owner mode yarangiye. Ongera winjire.'};
+/* Every picture leaves with the MIFASA AI watermark. */
+async function mark(src){
+  const img=new Image();img.src=src;await img.decode();
+  const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;const x=c.getContext('2d');x.drawImage(img,0,0);
+  const size=Math.max(14,Math.round(c.width/28));x.font='700 '+size+'px system-ui';x.textAlign='right';x.lineWidth=size/5;x.strokeStyle='#000a';x.fillStyle='#fff';
+  const t='✨ Yakozwe na MIFASA AI',a=c.width-size*.6,b=c.height-size*.6;x.strokeText(t,a,b);x.fillText(t,a,b);return c.toDataURL('image/png');
+}
+$('go').onclick=async()=>{
+  busy=true;ready();$('msg').textContent='Ndimo gushushanya...';
+  let owner;try{const o=JSON.parse(localStorage.getItem('mifasa_owner_v1'));if(o.exp>Date.now())owner=o.t}catch(x){}
+  try{
+    const r=await fetch('https://mifasa-llm.mifasarw.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'style',style:$('style').value,owner,image:{mime:'image/jpeg',data:photo.split(',')[1]}})});
+    const d=await r.json();
+    if(d.image){$('out').src=$('dl').href=await mark(d.image);$('out').hidden=$('dl').hidden=false;$('msg').textContent='Byarangiye. Iki ni igishushanyo cyakozwe na AI.'}
+    else $('msg').textContent=(ERR[d.error]||'Byanze.')+(d.detail&&owner?' ['+d.detail+']':'');
+  }catch(x){$('msg').textContent='Ikibazo cya internet. Ongera ugerageze.'}
+  busy=false;ready();
+};
+</script></body></html>
