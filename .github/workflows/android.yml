@@ -316,7 +316,8 @@ jobs:
                   return null;
                 }
                 public void doUpdateVisitedHistory(WebView v, String url, boolean reload) { if (v == web && !bar.hasFocus()) bar.setText(url); if (v == web) secure(url); if (!reload && !priv.contains(v)) save("history", url); }
-                public void onPageFinished(WebView v, String url) { scan(v); }
+                public void onPageFinished(WebView v, String url) {
+                  v.evaluateJavascript("if(!window.__mfHook){window.__mfHook=1;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[download]');if(a)window.__mfName=a.getAttribute('download')},true)}", null); scan(v); }
                 public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
                   if (!r.isForMainFrame() || !APP.equals(r.getUrl().toString())) return;
                   try (java.io.InputStream in = getAssets().open("home.html")) {
@@ -462,7 +463,7 @@ jobs:
             }
             void poll(WebView w, int tries) {
               w.postDelayed(() -> w.evaluateJavascript("window.__mf", r -> {
-                if (r != null && r.startsWith("\"data:")) { try { download(String.valueOf(new org.json.JSONTokener(r).nextValue()), "", "", ""); } catch (Exception e) { toast("Download yanze"); } }
+                if (r != null && r.startsWith("\"data:")) { try { String data = String.valueOf(new org.json.JSONTokener(r).nextValue()); w.evaluateJavascript("window.__mfName||''", n -> { String name = ""; try { name = String.valueOf(new org.json.JSONTokener(n).nextValue()); } catch (Exception e) {} download(data, "", name, ""); }); } catch (Exception e) { toast("Download yanze"); } }
                 else if (tries < 60) poll(w, tries + 1); else toast("Download yanze");
               }), 500);
             }
@@ -532,7 +533,7 @@ jobs:
               PopupMenu m = new PopupMenu(this, v);
               String[] items = {"Bika iyi paji", "Bookmarks", "History", "Sangiza", "Fungura muri Chrome", "Tabs", "✨ TL;DR / Baza kuri iyi paji", "Data saver (nta mafoto)",
                 "Shakisha uvuga", "Nsomere / Hagarika", "Bika usome nta internet", "Paji zabitswe",
-                "🔴 Subscribe YouTube @MIFASARW", "🛡️ AdBlocker: ON/OFF", "🔍 Find in Page", "🖥️ Desktop Mode", "🕵️ Private Tab", "📖 Reader Mode", "🔔 Imenyesha (Owner)", "🔄 Refresh", "🎬 MIFASA Studio"};
+                "🔴 Subscribe YouTube @MIFASARW", "🛡️ AdBlocker: ON/OFF", "🔍 Find in Page", "🖥️ Desktop Mode", "🕵️ Private Tab", "📖 Reader Mode", "🔔 Imenyesha (Owner)", "🔄 Refresh", "🎬 MIFASA Studio", "🎵 Umuziki"};
               for (int i = 0; i < items.length; i++) m.getMenu().add(0, i, i, items[i]);
               m.setOnMenuItemClickListener(x -> {
                 String url = web.getUrl(); if (url == null) url = HOME;
@@ -556,6 +557,7 @@ jobs:
                   case 18: notifyStatus(); break;
                   case 19: web.reload(); break;
                   case 20: web.loadUrl(HOME + "studio.html"); break;
+                  case 21: web.loadUrl(HOME + "music.html"); break;
                   case 15: desktop = !desktop; store.edit().putBoolean("desktop", desktop).apply(); for (WebView t : tabs) t.getSettings().setUserAgentString(desktop ? DESKTOP : null); web.reload(); break;
                   default: open(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).setPackage("com.android.chrome"));
                 }
@@ -616,7 +618,9 @@ jobs:
                   int comma = url.indexOf("base64,") + 6;
                   String type = url.substring(5, url.indexOf(';'));
                   ContentValues v = new ContentValues();
-                  v.put(MediaStore.Downloads.DISPLAY_NAME, "mifasa-" + System.currentTimeMillis() + "." + (MimeTypeMap.getSingleton().hasMimeType(type) ? MimeTypeMap.getSingleton().getExtensionFromMimeType(type) : type.substring(type.indexOf('/') + 1)));
+                  String ext = MimeTypeMap.getSingleton().hasMimeType(type) ? MimeTypeMap.getSingleton().getExtensionFromMimeType(type) : type.substring(type.indexOf('/') + 1);
+                  String wanted = disposition == null ? "" : disposition.replaceAll("[^\\p{L}\\p{N} ._-]", "").trim();
+                  v.put(MediaStore.Downloads.DISPLAY_NAME, wanted.matches(".*[\\p{L}\\p{N}].*\\.[A-Za-z0-9]{2,5}") ? wanted : "mifasa-" + System.currentTimeMillis() + "." + ext);
                   v.put(MediaStore.Downloads.MIME_TYPE, type);
                   Uri file = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
                   try (OutputStream out = getContentResolver().openOutputStream(file)) { out.write(Base64.decode(url.substring(comma + 1), Base64.DEFAULT)); }
