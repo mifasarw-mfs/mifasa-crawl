@@ -1,7 +1,250 @@
 {
  "day": "2026-12-27",
- "count": 32,
+ "count": 45,
  "articles": [
+  {
+   "id": "crawl_11dhqo0",
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T20:57:47.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+   "title_en": "Serbia's student-led movement declares victory in presidential election",
+   "summary_en": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "share_id": "MN202612_11dhqo0an4u"
+  },
+  {
+   "id": "crawl_a4fz08",
+   "title": "Inter weigh up Donnarumma move - Monday's gossip",
+   "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T20:48:13.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png",
+   "title_en": "Inter weigh up Donnarumma move - Monday's gossip",
+   "summary_en": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
+   "share_id": "MN202612_a4fz08bydy"
+  },
+  {
+   "id": "crawl_11pmggn",
+   "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+   "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T20:11:58.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6001/live/0f25d4d0-0230-11f2-b0d5-f1fb5f5cb783.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6001/live/0f25d4d0-0230-11f2-b0d5-f1fb5f5cb783.jpg",
+   "title_en": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+   "summary_en": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+   "share_id": "MN202612_11pmggnedv9"
+  },
+  {
+   "id": "crawl_1f27wea",
+   "title": "Abanyarwanda baba muri Sénégal basangiye Noheli",
+   "summary": "Abanyarwanda batuye muri Sénégal, ku bufatanye na Ambasade y’u Rwanda muri iki gihugu, bizihije umunsi mukuru wa Noheli basangira n’abana ndetse n’urubyiruko rw’Abanyarwanda baba muri icyo Gihugu, (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/abanyarwanda-baba-muri-senegal-basangiye-noheli",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/abanyarwanda-baba-muri-senegal-basangiye-noheli",
+   "date": "2026-12-27T19:59:36.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-27_at_18.32_35.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-27_at_18.32_35.jpg",
+   "title_rw": "Abanyarwanda baba muri Sénégal basangiye Noheli",
+   "summary_rw": "Abanyarwanda batuye muri Sénégal, ku bufatanye na Ambasade y’u Rwanda muri iki gihugu, bizihije umunsi mukuru wa Noheli basangira n’abana ndetse n’urubyiruko rw’Abanyarwanda baba muri icyo Gihugu, (…)",
+   "share_id": "MN202612_1f27weaztls"
+  },
+  {
+   "id": "crawl_n3h4up",
+   "title": "Pochettino 'so happy' with win over Forest",
+   "summary": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T19:14:52.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1ca/live/d7740900-0228-11f2-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1ca/live/d7740900-0228-11f2-857b-116d6e26972c.jpg",
+   "title_en": "Pochettino 'so happy' with win over Forest",
+   "summary_en": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+   "share_id": "MN202612_n3h4upugbz"
+  },
+  {
+   "id": "crawl_1j4vj23",
+   "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+   "summary": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T19:13:56.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01ce/live/6558df90-0227-11f2-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01ce/live/6558df90-0227-11f2-83aa-1be806eb3ef7.jpg",
+   "title_en": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+   "summary_en": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford.",
+   "share_id": "MN202612_1j4vj238ujd"
+  },
+  {
+   "id": "crawl_7eibek",
+   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+   "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T19:07:14.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+   "title_en": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "summary_en": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+   "share_id": "MN202612_7eibekeyhm"
+  },
+  {
+   "id": "crawl_1re5v2e",
+   "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+   "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T18:24:04.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
+   "title_en": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+   "summary_en": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+   "share_id": "MN202612_1re5v2exsh0"
+  },
+  {
+   "id": "crawl_f9jd5m",
+   "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+   "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T18:07:23.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg",
+   "title_en": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+   "summary_en": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+   "share_id": "MN202612_f9jd5mfcjc"
+  },
+  {
+   "id": "crawl_1s9nc81",
+   "title": "US northeast braces for another powerful winter storm",
+   "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+   "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T17:48:06.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
+   "title_en": "US northeast braces for another powerful winter storm",
+   "summary_en": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+   "share_id": "MN202612_1s9nc81g8ov"
+  },
+  {
+   "id": "crawl_yvkd32",
+   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+   "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T16:40:24.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
+   "title_en": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "summary_en": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+   "share_id": "MN202612_yvkd32cy70"
+  },
+  {
+   "id": "crawl_19184p2",
+   "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+   "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T16:20:12.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
+   "title_en": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+   "summary_en": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
+   "share_id": "MN202612_19184p2023o"
+  },
   {
    "id": "crawl_1mj9t9e",
    "title": "Historic Paris BHV department store closes after 170 years",
@@ -327,6 +570,26 @@
    "share_id": "MN202612_181nj4vgflp"
   },
   {
+   "id": "crawl_xww6zr",
+   "title": "Record rush to court before no-fault evictions ended",
+   "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T08:03:38.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
+   "title_en": "Record rush to court before no-fault evictions ended",
+   "summary_en": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "share_id": "MN202612_xww6zrp3gl"
+  },
+  {
    "id": "crawl_100o8p4",
    "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
    "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
@@ -647,5 +910,5 @@
    "share_id": "MN202612_wfbpy44mey"
   }
  ],
- "updated": "2026-12-27T16:36:52.568Z"
+ "updated": "2026-12-27T20:59:10.014Z"
 }
