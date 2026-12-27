@@ -593,6 +593,19 @@ async function styleTask(env, body, c) {
   return json({ error: "refused", detail: detail.replace(/AIza[\w-]{10,}/g, "***") }, 502, h);
 }
 
+/* ---------- LYRICS STORE: anyone reads, only the owner writes (KV "RATE", keys "lyr:") ---------- */
+async function lyricsStore(env, body, c) {
+  const h = c.h, name = String(body.name || "");
+  if (!/^[\w-]{1,60}\.txt$/.test(name)) return json({ error: "bad name" }, 400, h);
+  if (!env.RATE) return json({ error: "no_kv" }, 503, h);
+  if (body.action === "lyrics_get") return json({ text: (await env.RATE.get("lyr:" + name)) || "" }, 200, h);
+  if (!c.owner) return json({ error: "owner_only" }, 401, h);
+  const text = String(body.text || "");
+  if (!text.trim() || text.length > 30000) return json({ error: "bad text" }, 400, h);
+  await env.RATE.put("lyr:" + name, text);
+  return json({ ok: true }, 200, h);
+}
+
 /* ---------- YOUTUBE SEARCH (for the photo search on the website) ---------- */
 const ytMem = new Map();
 async function ytSearch(env, body, c) {
@@ -700,6 +713,7 @@ export default {
       if (body.owner && !owner) return json({ error: "owner_invalid" }, 401, h);
       return styleTask(env, body, { ip, h, owner });
     }
+    if (body.action === "lyrics_get" || body.action === "lyrics_save") return lyricsStore(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "yt_search") return ytSearch(env, body, { ip, h, owner: body.owner ? await checkOwner(env, body.owner) : false });
 
     let owner = false;
