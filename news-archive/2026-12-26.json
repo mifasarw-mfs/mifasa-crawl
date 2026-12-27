@@ -1,6 +1,6 @@
 {
  "day": "2026-12-26",
- "count": 68,
+ "count": 71,
  "articles": [
   {
    "id": "crawl_m9fmgo",
@@ -61,6 +61,26 @@
    "title_en": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
    "summary_en": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
    "share_id": "MN202612_1eesgi1l1lz"
+  },
+  {
+   "id": "crawl_l3pf4z",
+   "title": "Korean food is having a global moment - but is struggling at home",
+   "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+   "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T23:05:52.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+   "title_en": "Korean food is having a global moment - but is struggling at home",
+   "summary_en": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+   "share_id": "MN202612_l3pf4ziblt"
   },
   {
    "id": "crawl_179k560",
@@ -261,6 +281,26 @@
    "title_en": "Hezbollah's top military commander targeted in air strike, Israel says",
    "summary_en": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "share_id": "MN202612_1qa2vopvs5j"
+  },
+  {
+   "id": "crawl_o8w78m",
+   "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+   "summary": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T21:33:58.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg",
+   "title_en": "Will Rangers motor on after contrasting Boxing Day in title race?",
+   "summary_en": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
+   "share_id": "MN202612_o8w78mo4n8"
   },
   {
    "id": "crawl_1y6zyfx",
@@ -1096,6 +1136,26 @@
    "share_id": "MN202612_35ydi5r9yz"
   },
   {
+   "id": "crawl_bbhqe1",
+   "title": "From call centre to composing music for Minecraft",
+   "summary": "Jee Choong says the experience of writing music for the world-famous game has been \"overwhelming\".",
+   "link": "https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T07:27:51.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fef/live/9ee5ee50-facb-11f1-8681-e74b0f3b9c42.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fef/live/9ee5ee50-facb-11f1-8681-e74b0f3b9c42.jpg",
+   "title_en": "From call centre to composing music for Minecraft",
+   "summary_en": "Jee Choong says the experience of writing music for the world-famous game has been \"overwhelming\".",
+   "share_id": "MN202612_bbhqe1amuv"
+  },
+  {
    "id": "crawl_1qgabkq",
    "title": "Al Jazeera network banned from operating in Pakistan",
    "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
@@ -1380,5 +1440,5 @@
    "share_id": "MN202612_1xgtj9u2ru8"
   }
  ],
- "updated": "2026-12-26T23:49:13.394Z"
+ "updated": "2026-12-27T16:36:52.569Z"
 }
