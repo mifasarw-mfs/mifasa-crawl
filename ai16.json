@@ -4,30 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_71368aea_q",
-   "label_rw": "Gukora Ifumbire y'Imborera",
-   "label_en": "Composting and Organic Fertilizer",
-   "patterns_en": [
-    "Why is organic fertilizer good for the soil?",
-    "What materials are needed to make compost?",
-    "How does composting help farmers?"
-   ],
-   "patterns_rw": [
-    "Ni iki gituma ifumbire y'imborera ari nziza ku butaka?",
-    "Ni ibiki bikenewe mu gukora ifumbire y'imborera?",
-    "Ese ifumbire y'imborera ifasha mu ki abahinzi?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Ifumbire y'imborera ikoreshwa mu kongera intungamubiri mu butaka. Ikorwa mu bisigazwa by'ibimera n'amatungo. Ifasha abahinzi kubona umusaruro mwiza kandi yoroshye kuyitegura.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Composting improves soil nutrients using plant and animal waste. It helps farmers increase crop yields and is usually easy to prepare locally.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
    "id": "ai16_825a3cef_q",
    "label_rw": "Uburyo bwo Kuhira Imirima",
    "label_en": "Irrigation Methods",
@@ -14371,29 +14347,33 @@
    ],
    "auto": true,
    "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_de508e0a_q",
+   "label_rw": "Kwimuka kw'Imigabane",
+   "label_en": "Continental Drift",
+   "patterns_en": [
+    "What causes continental drift?",
+    "Who first proposed the theory of continental drift?",
+    "When was the concept of continental drift introduced?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera kwimuka kw'imigabane?",
+    "Ni nde wagaragaje bwa mbere igitekerezo cyo kwimuka kw'imigabane?",
+    "Ni ryaje ryatangajwe ubu bumenyi bwa continental drift?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kwimuka kw'imigabane ni igitekerezo kivuga ko imigabane y'isi yahoze ari imwe ikagenda yitandukanya buhoro buhoro mu gihe cy'imyaka myinshi cyane. Alfred Wegener ni we wagaragaje ubu bumenyi bwa mbere mu ntangiriro z'ikinyejana cya 20. Impamvu nyamukuru itera ubu bwimuke ni imbaraga ziri mu gice cy'imbere cy'isi zituma amasahane y'isi yimuka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Continental drift is the theory that the Earth's continents were once joined together and have gradually moved apart over millions of years. Alfred Wegener first proposed this scientific concept in the early 20th century. The primary mechanism driving this movement is tectonic forces within the Earth's mantle that cause the lithospheric plates to shift.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-27"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_71368aea",
-   "category": "agriculture",
-   "title_rw": "Gukora Ifumbire y'Imborera",
-   "title_en": "Composting and Organic Fertilizer",
-   "summary_rw": "Ifumbire y'imborera ikoreshwa mu kongera intungamubiri mu butaka. Ikorwa mu bisigazwa by'ibimera n'amatungo. Ifasha abahinzi kubona umusaruro mwiza kandi yoroshye kuyitegura.",
-   "summary_en": "Composting improves soil nutrients using plant and animal waste. It helps farmers increase crop yields and is usually easy to prepare locally.",
-   "keywords": [
-    "ifumbire",
-    "ubuhinzi",
-    "imborera",
-    "ubutaka",
-    "compost",
-    "agriculture",
-    "fertilizer",
-    "soil"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
   {
    "id": "ai16_825a3cef",
    "category": "agriculture",
@@ -26231,6 +26211,25 @@
    ],
    "auto": true,
    "taught": "2026-12-26"
+  },
+  {
+   "id": "ai16_de508e0a",
+   "category": "science",
+   "title_rw": "Kwimuka kw'Imigabane",
+   "title_en": "Continental Drift",
+   "summary_rw": "Kwimuka kw'imigabane ni igitekerezo kivuga ko imigabane y'isi yahoze ari imwe ikagenda yitandukanya buhoro buhoro mu gihe cy'imyaka myinshi cyane. Alfred Wegener ni we wagaragaje ubu bumenyi bwa mbere mu ntangiriro z'ikinyejana cya 20. Impamvu nyamukuru itera ubu bwimuke ni imbaraga ziri mu gice cy'imbere cy'isi zituma amasahane y'isi yimuka.",
+   "summary_en": "Continental drift is the theory that the Earth's continents were once joined together and have gradually moved apart over millions of years. Alfred Wegener first proposed this scientific concept in the early 20th century. The primary mechanism driving this movement is tectonic forces within the Earth's mantle that cause the lithospheric plates to shift.",
+   "keywords": [
+    "imigabane",
+    "continents",
+    "ubutaka",
+    "earth",
+    "ubumenyi",
+    "science",
+    "alfred wegener"
+   ],
+   "auto": true,
+   "taught": "2026-12-27"
   }
  ]
 }
