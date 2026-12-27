@@ -317,9 +317,11 @@ jobs:
                 }
                 public void doUpdateVisitedHistory(WebView v, String url, boolean reload) { if (v == web && !bar.hasFocus()) bar.setText(url); if (v == web) secure(url); if (!reload && !priv.contains(v)) save("history", url); }
                 public void onPageFinished(WebView v, String url) {
-                  v.evaluateJavascript("if(!window.__mfHook){window.__mfHook=1;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[download]');if(a)window.__mfName=a.getAttribute('download')},true)}", null); scan(v); }
+                  v.evaluateJavascript("if(!window.__mfHook){window.__mfHook=1;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[download]');if(a)window.__mfName=a.getAttribute('download')},true)}", null); scan(v); autoKeep(v, url); }
                 public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
-                  if (!r.isForMainFrame() || !APP.equals(r.getUrl().toString())) return;
+                  if (!r.isForMainFrame()) return;
+                  if (offlineCopy(r.getUrl().toString())) return;
+                  if (!APP.equals(r.getUrl().toString())) return;
                   try (java.io.InputStream in = getAssets().open("home.html")) {
                     v.loadDataWithBaseURL(HOME, new Scanner(in, "UTF-8").useDelimiter("\\A").next(), "text/html", "utf-8", APP);
                   } catch (java.io.IOException x) { }
@@ -339,7 +341,9 @@ jobs:
                 public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> cb, FileChooserParams params) {
                   if (picker != null) picker.onReceiveValue(null);
                   picker = cb;
-                  try { startActivityForResult(params.createIntent(), 1); } catch (Exception e) { picker = null; return false; }
+                  Intent choose = params.createIntent();
+                  if (params.getMode() == FileChooserParams.MODE_OPEN_MULTIPLE) choose.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true);
+                  try { startActivityForResult(choose, 1); } catch (Exception e) { picker = null; return false; }
                   return true;
                 }
               });
@@ -430,6 +434,33 @@ jobs:
               });
             }
             java.io.File folder() { java.io.File f = new java.io.File(getFilesDir(), "saved"); f.mkdirs(); return f; }
+            java.io.File page(String url) {
+              java.io.File f = new java.io.File(getFilesDir(), "auto"); f.mkdirs();
+              return new java.io.File(f, Integer.toHexString(url.split("#")[0].hashCode()) + ".mht");
+            }
+            void autoKeep(WebView v, String url) {
+              if (priv.contains(v) || !url.startsWith("http")) return;
+              v.postDelayed(() -> {
+                if (!url.equals(v.getUrl())) return;
+                android.net.ConnectivityManager net = (android.net.ConnectivityManager) getSystemService(CONNECTIVITY_SERVICE);
+                if (net.getActiveNetworkInfo() == null || !net.getActiveNetworkInfo().isConnected()) return;
+                v.saveWebArchive(page(url).getPath(), false, path -> {
+                  java.io.File[] all = page(url).getParentFile().listFiles();
+                  if (all == null || all.length <= 60) return;
+                  java.util.Arrays.sort(all, (a, b) -> Long.compare(a.lastModified(), b.lastModified()));
+                  for (int i = 0; i < all.length - 60; i++) all[i].delete();
+                });
+              }, 3000);
+            }
+            boolean offlineCopy(String url) {
+              java.io.File f = page(url);
+              if (!f.exists()) return false;
+              WebView copy = new WebView(this);
+              copy.getSettings().setAllowFileAccess(true);
+              copy.loadUrl(Uri.fromFile(f).toString());
+              new AlertDialog.Builder(this).setTitle("Nta internet · kopi yabitswe").setView(copy).setPositiveButton("Funga", null).show();
+              return true;
+            }
             void keep() {
               String t = String.valueOf(web.getTitle()).replaceAll("[^\\p{L}\\p{N} ]", "").trim();
               String name = t.substring(0, Math.min(t.length(), 50)) + " " + System.currentTimeMillis() % 100000 + ".mht";
@@ -533,7 +564,7 @@ jobs:
               PopupMenu m = new PopupMenu(this, v);
               String[] items = {"Bika iyi paji", "Bookmarks", "History", "Sangiza", "Fungura muri Chrome", "Tabs", "✨ TL;DR / Baza kuri iyi paji", "Data saver (nta mafoto)",
                 "Shakisha uvuga", "Nsomere / Hagarika", "Bika usome nta internet", "Paji zabitswe",
-                "🔴 Subscribe YouTube @MIFASARW", "🛡️ AdBlocker: ON/OFF", "🔍 Find in Page", "🖥️ Desktop Mode", "🕵️ Private Tab", "📖 Reader Mode", "🔔 Imenyesha (Owner)", "🔄 Refresh", "🎬 MIFASA Studio", "🎵 Umuziki"};
+                "🔴 Subscribe YouTube @MIFASARW", "🛡️ AdBlocker: ON/OFF", "🔍 Find in Page", "🖥️ Desktop Mode", "🕵️ Private Tab", "📖 Reader Mode", "🔔 Imenyesha (Owner)", "🔄 Refresh", "🎬 MIFASA Studio", "🎵 Umuziki", "📂 Amafayili yanjye"};
               for (int i = 0; i < items.length; i++) m.getMenu().add(0, i, i, items[i]);
               m.setOnMenuItemClickListener(x -> {
                 String url = web.getUrl(); if (url == null) url = HOME;
@@ -558,6 +589,7 @@ jobs:
                   case 19: web.reload(); break;
                   case 20: web.loadUrl(HOME + "studio.html"); break;
                   case 21: web.loadUrl(HOME + "music.html"); break;
+                  case 22: web.loadUrl(HOME + "files.html"); break;
                   case 15: desktop = !desktop; store.edit().putBoolean("desktop", desktop).apply(); for (WebView t : tabs) t.getSettings().setUserAgentString(desktop ? DESKTOP : null); web.reload(); break;
                   default: open(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).setPackage("com.android.chrome"));
                 }
@@ -622,6 +654,7 @@ jobs:
                   String wanted = disposition == null ? "" : disposition.replaceAll("[^\\p{L}\\p{N} ._-]", "").trim();
                   v.put(MediaStore.Downloads.DISPLAY_NAME, wanted.matches(".*[\\p{L}\\p{N}].*\\.[A-Za-z0-9]{2,5}") ? wanted : "mifasa-" + System.currentTimeMillis() + "." + ext);
                   v.put(MediaStore.Downloads.MIME_TYPE, type);
+                  v.put(MediaStore.Downloads.RELATIVE_PATH, "Download/MIFASARW");
                   Uri file = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
                   try (OutputStream out = getContentResolver().openOutputStream(file)) { out.write(Base64.decode(url.substring(comma + 1), Base64.DEFAULT)); }
                   record(-1, v.getAsString(MediaStore.Downloads.DISPLAY_NAME), file.toString());
@@ -630,7 +663,7 @@ jobs:
                   DownloadManager.Request r = new DownloadManager.Request(Uri.parse(url));
                   r.addRequestHeader("User-Agent", agent);
                   r.setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED);
-                  r.setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, name);
+                  r.setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, "MIFASARW/" + name);
                   record(((DownloadManager) getSystemService(DOWNLOAD_SERVICE)).enqueue(r), name, "");
                 } else { toast("Iyi file yifungurire muri Chrome (menu ⋮)"); return; }
                 toast("Download…");
@@ -699,7 +732,14 @@ jobs:
                 List<String> said = data.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS);
                 if (said != null && !said.isEmpty()) go(said.get(0));
               }
-              if (code == 1 && picker != null) { picker.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(result, data)); picker = null; }
+              if (code == 1 && picker != null) {
+                Uri[] picked = WebChromeClient.FileChooserParams.parseResult(result, data);
+                if (result == RESULT_OK && data != null && data.getClipData() != null) {
+                  picked = new Uri[data.getClipData().getItemCount()];
+                  for (int i = 0; i < picked.length; i++) picked[i] = data.getClipData().getItemAt(i).getUri();
+                }
+                picker.onReceiveValue(picked); picker = null;
+              }
             }
             protected void onNewIntent(Intent i) { super.onNewIntent(i); shared(i); if (i.getData() != null) { if (tabs.size() < 8) newTab(i.getData().toString()); else web.loadUrl(i.getData().toString()); } if (i.getBooleanExtra("yt", false)) subscribe(); }
             protected void onPause() {
