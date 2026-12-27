@@ -1,6 +1,6 @@
 /* MIFASARW offline: telefone ibika kopi y'ibyo yafunguye, ikabyerekana iyo nta internet. */
-const CACHE='mifasarw-v12';
-const FILES=['hub.html','videos.html','games.html','lang.js','studio.html','music.html','quiz.html','music.js','crawl-news.json','videos.json'];
+const CACHE='mifasarw-v17';
+const FILES=['hub.html','videos.html','games.html','lang.js','mifasa-feed.js','studio.html','music.html','quiz.html','files.html','app.html','music.js','crawl-news.json','videos.json'];
 self.addEventListener('install',e=>{
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c=>Promise.allSettled(FILES.map(f=>c.add(f)))));

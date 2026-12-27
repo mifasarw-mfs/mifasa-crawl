@@ -126,9 +126,9 @@ $('auto').onclick=async()=>{
 $('burn').onclick=()=>{
   if(!file||!v.videoWidth||busy)return say(busy?'Tegereza...':'Banza ufungure video.');
   if(!window.MediaRecorder||!v.captureStream)return say('Iyi telefone ntibishyigikira. Koresha ⬇ SRT.');
-  busy=true;const c=document.createElement('canvas'),k=Math.min(1,720/v.videoWidth);c.width=v.videoWidth*k;c.height=v.videoHeight*k;
+  busy=true;const c=document.createElement('canvas'),k=Math.min(1,1920/Math.max(v.videoWidth,v.videoHeight));c.width=v.videoWidth*k;c.height=v.videoHeight*k;
   const x=c.getContext('2d'),stream=c.captureStream(30);v.captureStream().getAudioTracks().forEach(t=>stream.addTrack(t));
-  const rec=new MediaRecorder(stream),parts=[];rec.ondataavailable=e=>parts.push(e.data);
+  const rec=new MediaRecorder(stream,v.duration>0&&isFinite(v.duration)?{videoBitsPerSecond:Math.max(500000,Math.round(file.size*8/v.duration-128000))}:{}),parts=[];rec.ondataavailable=e=>parts.push(e.data);
   rec.onstop=()=>{busy=false;const type=rec.mimeType||'video/webm';download(new Blob(parts,{type}),'mifasa-captions.'+(type.includes('mp4')?'mp4':'webm'));say('Byarangiye.')};
   const frame=()=>{x.drawImage(v,0,0,c.width,c.height);const size=Math.round(c.width/20*$('size').value),top=$('pos').value==='top';x.font='700 '+size+'px system-ui';x.textAlign='center';x.lineWidth=size/6;x.strokeStyle='#000';x.fillStyle=$('color').value;
     const lines=[];now().split(/\s+/).forEach(w=>{const l=lines.length?lines[lines.length-1]+' '+w:w;if(lines.length&&x.measureText(l).width<c.width*.9)lines[lines.length-1]=l;else lines.push(w)});

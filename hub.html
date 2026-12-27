@@ -48,13 +48,14 @@ select{flex:1;min-width:0;padding:12px 6px;border-radius:12px;background:var(--c
 <header>
 <p id="hello"></p>
 <input id="q" type="search" placeholder="Shakisha cyangwa ubaze, ukande Enter...">
-<nav id="tabs"><button class="on" data-t="all">Byose</button><button data-t="news">Amakuru</button><button data-t="photos">Amafoto</button><button data-t="videos">Videos</button><button data-t="saved">❤️ Nabitse</button><a href="quiz.html">🧠 Ikibazo</a><a href="music.html">🎵 Umuziki</a><a href="games.html">🎮 Udukino</a><a href="mifasa-ai.html">✨ AI</a></nav>
+<nav id="tabs"><button class="on" data-t="all">Byose</button><button data-t="news">Amakuru</button><button data-t="photos">Amafoto</button><button data-t="videos">Videos</button><button data-t="saved">❤️ Nabitse</button><a href="app.html">⬇ App</a><a href="files.html">📂 Amafayili</a><a href="quiz.html">🧠 Ikibazo</a><a href="music.html">🎵 Umuziki</a><a href="games.html">🎮 Udukino</a><a href="mifasa-ai.html">✨ AI</a></nav>
 </header>
 <div id="sponsor" class="ai" hidden></div>
 <div id="answer" class="ai" hidden></div>
 <main id="list">Biraza...</main>
-<footer><p id="support"></p><button id="signup">Iyandikishe</button> <button id="more">Reba ibindi</button> <button id="reset">Siba ibyo app yize</button></footer>
+<footer><p id="support"></p><button id="signup">Iyandikishe (si itegeko)</button> <button id="more">Reba ibindi</button> <button id="reset">Siba ibyo app yize</button></footer>
 <script src="lang.js"></script>
+<script src="mifasa-feed.js"></script>
 <script>
 const $=id=>document.getElementById(id), safe=u=>/^https?:\/\//.test(u||'')?u:'';
 let playing=null,stop=null,news=[],videos=[],extra=[],tab='all',max=20,likes={},timer;
@@ -67,7 +68,8 @@ function age(){
 }
 let guest=false;
 try{guest=!!localStorage.getItem('hubGuest')}catch(e){}
-$('join').hidden=!!me||guest;
+/* Sign-up is optional: it opens only when the person asks for it. */
+$('join').hidden=true;
 $('signup').hidden=!!me;
 $('skip').onclick=()=>{try{localStorage.setItem('hubGuest','1')}catch(e){}$('join').hidden=true};
 $('signup').onclick=()=>{$('join').hidden=false};
@@ -126,9 +128,10 @@ function actions(box,x){
   el('button',row,{textContent:has()?'❤️':'🤍',onclick:e=>{
     saved=has()?saved.filter(s=>key(s)!==key(x)):[x,...saved].slice(0,100);
     try{localStorage.setItem('hubSaved',JSON.stringify(saved))}catch(err){}
-    e.target.textContent=has()?'❤️':'🤍';
+    e.target.textContent=has()?'❤️':'🤍';MF.like(x,has());
   }});
   el('button',row,{textContent:'📤 Sangiza',onclick:()=>{
+    MF.share(x);
     if(navigator.share)navigator.share({title:x.title,url:key(x)}).catch(()=>{});
     else location.href='https://wa.me/?text='+encodeURIComponent(x.title+' '+key(x));
   }});
@@ -137,20 +140,8 @@ function actions(box,x){
 const isAdult=v=>v.adult===true||/18\s*\+|imyaka\s*18\s*gusa|munsi y.imyaka\s*18|ibanga ry.urukundo/i.test([v.title,v.channel,v.description].join(' '));
 try{likes=JSON.parse(localStorage.getItem('hubLikes'))||{}}catch(e){}
 
-function learn(x){
-  [x.category,x.source].forEach(k=>{if(k)likes[k]=(likes[k]||0)+1});
-  try{localStorage.setItem('hubLikes',JSON.stringify(likes))}catch(e){}
-}
-/* Score: what the person opens, minus age. Every 4th card is simply the newest, for variety. */
-function rank(items){
-  const score=x=>Math.log(1+(likes[x.category]||0))*30+Math.log(1+(likes[x.source]||0))*15-Math.min((Date.now()-(Date.parse(x.date)||0))/36e5,240);
-  const best=[...items].sort((a,b)=>score(b)-score(a)), fresh=[...items].sort((a,b)=>(Date.parse(b.date)||0)-(Date.parse(a.date)||0)), used=new Set(), out=[];
-  while(out.length<items.length){
-    const from=out.length%4===3?fresh:best;
-    const x=from.find(i=>!used.has(i));used.add(x);out.push(x);
-  }
-  return out;
-}
+function learn(x){MF.open(x)}
+function rank(items){return MF.rank(items)}
 function el(tag,parent,props){const e=Object.assign(document.createElement(tag),props||{});parent.appendChild(e);return e}
 function picture(box,src){const i=el('img',box,{loading:'lazy',alt:'',referrerPolicy:'no-referrer'});i.onerror=()=>i.remove();i.src=src;return i}
 
@@ -167,7 +158,7 @@ function card(x){
       if(x.adult18&&!confirm('Iyi videwo ni iy’abafite imyaka 18 kuzamura. Urakomeza?'))return;
       if(!yt&&!/\.(mp4|webm)(\?|$)/i.test(link)){learn(x);location.href=link;return}
       if(stop)stop();
-      learn(x);playing=media;stop=()=>{cover();playing=null};
+      MF.watch(x);playing=media;stop=()=>{cover();playing=null};
       media.textContent='';
       if(yt)el('iframe',media,{sandbox:'allow-scripts allow-same-origin allow-presentation',allowFullscreen:true,allow:'autoplay; fullscreen',src:'https://www.youtube.com/embed/'+yt[1]+'?autoplay=1&rel=0'});
       else el('video',media,{controls:true,autoplay:true,src:link});
@@ -217,7 +208,7 @@ $('tabs').onclick=e=>{const t=e.target.dataset.t;if(!t)return;tab=t;max=20;docum
 let shown=[];
 $('more').onclick=()=>{const from=max;max+=20;shown.slice(from,max).forEach(card);$('more').hidden=shown.length<=max};
 new IntersectionObserver(e=>{if(e[0].isIntersecting&&!$('more').hidden)$('more').click()},{rootMargin:'600px'}).observe(document.querySelector('footer'));
-$('reset').onclick=()=>{likes={};try{localStorage.removeItem('hubLikes')}catch(e){}draw()};
+$('reset').onclick=()=>{MF.reset();draw()};
 
 /* Tumira inshuti: uko abantu bayisangiza ni ko igera kuri benshi. */
 el('button',$('support'),{textContent:'📲 Tumira inshuti',onclick:()=>{

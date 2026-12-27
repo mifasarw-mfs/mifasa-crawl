@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="rw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amafayili yanjye</title>
+<style>
+body{margin:0;background:#14161c;color:#f4f4f6;font:16px/1.5 system-ui,sans-serif}
+main{max-width:600px;margin:auto;padding:14px}
+a{color:#ff8a93}
+button,label.pick{display:block;width:100%;box-sizing:border-box;border:0;border-radius:12px;padding:13px;margin:8px 0;background:#1e212a;color:#f4f4f6;font-size:15px;text-align:left}
+label.pick{background:#e63946;text-align:center;font-weight:700}
+video,audio,img{width:100%;max-height:60vh;margin-top:8px;border-radius:12px}
+small{color:#a9adb8}
+</style></head><body><main>
+<a href="hub.html">⌂ Ahabanza</a>
+<h2>📂 Amafayili yanjye</h2>
+<label class="pick">➕ Hitamo videos, indirimbo cyangwa amafoto<input type="file" id="f" multiple accept="video/*,audio/*,image/*" hidden></label>
+<small>Ibyo wamanuye muri MIFASARW biri muri <b>Download/MIFASARW</b>. Dosiye zawe ntizoherezwa kuri internet.</small>
+<div id="view"></div><div id="list"></div>
+</main><script>
+const $=i=>document.getElementById(i);let files=[],url='',at=0;
+function show(i){
+  const f=files[i];if(!f)return;at=i;
+  URL.revokeObjectURL(url);url=URL.createObjectURL(f);
+  const kind=f.type.split('/')[0],e=document.createElement(kind==='image'?'img':kind==='audio'?'audio':'video');
+  e.src=url;
+  if(kind!=='image'){e.controls=true;e.autoplay=true;e.playsInline=true;e.onended=()=>show(at+1)}
+  $('view').replaceChildren(e,Object.assign(document.createElement('small'),{textContent:f.name}));
+  e.scrollIntoView({block:'nearest'});
+}
+$('f').onchange=()=>{
+  files=files.concat([...$('f').files]);
+  $('list').replaceChildren(...files.map((f,i)=>Object.assign(document.createElement('button'),{textContent:(f.type.startsWith('audio')?'🎵 ':f.type.startsWith('image')?'🖼️ ':'🎬 ')+f.name+' · '+(f.size/1048576).toFixed(1)+' MB',onclick:()=>show(i)})));
+};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
