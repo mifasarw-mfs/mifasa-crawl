@@ -1,0 +1,59 @@
+name: MIFASARW kopi (mirror)
+
+# Buri munsi: kopi y'urubuga rwa Neocities ijya kuri GitHub Pages no muri zip.
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: mifasa-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Copy the public website
+        env:
+          SITE: https://mifasarw.neocities.org
+        run: |
+          set -euo pipefail
+          mkdir site
+          : > list.txt
+          for f in "" hub.html app.html reels.html videos.html music.html quiz.html games.html files.html studio.html notify.html style.html privacy.html about.html vault.html mifasa.html mifasa-ai.html \
+                   lang.js mifasa-feed.js mifasa-player.js mifasa-nav.js mifasa-friend.js mifasa-owner.js music.js script.js sw.js \
+                   videos.json crawl-news.json songs.json sponsor.json mifasa-app.json mfapp-192.png mfapp-512.png robots.txt sitemap.xml sitemap-pages.xml; do
+            echo "$SITE/$f" >> list.txt
+          done
+          # Every page named in the sitemap (story pages included)
+          curl -fsS "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' | grep "^$SITE/" >> list.txt || true
+          # Files that do not exist are skipped; images and styles used by the main pages come along
+          wget -nv -x -nH -P site -i list.txt || true
+          wget -nv -x -nH -P site -p $SITE/hub.html $SITE/mifasa-ai.html || true
+          # Never replace a good copy with an empty one (site closed or down)
+          test -s site/hub.html
+          test -s site/index.html || cp site/hub.html site/index.html
+          echo "Files: $(find site -type f | wc -l)"
+
+      - name: Keep a downloadable zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: mifasarw-site-copy
+          path: site
+          retention-days: 90
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
