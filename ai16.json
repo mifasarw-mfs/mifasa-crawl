@@ -4,78 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_654118bf_q",
-   "label_rw": "Isuri mu Rwanda",
-   "label_en": "Soil Erosion in Rwanda",
-   "patterns_en": [
-    "What causes soil erosion in Rwanda?",
-    "How can soil erosion be prevented?",
-    "What are the impacts of soil erosion on agriculture?"
-   ],
-   "patterns_rw": [
-    "Ni iki gitera isuri mu Rwanda?",
-    "Ni gute isuri yafatanywa mu kurwanywa?",
-    "Ingaruka z'isuri ku buhinzi ni izihe?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Isuri ni ikibazo cyugarije ubutaka bw'u Rwanda bitewe n'imisozi miremire n'imvura nyinshi. Ibi bitwara intungamubiri z'ubutaka bigateza n'inkangu. Leta n'abaturage bashyiraho ingamba nko gukora terrase na gahunda yo gutera ibiti kugira ngo barinde ubutaka bwabo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Soil erosion is a major environmental challenge in Rwanda due to the country's steep topography and heavy rainfall. It removes vital soil nutrients and causes landslides. The government and citizens implement measures like radical terraces and tree planting initiatives to protect agricultural land and prevent environmental degradation.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_9ca54a64_q",
-   "label_rw": "Gucunga Imyanda mu Rwanda",
-   "label_en": "Waste Management in Rwanda",
-   "patterns_en": [
-    "How is waste managed in Rwanda?",
-    "Are all plastics banned in Rwanda?",
-    "What can be done to protect the environment?"
-   ],
-   "patterns_rw": [
-    "Ni gute imyanda icungwa mu Rwanda?",
-    "Ese amaplastiki yose arabujijwe mu Rwanda?",
-    "Ni iki cyakorwa kugira ngo ibidukikije birindwe?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Gucunga imyanda mu Rwanda ni gahunda y'ingenzi yo kubungabunga ibidukikije. Leta y'u Rwanda yashyizeho amategeko abuzanya amplastike akoreshwa rimwe gusa. Hari ibigo bishinzwe gutondeka no gutunganya imyanda kugira ngo hatagira ingaruka mbi ku buzima bw'abaturage.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Waste management in Rwanda is an essential practice for environmental protection. The government of Rwanda has established laws banning single-use plastics. There are designated institutions responsible for sorting and processing waste to prevent negative impacts on public health.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_732c5793_q",
-   "label_rw": "Urusobe rw'ibinyabuzima mu Rwanda",
-   "label_en": "Biodiversity in Rwanda",
-   "patterns_en": [
-    "What contributes to Rwanda's biodiversity?",
-    "Which national parks have the most wildlife in Rwanda?",
-    "How can we protect biodiversity?"
-   ],
-   "patterns_rw": [
-    "Ni iki gitera urusobe rw'ibinyabuzima mu Rwanda?",
-    "Ni izihe pariki zibamo inyamaswa nyinshi mu Rwanda?",
-    "Ni gute twarinda urusobe rw'ibinyabuzima?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "u Rwanda rufite urusobe rw'ibinyabuzima rutandukanye cyane. Harimo amashyamba yo mu misozi miremire, pariki z'igihugu, n'ibyanya bikomewe. Ibi byose bitanga ubuzima ku bwoko bwinshi bw'inyamaswa n'ibimera. Ibikorwa by'abantu n'imihindagurikire y'ikirere biri mu bishobora gushyira ubwo buzima mu kaga.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Rwanda has a diverse range of biological life. This includes montane forests, national parks, and protected reserves. These areas support many species of animals and plants. Human activities and climate change pose threats to this environment.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
    "id": "ai16_dd632020_q",
    "label_rw": "Umwanda wo mu kirere",
    "label_en": "Air pollution",
@@ -14371,69 +14299,81 @@
    ],
    "auto": true,
    "taught": "2026-12-27"
+  },
+  {
+   "id": "ai16_bc344244_q",
+   "label_rw": "Uturere tw'ihinduranya mu mukino wa Triatlonu",
+   "label_en": "Triathlon transition zones",
+   "patterns_en": [
+    "What are triathlon transition zones?",
+    "How many transition zones are there in a triathlon?",
+    "What equipment is changed in the first transition zone?"
+   ],
+   "patterns_rw": [
+    "Uturere tw'ihinduranya muri triatlonu ni iki?",
+    "Haba hari uturere tw'ihinduranya tungana iki?",
+    "Ni ibiki bihindurirwa mu karere ka mbere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu mukino wa triatlonu, uturere tw'ihinduranya ni ahantu abakinnyi bahindurira imyambaro n'ibikoresho hagati y'ibyiciro bitandukanye. Hariho uturere tubiri: aka mbere gahuza koga no gusiganwa ku magare, naho aka kabiri gahuza gusiganwa ku magare no kwiruka n'amaguru.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In a triathlon, transition zones are areas where athletes change gear and equipment between different disciplines. There are usually two zones: the first connects swimming and cycling, and the second connects cycling and running.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-28"
+  },
+  {
+   "id": "ai16_c712c217_q",
+   "label_rw": "Uburyo bwo kwitegura ku giti cy'uburinganire muri gimunasiti",
+   "label_en": "Gymnastics balance beam techniques",
+   "patterns_en": [
+    "What is required for an athlete to stay on the balance beam?",
+    "What is the width of the balance beam in gymnastics?",
+    "What routines do athletes perform on the balance beam?"
+   ],
+   "patterns_rw": [
+    "Ni iki gisabwa kugira ngo umukinnyi agume ku giti cy'uburinganire?",
+    "Ubugari bw'igiti cy'uburinganire muri gimunasitike ni bungana iki?",
+    "Ni ibihe bikorwa abakinnyi bakora ku giti cy'uburinganire?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gimunasitike ku giti cy'uburinganire isaba uburinganire n'imbaraga nyinshi. Abakinnyi bakora ibikorwa nko gusimbuka, kuzunguruka, no kugenda ku giti gifite ubugari bwa santimetero icumi gusa. Bagomba kwiga kugwa neza no gukoresha imbaraga z'umubiri kugira ngo bagume ku giti.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Gymnastics on the balance beam requires high levels of balance and strength. Athletes perform routines including leaps, turns, and walks on a beam that is only about ten centimeters wide. They must learn safe falling techniques and use core body strength to stay on the apparatus.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-28"
+  },
+  {
+   "id": "ai16_a3ad669a_q",
+   "label_rw": "Uburyo bwo koga n'uruhumekero",
+   "label_en": "Swimming strokes and breathing",
+   "patterns_en": [
+    "What are the most common swimming strokes?",
+    "How does a person breathe properly while swimming?",
+    "Why is breathing important during swimming training?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bwo koga buzwi cyane?",
+    "Ni gute umuntu ahumeka neza ari mu mazi?",
+    "Kuki guhumeka ari ingenzi mu gihe cy'imyitozo yo koga?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Koga neza bisaba guhuza imyitwarire y'amaboko n'amaguru no guhumeka neza. Mu buryo nka Freestyle na Breaststroke, aboga bahumeka bazamura umutwe ku ruhande cyangwa imbere mu gihe cy'amazi. Guhumeka neza bituma umubiri ubona umwuka wa ogisijeni ihagije.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Good swimming requires coordinating arm and leg movements with proper breathing. In styles like freestyle and breaststroke, swimmers usually breathe by turning the head to the side or lifting it forward. Proper breathing ensures the body receives enough oxygen.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-28"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_654118bf",
-   "category": "environment",
-   "title_rw": "Isuri mu Rwanda",
-   "title_en": "Soil Erosion in Rwanda",
-   "summary_rw": "Isuri ni ikibazo cyugarije ubutaka bw'u Rwanda bitewe n'imisozi miremire n'imvura nyinshi. Ibi bitwara intungamubiri z'ubutaka bigateza n'inkangu. Leta n'abaturage bashyiraho ingamba nko gukora terrase na gahunda yo gutera ibiti kugira ngo barinde ubutaka bwabo.",
-   "summary_en": "Soil erosion is a major environmental challenge in Rwanda due to the country's steep topography and heavy rainfall. It removes vital soil nutrients and causes landslides. The government and citizens implement measures like radical terraces and tree planting initiatives to protect agricultural land and prevent environmental degradation.",
-   "keywords": [
-    "isuri",
-    "erosion",
-    "ubutaka",
-    "soil",
-    "terrase",
-    "terrace",
-    "rwanda",
-    "ibidukikije"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_9ca54a64",
-   "category": "environment",
-   "title_rw": "Gucunga Imyanda mu Rwanda",
-   "title_en": "Waste Management in Rwanda",
-   "summary_rw": "Gucunga imyanda mu Rwanda ni gahunda y'ingenzi yo kubungabunga ibidukikije. Leta y'u Rwanda yashyizeho amategeko abuzanya amplastike akoreshwa rimwe gusa. Hari ibigo bishinzwe gutondeka no gutunganya imyanda kugira ngo hatagira ingaruka mbi ku buzima bw'abaturage.",
-   "summary_en": "Waste management in Rwanda is an essential practice for environmental protection. The government of Rwanda has established laws banning single-use plastics. There are designated institutions responsible for sorting and processing waste to prevent negative impacts on public health.",
-   "keywords": [
-    "imyanda",
-    "waste",
-    "ibidukikije",
-    "environment",
-    "plastiki",
-    "plastics",
-    "u rwanda",
-    "rwanda"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_732c5793",
-   "category": "environment",
-   "title_rw": "Urusobe rw'ibinyabuzima mu Rwanda",
-   "title_en": "Biodiversity in Rwanda",
-   "summary_rw": "u Rwanda rufite urusobe rw'ibinyabuzima rutandukanye cyane. Harimo amashyamba yo mu misozi miremire, pariki z'igihugu, n'ibyanya bikomewe. Ibi byose bitanga ubuzima ku bwoko bwinshi bw'inyamaswa n'ibimera. Ibikorwa by'abantu n'imihindagurikire y'ikirere biri mu bishobora gushyira ubwo buzima mu kaga.",
-   "summary_en": "Rwanda has a diverse range of biological life. This includes montane forests, national parks, and protected reserves. These areas support many species of animals and plants. Human activities and climate change pose threats to this environment.",
-   "keywords": [
-    "urusobe",
-    "ibinyabuzima",
-    "rwanda",
-    "pariki",
-    "amashyamba",
-    "biodiversity",
-    "environment",
-    "nature"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
   {
    "id": "ai16_dd632020",
    "category": "environment",
@@ -26230,6 +26170,66 @@
    ],
    "auto": true,
    "taught": "2026-12-27"
+  },
+  {
+   "id": "ai16_bc344244",
+   "category": "sports",
+   "title_rw": "Uturere tw'ihinduranya mu mukino wa Triatlonu",
+   "title_en": "Triathlon transition zones",
+   "summary_rw": "Mu mukino wa triatlonu, uturere tw'ihinduranya ni ahantu abakinnyi bahindurira imyambaro n'ibikoresho hagati y'ibyiciro bitandukanye. Hariho uturere tubiri: aka mbere gahuza koga no gusiganwa ku magare, naho aka kabiri gahuza gusiganwa ku magare no kwiruka n'amaguru.",
+   "summary_en": "In a triathlon, transition zones are areas where athletes change gear and equipment between different disciplines. There are usually two zones: the first connects swimming and cycling, and the second connects cycling and running.",
+   "keywords": [
+    "triatlonu",
+    "triathlon",
+    "ibikorwa",
+    "sports",
+    "amagare",
+    "cycling",
+    "kwiruka",
+    "running"
+   ],
+   "auto": true,
+   "taught": "2026-12-28"
+  },
+  {
+   "id": "ai16_c712c217",
+   "category": "sports",
+   "title_rw": "Uburyo bwo kwitegura ku giti cy'uburinganire muri gimunasitike",
+   "title_en": "Gymnastics balance beam techniques",
+   "summary_rw": "Gimunasitike ku giti cy'uburinganire isaba uburinganire n'imbaraga nyinshi. Abakinnyi bakora ibikorwa nko gusimbuka, kuzunguruka, no kugenda ku giti gifite ubugari bwa santimetero icumi gusa. Bagomba kwiga kugwa neza no gukoresha imbaraga z'umubiri kugira ngo bagume ku giti.",
+   "summary_en": "Gymnastics on the balance beam requires high levels of balance and strength. Athletes perform routines including leaps, turns, and walks on a beam that is only about ten centimeters wide. They must learn safe falling techniques and use core body strength to stay on the apparatus.",
+   "keywords": [
+    "gimunasitike",
+    "gymnastics",
+    "uburinganire",
+    "balance",
+    "igiti",
+    "beam",
+    "imbaraga",
+    "strength"
+   ],
+   "auto": true,
+   "taught": "2026-12-28"
+  },
+  {
+   "id": "ai16_a3ad669a",
+   "category": "sports",
+   "title_rw": "Uburyo bwo koga n'uruhumekero",
+   "title_en": "Swimming strokes and breathing",
+   "summary_rw": "Koga neza bisaba guhuza imyitwarire y'amaboko n'amaguru no guhumeka neza. Mu buryo nka Freestyle na Breaststroke, aboga bahumeka bazamura umutwe ku ruhande cyangwa imbere mu gihe cy'amazi. Guhumeka neza bituma umubiri ubona umwuka wa ogisijeni ihagije.",
+   "summary_en": "Good swimming requires coordinating arm and leg movements with proper breathing. In styles like freestyle and breaststroke, swimmers usually breathe by turning the head to the side or lifting it forward. Proper breathing ensures the body receives enough oxygen.",
+   "keywords": [
+    "koga",
+    "swimming",
+    "guhumeka",
+    "breathing",
+    "amaboko",
+    "arms",
+    "ogisijeni",
+    "oxygen"
+   ],
+   "auto": true,
+   "taught": "2026-12-28"
   }
  ]
 }
