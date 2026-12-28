@@ -1,6 +1,6 @@
 {
  "day": "2026-12-21",
- "count": 94,
+ "count": 95,
  "articles": [
   {
    "id": "crawl_rg15e",
@@ -1379,6 +1379,26 @@
    "share_id": "MN202612_h0vvcsnsre"
   },
   {
+   "id": "crawl_3wy5hj",
+   "title": "Duran lashes in 13th goal in 18 games for Celtic",
+   "summary": "Camilo Duran nets for Celtic at Aberdeen - a 13th goal in 18 appearances - with the defending champions going on to win 3-0.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cjzxx61670dxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cjzxx61670dxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T07:11:48.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bb6/live/b48be960-fc99-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bb6/live/b48be960-fc99-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Duran lashes in 13th goal in 18 games for Celtic",
+   "summary_en": "Camilo Duran nets for Celtic at Aberdeen - a 13th goal in 18 appearances - with the defending champions going on to win 3-0.",
+   "share_id": "MN202612_3wy5hjbgyt"
+  },
+  {
    "id": "crawl_1uubbmm",
    "title": "'It is possible to get out' of cocaine addiction at a young age",
    "summary": "Callum's cocaine addiction began when he was 16 years old.",
@@ -1902,5 +1922,5 @@
    "share_id": "MN202612_1924h5o30u2"
   }
  ],
- "updated": "2026-12-22T17:42:50.142Z"
+ "updated": "2026-12-28T07:24:02.913Z"
 }

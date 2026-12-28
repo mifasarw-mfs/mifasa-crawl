@@ -1,6 +1,6 @@
 {
  "day": "2026-12-20",
- "count": 72,
+ "count": 73,
  "articles": [
   {
    "id": "crawl_a8f1bo",
@@ -101,6 +101,26 @@
    "title_en": "State of play as European football enters winter break",
    "summary_en": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
    "share_id": "MN202612_5jqqi3mpvt"
+  },
+  {
+   "id": "crawl_ev0j0l",
+   "title": "Almada scores delicate chip in River Plate's Champions Trophy win",
+   "summary": "Thiago Almada scores a lovely dink over the Belgrano goalkeeper in River Plate's 4-0 win in the Argentina Champions Trophy Final.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwddd7zqdjl3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwddd7zqdjl3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T22:06:06.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81b2/live/44ea4440-fcc0-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81b2/live/44ea4440-fcc0-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Almada scores delicate chip in River Plate's Champions Trophy win",
+   "summary_en": "Thiago Almada scores a lovely dink over the Belgrano goalkeeper in River Plate's 4-0 win in the Argentina Champions Trophy Final.",
+   "share_id": "MN202612_ev0j0lduhv"
   },
   {
    "id": "crawl_1vwbrvk",
@@ -1447,5 +1467,5 @@
    "share_id": "MN202612_56tdn96p4j"
   }
  ],
- "updated": "2026-12-26T20:22:54.999Z"
+ "updated": "2026-12-28T07:24:02.914Z"
 }

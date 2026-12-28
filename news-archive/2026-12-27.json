@@ -1,6 +1,6 @@
 {
  "day": "2026-12-27",
- "count": 61,
+ "count": 62,
  "articles": [
   {
    "id": "crawl_1f5emew",
@@ -61,6 +61,26 @@
    "title_en": "How Rashford gave Man Utd something different in number nine role",
    "summary_en": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
    "share_id": "MN202612_ypzyiod9zy"
+  },
+  {
+   "id": "crawl_1acn4xo",
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+   "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T23:05:52.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+   "title_en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "summary_en": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+   "share_id": "MN202612_1acn4xog1ei"
   },
   {
    "id": "crawl_1sgp9vx",
@@ -1230,5 +1250,5 @@
    "share_id": "MN202612_wfbpy44mey"
   }
  ],
- "updated": "2026-12-28T00:37:11.867Z"
+ "updated": "2026-12-28T07:24:02.909Z"
 }

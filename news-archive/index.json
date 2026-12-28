@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28T00:37:11.901Z",
- "total": 5947,
+ "updated": "2026-12-28T07:24:02.949Z",
+ "total": 5962,
  "days": [
   {
    "day": "2026-12-28",
    "file": "news-archive/2026-12-28.json",
-   "count": 1
+   "count": 13
   },
   {
    "day": "2026-12-27",
    "file": "news-archive/2026-12-27.json",
-   "count": 61
+   "count": 62
   },
   {
    "day": "2026-12-26",
@@ -40,12 +40,12 @@
   {
    "day": "2026-12-21",
    "file": "news-archive/2026-12-21.json",
-   "count": 94
+   "count": 95
   },
   {
    "day": "2026-12-20",
    "file": "news-archive/2026-12-20.json",
-   "count": 72
+   "count": 73
   },
   {
    "day": "2026-12-19",
