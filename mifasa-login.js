@@ -6,7 +6,13 @@
     bad_login: 'ID, nimero/email cyangwa ijambo ry’ibanga si byo.', locked: 'Wagerageje kenshi. Ongera ejo.', limit: 'Wagerageje kenshi. Ongera ejo.',
     bad_code: 'Code si yo cyangwa yarangiye.', no_mail: 'Code yoherezwa kuri email gusa. Koresha code yo kugaruza, cyangwa ubaze MIFASARW.', mail_failed: 'Email ntiyoherejwe. Ongera ugerageze.' };
   const get = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } };
-  const put = u => { try { u ? localStorage.setItem(KEY, JSON.stringify(u)) : localStorage.removeItem(KEY); } catch (e) {} };
+  const put = u => {
+    try {
+      u ? localStorage.setItem(KEY, JSON.stringify(u)) : localStorage.removeItem(KEY);
+      u ? localStorage.setItem('mifasa_user_name', u.name.split(' ')[0]) : localStorage.removeItem('mifasa_user_name');
+    } catch (e) {}
+    window.dispatchEvent(new CustomEvent('mifasa-user', { detail: u }));
+  };
   const inApp = () => /; wv\)/.test(navigator.userAgent);
 
   function oneSignal(id, contact) {  // id = null bisobanura logout
@@ -45,7 +51,9 @@
   <div id="mlMe"><p id="mlInfo"></p><input id="mlOld" type="password" placeholder="Ijambo ry’ibanga risanzwe">
   <input id="mlNew" type="password" placeholder="Irishya (8+)"><button id="mlCh">Hindura ijambo ry’ibanga</button><button id="mlEx">Sohoka</button></div>
   <p id="mlMsg" style="white-space:pre-line"></p><button id="mlX">Funga</button></div>`;
-  document.body.append(btn, box);
+  const nav = document.querySelector('body > nav');
+  if (nav) { btn.style.cssText = 'padding:8px 14px;border:1px solid #fff;border-radius:24px;background:#fff;color:#c1121f;font-weight:bold'; nav.prepend(btn); document.body.append(box); }
+  else document.body.append(btn, box);
   const $ = i => box.querySelector('#' + i);
   const say = t => { $('mlMsg').textContent = t; };
 

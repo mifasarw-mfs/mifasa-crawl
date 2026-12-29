@@ -187,6 +187,13 @@ body.dark-mode .card-ai{border-color:#353947;background:#20232d;color:#eceef4}
 .mf-id-foot{ display:inline-block; margin-top:12px; background:rgba(0,0,0,0.2); padding:4px 12px; border-radius:20px; font-size:12px; }
 .mf-id-foot span{ font-weight:bold; color:#f1c40f; }
 </style>
+<style>
+/* Menu yo hejuru: umurongo umwe, ukururwa n'urutoki */
+@media (max-width:700px){
+  body>nav{display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;gap:8px;overflow-x:auto;padding:8px 10px!important}
+  body>nav>*{flex:0 0 auto;white-space:nowrap;margin:0!important;font-size:15px}
+}
+</style>
 </head>
 <body>
 
@@ -433,7 +440,7 @@ body.dark-mode .card-ai{border-color:#353947;background:#20232d;color:#eceef4}
   window.MIFASA_ASK_SELECTOR = "#mfAsk";   /* search iyobora kuri mifasa-ai ikoresheje buto yihishe #mfAsk */
 </script>
 <script src="/mifasa-lang-url.js?v=1"></script>
-  <script src="script.js?v=20261220b"></script>
+  <script src="script.js?v=20261229"></script>
 <script src="mifasa-photo-match.js?v=4" defer></script>
 <script src="mifasa-photo-search.js?v=6" defer></script>
 <script src="mifasa-i18n.js?v=1"></script>
@@ -627,6 +634,6 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   }
 })();
 </script>
-<script src="/mifasa-login.js?v=4" defer></script>
+<script src="/mifasa-login.js?v=5" defer></script>
 </body>
 </html>

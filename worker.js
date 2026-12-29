@@ -736,7 +736,21 @@ function cleanContact(s) {
 
 const pushId = name => (String(name).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 30) || "user") + "-" + rnd(10).toLowerCase();
 
+const osMail = env => !!(env.ONESIGNAL_APP_ID && env.ONESIGNAL_REST_KEY);
+const brevo = env => !!(env.BREVO_API_KEY && env.MAIL_FROM);
+
 async function sendCode(env, email, code) {
+  // OneSignal: koherereza email yanditse kuri konti gusa (email_to), ntabwo External ID telefone yakwiha
+  if (osMail(env)) {
+    try {
+      const o = await fetch("https://api.onesignal.com/notifications?c=email", { method: "POST", headers: { "Content-Type": "application/json", Authorization: "Key " + env.ONESIGNAL_REST_KEY },
+        body: JSON.stringify({ app_id: env.ONESIGNAL_APP_ID, email_to: [email], include_unsubscribed: true, email_subject: "Code ya MIFASARW",
+          email_body: "<p>Code yawe: <b>" + code + "</b></p><p>Imara iminota 10. Niba utayisabye, yirengagize kandi ntuyihe undi muntu.</p>" }) });
+      const j = await o.json();
+      if (o.ok && j.id && !j.errors) return true;
+    } catch (e) {}
+  }
+  if (!brevo(env)) return false;
   const r = await fetch("https://api.brevo.com/v3/smtp/email", { method: "POST", headers: { "Content-Type": "application/json", "api-key": env.BREVO_API_KEY },
     body: JSON.stringify({ sender: { name: "MIFASARW", email: env.MAIL_FROM }, to: [{ email }], subject: "Code ya MIFASARW",
       textContent: "Code yawe: " + code + "\nImara iminota 10. Niba utayisabye, yirengagize kandi ntuyihe undi muntu." }) });
@@ -772,7 +786,7 @@ async function userRoute(env, body, c) {
 
   if (act === "user_code") {
     const ct = cleanContact(body.who);
-    if (!ct.includes("@") || !env.BREVO_API_KEY || !env.MAIL_FROM) return out({ error: "no_mail" }, 400);
+    if (!ct.includes("@") || !(osMail(env) || brevo(env))) return out({ error: "no_mail" }, 400);
     if (!(await bump(env, "codeip:" + c.ip, 5)) || !(await bump(env, "codeto:" + ct, 3))) return out({ error: "limit" }, 429);
     if (await env.RATE.get("contact:" + ct)) {
       const code = rnd(8);

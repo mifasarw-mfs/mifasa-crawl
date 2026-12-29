@@ -5224,8 +5224,30 @@ if (input) {
   });
 }
 
+/* ID ya konti niba umuntu yinjiye; bitabaye ibyo, ID y'umushyitsi */
+function mifasaUser() {
+  try { return JSON.parse(localStorage.getItem("mifasaUser")); } catch (e) { return null; }
+}
+function mifasaUid() {
+  const u = mifasaUser();
+  return (u && u.id) || localStorage.getItem("mifasa_visitor_id") || "";
+}
+/* Ku nshuro ya mbere winjiye, igenamiterere ryawe ry'umushyitsi rikurikira konti */
+function mifasaAdopt() {
+  const u = mifasaUser(), v = localStorage.getItem("mifasa_visitor_id");
+  if (!u || !u.id || !v) return;
+  ["search_history_", "theme_", "size_", "darkmode_", "lang_"].forEach(k => {
+    const old = localStorage.getItem(k + v);
+    if (old !== null && localStorage.getItem(k + u.id) === null) localStorage.setItem(k + u.id, old);
+  });
+}
+if (typeof window !== "undefined") {
+  window.mifasaUid = mifasaUid;
+  window.addEventListener("mifasa-user", mifasaAdopt);
+}
+
 function getSearchHistory() {
-  const visitorID = localStorage.getItem("mifasa_visitor_id") || "";
+  const visitorID = mifasaUid();
   try {
     return JSON.parse(localStorage.getItem("search_history_" + visitorID) || "[]");
   } catch (e) {
@@ -5235,7 +5257,7 @@ function getSearchHistory() {
 
 function saveSearchHistory(term) {
   if (!term || term.trim().length < 2) return;
-  const visitorID = localStorage.getItem("mifasa_visitor_id") || "";
+  const visitorID = mifasaUid();
   let history = getSearchHistory().filter(t => t.toLowerCase() !== term.toLowerCase());
   history.unshift(term);
   history = history.slice(0, 8);
@@ -5933,6 +5955,8 @@ function loadDailyNews() {
 if (!MIFASA_API_ONLY) document.addEventListener("DOMContentLoaded", function () {
   let visitorID = localStorage.getItem("mifasa_visitor_id") || Math.random().toString(36).substr(2, 9);
   localStorage.setItem("mifasa_visitor_id", visitorID);
+  mifasaAdopt();
+  visitorID = mifasaUid();
 
   const themeSelect = document.getElementById("themeSelect");
   const langSelect = document.getElementById("langSelect");

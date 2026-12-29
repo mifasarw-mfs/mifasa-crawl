@@ -278,7 +278,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
   <script>
     window.OneSignalDeferred = window.OneSignalDeferred || [];
     OneSignalDeferred.push(async function (OneSignal) {
-      await OneSignal.init({ appId: "0181af12-bb7e-47d5-9c4c-62f7b6c08dfa" });
+      await OneSignal.init({ appId: "0181af12-bb7e-47d5-9c4c-62f7b6c08dfa", serviceWorkerPath: "sw.js", serviceWorkerUpdaterPath: "sw.js" });
     });
   </script>
 </head>
@@ -381,7 +381,7 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
   <script>try{var _l=new URLSearchParams(location.search).get("lang");if(_l==="rw"||_l==="en")localStorage.setItem("siteLang",_l)}catch(e){}</script>
   <script src="/mifasa-look.js?v=1"></script>
   <script src="/mifasa-lang-url.js?v=1"></script>
-  <script src="/script.js?v=20261220c"></script>
+  <script src="/script.js?v=20261229"></script>
   <script src="/mifasa-files.js?v=1"></script>
   <script src="/mifasa-photo-match.js?v=2" defer></script>
   <script>
@@ -1047,5 +1047,6 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   <script src="/mifasa-me.js?v=2" defer></script>
   <script src="/mifasa-friend.js?v=2" defer></script>
   <script src="/mifasa-owner.js?v=2" defer></script>
+<script src="/mifasa-login.js?v=5" defer></script>
 </body>
 </html>

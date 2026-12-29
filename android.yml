@@ -244,7 +244,7 @@ jobs:
 
           public class BrowserActivity extends Activity {
             static final String HOME = "https://mifasarw.neocities.org/";
-            static final String APP = HOME + "hub.html";
+            static final String APP = HOME;
             View full; WebChromeClient.CustomViewCallback fullDone;
             WebView web; final List<WebView> tabs = new ArrayList<>(); FrameLayout holder; boolean saver; EditText bar; ProgressBar load; ValueCallback<Uri[]> picker; SharedPreferences store;
             android.speech.tts.TextToSpeech tts;
@@ -282,10 +282,10 @@ jobs:
               root.addView(holder, new LinearLayout.LayoutParams(-1, 0, 1)); root.addView(nav);
               setContentView(root);
               Uri link = getIntent().getData();
-              for (String u : store.getString("tabs", "").split("\n")) if (u.startsWith("http")) newTab(u, false);
-              if (!tabs.isEmpty() && (link == null || tabs.size() >= 8)) select(tabs.get(tabs.size() - 1));
+              for (String u : store.getString("tabs", "").split("\n")) if (u.startsWith("http") && tabs.size() < 7 && !u.equals(HOME) && !u.startsWith(HOME + "hub.html")) newTab(u, false);
+              if (!tabs.isEmpty() && link != null && tabs.size() >= 8) select(tabs.get(tabs.size() - 1));
               if (link != null) { if (tabs.size() < 8) newTab(link.toString()); else web.loadUrl(link.toString()); }
-              else if (tabs.isEmpty()) newTab(APP);
+              else newTab(APP);
               shared(getIntent());
               shortcuts();
               youtubeLater(root);
