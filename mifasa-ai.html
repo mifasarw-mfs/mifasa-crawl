@@ -414,8 +414,8 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
                en: ["What is MIFASA AI?", "<p>MIFASA AI is MIFASARW's assistant. Its interface is in Kinyarwanda and English, and you can select the language for answers. Answer quality varies by language.</p><p>It first looks in its own knowledge and MIFASARW's news; you can also ask for explanations, the word of the day, maths, or have it read a link.</p>"] },
       pro: { rw: ["✨ Pro chat ni iki?", "<p>Pro chat ni ikiganiro cyihariye gikoresha ubwenge bw'ikoranabuhanga rikomeye, cyane cyane kuri code. Kibuka ibyavuzwe mbere (harimo code), bityo ushobora kuvuga uti \"add this button\" kigakomeza ku code imwe.</p><p>Iyo wandikiye code mu kiganiro gisanzwe, MIFASA AI ishobora kugushyiriraho Pro chat yayo ubwayo. Buri kiganiro gifite izina ryacyo mu rutonde rw'ibiganiro.</p>"],
               en: ["✨ What is Pro chat?", "<p>Pro chat is a dedicated chat powered by advanced AI systems, mainly for code. It remembers earlier messages (including your code), so you can say \"add this button\" and it keeps working on the same code.</p><p>If you write code in a normal chat, MIFASA AI may open a Pro chat for it automatically. Every chat gets its own name in your chat list.</p>"] },
-      limits: { rw: ["⏱ Imipaka n'ubuzima bwite", "<p>Ubwenge bw'inyongera bufite imipaka y'ubutumwa ku munsi no ku munota, ikaba ihuriweho n'abantu bose bakoresha uru rubuga. Pro chat ifite umupaka wa " + PRO_PER_DAY + " ku munsi kuri iki gikoresho.</p><p>Ibiganiro bibikwa muri browser yawe gusa. Ubutumwa bwoherejwe kuri sisitemu z'inyongera bujya kuri izo serivisi, kandi ibibazo n'ibisubizo bishobora kubikwa kugira ngo MIFASA AI yige: ntugashyiremo amakuru bwite, amagambo y'ibanga cyangwa code y'ibanga.</p>"],
-                en: ["⏱ Limits & privacy", "<p>The free AI has per-minute and per-day limits shared by everyone using this site. Pro chat is capped at " + PRO_PER_DAY + " messages a day on this device.</p><p>Chats are stored in your browser only. Messages sent to the external AI go to that service: don't include personal data, passwords or secret code.</p>"] }
+      limits: { rw: ["⏱ Imipaka n'ubuzima bwite", "<p>Ubwenge bw'inyongera bufite imipaka y'ubutumwa ku munsi no ku munota, ikaba ihuriweho n'abantu bose bakoresha uru rubuga. Pro chat ifite umupaka wa " + PRO_PER_DAY + " ku munsi kuri iki gikoresho.</p><p>Ibiganiro bibikwa muri browser yawe; iyo winjiye muri konti, bibikwa no kuri konti yawe. Ubutumwa bwoherejwe kuri sisitemu z'inyongera bujya kuri izo serivisi, kandi ibibazo n'ibisubizo bishobora kubikwa kugira ngo MIFASA AI yige: ntugashyiremo amakuru bwite, amagambo y'ibanga cyangwa code y'ibanga.</p>"],
+                en: ["⏱ Limits & privacy", "<p>The free AI has per-minute and per-day limits shared by everyone using this site. Pro chat is capped at " + PRO_PER_DAY + " messages a day on this device.</p><p>Chats are stored in your browser; if you sign in, they are also saved to your account. Messages sent to the external AI go to that service: don't include personal data, passwords or secret code.</p>"] }
     };
     function lang() { var l = window.currentLang; if (!l) { try { l = localStorage.getItem("siteLang"); } catch (e) {} } return l === "en" ? "en" : "rw"; }
     function t() { return T[lang()]; }
@@ -873,6 +873,13 @@ body.dark-mode{background:radial-gradient(900px 420px at 12% -8%,#3a1a20 0,trans
     customResponseLang.addEventListener("input", function () { try { localStorage.setItem("mifasa_custom_response_lang", customResponseLang.value.slice(0, 48)); } catch (e) {} });
     refreshResponseLangUI();
 
+    window.addEventListener("mifasa-chats", function reload() {
+      if (busy) { setTimeout(reload, 1500); return; }
+      var had = cur && cur.msgs.length, id = cur && cur.id; load();
+      var c = chats.filter(function (x) { return x.id === id; })[0];
+      if (c) cur = c; else if (had) cur = { id: "c" + Date.now(), title: "", pro: false, msgs: [] };
+      show();
+    });
     load(); cur = { id: "c" + Date.now(), title: "", pro: false, msgs: [] }; show();      // always start on a fresh chat; old chats live in the menu
     /* conversation carried over from the small chat on the home page (⤢) */
     try {
@@ -1047,6 +1054,6 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   <script src="/mifasa-me.js?v=2" defer></script>
   <script src="/mifasa-friend.js?v=2" defer></script>
   <script src="/mifasa-owner.js?v=2" defer></script>
-<script src="/mifasa-login.js?v=5" defer></script>
+<script src="/mifasa-login.js?v=6" defer></script>
 </body>
 </html>
