@@ -4,126 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_fe740c2c_q",
-   "label_rw": "Imigani n'imigenurano nyarwanda",
-   "label_en": "Rwandan proverbs and wisdom",
-   "patterns_en": [
-    "What is the purpose of proverbs in culture?",
-    "Who usually uses proverbs for teaching?",
-    "What do Rwandan proverbs aim to promote?"
-   ],
-   "patterns_rw": [
-    "Imigani n'imigenurano bimaze iki mu muco?",
-    "Ni bande bakoresha imigani mu kwigisha?",
-    "Imigani nyarwanda igamije iki?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Imigani n'imigenurano nyarwanda ni ishingiro ry'umuco. Bitanga inyigisho z'ubuzima n'ubuhanga bwo kubana neza. Ababyeyi bayikoresha mu kwigisha abana imyitwarire myiza n'ubupfura.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Rwandan proverbs and wise sayings are a foundation of culture. They provide life lessons and wisdom for living harmoniously. Elders use them to teach children good behavior and integrity.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_fca95637_q",
-   "label_rw": "Umuco wo kuboha agaseke",
-   "label_en": "Agaseke basket weaving tradition",
-   "patterns_en": [
-    "What does the agaseke represent in Rwanda?",
-    "Who traditionally weaves agaseke baskets?",
-    "What is the historical use of an agaseke?"
-   ],
-   "patterns_rw": [
-    "Agaseke gihagarariye iki mu Rwanda?",
-    "Ni bande bakora agaseke?",
-    "Agaseke gakoreshwa mu ki?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Agaseke ni agatebo gakorerwa mu Rwanda kabohwa n'abagore. Kiba gifite umuryango n'umutwe w'ibuye cyangwa w'akarago. Koreshwa mu kubika ibintu no gutanga impano. Gihagarariye ubumwe n'amahoro mu Rwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Agaseke is a traditional coiled basket woven by women in Rwanda. It typically features a conical shape with a fitted lid. Historically used for storage and gifting, the basket is a universal symbol of peace, unity, and reconciliation in Rwanda.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_9fb8bb54_q",
-   "label_rw": "Umuco wo kwita abana amazina",
-   "label_en": "Traditional Rwandan naming customs",
-   "patterns_en": [
-    "Who gives names to children in Rwandan culture?",
-    "What is considered when choosing a child's name?",
-    "Why is the naming custom important?"
-   ],
-   "patterns_rw": [
-    "Ni bande baha abana amazina mu muco nyarwanda?",
-    "Ni iki gishingirwaho mu guhitamo izina ry'umwana?",
-    "Kuki umuco wo kwita amazina ari ingenzi?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Mu muco nyarwanda, abana bahabwa amazina n'ababyeyi babo cyangwa abavandimwe. Amazina akunze gufatwa hashingiwe ku bihe umwana yavukiyemo, ibyabaye mu muryango, cyangwa imiterere y'aho batuye. Kwita izina bisobanura kwakira umwana mushya mu muryango no mu muryango mugari w'abaturanyi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "In traditional Rwandan culture, children are given names by their parents or relatives. Names are often chosen based on the circumstances surrounding the birth, family events, or the living environment. Naming signifies welcoming the new child into the family and the wider community.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_763f2fb7_q",
-   "label_rw": "Amategeko ya Newton y'uko ibintu byigenza",
-   "label_en": "Newton's laws of motion",
-   "patterns_en": [
-    "What are Newton's laws of motion?",
-    "Who published the laws of motion?",
-    "When were Newton's laws published?"
-   ],
-   "patterns_rw": [
-    "Amategeko ya Newton ni ayahe?",
-    "Ni nde watangaje amategeko y'uko ibintu byigenza?",
-    "Amategeko ya Newton yatangajwe ryari?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Amategeko ya Newton ni amategeko atatu y'ubumenyi bw'isi asobanura uko ingufu zikora ku bintu bituma byimuka cyangwa bikaguma aho biri. Yatangajwe na Isaac Newton mu mwaka wa 1687.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Newton's laws of motion are three fundamental physical laws that describe the relationship between an object and the forces acting upon it, and its motion in response to those forces. They were published by Isaac Newton in 1687.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_1a1b676c_q",
-   "label_rw": "Uburyo bwo gucunga ububiko bw'amakuru",
-   "label_en": "Database management systems",
-   "patterns_en": [
-    "What is a database management system?",
-    "What are some popular database management systems?",
-    "Why are database management systems important in technology?"
-   ],
-   "patterns_rw": [
-    "Uburyo bwo gucunga ububiko bw'amakuru ni iki?",
-    "Ese porogaramu zizwi cyane zo gucunga ububiko bw'amakuru ni ize?",
-    "Kuki ububiko bw'amakuru bufite akamaro mu ikoranabuhanga?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Uburyo bwo gucunga ububiko bw'amakuru ni porogaramu zifashishwa mu kubika, gutunganya no gushakisha amakuru mu buryo bworoshye kandi bufite umutekano. Zifasha abakoresha guhurira ku makuru amwe icyarimwe nta kibazo. Ibyamamare birimo MySQL na PostgreSQL.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "A database management system is software used to store, organize, and retrieve data easily and securely. It allows multiple users to access the same data simultaneously without issues. Popular examples include MySQL and PostgreSQL.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
    "id": "ai16_94530bd4_q",
    "label_rw": "Ibanze rya sisitemu y'imikorere ya mudasobwa",
    "label_en": "Operating systems basics",
@@ -14370,108 +14250,128 @@
    ],
    "auto": true,
    "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_d05f6310_q",
+   "label_rw": "Ubumenyi bw'ibanze bw'isi",
+   "label_en": "Basic geology and earth sciences",
+   "patterns_en": [
+    "How many main layers is the Earth composed of?",
+    "What causes the Earth to rotate?"
+   ],
+   "patterns_rw": [
+    "Isi igizwe n'ibyiciro bingahe by'ingenzi?",
+    "Ni iki gituma isi izenguruka?",
+    "Igikonoshwa cy'inyuma cy'isi cyitwa iki?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Isi igizwe n'ibyiciro bitatu by'ingenzi. Ibyo byiciro ni igikonoshwa cy'inyuma, umubyimba wo hagati, n'imbere mu isi. Isi igenda yizengurutsaho kandi ikazenguruka izuba.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The Earth is composed of three main layers. These layers are the crust, the mantle, and the core. The Earth rotates on its axis and revolves around the sun.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_557256bb_q",
+   "label_rw": "Inkomoko y'imitako n'ishushanyandiko",
+   "label_en": "Introduction to typography and design",
+   "patterns_en": [
+    "What is typography?",
+    "How does design help communicate messages?",
+    "Where is typography commonly used?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyitwa typography mu nyandiko?",
+    "Ishushanyandiko rifasha iki mu gutanga ubutumwa?",
+    "Aho dukoresha typography ni he?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Typography ni uburyo bwo gutunganya no gutondeka inyandiko ngo zisomeke neza kandi zigaragara neza. Ishushanyandiko rifasha mu gutangaza ubutumwa mu buryo bufatika. Ibi bikoreshwa mu bitabo, mu binyamakuru no kuri murandasi kugira ngo bisobanuke neza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Typography is the art and technique of arranging type to make written language legible, readable, and appealing. Design helps communicate messages effectively. These principles are commonly used in books, magazines, and digital media to ensure clarity.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_5fbe9fc1_q",
+   "label_rw": "Kunoza imyandikire",
+   "label_en": "Handwriting improvement",
+   "patterns_en": [
+    "What can help a person improve their handwriting?",
+    "Why is it important to have readable handwriting?",
+    "How are children taught to write well in schools?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyafasha umuntu kunoza imyandikire ye?",
+    "Kuki ari ingenzi kugira imyandikire isomeka?",
+    "Ese abana bigishwa bate kwandika neza mu mashuri?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kunoza imyandikire bifasha umuntu kwandika neza kandi byihuse. Bituma ibyo umuntu yanditse bisomeka neza nta nzitizi. Mu mashuri, bigisha abana gukomeza ikaramu neza kugira ngo bagire imyandikire inoze. Umuntu ashobora kunoza imyandikire akoresheje imyitozo ihoraho.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Handwriting improvement helps a person write clearly and efficiently. It ensures that written texts are easily readable without difficulty. In schools, children are taught how to hold a pen properly to develop neat handwriting. Anyone can improve their handwriting through regular practice.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_e0f58ab9_q",
+   "label_rw": "Ubumenyi bw'ikirere",
+   "label_en": "Meteorology",
+   "patterns_en": [
+    "What is meteorology?",
+    "How do scientists forecast the weather?",
+    "What do meteorologists measure?"
+   ],
+   "patterns_rw": [
+    "Ubumenyi bw'ikirere bwiga iki?",
+    "Ni iki gituma bimenya uko ikirere kizaba?",
+    "Ni abahe bahanga biga iby'ikirere?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubumenyi bw'ikirere ni ishami ry'ubumenyi bwiga ibyerekeye umwuka n'imihindagurikire y'ikirere. Abahanga mu bumenyi bw'ikirere bakoresha ibikoresho bitandukanye kugira ngo bapime ubushyuhe, umuyaga n'imvura. Ibi bifasha mu gutangaza amakuru y'igihe gito n'igihe kirekire.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Meteorology is the scientific study of the atmosphere and weather patterns. Meteorologists use various instruments to measure temperature, wind, and precipitation. This helps in forecasting short-term weather and long-term climate conditions.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_38d0a837_q",
+   "label_rw": "Ubugeni bw'imyenda n'ibanze ku kudoda",
+   "label_en": "Textile arts and sewing basics",
+   "patterns_en": [
+    "What is taught in sewing basics?",
+    "How does sewing help in daily life?",
+    "What tools are needed for sewing?"
+   ],
+   "patterns_rw": [
+    "Ni iki cyigishwa mu banze ku kudoda?",
+    "Ese kudoda bifasha iki mu buzima bwa buri munsi?",
+    "Ni ibikoresho iki bikenerwa mu kudoda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubugeni bw'imyenda n'ibanze ku kudoda bikubiyemo ubumenyi bwo guhuza ibitambaro no gukora imyenda. Abantu biga gukoresha urushinge n'urutare cyangwa imashini idoda kugira ngo bakore cyangwa basane imyenda. Ibi bitanga ubumenyi bufite akamaro mu buzima bwa buri munsi no mu iterambere ry'ubukungu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Textile arts and sewing basics involve the knowledge of combining fabrics and making garments. People learn to use needles and thread or sewing machines to create or repair clothing. These skills are useful for daily life and economic development.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_fe740c2c",
-   "category": "rwanda",
-   "title_rw": "Imigani n'imigenurano nyarwanda",
-   "title_en": "Rwandan proverbs and wisdom",
-   "summary_rw": "Imigani n'imigenurano nyarwanda ni ishingiro ry'umuco. Bitanga inyigisho z'ubuzima n'ubuhanga bwo kubana neza. Ababyeyi bayikoresha mu kwigisha abana imyitwarire myiza n'ubupfura.",
-   "summary_en": "Rwandan proverbs and wise sayings are a foundation of culture. They provide life lessons and wisdom for living harmoniously. Elders use them to teach children good behavior and integrity.",
-   "keywords": [
-    "imigani",
-    "umuco",
-    "ubuhanga",
-    "imigenurano",
-    "proverbs",
-    "culture",
-    "wisdom",
-    "rwanda"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_fca95637",
-   "category": "rwanda",
-   "title_rw": "Umuco wo kuboha agaseke",
-   "title_en": "Agaseke basket weaving tradition",
-   "summary_rw": "Agaseke ni agatebo gakorerwa mu Rwanda kabohwa n'abagore. Kiba gifite umuryango n'umutwe w'ibuye cyangwa w'akarago. Koreshwa mu kubika ibintu no gutanga impano. Gihagarariye ubumwe n'amahoro mu Rwanda.",
-   "summary_en": "Agaseke is a traditional coiled basket woven by women in Rwanda. It typically features a conical shape with a fitted lid. Historically used for storage and gifting, the basket is a universal symbol of peace, unity, and reconciliation in Rwanda.",
-   "keywords": [
-    "agaseke",
-    "ubumwe",
-    "amahoro",
-    "u rwanda",
-    "basket",
-    "weaving",
-    "tradition",
-    "peace"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_9fb8bb54",
-   "category": "rwanda",
-   "title_rw": "Umuco wo kwita abana amazina",
-   "title_en": "Traditional Rwandan naming customs",
-   "summary_rw": "Mu muco nyarwanda, abana bahabwa amazina n'ababyeyi babo cyangwa abavandimwe. Amazina akunze gufatwa hashingiwe ku bihe umwana yavukiyemo, ibyabaye mu muryango, cyangwa imiterere y'aho batuye. Kwita izina bisobanura kwakira umwana mushya mu muryango no mu muryango mugari w'abaturanyi.",
-   "summary_en": "In traditional Rwandan culture, children are given names by their parents or relatives. Names are often chosen based on the circumstances surrounding the birth, family events, or the living environment. Naming signifies welcoming the new child into the family and the wider community.",
-   "keywords": [
-    "amazina",
-    "umuco",
-    "umwana",
-    "umuryango",
-    "names",
-    "culture",
-    "child",
-    "family"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_763f2fb7",
-   "category": "science",
-   "title_rw": "Amategeko ya Newton y'uko ibintu byigenza",
-   "title_en": "Newton's laws of motion",
-   "summary_rw": "Amategeko ya Newton ni amategeko atatu y'ubumenyi bw'isi asobanura uko ingufu zikora ku bintu bituma byimuka cyangwa bikaguma aho biri. Yatangajwe na Isaac Newton mu mwaka wa 1687.",
-   "summary_en": "Newton's laws of motion are three fundamental physical laws that describe the relationship between an object and the forces acting upon it, and its motion in response to those forces. They were published by Isaac Newton in 1687.",
-   "keywords": [
-    "newton",
-    "amategeko",
-    "ubumenyi",
-    "ingufu",
-    "motion",
-    "physics",
-    "force"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_1a1b676c",
-   "category": "technology",
-   "title_rw": "Uburyo bwo gucunga ububiko bw'amakuru",
-   "title_en": "Database management systems",
-   "summary_rw": "Uburyo bwo gucunga ububiko bw'amakuru ni porogaramu zifashishwa mu kubika, gutunganya no gushakisha amakuru mu buryo bworoshye kandi bufite umutekano. Zifasha abakoresha guhurira ku makuru amwe icyarimwe nta kibazo. Ibyamamare birimo MySQL na PostgreSQL.",
-   "summary_en": "A database management system is software used to store, organize, and retrieve data easily and securely. It allows multiple users to access the same data simultaneously without issues. Popular examples include MySQL and PostgreSQL.",
-   "keywords": [
-    "database",
-    "ububiko",
-    "amakuru",
-    "software",
-    "porogaramu",
-    "mysql",
-    "postgresql",
-    "umutekano"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
   {
    "id": "ai16_94530bd4",
    "category": "technology",
@@ -26231,6 +26131,105 @@
     "leadership",
     "gahunda",
     "planning"
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_d05f6310",
+   "category": "education",
+   "title_rw": "Ubumenyi bw'ibanze bw'isi",
+   "title_en": "Basic geology and earth sciences",
+   "summary_rw": "Isi igizwe n'ibyiciro bitatu by'ingenzi. Ibyo byiciro ni igikonoshwa cy'inyuma, umubyimba wo hagati, n'imbere mu isi. Isi igenda yizengurutsaho kandi ikazenguruka izuba.",
+   "summary_en": "The Earth is composed of three main layers. These layers are the crust, the mantle, and the core. The Earth rotates on its axis and revolves around the sun.",
+   "keywords": [
+    "isi",
+    "earth",
+    "ubumenyi",
+    "geology",
+    "ibyiciro",
+    "layers",
+    "izuba",
+    "sun"
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_557256bb",
+   "category": "education",
+   "title_rw": "Inkomoko y'imitako n'ishushanyandiko",
+   "title_en": "Introduction to typography and design",
+   "summary_rw": "Typography ni uburyo bwo gutunganya no gutondeka inyandiko ngo zisomeke neza kandi zigaragara neza. Ishushanyandiko rifasha mu gutangaza ubutumwa mu buryo bufatika. Ibi bikoreshwa mu bitabo, mu binyamakuru no kuri murandasi kugira ngo bisobanuke neza.",
+   "summary_en": "Typography is the art and technique of arranging type to make written language legible, readable, and appealing. Design helps communicate messages effectively. These principles are commonly used in books, magazines, and digital media to ensure clarity.",
+   "keywords": [
+    "typography",
+    "design",
+    "ishyushanyandiko",
+    "inyandiko",
+    "ubutumwa",
+    "imitako",
+    "guhuza"
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_5fbe9fc1",
+   "category": "education",
+   "title_rw": "Kunoza imyandikire",
+   "title_en": "Handwriting improvement",
+   "summary_rw": "Kunoza imyandikire bifasha umuntu kwandika neza kandi byihuse. Bituma ibyo umuntu yanditse bisomeka neza nta nzitizi. Mu mashuri, bigisha abana gukomeza ikaramu neza kugira ngo bagire imyandikire inoze. Umuntu ashobora kunoza imyandikire akoresheje imyitozo ihoraho.",
+   "summary_en": "Handwriting improvement helps a person write clearly and efficiently. It ensures that written texts are easily readable without difficulty. In schools, children are taught how to hold a pen properly to develop neat handwriting. Anyone can improve their handwriting through regular practice.",
+   "keywords": [
+    "imyandikire",
+    "handwriting",
+    "kunoza",
+    "improvement",
+    "ikaramu",
+    "pen",
+    "amashuri",
+    "schools"
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_e0f58ab9",
+   "category": "education",
+   "title_rw": "Ubumenyi bw'ikirere",
+   "title_en": "Meteorology",
+   "summary_rw": "Ubumenyi bw'ikirere ni ishami ry'ubumenyi bwiga ibyerekeye umwuka n'imihindagurikire y'ikirere. Abahanga mu bumenyi bw'ikirere bakoresha ibikoresho bitandukanye kugira ngo bapime ubushyuhe, umuyaga n'imvura. Ibi bifasha mu gutangaza amakuru y'igihe gito n'igihe kirekire.",
+   "summary_en": "Meteorology is the scientific study of the atmosphere and weather patterns. Meteorologists use various instruments to measure temperature, wind, and precipitation. This helps in forecasting short-term weather and long-term climate conditions.",
+   "keywords": [
+    "ikirere",
+    "weather",
+    "ubumenyi",
+    "meteorology",
+    "imvura",
+    "ubushyuhe",
+    "temperature",
+    "umuyaga"
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_38d0a837",
+   "category": "education",
+   "title_rw": "Ubugeni bw'imyenda n'ibanze ku kudoda",
+   "title_en": "Textile arts and sewing basics",
+   "summary_rw": "Ubugeni bw'imyenda n'ibanze ku kudoda bikubiyemo ubumenyi bwo guhuza ibitambaro no gukora imyenda. Abantu biga gukoresha urushinge n'urutare cyangwa imashini idoda kugira ngo bakore cyangwa basane imyenda. Ibi bitanga ubumenyi bufite akamaro mu buzima bwa buri munsi no mu iterambere ry'ubukungu.",
+   "summary_en": "Textile arts and sewing basics involve the knowledge of combining fabrics and making garments. People learn to use needles and thread or sewing machines to create or repair clothing. These skills are useful for daily life and economic development.",
+   "keywords": [
+    "imyenda",
+    "kudoda",
+    "ubugeni",
+    "igitambaro",
+    "urushinge",
+    "textiles",
+    "sewing",
+    "crafts"
    ],
    "auto": true,
    "taught": "2026-12-29"
