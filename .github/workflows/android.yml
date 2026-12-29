@@ -302,6 +302,14 @@ jobs:
               w.setWebViewClient(new WebViewClient() {
                 public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
                   String scheme = r.getUrl().getScheme();
+                  if ("mifasa-login".equals(scheme) || "mifasa-logout".equals(scheme)) {
+                    // only our own site may link or unlink this phone
+                    if (r.isForMainFrame() && String.valueOf(v.getUrl()).startsWith(HOME)) {
+                      if ("mifasa-logout".equals(scheme)) com.onesignal.OneSignal.logout();
+                      else com.onesignal.OneSignal.login(String.valueOf(r.getUrl().getAuthority()));
+                    }
+                    return true;
+                  }
                   if ("http".equals(scheme) || "https".equals(scheme)) return false;
                   if ("tel".equals(scheme) || "mailto".equals(scheme) || "whatsapp".equals(scheme)) open(new Intent(Intent.ACTION_VIEW, r.getUrl()));
                   return true;
