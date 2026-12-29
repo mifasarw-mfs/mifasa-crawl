@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:49:04.147Z",
+ "updated": "2026-12-29T15:50:47.736Z",
  "letters": {
   "a": {
    "words": 1341,
@@ -51,11 +51,11 @@
   },
   "m": {
    "words": 837,
-   "defined": 181
+   "defined": 188
   },
   "n": {
    "words": 437,
-   "defined": 57
+   "defined": 64
   },
   "o": {
    "words": 266,
@@ -107,5 +107,5 @@
   }
  },
  "total": 16686,
- "defined": 3803
+ "defined": 3817
 }
