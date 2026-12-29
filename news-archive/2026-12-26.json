@@ -1,6 +1,6 @@
 {
  "day": "2026-12-26",
- "count": 71,
+ "count": 72,
  "articles": [
   {
    "id": "crawl_m9fmgo",
@@ -973,6 +973,26 @@
    "share_id": "MN202612_8mklqcdi76"
   },
   {
+   "id": "crawl_1xr5ova",
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T09:50:53.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+   "title_en": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "summary_en": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "share_id": "MN202612_1xr5ovaylc4"
+  },
+  {
    "id": "crawl_hbz70w",
    "title": "FRN Unblock Access To Minembwe",
    "summary": "The FRN rebels have unblocked a route between Minembwe and Bukavu, via Rurambo after heavy fighting on Friday which dislodged government troops and their allies from the route. According to the rebels this successful seizure of the route potentially brings an end to nearly two years of the humanitarian blockade which aimed at chocking residents […] The post FRN Unblock Access To Minembwe appeared…",
@@ -1440,5 +1460,5 @@
    "share_id": "MN202612_1xgtj9u2ru8"
   }
  ],
- "updated": "2026-12-27T16:36:52.569Z"
+ "updated": "2026-12-29T22:28:24.937Z"
 }
