@@ -1,6 +1,6 @@
 {
  "day": "2026-12-28",
- "count": 58,
+ "count": 61,
  "articles": [
   {
    "id": "crawl_1f90imo",
@@ -149,6 +149,46 @@
    "share_id": "MN202612_xdevxulc5s"
   },
   {
+   "id": "crawl_f1g9cx",
+   "title": "Putin admits Russian cruise missile entered Finnish airspace",
+   "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+   "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T20:03:17.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
+   "title_en": "Putin admits Russian cruise missile entered Finnish airspace",
+   "summary_en": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+   "share_id": "MN202612_f1g9cx95tr"
+  },
+  {
+   "id": "crawl_ksq0sz",
+   "title": "Sir Tony Robinson to join EastEnders for special appearance",
+   "summary": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+   "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T20:00:02.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/541b/live/9195c460-035d-11f2-9be6-b5cb8e75fff2.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/541b/live/9195c460-035d-11f2-9be6-b5cb8e75fff2.png",
+   "title_en": "Sir Tony Robinson to join EastEnders for special appearance",
+   "summary_en": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+   "share_id": "MN202612_ksq0szix9t"
+  },
+  {
    "id": "crawl_yy4yw7",
    "title": "Rwanda Extends Discounted Gorilla Permits to 2028, Includes International Tourists",
    "summary": "KIGALI – International tourists will pay less to trek mountain gorillas in Rwanda during the low tourism season. The Rwanda Development Board (RDB) has extended its discounted permit programme to… The post Rwanda Extends Discounted Gorilla Permits to 2028, Includes International Tourists appeared first on KT PRESS .",
@@ -229,6 +269,26 @@
    "title_en": "EFL preview: Goodbye or good riddance to 2026?",
    "summary_en": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
    "share_id": "MN202612_gj1smgtq12"
+  },
+  {
+   "id": "crawl_5lnk7z",
+   "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+   "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T19:00:14.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7523/live/192a3fe0-fe64-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7523/live/192a3fe0-fe64-11f1-857b-116d6e26972c.jpg",
+   "title_en": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "summary_en": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+   "share_id": "MN202612_5lnk7zggot"
   },
   {
    "id": "crawl_1xnxzlt",
@@ -1186,5 +1246,5 @@
    "share_id": "MN202612_cpcvjl5s0f"
   }
  ],
- "updated": "2026-12-29T01:27:47.883Z"
+ "updated": "2026-12-29T08:39:22.006Z"
 }
