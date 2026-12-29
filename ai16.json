@@ -4,78 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_1875ce8c_q",
-   "label_rw": "Umuco wo Kwakira Abashyitsi mu Rwanda",
-   "label_en": "Rwandan Hospitality and Customs",
-   "patterns_en": [
-    "What characterizes hospitality in Rwanda?",
-    "Why is sharing important in Rwandan culture?",
-    "What does humanity mean in Rwandan tradition?"
-   ],
-   "patterns_rw": [
-    "Ni iki kiranga umuco wo kwakira abashyitsi mu Rwanda?",
-    "Kuki gusangira bifite agaciro mu Rwanda?",
-    "Ubumuntu busobanura iki mu muco nyarwanda?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Umuco wo kwakira abashyitsi mu Rwanda ni ingenzi cyane. Abashyitsi bahabwa ikaze n'icyubahiro. Gushyikirana no gusangira ni ibimenyetso by'ubumuntu n'ubucuti mu muryango nyarwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Hospitality is a very important part of Rwandan culture. Visitors are welcomed with respect and warmth. Sharing food and conversation are traditional signs of humanity and friendship.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_1fa6e3f4_q",
-   "label_rw": "Gucunga Umutungo",
-   "label_en": "Budgeting Basics",
-   "patterns_en": [
-    "What is the importance of budgeting?",
-    "How can you create a personal budget?",
-    "How do you avoid unnecessary debt?"
-   ],
-   "patterns_rw": [
-    "Ni iki cyiza cyo gucunga umutungo?",
-    "Wategura ute ingengo y'imari yawe?",
-    "Ni gute wakwirinda imyenda idakenewe?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Gucunga umutungo ni uburyo bwo gutegura uko amafaranga azakoreshwa mu gihe kizaza. Bifasha umuntu kumenya aho amafaranga ava n'aho ajya. Gutegura ingengo y'imari bituma umuntu abasha kwizigamira no kwirinda imyenda idakenewe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Budgeting is the process of creating a plan to spend and save money. It helps individuals track their income and expenses. Effective financial planning enables people to build savings and avoid unnecessary debt.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_c21d665c_q",
-   "label_rw": "Gusobanukirwa Umwenda",
-   "label_en": "Understanding Debt",
-   "patterns_en": [
-    "What is debt?",
-    "How is debt repaid?",
-    "What are the consequences of bad debt?"
-   ],
-   "patterns_rw": [
-    "Umwenda ni iki?",
-    "Ni gute umwenda wishyurwa?",
-    "Ni izihe ngaruka z'umwenda mubi?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Umwenda ni amafaranga umuntu cyangwa ikigo gifata kuwundi muntu cyangwa banki, akaba agomba kwishyurwa hamwe n'inyungu. Kwishyura umwenda ku gihe bifasha kubaka amateka meza y'imari bikorohereza umuntukongera gufata inguzanyo mu gihe kizaza. Gicungwa nabi, umwenda ushobora guteza ibibazo bikomeye by'ubukungu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Debt is money borrowed from a lender, usually a bank, that must be repaid with interest. Repaying debt on time helps build a good credit history and makes it easier to borrow in the future. Mismanaged debt can lead to severe financial difficulties.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
    "id": "ai16_0b0b6795_q",
    "label_rw": "Serivisi za Banki",
    "label_en": "Banking Services",
@@ -14370,68 +14298,81 @@
    ],
    "auto": true,
    "taught": "2026-12-28"
+  },
+  {
+   "id": "ai16_cac40139_q",
+   "label_rw": "Gusobanukirwa no Kubura kwa Vitamini",
+   "label_en": "Understanding Vitamin Deficiencies",
+   "patterns_en": [
+    "What causes a vitamin deficiency?",
+    "What health issues are caused by vitamin deficiencies?",
+    "How can one prevent vitamin deficiencies in the body?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera kubura kwa vitamini?",
+    "Ni izihe ndwara ziterwa no kubura vitamini?",
+    "Twakwirinda dute kubura vitamini mu mubiri?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kubura kwa vitamini bibaho iyo umubiri utabonye cyangwa ngo wongeye gufata vitamini zihagije ziturutse mu biribwa. Ibi bishobora gutera indwara zitandukanye nko kubura amaraso cyangwa intege nke mu mubiri. Kurya indyo yuzuye ifite uruvange rw'imboga, imbuto n'inyama bifasha mu kwirinda izi ndwara.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "A vitamin deficiency occurs when the body does not get or absorb enough vitamins from food. This can lead to various health issues such as anemia or general fatigue. Eating a balanced diet containing a mix of vegetables, fruits, and proteins helps prevent these deficiencies.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_08ed6ffb_q",
+   "label_rw": "Akamaro k'Umucyo w'Izuba na Vitamini D",
+   "label_en": "Benefits of Sunlight and Vitamin D",
+   "patterns_en": [
+    "What does sunlight do for the body?",
+    "What is the function of Vitamin D?",
+    "Where can we get Vitamin D?"
+   ],
+   "patterns_rw": [
+    "Izuba rifasha iki umubiri?",
+    "Vitamini D ikora iki?",
+    "Twakura he Vitamini D?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Izuba rifasha umubiri gukora Vitamini D. Vitamini D ifasha mu gukomeza amagufwa no kongera ubwirinzi bw'umubiri. Gushyuha mu zuba gato buri munsi bifasha ubuzima bwiza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Sunlight helps the body produce Vitamin D. Vitamin D usually helps maintain strong bones and supports the immune system. Getting a little sun exposure daily supports good health.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_4778d26b_q",
+   "label_rw": "Allergie ziterwa n'Umukungugu na Pollen",
+   "label_en": "Dust and Pollen Allergies",
+   "patterns_en": [
+    "What causes dust allergies?",
+    "What are the symptoms of pollen allergy?",
+    "How can you manage body allergies?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera allergie y'umukungugu?",
+    "Ni ibihe bimenyetso by'allergie ya pollen?",
+    "Wakurikirana ute ubwumvirike bw'umubiri?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Allergie ziterwa n'umukungugu cyangwa pollen ziba igihe umubiri w'umuntu witwaye nabi ku bintu bisanzwe bitera ubwumvirike. Ibi bishobora gutera kwitsamura, ibicurane, no guhumeka nabi. Kwirinda ibi bintu no gukaraba kenshi bifasha kugabanya ibimenyetso.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Dust and pollen allergies occur when the body reacts abnormally to normally harmless substances. These allergies can cause sneezing, a runny nose, and breathing difficulties. Avoiding allergens and maintaining good hygiene helps reduce symptoms.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_1875ce8c",
-   "category": "culture",
-   "title_rw": "Umuco wo Kwakira Abashyitsi mu Rwanda",
-   "title_en": "Rwandan Hospitality and Customs",
-   "summary_rw": "Umuco wo kwakira abashyitsi mu Rwanda ni ingenzi cyane. Abashyitsi bahabwa ikaze n'icyubahiro. Gushyikirana no gusangira ni ibimenyetso by'ubumuntu n'ubucuti mu muryango nyarwanda.",
-   "summary_en": "Hospitality is a very important part of Rwandan culture. Visitors are welcomed with respect and warmth. Sharing food and conversation are traditional signs of humanity and friendship.",
-   "keywords": [
-    "umuco",
-    "culture",
-    "ubumuntu",
-    "hospitality",
-    "abashyitsi",
-    "visitors",
-    "rwanda"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_1fa6e3f4",
-   "category": "finance",
-   "title_rw": "Gucunga Umutungo",
-   "title_en": "Budgeting Basics",
-   "summary_rw": "Gucunga umutungo ni uburyo bwo gutegura uko amafaranga azakoreshwa mu gihe kizaza. Bifasha umuntu kumenya aho amafaranga ava n'aho ajya. Gutegura ingengo y'imari bituma umuntu abasha kwizigamira no kwirinda imyenda idakenewe.",
-   "summary_en": "Budgeting is the process of creating a plan to spend and save money. It helps individuals track their income and expenses. Effective financial planning enables people to build savings and avoid unnecessary debt.",
-   "keywords": [
-    "umutungo",
-    "budget",
-    "amafaranga",
-    "money",
-    "kwizigamira",
-    "savings",
-    "imari",
-    "finance"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
-  {
-   "id": "ai16_c21d665c",
-   "category": "finance",
-   "title_rw": "Gusobanukirwa Umwenda",
-   "title_en": "Understanding Debt",
-   "summary_rw": "Umwenda ni amafaranga umuntu cyangwa ikigo gifata kuwundi muntu cyangwa banki, akaba agomba kwishyurwa hamwe n'inyungu. Kwishyura umwenda ku gihe bifasha kubaka amateka meza y'imari bikorohereza umuntukongera gufata inguzanyo mu gihe kizaza. Gicungwa nabi, umwenda ushobora guteza ibibazo bikomeye by'ubukungu.",
-   "summary_en": "Debt is money borrowed from a lender, usually a bank, that must be repaid with interest. Repaying debt on time helps build a good credit history and makes it easier to borrow in the future. Mismanaged debt can lead to severe financial difficulties.",
-   "keywords": [
-    "umwenda",
-    "debt",
-    "amafaranga",
-    "money",
-    "banki",
-    "bank",
-    "inyungu",
-    "interest"
-   ],
-   "auto": true,
-   "taught": "2026-11-08"
-  },
   {
    "id": "ai16_0b0b6795",
    "category": "finance",
@@ -26230,6 +26171,66 @@
    ],
    "auto": true,
    "taught": "2026-12-28"
+  },
+  {
+   "id": "ai16_cac40139",
+   "category": "health",
+   "title_rw": "Gusobanukirwa no Kubura kwa Vitamini",
+   "title_en": "Understanding Vitamin Deficiencies",
+   "summary_rw": "Kubura kwa vitamini bibaho iyo umubiri utabonye cyangwa ngo wongeye gufata vitamini zihagije ziturutse mu biribwa. Ibi bishobora gutera indwara zitandukanye nko kubura amaraso cyangwa intege nke mu mubiri. Kurya indyo yuzuye ifite uruvange rw'imboga, imbuto n'inyama bifasha mu kwirinda izi ndwara.",
+   "summary_en": "A vitamin deficiency occurs when the body does not get or absorb enough vitamins from food. This can lead to various health issues such as anemia or general fatigue. Eating a balanced diet containing a mix of vegetables, fruits, and proteins helps prevent these deficiencies.",
+   "keywords": [
+    "vitamini",
+    "ubuzima",
+    "indyo",
+    "indwara",
+    "vitamin",
+    "health",
+    "diet",
+    "nutrition"
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_08ed6ffb",
+   "category": "health",
+   "title_rw": "Akamaro k'Umucyo w'Izuba na Vitamini D",
+   "title_en": "Benefits of Sunlight and Vitamin D",
+   "summary_rw": "Izuba rifasha umubiri gukora Vitamini D. Vitamini D ifasha mu gukomeza amagufwa no kongera ubwirinzi bw'umubiri. Gushyuha mu zuba gato buri munsi bifasha ubuzima bwiza.",
+   "summary_en": "Sunlight helps the body produce Vitamin D. Vitamin D usually helps maintain strong bones and supports the immune system. Getting a little sun exposure daily supports good health.",
+   "keywords": [
+    "izuba",
+    "vitamini d",
+    "ubuzima",
+    "amagufwa",
+    "sunlight",
+    "vitamin d",
+    "health",
+    "bones"
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_4778d26b",
+   "category": "health",
+   "title_rw": "Allergie ziterwa n'Umukungugu na Pollen",
+   "title_en": "Dust and Pollen Allergies",
+   "summary_rw": "Allergie ziterwa n'umukungugu cyangwa pollen ziba igihe umubiri w'umuntu witwaye nabi ku bintu bisanzwe bitera ubwumvirike. Ibi bishobora gutera kwitsamura, ibicurane, no guhumeka nabi. Kwirinda ibi bintu no gukaraba kenshi bifasha kugabanya ibimenyetso.",
+   "summary_en": "Dust and pollen allergies occur when the body reacts abnormally to normally harmless substances. These allergies can cause sneezing, a runny nose, and breathing difficulties. Avoiding allergens and maintaining good hygiene helps reduce symptoms.",
+   "keywords": [
+    "allergie",
+    "umukungugu",
+    "pollen",
+    "ubwumvirike",
+    "ubuzima",
+    "allergy",
+    "dust",
+    "health"
+   ],
+   "auto": true,
+   "taught": "2026-12-29"
   }
  ]
 }
