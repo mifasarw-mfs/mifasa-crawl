@@ -1,0 +1,18 @@
+<!doctype html><html lang="rw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>MIFASA · Gufasha abakoresha</title><style>body{font-family:sans-serif;max-width:420px;margin:auto;padding:16px}input,button{width:100%;box-sizing:border-box;padding:11px;margin:6px 0;font-size:16px}pre{white-space:pre-wrap}</style></head><body>
+<h3>Gufasha uwabuze ijambo ry’ibanga</h3>
+<input id="s" type="password" placeholder="OWNER_SECRET"><input id="w" placeholder="ID, telefone cyangwa email"><input id="c" placeholder="Code yo kugaruza (niba ayifite)">
+<button onclick="go('user_find')">1. Shaka konti</button><button onclick="go('user_reset')">2. Tanga ijambo ry’agateganyo</button><pre id="o"></pre>
+<script>
+const API='https://mifasa-llm.mifasarw.workers.dev';
+const post=d=>fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(r=>r.json());
+const v=i=>document.getElementById(i).value;
+async function go(action){
+  const o=document.getElementById('o'); o.textContent='…';
+  try{
+    const l=await post({action:'owner_login',secret:v('s')});
+    if(!l.token){o.textContent='Owner: '+l.error;return;}
+    o.textContent=JSON.stringify(await post({action,owner:l.token,who:v('w'),code:v('c')}),null,2);
+  }catch(e){o.textContent='Ikibazo: '+e.message;}
+}
+</script></body></html>
