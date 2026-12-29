@@ -1,6 +1,6 @@
 {
  "day": "2026-12-28",
- "count": 61,
+ "count": 62,
  "articles": [
   {
    "id": "crawl_1f90imo",
@@ -229,6 +229,26 @@
    "title_rw": "Umugore wa Ronaldo yamusabye kuzuza ibitego 1000 agahita asezera ruhago",
    "summary_rw": "Rutahizamu Cristiano Ronaldo yatangaje ko umugore we, Georgina Rodríguez, yamusabye gutsinda ibitego umunani bisigaye kugira ngo agere ku 1,000, agahita asezera gukina umupira w’amaguru kugira ngo (…)",
    "share_id": "MN202612_17uxqqrfyrl"
+  },
+  {
+   "id": "crawl_56cxem",
+   "title": "How we got here: 7 moments that explain US-Cuba relations",
+   "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+   "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T19:52:02.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abf9/live/32196750-02f7-11f2-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abf9/live/32196750-02f7-11f2-83aa-1be806eb3ef7.jpg",
+   "title_en": "How we got here: 7 moments that explain US-Cuba relations",
+   "summary_en": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+   "share_id": "MN202612_56cxem9kho"
   },
   {
    "id": "crawl_nhntdb",
@@ -1246,5 +1266,5 @@
    "share_id": "MN202612_cpcvjl5s0f"
   }
  ],
- "updated": "2026-12-29T08:39:22.006Z"
+ "updated": "2026-12-29T16:47:37.668Z"
 }
