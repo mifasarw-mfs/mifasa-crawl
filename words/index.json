@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-29T03:51:48.344Z",
+ "updated": "2026-12-29T10:44:25.417Z",
  "letters": {
   "a": {
-   "words": 1338,
+   "words": 1341,
    "defined": 295
   },
   "b": {
-   "words": 1545,
+   "words": 1549,
    "defined": 225
   },
   "c": {
-   "words": 1128,
-   "defined": 398
+   "words": 1131,
+   "defined": 400
   },
   "d": {
-   "words": 733,
-   "defined": 268
+   "words": 737,
+   "defined": 269
   },
   "e": {
-   "words": 553,
-   "defined": 207
+   "words": 554,
+   "defined": 208
   },
   "f": {
    "words": 554,
-   "defined": 240
+   "defined": 241
   },
   "g": {
-   "words": 586,
+   "words": 588,
    "defined": 103
   },
   "h": {
    "words": 483,
-   "defined": 161
+   "defined": 162
   },
   "i": {
-   "words": 1232,
-   "defined": 121
+   "words": 1235,
+   "defined": 123
   },
   "j": {
-   "words": 132,
+   "words": 134,
    "defined": 24
   },
   "k": {
    "words": 553,
-   "defined": 23
+   "defined": 24
   },
   "l": {
-   "words": 382,
+   "words": 383,
    "defined": 130
   },
   "m": {
-   "words": 836,
-   "defined": 158
+   "words": 837,
+   "defined": 160
   },
   "n": {
-   "words": 435,
-   "defined": 56
+   "words": 437,
+   "defined": 57
   },
   "o": {
    "words": 266,
    "defined": 73
   },
   "p": {
-   "words": 818,
+   "words": 819,
    "defined": 256
   },
   "q": {
@@ -70,35 +70,35 @@
    "defined": 17
   },
   "r": {
-   "words": 1013,
+   "words": 1014,
    "defined": 225
   },
   "s": {
-   "words": 1262,
-   "defined": 377
+   "words": 1265,
+   "defined": 378
   },
   "t": {
-   "words": 671,
-   "defined": 164
+   "words": 672,
+   "defined": 167
   },
   "u": {
-   "words": 766,
+   "words": 767,
    "defined": 51
   },
   "v": {
-   "words": 196,
+   "words": 197,
    "defined": 44
   },
   "w": {
-   "words": 460,
-   "defined": 91
+   "words": 462,
+   "defined": 92
   },
   "x": {
    "words": 6,
    "defined": 0
   },
   "y": {
-   "words": 456,
+   "words": 458,
    "defined": 13
   },
   "z": {
@@ -106,6 +106,6 @@
    "defined": 5
   }
  },
- "total": 16648,
- "defined": 3725
+ "total": 16686,
+ "defined": 3742
 }
