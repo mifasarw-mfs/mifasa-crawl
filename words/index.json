@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-29T16:14:47.675Z",
+ "updated": "2026-12-29T19:33:42.142Z",
  "letters": {
   "a": {
-   "words": 1341,
+   "words": 1349,
    "defined": 295
   },
   "b": {
-   "words": 1549,
-   "defined": 225
+   "words": 1557,
+   "defined": 226
   },
   "c": {
-   "words": 1131,
-   "defined": 400
+   "words": 1133,
+   "defined": 402
   },
   "d": {
-   "words": 737,
+   "words": 741,
    "defined": 269
   },
   "e": {
-   "words": 554,
-   "defined": 208
+   "words": 558,
+   "defined": 210
   },
   "f": {
    "words": 554,
-   "defined": 241
+   "defined": 242
   },
   "g": {
-   "words": 588,
+   "words": 592,
    "defined": 103
   },
   "h": {
@@ -34,7 +34,7 @@
    "defined": 162
   },
   "i": {
-   "words": 1235,
+   "words": 1240,
    "defined": 132
   },
   "j": {
@@ -42,47 +42,47 @@
    "defined": 34
   },
   "k": {
-   "words": 553,
+   "words": 560,
    "defined": 29
   },
   "l": {
-   "words": 383,
+   "words": 384,
    "defined": 146
   },
   "m": {
-   "words": 837,
+   "words": 842,
    "defined": 188
   },
   "n": {
-   "words": 437,
+   "words": 441,
    "defined": 76
   },
   "o": {
-   "words": 266,
+   "words": 268,
    "defined": 81
   },
   "p": {
-   "words": 819,
-   "defined": 256
+   "words": 821,
+   "defined": 259
   },
   "q": {
    "words": 41,
    "defined": 17
   },
   "r": {
-   "words": 1014,
+   "words": 1015,
    "defined": 225
   },
   "s": {
-   "words": 1265,
-   "defined": 378
+   "words": 1268,
+   "defined": 379
   },
   "t": {
-   "words": 672,
+   "words": 674,
    "defined": 167
   },
   "u": {
-   "words": 767,
+   "words": 775,
    "defined": 51
   },
   "v": {
@@ -90,7 +90,7 @@
    "defined": 44
   },
   "w": {
-   "words": 462,
+   "words": 466,
    "defined": 92
   },
   "x": {
@@ -98,14 +98,14 @@
    "defined": 0
   },
   "y": {
-   "words": 458,
+   "words": 464,
    "defined": 13
   },
   "z": {
-   "words": 203,
+   "words": 204,
    "defined": 5
   }
  },
- "total": 16686,
- "defined": 3837
+ "total": 16767,
+ "defined": 3847
 }
