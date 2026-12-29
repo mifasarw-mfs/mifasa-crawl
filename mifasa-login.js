@@ -3,7 +3,8 @@
   const API = 'https://mifasa-llm.mifasarw.workers.dev';
   const KEY = 'mifasaUser';
   const ERR = { bad_input: 'Uzuza neza. Ijambo ry’ibanga ni nibura inyuguti 8.', exists: 'Iyo nimero cyangwa email isanzwe ifite konti.',
-    bad_login: 'ID, nimero/email cyangwa ijambo ry’ibanga si byo.', locked: 'Wagerageje kenshi. Ongera ejo.', limit: 'Wagerageje kenshi. Ongera ejo.' };
+    bad_login: 'ID, nimero/email cyangwa ijambo ry’ibanga si byo.', locked: 'Wagerageje kenshi. Ongera ejo.', limit: 'Wagerageje kenshi. Ongera ejo.',
+    bad_code: 'Code si yo cyangwa yarangiye.', no_mail: 'Code yoherezwa kuri email gusa. Koresha code yo kugaruza, cyangwa ubaze MIFASARW.', mail_failed: 'Email ntiyoherejwe. Ongera ugerageze.' };
   const get = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } };
   const put = u => { try { u ? localStorage.setItem(KEY, JSON.stringify(u)) : localStorage.removeItem(KEY); } catch (e) {} };
   const inApp = () => /; wv\)/.test(navigator.userAgent);
@@ -21,7 +22,7 @@
   async function call(data) {
     const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
     const j = await r.json();
-    if (!r.ok) throw new Error(ERR[j.error] || 'Habaye ikibazo, ongera ugerageze.');
+    if (!r.ok) throw Object.assign(new Error(ERR[j.error] || 'Habaye ikibazo, ongera ugerageze.'), { code: j.error });
     return j;
   }
 
@@ -33,9 +34,14 @@
   <div class="ml"><b id="mlT">Konti ya MIFASARW</b>
   <div id="mlOut"><input id="mlWho" placeholder="ID, telefone cyangwa email (kwinjira)">
   <input id="mlPw" type="password" placeholder="Ijambo ry’ibanga"><button id="mlIn">Injira</button>
+  <button id="mlForgot">Nibagiwe ijambo ry’ibanga</button>
+  <div id="mlRec" hidden><p id="mlAsk"></p><input id="mlRWho" placeholder="Email, telefone cyangwa ID">
+  <button id="mlSend">Ohereza code kuri email</button><input id="mlCode" placeholder="Code (ya email cyangwa yo kugaruza)">
+  <input id="mlRName" placeholder="Izina ryawe (niba iriho atari ryo)"><input id="mlRPw" type="password" placeholder="Ijambo ry’ibanga rishya (8+)">
+  <button id="mlReset">Subirana konti</button></div>
   <hr><small>Uri mushya? Uzuza ibi n’ijambo ry’ibanga:</small>
   <input id="mlName" placeholder="Izina"><input id="mlContact" placeholder="Telefone cyangwa email"><button id="mlUp">Fungura konti</button>
-  <small>Izina na telefone/email bibikwa kugira ngo tugufashe kugaruza konti. Telefone/email bihabwa na OneSignal, serivisi twoherezaho ubutumwa.</small></div>
+  <small>Izina na telefone/email bibikwa kugira ngo tugufashe kugaruza konti. Izina na telefone/email bihabwa na OneSignal, serivisi twoherezaho ubutumwa.</small></div>
   <div id="mlMe"><p id="mlInfo"></p><input id="mlOld" type="password" placeholder="Ijambo ry’ibanga risanzwe">
   <input id="mlNew" type="password" placeholder="Irishya (8+)"><button id="mlCh">Hindura ijambo ry’ibanga</button><button id="mlEx">Sohoka</button></div>
   <p id="mlMsg" style="white-space:pre-line"></p><button id="mlX">Funga</button></div>`;
@@ -45,7 +51,7 @@
 
   function paint() {
     const u = get();
-    btn.textContent = u ? '👤 ' + u.id : '👤 Injira';
+    btn.textContent = u ? '👤 ' + u.name.split(' ')[0].slice(0, 14) : '👤 Injira';
     $('mlOut').hidden = !!u; $('mlMe').hidden = !u;
     if (u) $('mlInfo').textContent = u.name + ' · ID yawe: ' + u.id;
   }
@@ -62,8 +68,25 @@
     enter(j); say(j.temp ? 'Winjiye. Hindura ijambo ry’ibanga ry’agateganyo nonaha.' : 'Winjiye neza.');
   });
   $('mlUp').onclick = run(async () => {
-    const j = await call({ action: 'user_signup', name: $('mlName').value, contact: $('mlContact').value, password: $('mlPw').value });
+    let j;
+    try { j = await call({ action: 'user_signup', name: $('mlName').value, contact: $('mlContact').value, password: $('mlPw').value }); }
+    catch (e) {
+      if (e.code !== 'exists') throw e;
+      recover($('mlContact').value, 'Iyi email/telefone isanzwe ifite konti. Niba ari wowe wayifunguye, injira n’ijambo ry’ibanga. Niba utibuka cyangwa atari wowe, yisubize hano ukoresheje code.');
+      say(''); return;
+    }
     enter(j); say('Konti yafunguwe.\nID: ' + j.id + '\nCODE yo kugaruza: ' + j.recovery + '\nBIKORERE SCREENSHOT: code ntizongera kwerekanwa.');
+  });
+  function recover(who, text) { $('mlRec').hidden = false; $('mlRWho').value = who; $('mlAsk').textContent = text; $('mlRec').scrollIntoView(); }
+  $('mlForgot').onclick = () => recover($('mlWho').value, 'Andika email cyangwa telefone ya konti.');
+  $('mlSend').onclick = run(async () => {
+    await call({ action: 'user_code', who: $('mlRWho').value });
+    say('Niba iyo email ifite konti, code yoherejwe. Reba no muri Spam.');
+  });
+  $('mlReset').onclick = run(async () => {
+    const j = await call({ action: 'user_recover', who: $('mlRWho').value, code: $('mlCode').value, name: $('mlRName').value, newPassword: $('mlRPw').value });
+    $('mlRec').hidden = true; enter(j);
+    say('Konti uyisubiranye.\nID: ' + j.id + '\nCODE nshya yo kugaruza: ' + j.recovery + '\nBIKORERE SCREENSHOT.');
   });
   $('mlCh').onclick = run(async () => {
     await call({ action: 'user_password', who: get().id, password: $('mlOld').value, newPassword: $('mlNew').value });

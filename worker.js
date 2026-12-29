@@ -734,6 +734,15 @@ function cleanContact(s) {
   return /^\+\d{9,15}$/.test(p) ? p : "";
 }
 
+const pushId = name => (String(name).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 30) || "user") + "-" + rnd(10).toLowerCase();
+
+async function sendCode(env, email, code) {
+  const r = await fetch("https://api.brevo.com/v3/smtp/email", { method: "POST", headers: { "Content-Type": "application/json", "api-key": env.BREVO_API_KEY },
+    body: JSON.stringify({ sender: { name: "MIFASARW", email: env.MAIL_FROM }, to: [{ email }], subject: "Code ya MIFASARW",
+      textContent: "Code yawe: " + code + "\nImara iminota 10. Niba utayisabye, yirengagize kandi ntuyihe undi muntu." }) });
+  return r.ok;
+}
+
 async function userRoute(env, body, c) {
   const h = { ...c.h, "Cache-Control": "no-store" };
   const out = (o, s = 200) => json(o, s, h);
@@ -756,9 +765,44 @@ async function userRoute(env, body, c) {
     if (await env.RATE.get("contact:" + contact)) return out({ error: "exists" }, 409);
     let id; do { id = "MF-" + rnd(6); } while (await load(id));
     const recovery = rnd(10);
-    const u = { id, name, contact, push: "u_" + crypto.randomUUID(), rec: await sha256(recovery), created: today() };
+    const u = { id, name, contact, push: pushId(name), rec: await sha256(recovery), created: today() };
     await setPw(u, pw); await save(u); await env.RATE.put("contact:" + contact, id);
     return out({ id, name, push: u.push, recovery, contact });
+  }
+
+  if (act === "user_code") {
+    const ct = cleanContact(body.who);
+    if (!ct.includes("@") || !env.BREVO_API_KEY || !env.MAIL_FROM) return out({ error: "no_mail" }, 400);
+    if (!(await bump(env, "codeip:" + c.ip, 5)) || !(await bump(env, "codeto:" + ct, 3))) return out({ error: "limit" }, 429);
+    if (await env.RATE.get("contact:" + ct)) {
+      const code = rnd(8);
+      await env.RATE.put("otp:" + ct, JSON.stringify({ h: await sha256(code), exp: Date.now() + 600000, tries: 0 }), { expirationTtl: 600 });
+      if (!(await sendCode(env, ct, code))) return out({ error: "mail_failed" }, 502);
+    }
+    return out({ ok: true });
+  }
+
+  /* Nibagiwe: code yoherejwe kuri email, cyangwa code yo kugaruza */
+  if (act === "user_recover") {
+    if (!(await bump(env, "recover:" + c.ip, 10))) return out({ error: "limit" }, 429);
+    const np = String(body.newPassword || ""), code = String(body.code || "").trim().toUpperCase(), u = await find(body.who);
+    if (np.length < 8 || np.length > 100) return out({ error: "bad_input" }, 400);
+    if (!u || !code) return out({ error: "bad_code" }, 401);
+    let ok = await safeEq(await sha256(code), u.rec);
+    const key = "otp:" + u.contact, raw = await env.RATE.get(key), otp = raw && JSON.parse(raw);
+    if (!ok && otp && otp.exp > Date.now() && otp.tries < 5) {
+      ok = await safeEq(await sha256(code), otp.h);
+      if (ok) u.verified = true;
+      else { otp.tries++; await env.RATE.put(key, JSON.stringify(otp), { expirationTtl: 600 }); }
+    }
+    if (!ok) return out({ error: "bad_code" }, 401);
+    const name = String(body.name || "").trim().slice(0, 60);
+    if (name.length >= 2) u.name = name;
+    const recovery = rnd(10);
+    u.rec = await sha256(recovery); u.push = pushId(u.name); u.temp = false;   // the old holder loses code and notifications
+    await setPw(u, np); await save(u);
+    await env.RATE.delete(key); await env.RATE.delete("fail:" + u.id + ":" + today());
+    return out({ id: u.id, name: u.name, push: u.push, contact: u.contact, recovery });
   }
 
   if (act === "user_login" || act === "user_password") {
@@ -769,6 +813,7 @@ async function userRoute(env, body, c) {
       if (u) await incr(env, "fail:" + u.id);
       return out({ error: "bad_login" }, 401);
     }
+    if (u.push.startsWith("u_")) { u.push = pushId(u.name); await save(u); }
     if (act === "user_password") {
       const np = String(body.newPassword || "");
       if (np.length < 8 || np.length > 100) return out({ error: "bad_input" }, 400);
@@ -786,9 +831,10 @@ async function userRoute(env, body, c) {
       const codeOk = body.code ? await safeEq(await sha256(String(body.code).trim().toUpperCase()), u.rec) : null;
       return out({ id: u.id, name: u.name, contact: u.contact, created: u.created, codeOk });
     }
-    const temp = rnd(10);
+    const temp = rnd(10), recovery = rnd(10);
+    u.rec = await sha256(recovery); u.push = pushId(u.name);
     await setPw(u, temp); u.temp = true; await save(u);
-    return out({ id: u.id, temp });
+    return out({ id: u.id, temp, recovery });
   }
   return out({ error: "bad_action" }, 400);
 }
