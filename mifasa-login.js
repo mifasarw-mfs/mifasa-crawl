@@ -8,10 +8,14 @@
   const put = u => { try { u ? localStorage.setItem(KEY, JSON.stringify(u)) : localStorage.removeItem(KEY); } catch (e) {} };
   const inApp = () => /; wv\)/.test(navigator.userAgent);
 
-  function oneSignal(id) {           // id = null bisobanura logout
-    if (inApp()) { location.href = id ? 'mifasa-login://' + id : 'mifasa-logout://x'; return; }
+  function oneSignal(id, contact) {  // id = null bisobanura logout
+    if (inApp()) { location.href = id ? 'mifasa-login://' + id + '?c=' + encodeURIComponent(contact || '') : 'mifasa-logout://x'; return; }
     window.OneSignalDeferred = window.OneSignalDeferred || [];
-    OneSignalDeferred.push(os => id ? os.login(id) : os.logout());
+    OneSignalDeferred.push(async os => {
+      if (!id) return os.logout();
+      await os.login(id);
+      if (contact) await (contact.includes('@') ? os.User.addEmail(contact) : os.User.addSms(contact));
+    });
   }
 
   async function call(data) {
@@ -22,7 +26,7 @@
   }
 
   const btn = document.createElement('button');
-  btn.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:9999;padding:10px 14px;border:0;border-radius:24px;background:#e63946;color:#fff;font-weight:bold';
+  btn.style.cssText = 'position:fixed;left:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:2147483000;padding:10px 14px;border:0;border-radius:24px;background:#e63946;color:#fff;font-weight:bold';
   const box = document.createElement('dialog');
   box.style.cssText = 'width:min(90vw,340px);border:0;border-radius:14px;padding:18px';
   box.innerHTML = `<style>.ml input,.ml button{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:11px;font-size:16px}</style>
@@ -31,7 +35,7 @@
   <input id="mlPw" type="password" placeholder="Ijambo ry’ibanga"><button id="mlIn">Injira</button>
   <hr><small>Uri mushya? Uzuza ibi n’ijambo ry’ibanga:</small>
   <input id="mlName" placeholder="Izina"><input id="mlContact" placeholder="Telefone cyangwa email"><button id="mlUp">Fungura konti</button>
-  <small>Izina na telefone/email bibikwa kugira ngo tugufashe kugaruza konti.</small></div>
+  <small>Izina na telefone/email bibikwa kugira ngo tugufashe kugaruza konti. Telefone/email bihabwa na OneSignal, serivisi twoherezaho ubutumwa.</small></div>
   <div id="mlMe"><p id="mlInfo"></p><input id="mlOld" type="password" placeholder="Ijambo ry’ibanga risanzwe">
   <input id="mlNew" type="password" placeholder="Irishya (8+)"><button id="mlCh">Hindura ijambo ry’ibanga</button><button id="mlEx">Sohoka</button></div>
   <p id="mlMsg" style="white-space:pre-line"></p><button id="mlX">Funga</button></div>`;
@@ -46,7 +50,7 @@
     if (u) $('mlInfo').textContent = u.name + ' · ID yawe: ' + u.id;
   }
   function enter(j) {
-    put({ id: j.id, name: j.name, push: j.push }); oneSignal(j.push); paint();
+    put({ id: j.id, name: j.name, push: j.push }); oneSignal(j.push, j.contact); paint();
     box.querySelectorAll('input').forEach(i => i.value = '');
   }
   const run = fn => async () => { say('…'); try { await fn(); } catch (e) { say(e.message); } };

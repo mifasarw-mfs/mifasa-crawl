@@ -306,7 +306,12 @@ jobs:
                     // only our own site may link or unlink this phone
                     if (r.isForMainFrame() && String.valueOf(v.getUrl()).startsWith(HOME)) {
                       if ("mifasa-logout".equals(scheme)) com.onesignal.OneSignal.logout();
-                      else com.onesignal.OneSignal.login(String.valueOf(r.getUrl().getAuthority()));
+                      else {
+                        com.onesignal.OneSignal.login(String.valueOf(r.getUrl().getAuthority()));
+                        String c = r.getUrl().getQueryParameter("c");
+                        if (c != null && c.contains("@")) com.onesignal.OneSignal.getUser().addEmail(c);
+                        else if (c != null && c.startsWith("+")) com.onesignal.OneSignal.getUser().addSms(c);
+                      }
                     }
                     return true;
                   }
