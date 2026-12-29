@@ -716,6 +716,83 @@ async function vaultRoute(env, body, c) {
   return json({ ok: true }, 200, h);
 }
 
+/* ===== MIFASA KONTI: shyira iki gice muri worker.js, hejuru ya "export default" ===== */
+const ABC = "23456789ABCDEFGHJKMNPQRSTUVWXYZ";
+const rnd = n => [...crypto.getRandomValues(new Uint8Array(n))].map(x => ABC[x % ABC.length]).join("");
+
+async function pwHash(pw, salt) {
+  const key = await crypto.subtle.importKey("raw", enc.encode(pw), "PBKDF2", false, ["deriveBits"]);
+  return hex(await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: enc.encode(salt), iterations: 100000 }, key, 256));
+}
+
+function cleanContact(s) {
+  s = String(s || "").trim().toLowerCase();
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s) && s.length <= 100) return s;
+  let p = s.replace(/[\s()-]/g, "");
+  if (/^07\d{8}$/.test(p)) p = "+25" + p;
+  else if (/^2507\d{8}$/.test(p)) p = "+" + p;
+  return /^\+\d{9,15}$/.test(p) ? p : "";
+}
+
+async function userRoute(env, body, c) {
+  const h = { ...c.h, "Cache-Control": "no-store" };
+  const out = (o, s = 200) => json(o, s, h);
+  if (!env.RATE) return out({ error: "no_store" }, 500);
+  const act = body.action, pw = String(body.password || "");
+  const load = async id => { const v = await env.RATE.get("user:" + id); return v ? JSON.parse(v) : null; };
+  const save = u => env.RATE.put("user:" + u.id, JSON.stringify(u));
+  const find = async who => {
+    const s = String(who || "").trim();
+    if (/^mf-[a-z0-9]{6}$/i.test(s)) return load(s.toUpperCase());
+    const ct = cleanContact(s), id = ct && await env.RATE.get("contact:" + ct);
+    return id ? load(id) : null;
+  };
+  const setPw = async (u, p) => { u.salt = rnd(16); u.hash = await pwHash(p, u.salt); };
+
+  if (act === "user_signup") {
+    const name = String(body.name || "").trim().slice(0, 60), contact = cleanContact(body.contact);
+    if (name.length < 2 || !contact || pw.length < 8 || pw.length > 100) return out({ error: "bad_input" }, 400);
+    if (!(await bump(env, "signup:" + c.ip, 5))) return out({ error: "limit" }, 429);
+    if (await env.RATE.get("contact:" + contact)) return out({ error: "exists" }, 409);
+    let id; do { id = "MF-" + rnd(6); } while (await load(id));
+    const recovery = rnd(10);
+    const u = { id, name, contact, push: "u_" + crypto.randomUUID(), rec: await sha256(recovery), created: today() };
+    await setPw(u, pw); await save(u); await env.RATE.put("contact:" + contact, id);
+    return out({ id, name, push: u.push, recovery });
+  }
+
+  if (act === "user_login" || act === "user_password") {
+    if (!(await bump(env, "login:" + c.ip, 20))) return out({ error: "limit" }, 429);
+    const u = await find(body.who);
+    if (u && (await getCount(env, "fail:" + u.id)) >= 8) return out({ error: "locked" }, 429);
+    if (!u || pw.length > 100 || !(await safeEq(await pwHash(pw, u.salt), u.hash))) {
+      if (u) await incr(env, "fail:" + u.id);
+      return out({ error: "bad_login" }, 401);
+    }
+    if (act === "user_password") {
+      const np = String(body.newPassword || "");
+      if (np.length < 8 || np.length > 100) return out({ error: "bad_input" }, 400);
+      await setPw(u, np); u.temp = false; await save(u);
+    }
+    return out({ id: u.id, name: u.name, push: u.push, temp: !!u.temp });
+  }
+
+  /* Owner gusa: gushaka konti no gutanga ijambo ry'ibanga ry'agateganyo */
+  if (act === "user_find" || act === "user_reset") {
+    if (!c.owner) return out({ error: "owner_only" }, 401);
+    const u = await find(body.who);
+    if (!u) return out({ error: "not_found" }, 404);
+    if (act === "user_find") {
+      const codeOk = body.code ? await safeEq(await sha256(String(body.code).trim().toUpperCase()), u.rec) : null;
+      return out({ id: u.id, name: u.name, contact: u.contact, created: u.created, codeOk });
+    }
+    const temp = rnd(10);
+    await setPw(u, temp); u.temp = true; await save(u);
+    return out({ id: u.id, temp });
+  }
+  return out({ error: "bad_action" }, 400);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url), path = url.pathname.replace(/\/+$/, "") || "/";
@@ -735,6 +812,7 @@ export default {
     if (path === "/video") body.mode = "video";
 
     if (body.action === "owner_login") return ownerLogin(env, body.secret, ip, h);
+    if (String(body.action || "").startsWith("user_")) return userRoute(env, body, { ip, h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "vault_save" || body.action === "vault_load") return vaultRoute(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "lyrics") return lyricsTask(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "notify") return notifyTask(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
