@@ -758,7 +758,7 @@ async function userRoute(env, body, c) {
     const recovery = rnd(10);
     const u = { id, name, contact, push: "u_" + crypto.randomUUID(), rec: await sha256(recovery), created: today() };
     await setPw(u, pw); await save(u); await env.RATE.put("contact:" + contact, id);
-    return out({ id, name, push: u.push, recovery });
+    return out({ id, name, push: u.push, recovery, contact });
   }
 
   if (act === "user_login" || act === "user_password") {
@@ -774,7 +774,7 @@ async function userRoute(env, body, c) {
       if (np.length < 8 || np.length > 100) return out({ error: "bad_input" }, 400);
       await setPw(u, np); u.temp = false; await save(u);
     }
-    return out({ id: u.id, name: u.name, push: u.push, temp: !!u.temp });
+    return out({ id: u.id, name: u.name, push: u.push, temp: !!u.temp, contact: u.contact });
   }
 
   /* Owner gusa: gushaka konti no gutanga ijambo ry'ibanga ry'agateganyo */
