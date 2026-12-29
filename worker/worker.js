@@ -739,7 +739,18 @@ const pushId = name => (String(name).normalize("NFD").replace(/[\u0300-\u036f]/g
 const osMail = env => !!(env.ONESIGNAL_APP_ID && env.ONESIGNAL_REST_KEY);
 const brevo = env => !!(env.BREVO_API_KEY && env.MAIL_FROM);
 
-async function sendCode(env, email, code) {
+const gscript = env => !!(env.MAIL_SCRIPT_URL && env.MAIL_SCRIPT_KEY);
+
+async function sendCode(env, email, code, lang) {
+  const en = lang === "en", subject = en ? "Your MIFASARW code" : "Code ya MIFASARW";
+  if (gscript(env)) {                       // Gmail yawe (Google Apps Script): nta domain ikenewe
+    try {
+      const g = await fetch(env.MAIL_SCRIPT_URL, { method: "POST", body: JSON.stringify({ key: env.MAIL_SCRIPT_KEY, to: email, subject,
+        html: en ? "<p>Your code: <b>" + code + "</b></p><p>Valid for 10 minutes. If you did not ask for it, ignore this and do not share it.</p>"
+                 : "<p>Code yawe: <b>" + code + "</b></p><p>Imara iminota 10. Niba utayisabye, yirengagize kandi ntuyihe undi muntu.</p>" }) });
+      if ((await g.json()).ok) return true;
+    } catch (e) {}
+  }
   // OneSignal: koherereza email yanditse kuri konti gusa (email_to), ntabwo External ID telefone yakwiha
   if (osMail(env)) {
     try {
@@ -770,7 +781,31 @@ async function userRoute(env, body, c) {
     const ct = cleanContact(s), id = ct && await env.RATE.get("contact:" + ct);
     return id ? load(id) : null;
   };
-  const setPw = async (u, p) => { u.salt = rnd(16); u.hash = await pwHash(p, u.salt); };
+  const setPw = async (u, p) => { u.salt = rnd(16); u.hash = await pwHash(p, u.salt); u.sv = (u.sv || 0) + 1; };   // sv: ijambo rishya risohora ibindi bikoresho
+  const okLang = l => (l === "en" || l === "rw") ? l : undefined;
+  const session = async u => { const t = rnd(32); await env.RATE.put("sess:" + await sha256(t), JSON.stringify({ id: u.id, sv: u.sv || 0 }), { expirationTtl: 7776000 }); return t; };
+
+  /* Kubika ibiganiro n'ibyo AI yibuka kuri konti */
+  if (act === "user_sync") {
+    const raw = body.token && await env.RATE.get("sess:" + await sha256(String(body.token))), s = raw && JSON.parse(raw), u = s && await load(s.id);
+    if (!u || (u.sv || 0) !== s.sv) return out({ error: "session" }, 401);
+    const before = await env.RATE.get("data:" + u.id), d = before ? JSON.parse(before) : { items: [], del: {} };
+    const map = new Map(d.items.map(x => [x.id, x]));
+    for (const [id, t] of Object.entries(body.del || {}).slice(0, 200)) if (+t) d.del[String(id).slice(0, 40)] = Math.max(+t, d.del[id] || 0);
+    for (const x of (Array.isArray(body.items) ? body.items.slice(0, 40) : [])) {
+      if (!x || typeof x.id !== "string" || x.id.length > 40 || !+x.u) continue;
+      const old = map.get(x.id);
+      if (!old || +x.u > old.u) map.set(x.id, x);
+    }
+    let items = [...map.values()].filter(x => !(d.del[x.id] >= x.u)).sort((a, b) => b.u - a.u).slice(0, 31);
+    while (items.length > 1 && JSON.stringify(items).length > 1500000) items.pop();
+    const del = Object.fromEntries(Object.entries(d.del).sort((a, b) => b[1] - a[1]).slice(0, 200));
+    const after = JSON.stringify({ items, del });
+    if (after !== before) await env.RATE.put("data:" + u.id, after);     // andika gusa iyo hari icyahindutse
+    const l = okLang(body.lang);
+    if (l && l !== u.lang) { u.lang = l; await save(u); }
+    return out({ items, del });
+  }
 
   if (act === "user_signup") {
     const name = String(body.name || "").trim().slice(0, 60), contact = cleanContact(body.contact);
@@ -779,19 +814,20 @@ async function userRoute(env, body, c) {
     if (await env.RATE.get("contact:" + contact)) return out({ error: "exists" }, 409);
     let id; do { id = "MF-" + rnd(6); } while (await load(id));
     const recovery = rnd(10);
-    const u = { id, name, contact, push: pushId(name), rec: await sha256(recovery), created: today() };
+    const u = { id, name, contact, push: pushId(name), rec: await sha256(recovery), created: today(), lang: okLang(body.lang) };
     await setPw(u, pw); await save(u); await env.RATE.put("contact:" + contact, id);
-    return out({ id, name, push: u.push, recovery, contact });
+    return out({ id, name, push: u.push, recovery, contact, lang: u.lang, token: await session(u) });
   }
 
   if (act === "user_code") {
     const ct = cleanContact(body.who);
-    if (!ct.includes("@") || !(osMail(env) || brevo(env))) return out({ error: "no_mail" }, 400);
-    if (!(await bump(env, "codeip:" + c.ip, 5)) || !(await bump(env, "codeto:" + ct, 3))) return out({ error: "limit" }, 429);
+    if (!ct.includes("@") || !(gscript(env) || osMail(env) || brevo(env))) return out({ error: "no_mail" }, 400);
+    if ((await getCount(env, "codesent:" + ct)) >= 3 || !(await bump(env, "codeip:" + c.ip, 15))) return out({ error: "limit" }, 429);
     if (await env.RATE.get("contact:" + ct)) {
       const code = rnd(8);
       await env.RATE.put("otp:" + ct, JSON.stringify({ h: await sha256(code), exp: Date.now() + 600000, tries: 0 }), { expirationTtl: 600 });
-      if (!(await sendCode(env, ct, code))) return out({ error: "mail_failed" }, 502);
+      if (!(await sendCode(env, ct, code, body.lang))) return out({ error: "mail_failed" }, 502);
+      await incr(env, "codesent:" + ct);
     }
     return out({ ok: true });
   }
@@ -816,7 +852,7 @@ async function userRoute(env, body, c) {
     u.rec = await sha256(recovery); u.push = pushId(u.name); u.temp = false;   // the old holder loses code and notifications
     await setPw(u, np); await save(u);
     await env.RATE.delete(key); await env.RATE.delete("fail:" + u.id + ":" + today());
-    return out({ id: u.id, name: u.name, push: u.push, contact: u.contact, recovery });
+    return out({ id: u.id, name: u.name, push: u.push, contact: u.contact, recovery, lang: u.lang, token: await session(u) });
   }
 
   if (act === "user_login" || act === "user_password") {
@@ -833,7 +869,7 @@ async function userRoute(env, body, c) {
       if (np.length < 8 || np.length > 100) return out({ error: "bad_input" }, 400);
       await setPw(u, np); u.temp = false; await save(u);
     }
-    return out({ id: u.id, name: u.name, push: u.push, temp: !!u.temp, contact: u.contact });
+    return out({ id: u.id, name: u.name, push: u.push, temp: !!u.temp, contact: u.contact, lang: u.lang, token: await session(u) });
   }
 
   /* Owner gusa: gushaka konti no gutanga ijambo ry'ibanga ry'agateganyo */
