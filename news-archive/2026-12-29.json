@@ -1,6 +1,6 @@
 {
  "day": "2026-12-29",
- "count": 82,
+ "count": 83,
  "articles": [
   {
    "id": "crawl_1cercti",
@@ -812,6 +812,26 @@
    "title_en": "Balogun World Cup ban row backfired on USA - Pochettino",
    "summary_en": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
    "share_id": "MN202612_t558tux68g"
+  },
+  {
+   "id": "crawl_9cu28f",
+   "title": "Guy Ritchie estate investigated over bird flu rule",
+   "summary": "Guy Ritchie's shooting estate faces bird flu rule breach allegations after feed spread on ground.",
+   "link": "https://www.bbc.co.uk/news/articles/c6lyyjnxj509o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6lyyjnxj509o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T13:51:11.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10cd/live/81851660-0395-11f2-961e-b970dd85c568.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10cd/live/81851660-0395-11f2-961e-b970dd85c568.png",
+   "title_en": "Guy Ritchie estate investigated over bird flu rule",
+   "summary_en": "Guy Ritchie's shooting estate faces bird flu rule breach allegations after feed spread on ground.",
+   "share_id": "MN202612_9cu28fmyp9"
   },
   {
    "id": "crawl_9yk9jp",
@@ -1665,5 +1685,5 @@
    "share_id": "MN202612_hmrh3wkdkq"
   }
  ],
- "updated": "2026-12-30T02:54:32.428Z"
+ "updated": "2026-12-30T10:00:55.449Z"
 }
