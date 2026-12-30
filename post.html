@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="rw"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post | MIFASARW</title><link rel="icon" href="/favicon.png">
+<style>
+:root{color-scheme:light;--bg:#f5f5f5;--card:#fff;--ink:#222}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#14151a;--card:#20222a;--ink:#eee}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{background:#e63946;padding:12px 16px}header a{color:#fff;font-weight:700;text-decoration:none}
+main{max-width:600px;margin:auto;padding:14px 14px 100px}
+article,textarea{display:block;width:100%;box-sizing:border-box;background:var(--card);color:var(--ink);border:1px solid #8884;border-radius:12px;padding:12px;margin:10px 0;font:inherit}
+article p{white-space:pre-wrap;overflow-wrap:anywhere}
+button{border:1px solid #8886;border-radius:10px;background:var(--card);color:var(--ink);padding:8px 12px;margin-right:6px;font:inherit}
+#send,#more{background:#e63946;color:#fff;border:0}
+</style></head><body>
+<header><a href="/">← MIFASARW</a></header>
+<main><h1>💬 Post</h1>
+<p>Ibyo wandika bigaragarira buri wese. Wubahe abandi, kandi ntushyiremo nimero, aderesi cyangwa ibanga ryawe.</p>
+<textarea id="t" rows="3" maxlength="500" placeholder="Urimo gutekereza iki?" aria-label="Inyandiko yawe"></textarea>
+<button id="send" type="button">Ohereza</button><p id="msg" role="status"></p>
+<div id="list"></div><button id="more" type="button" hidden>Izindi</button></main>
+<script>
+(function(){
+var API="https://mifasa-llm.mifasarw.workers.dev",$=function(i){return document.getElementById(i)},last=0;
+function token(){try{return JSON.parse(localStorage.getItem("mifasaUser")).token}catch(e){return ""}}
+function say(t){$("msg").textContent=t}
+async function call(d){
+  d.token=token();
+  try{var r=await fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)}),j=await r.json();
+    if(j.error)say({session:"Banza winjire (buto 👤 Injira).",limit:"Post 10 gusa ku munsi.",no_db:"Database ntirahuzwa."}[j.error]||"Ntibikunze, ongera ugerageze.");
+    return j}catch(e){say("Nta internet cyangwa server ntisubiza.");return {error:1}}}
+function el(n,t){var e=document.createElement(n);if(t)e.textContent=t;return e}
+function card(p){
+  var a=el("article"),h=el("b",p.name),d=el("small"," · "+new Date(p.at).toLocaleString());a.append(h,d,el("p",p.body));
+  function btn(t,f){var b=el("button",t);b.type="button";b.onclick=f;a.appendChild(b)}
+  btn((p.liked?"❤️ ":"🤍 ")+p.likes,async function(){if(!(await call({action:"post_like",id:p.id})).error)load()});
+  btn("🚩 Rega",async function(){if(!(await call({action:"post_report",id:p.id})).error)say("Murakoze, twakiriye ikirego.")});
+  if(p.mine){var sure=false;btn("🗑️",async function(){if(!sure){sure=true;say("Ongera ukande 🗑️ kugira ngo usibe.");return}if(!(await call({action:"post_delete",id:p.id})).error)load()})}
+  return a}
+async function load(older){
+  var j=await call({action:"post_list",before:older?last:0});if(!j.posts)return;
+  if(!older)$("list").textContent="";
+  j.posts.forEach(function(p){$("list").appendChild(card(p));last=p.id});
+  $("more").hidden=j.posts.length<20;}
+$("send").onclick=async function(){
+  var t=$("t").value.trim();if(!t)return;$("send").disabled=true;
+  if(!(await call({action:"post_add",text:t})).error){$("t").value="";say("");load()}
+  $("send").disabled=false};
+$("more").onclick=function(){load(true)};
+window.addEventListener("mifasa-user",function(){load()});
+load();
+})();
+</script>
+<script src="/mifasa-login.js?v=6" defer></script>
+</body></html>
