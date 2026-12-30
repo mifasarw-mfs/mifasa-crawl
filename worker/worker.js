@@ -889,6 +889,53 @@ async function userRoute(env, body, c) {
   return out({ error: "bad_action" }, 400);
 }
 
+/* ===== MIFASA POSTS (D1: binding DB) ===== */
+let postReady = false;
+async function postRoute(env, body, c) {
+  const out = (o, s = 200) => json(o, s, { ...c.h, "Cache-Control": "no-store" });
+  if (!env.DB || !env.RATE) return out({ error: "no_db" }, 500);
+  const db = env.DB, q = (sql, ...a) => db.prepare(sql).bind(...a);
+  if (!postReady) {
+    await db.batch([
+      q("CREATE TABLE IF NOT EXISTS posts (id INTEGER PRIMARY KEY AUTOINCREMENT, uid TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, at INTEGER NOT NULL)"),
+      q("CREATE TABLE IF NOT EXISTS post_marks (post INTEGER NOT NULL, uid TEXT NOT NULL, kind TEXT NOT NULL, PRIMARY KEY (post, uid, kind))")
+    ]);
+    postReady = true;
+  }
+  let u = null;
+  if (body.token) {
+    const raw = await env.RATE.get("sess:" + await sha256(String(body.token))), s = raw && JSON.parse(raw);
+    const v = s && await env.RATE.get("user:" + s.id), x = v && JSON.parse(v);
+    if (x && (x.sv || 0) === s.sv) u = x;
+  }
+  const admin = !!u && String(env.POST_ADMINS || "").split(",").map(x => x.trim()).includes(u.id);
+  if (body.action === "post_list") {
+    const r = await q("SELECT p.id, p.uid, p.name, p.body, p.at, (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'like') AS likes, EXISTS(SELECT 1 FROM post_marks m WHERE m.post = p.id AND m.kind = 'like' AND m.uid = ?1) AS liked FROM posts p WHERE (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'report') < 3 AND p.id < ?2 ORDER BY p.id DESC LIMIT 20", u ? u.id : "", +body.before || 1e15).all();
+    return out({ posts: r.results.map(({ uid, ...p }) => ({ ...p, mine: admin || (!!u && uid === u.id) })) });
+  }
+  if (!u) return out({ error: "session" }, 401);
+  if (body.action === "post_add") {
+    const text = String(body.text || "").trim();
+    if (!text || text.length > 500) return out({ error: "bad_input" }, 400);
+    const n = await q("SELECT COUNT(*) AS n FROM posts WHERE uid = ? AND at > ?", u.id, Date.now() - 864e5).first();
+    if (n.n >= 10) return out({ error: "limit" }, 429);
+    await q("INSERT INTO posts (uid, name, body, at) VALUES (?, ?, ?, ?)", u.id, String(u.name || "?").split(" ")[0].slice(0, 30), text, Date.now()).run();
+    return out({ ok: true });
+  }
+  const id = +body.id || 0, p = await q("SELECT uid FROM posts WHERE id = ?", id).first();
+  if (!p) return out({ error: "gone" }, 404);
+  if (body.action === "post_like") {
+    const d = await q("DELETE FROM post_marks WHERE post = ? AND uid = ? AND kind = 'like'", id, u.id).run();
+    if (!d.meta.changes) await q("INSERT OR IGNORE INTO post_marks VALUES (?, ?, 'like')", id, u.id).run();
+  } else if (body.action === "post_report") {
+    await q("INSERT OR IGNORE INTO post_marks VALUES (?, ?, 'report')", id, u.id).run();
+  } else if (body.action === "post_delete") {
+    if (!admin && p.uid !== u.id) return out({ error: "forbidden" }, 403);
+    await db.batch([q("DELETE FROM posts WHERE id = ?", id), q("DELETE FROM post_marks WHERE post = ?", id)]);
+  } else return out({ error: "bad_input" }, 400);
+  return out({ ok: true });
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url), path = url.pathname.replace(/\/+$/, "") || "/";
@@ -908,6 +955,7 @@ export default {
     if (path === "/video") body.mode = "video";
 
     if (body.action === "owner_login") return ownerLogin(env, body.secret, ip, h);
+    if (String(body.action || "").startsWith("post_")) return postRoute(env, body, { h });
     if (String(body.action || "").startsWith("user_")) return userRoute(env, body, { ip, h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "vault_save" || body.action === "vault_load") return vaultRoute(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "lyrics") return lyricsTask(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
