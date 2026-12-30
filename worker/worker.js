@@ -643,7 +643,7 @@ async function ytSearch(env, body, c) {
 /* ---------- /v1  (MIFASA AI API) ---------- */
 async function apiRoute(req, env, url, path) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: apiCors });
-  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "10.4", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
+  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "10.7", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
   const key = await apiAuth(env, req);
   if (!key) return apiErr("Invalid or missing MIFASA AI API key. Send it as 'Authorization: Bearer mfs_...'.", 401, "invalid_api_key", "authentication_error");
   if (path === "/v1/models" && req.method === "GET") return json({ object: "list", data: ["mifasa-ai", "mifasa-ai-pro"].map(id => ({ id, object: "model", created: 1767225600, owned_by: "mifasa" })) }, 200, apiCors);
@@ -907,7 +907,10 @@ async function postRoute(env, body, c) {
       q("CREATE TABLE IF NOT EXISTS posts (id INTEGER PRIMARY KEY AUTOINCREMENT, uid TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, at INTEGER NOT NULL, target TEXT NOT NULL DEFAULT '')"),
       q("CREATE TABLE IF NOT EXISTS post_marks (post INTEGER NOT NULL, uid TEXT NOT NULL, kind TEXT NOT NULL, PRIMARY KEY (post, uid, kind))"),
       q("CREATE TABLE IF NOT EXISTS avatars (uid TEXT PRIMARY KEY, img TEXT NOT NULL)"),
-      q("CREATE TABLE IF NOT EXISTS replies (id INTEGER PRIMARY KEY AUTOINCREMENT, post INTEGER NOT NULL, uid TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, at INTEGER NOT NULL)")
+      q("CREATE TABLE IF NOT EXISTS replies (id INTEGER PRIMARY KEY AUTOINCREMENT, post INTEGER NOT NULL, uid TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, at INTEGER NOT NULL)"),
+      q("CREATE TABLE IF NOT EXISTS members (uid TEXT PRIMARY KEY, name TEXT NOT NULL)"),
+      q("CREATE TABLE IF NOT EXISTS blocks (uid TEXT NOT NULL, other TEXT NOT NULL, name TEXT NOT NULL, PRIMARY KEY (uid, other))"),
+      q("CREATE TABLE IF NOT EXISTS user_reports (uid TEXT NOT NULL, by_uid TEXT NOT NULL, PRIMARY KEY (uid, by_uid))")
     ]);
     postReady = true;
   }
@@ -920,9 +923,13 @@ async function postRoute(env, body, c) {
   const admin = !!u && String(env.POST_ADMINS || "").split(",").map(x => x.trim()).includes(u.id);
   if (!u) return out({ error: "session" }, 401);       // nta konti, nta Post
   if (body.action === "post_list") {
-    const r = await q("SELECT p.id, p.uid, p.target, p.name, (SELECT img FROM avatars a WHERE a.uid = p.uid) AS avatar, (SELECT COUNT(*) FROM replies c WHERE c.post = p.id) AS replies, p.body, p.at, (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'like') AS likes, EXISTS(SELECT 1 FROM post_marks m WHERE m.post = p.id AND m.kind = 'like' AND m.uid = ?1) AS liked FROM posts p WHERE (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'report') < 3 AND (p.target = '' OR p.uid = ?1 OR p.target = ?1) AND p.id < ?2 ORDER BY p.id DESC LIMIT 20", u.id, +body.before || 1e15).all();
+    const mode = ["top", "mine", "private"].includes(body.mode) ? body.mode : "new";
+    const only = { new: "", mine: " AND p.uid = ?1", private: " AND p.target <> ''", top: " AND p.target = '' AND p.at > " + (Date.now() - 6048e5) }[mode];
+    /* Algorithm y'Ibikunzwe: ❤️ x2 + ibisubizo x3, bigabanuka uko Post isaza */
+    const order = mode === "top" ? "((likes * 2 + replies * 3 + 1.0) / (((" + Date.now() + " - at) / 3600000.0 + 2) * ((" + Date.now() + " - at) / 3600000.0 + 2) / 8.0)) DESC" : "id DESC";
+    const r = await q("SELECT * FROM (SELECT p.id, p.uid, p.target, p.name, (SELECT img FROM avatars a WHERE a.uid = p.uid) AS avatar, (SELECT COUNT(*) FROM replies c WHERE c.post = p.id) AS replies, p.body, p.at, (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'like') AS likes, EXISTS(SELECT 1 FROM post_marks m WHERE m.post = p.id AND m.kind = 'like' AND m.uid = ?1) AS liked FROM posts p WHERE (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'report') < 3 AND (p.target = '' OR p.uid = ?1 OR p.target = ?1) AND p.uid NOT IN (SELECT other FROM blocks WHERE uid = ?1) AND p.id < ?2" + only + ") ORDER BY " + order + " LIMIT 20", u.id, +body.before || 1e15).all();
     const me = await q("SELECT img FROM avatars WHERE uid = ?", u.id).first();
-    return out({ admin, me: me ? me.img : "", posts: r.results.map(({ uid, target, ...p }) => ({ ...p, private: !!target, mine: admin || uid === u.id })) });
+    return out({ admin, me: me ? me.img : "", posts: r.results.map(({ uid, target, ...p }) => ({ ...p, private: !!target, own: uid === u.id, mine: admin || uid === u.id })) });
   }
   if (body.action === "post_avatar") {                 // ifoto nto (JPEG) gusa; "" = kuyikuraho
     const img = String(body.img || "");
@@ -931,12 +938,46 @@ async function postRoute(env, body, c) {
     else return out({ error: "bad_input" }, 400);
     return out({ ok: true });
   }
+  const first = String(u.name || "?").split(" ")[0].slice(0, 30);
+  if (body.action === "post_users") {                  // abafite konti bose
+    // Konti zose zijya ku rutonde (30 nshya buri nshuro, ngo tutarenza limit za Cloudflare)
+    const ids = []; let cursor;
+    do { const l = await env.RATE.list({ prefix: "user:", cursor }); ids.push(...l.keys.map(k => k.name.slice(5))); cursor = l.list_complete ? null : l.cursor; } while (cursor);
+    const have = new Set((await q("SELECT uid FROM members").all()).results.map(x => x.uid));
+    const add = [];
+    for (const uid of ids.filter(x => !have.has(x)).slice(0, 30)) {
+      const v = await env.RATE.get("user:" + uid); if (!v) continue;
+      let name = String(JSON.parse(v).name || "").split(" ")[0].slice(0, 30);
+      if (!name || isRude(env, name)) name = "Umukoresha";
+      add.push(q("INSERT OR IGNORE INTO members VALUES (?, ?)", uid, name));
+    }
+    const all = new Set(ids);
+    for (const uid of [...have].filter(x => !all.has(x)).slice(0, 20)) add.push(q("DELETE FROM members WHERE uid = ?", uid));   // konti zasibwe
+    if (add.length) await db.batch(add);
+    const find = String(body.find || "").trim().slice(0, 30).replace(/[%_]/g, "");
+    const r = await q("SELECT uid AS id, name, (SELECT img FROM avatars a WHERE a.uid = m.uid) AS avatar FROM members m WHERE uid <> ?1 AND name LIKE ?2 AND uid NOT IN (SELECT other FROM blocks WHERE uid = ?1) AND uid NOT IN (SELECT uid FROM blocks WHERE other = ?1) AND (SELECT COUNT(*) FROM user_reports x WHERE x.uid = m.uid) < 3 ORDER BY name LIMIT 30", u.id, "%" + find + "%").all();
+    const b = await q("SELECT other AS id, name FROM blocks WHERE uid = ?", u.id).all();
+    return out({ users: r.results, blocked: b.results });
+  }
+  if (body.action === "post_block" || body.action === "post_unblock" || body.action === "post_ureport") {
+    let other = String(body.uid || ""), name = "";
+    if (body.post) { const x = await q("SELECT uid, name FROM posts WHERE id = ?", +body.post).first(); if (x) { other = x.uid; name = x.name; } }
+    if (!other || other === u.id) return out({ error: "bad_input" }, 400);
+    if (body.action === "post_unblock") await q("DELETE FROM blocks WHERE uid = ? AND other = ?", u.id, other).run();
+    else if (body.action === "post_ureport") await q("INSERT OR IGNORE INTO user_reports VALUES (?, ?)", other, u.id).run();
+    else {
+      const m = name || (await q("SELECT name FROM members WHERE uid = ?", other).first())?.name || other;
+      await q("INSERT OR REPLACE INTO blocks VALUES (?, ?, ?)", u.id, other, m).run();
+    }
+    return out({ ok: true });
+  }
   if (body.action === "post_add") {
     const text = String(body.text || "").trim();
     if (!text || text.length > 500) return out({ error: "bad_input" }, 400);
     if (isRude(env, text)) return out({ error: "rude" }, 400);
     const target = String(body.to || "").trim().toUpperCase();
     if (target && !(await env.RATE.get("user:" + target))) return out({ error: "no_user" }, 404);
+    if (target && await q("SELECT 1 AS x FROM blocks WHERE (uid = ?1 AND other = ?2) OR (uid = ?2 AND other = ?1)", u.id, target).first()) return out({ error: "blocked" }, 403);
     const n = await q("SELECT COUNT(*) AS n FROM posts WHERE uid = ? AND at > ?", u.id, Date.now() - 864e5).first();
     if (n.n >= 10) return out({ error: "limit" }, 429);
     await q("INSERT INTO posts (uid, name, body, at, target) VALUES (?, ?, ?, ?, ?)", u.id, String(u.name || "?").split(" ")[0].slice(0, 30), text, Date.now(), target).run();
@@ -945,7 +986,7 @@ async function postRoute(env, body, c) {
   const id = +body.id || 0, p = await q("SELECT uid FROM posts WHERE id = ?1 AND (target = '' OR uid = ?2 OR target = ?2)", id, u.id).first();
   if (!p) return out({ error: "gone" }, 404);
   if (body.action === "post_replies") {
-    const r = await q("SELECT c.id, c.uid, c.name, c.body, (SELECT img FROM avatars a WHERE a.uid = c.uid) AS avatar FROM replies c WHERE c.post = ?1 AND (SELECT COUNT(*) FROM post_marks m WHERE m.post = ?1 AND m.kind = 'r:' || c.id) < 3 ORDER BY c.id DESC LIMIT 50", id).all();
+    const r = await q("SELECT c.id, c.uid, c.name, c.body, (SELECT img FROM avatars a WHERE a.uid = c.uid) AS avatar FROM replies c WHERE c.post = ?1 AND c.uid NOT IN (SELECT other FROM blocks WHERE uid = ?2) AND (SELECT COUNT(*) FROM post_marks m WHERE m.post = ?1 AND m.kind = 'r:' || c.id) < 3 ORDER BY c.id DESC LIMIT 50", id, u.id).all();
     return out({ replies: r.results.reverse().map(({ uid, ...x }) => ({ ...x, mine: admin || uid === u.id })) });
   }
   if (body.action === "post_reply") {
