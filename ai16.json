@@ -4,30 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_1f72dc42_q",
-   "label_rw": "Ibikoresho bihuza mudasobwa",
-   "label_en": "Network routers and switches",
-   "patterns_en": [
-    "What is the function of a router in a network?",
-    "What is the difference between a router and a switch?",
-    "How does a switch help devices share data?"
-   ],
-   "patterns_rw": [
-    "Router ikora iki mu rusobe rwa interineti?",
-    "Itandukaniro riri hagati ya router na switch ni irihe?",
-    "Ni gute switch ifasha mudasobwa gusangira amakuru?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Router na switch niibikoresho byingenzi mu rusobe rwa mudasobwa. Router ihuza imiyoboro itandukanye ya interineti igaha buri mudasobwa inzira ikwiye. Switch yo ihuza mudasobwa zo mu nzu imwe cyangwa mu biro bigatuma zishobora gusangira amakuru mu buryo bworoshye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Routers and switches are essential network devices. A router connects different networks together and directs internet traffic efficiently. A switch connects devices within a local area network, allowing them to share data directly.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
    "id": "ai16_9fb9691a_q",
    "label_rw": "Guhisha amakuru",
    "label_en": "Data Encryption",
@@ -14369,28 +14345,33 @@
    ],
    "auto": true,
    "taught": "2026-12-30"
+  },
+  {
+   "id": "ai16_051b8359_q",
+   "label_rw": "Gusobanukirwa Ubucuruzi bw'Isoko ry'Imari",
+   "label_en": "Understanding Financial Arbitrage",
+   "patterns_en": [
+    "What is financial arbitrage?",
+    "How do investors profit from arbitrage?",
+    "What causes price differences across markets?"
+   ],
+   "patterns_rw": [
+    "Ubucuruzi bw'isoko ry'imari ni iki?",
+    "Ni gute abashoramari bungukira muri ubu buryo?",
+    "Ni iki gitera itandukaniro ry'ibiciro ku masoko?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubucuruzi bw'isoko ry'imari ni uburyo bwo kugura umutungo mu isoko rimwe no kuwugurisha ako kanya mu rindi isoko kugira ngo ubone inyungu iturutse ku bitandukanyirizo by'ibiciro. Abashoramari bakoresha ubu buryo bashaka inyungu idafite ibyago byinshi. Ibi bikorwa bikunze gukorwa mu gihe gito cyane hifashishijwe ikoranabuhanga.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Financial arbitrage is the practice of buying an asset in one market and simultaneously selling it in another to profit from a price difference. Investors use this strategy to capture risk-free profits. These transactions are usually executed very quickly using advanced technology.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-30"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_1f72dc42",
-   "category": "technology",
-   "title_rw": "Ibikoresho bihuza mudasobwa",
-   "title_en": "Network routers and switches",
-   "summary_rw": "Router na switch niibikoresho byingenzi mu rusobe rwa mudasobwa. Router ihuza imiyoboro itandukanye ya interineti igaha buri mudasobwa inzira ikwiye. Switch yo ihuza mudasobwa zo mu nzu imwe cyangwa mu biro bigatuma zishobora gusangira amakuru mu buryo bworoshye.",
-   "summary_en": "Routers and switches are essential network devices. A router connects different networks together and directs internet traffic efficiently. A switch connects devices within a local area network, allowing them to share data directly.",
-   "keywords": [
-    "router",
-    "switch",
-    "interineti",
-    "network",
-    "mudasobwa",
-    "connection",
-    "urusobe"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
   {
    "id": "ai16_9fb9691a",
    "category": "technology",
@@ -26230,6 +26211,25 @@
     "grammar",
     "urupapuro",
     "ururimi"
+   ],
+   "auto": true,
+   "taught": "2026-12-30"
+  },
+  {
+   "id": "ai16_051b8359",
+   "category": "finance",
+   "title_rw": "Gusobanukirwa Ubucuruzi bw'Isoko ry'Imari",
+   "title_en": "Understanding Financial Arbitrage",
+   "summary_rw": "Ubucuruzi bw'isoko ry'imari ni uburyo bwo kugura umutungo mu isoko rimwe no kuwugurisha ako kanya mu rindi isoko kugira ngo ubone inyungu iturutse ku bitandukanyirizo by'ibiciro. Abashoramari bakoresha ubu buryo bashaka inyungu idafite ibyago byinshi. Ibi bikorwa bikunze gukorwa mu gihe gito cyane hifashishijwe ikoranabuhanga.",
+   "summary_en": "Financial arbitrage is the practice of buying an asset in one market and simultaneously selling it in another to profit from a price difference. Investors use this strategy to capture risk-free profits. These transactions are usually executed very quickly using advanced technology.",
+   "keywords": [
+    "arbitrage",
+    "isoko",
+    "imari",
+    "ubucuruzi",
+    "inyungu",
+    "igiciro",
+    "ishoramari"
    ],
    "auto": true,
    "taught": "2026-12-30"
