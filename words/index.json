@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T12:19:49.084Z",
+ "updated": "2026-12-30T12:20:46.420Z",
  "letters": {
   "a": {
    "words": 1356,
-   "defined": 298
+   "defined": 299
   },
   "b": {
    "words": 1563,
@@ -107,5 +107,5 @@
   }
  },
  "total": 16852,
- "defined": 3996
+ "defined": 3997
 }
