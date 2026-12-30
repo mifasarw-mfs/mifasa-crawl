@@ -155,6 +155,25 @@
   },
   {
    "duration_estimate": "unknown",
+   "category": "Africa",
+   "tags": [
+    "africa",
+    "archive"
+   ],
+   "url": "https://archive.org/details/jungle_man",
+   "title": "Jungle Man",
+   "description": "An expedition sets out to darkest Africa to find the fabled City of the Dead, along the way they meet Buster Crabbe doing his best Doc Savage impression as Dr. Robert Hammond, aka Junga.",
+   "date": "2005-09-21",
+   "channel": "Internet Archive: Africa",
+   "channel_url": "https://archive.org/details/jungle_man",
+   "license": "Public Domain",
+   "thumb": "https://archive.org/services/img/jungle_man",
+   "credit": "Mervyn Freeman, Ted Richmond",
+   "handle": "Internet Archive: Africa",
+   "source": "crawl"
+  },
+  {
+   "duration_estimate": "unknown",
    "category": "Education",
    "tags": [
     "education",
@@ -3499,6 +3518,23 @@
    "title": "Amakipe yacu atahanye itsinzi Rayon Sports yigaruriye umwanya wa mbere",
    "description": "",
    "date": "2026-12-28",
+   "channel": "MIFASARW",
+   "channel_url": "https://www.youtube.com/channel/UC18ODLNtqXiW5nsEumf8cnQ",
+   "license": "YouTube (embed)",
+   "handle": "mifasarw",
+   "source": "crawl"
+  },
+  {
+   "duration_estimate": "unknown",
+   "category": "MIFASA",
+   "tags": [
+    "mifasa",
+    "mifasarw"
+   ],
+   "url": "https://youtu.be/1FGP2EGIFxg",
+   "title": "2027 IRAGEZE! Uko Wakoresha AI kuri Telefone Ugategura Umwaka Mushya (Nta Gihombo)",
+   "description": "2027 IRAGEZE! Mu gihe umwaka wa 2026 ugeze ku musozo, abantu benshi batangira umwaka mushya bafite imbaraga ariko bagacika intege nyuma y'ibyumweru bike kubera kubura gahunda ifatika. Muri iki kiganir",
+   "date": "2026-12-30",
    "channel": "MIFASARW",
    "channel_url": "https://www.youtube.com/channel/UC18ODLNtqXiW5nsEumf8cnQ",
    "license": "YouTube (embed)",
