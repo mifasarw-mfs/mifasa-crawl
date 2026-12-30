@@ -4,54 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_94530bd4_q",
-   "label_rw": "Ibanze rya sisitemu y'imikorere ya mudasobwa",
-   "label_en": "Operating systems basics",
-   "patterns_en": [
-    "What is an operating system?",
-    "What does an operating system do?",
-    "Can a computer work without an operating system?"
-   ],
-   "patterns_rw": [
-    "Sisitemu y'imikorere ni iki?",
-    "Ni iki gikorwa cya sisitemu y'imikorere?",
-    "Mudasobwa yakora nta sisitemu y'imikorere?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Sisitemu y'imikorere ni porogaramu y'ingenzi iyobora mudasobwa. Ifasha porogaramu zindi gukora kandi ikagenzura ibikoresho nka processor na memori.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "An operating system is essential software that manages computer hardware and software resources. It provides common services for computer programs and controls hardware like processors and memory.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_c205b691_q",
-   "label_rw": "Ibice bigize mudasobwa bifatika",
-   "label_en": "Computer hardware components",
-   "patterns_en": [
-    "Which component processes data in a computer?",
-    "What is the function of RAM in a computer?",
-    "What is the purpose of the motherboard?"
-   ],
-   "patterns_rw": [
-    "Ni iki gice gitunganya amakuru muri mudasobwa?",
-    "RAM ikora iki muri mudasobwa?",
-    "Motherboard ifite akahe kamaro?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Mudasobwa igizwe n'ibice bifatika bitandukanye. Harimo processor itunganya amakuru, urwibutso rwa RAM rubika amakuru y'igihe gito, na hard drive ibika amakuru aramba. Hari n'ibindi nka motherboard ihuza byose n'amashanyarazi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "A computer consists of various physical parts. These include the processor that processes data, the RAM memory that temporarily stores data, and the hard drive for long-term storage. There is also the motherboard that connects everything and power supply.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
    "id": "ai16_1f72dc42_q",
    "label_rw": "Ibikoresho bihuza mudasobwa",
    "label_en": "Network routers and switches",
@@ -14369,47 +14321,57 @@
    ],
    "auto": true,
    "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_3e6c508b_q",
+   "label_rw": "Uburyo bwo kubara mu Kinyarwanda",
+   "label_en": "Kinyarwanda counting systems",
+   "patterns_en": [
+    "How does counting work in Kinyarwanda?",
+    "How do numbers agree with noun classes in Kinyarwanda?",
+    "What is the role of the counting system in daily life?"
+   ],
+   "patterns_rw": [
+    "Ni gute babara mu Kinyarwanda?",
+    "Imibare mu Kinyarwanda ihura ite n'amazina?",
+    "Uburyo bwo kubara bukoreshwa iki mu buzima?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kinyarwanda gikoresha uburyo bwo kubara bushingiye ku mitwe y'amazina. Iyo babara ibintu bitandukanye, hakoreshwa imibare ijyanye n'icyo kintu. Imibare ya mbere ivuga umubare w'ibanze. Ubu buryo bufasha mu kugaragaza ubwoko n'ingano y'ibintu mu buzima bwa buri munsi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Kinyarwanda uses a noun class-based counting system. When counting different items, numeral prefixes usually agree with the noun class. Basic numbers form the foundation of counting. This system helps indicate the type and quantity of objects in daily communication.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-30"
+  },
+  {
+   "id": "ai16_f2301ddd_q",
+   "label_rw": "Uko bishinga imigereko mu Kinyarwanda",
+   "label_en": "Kinyarwanda adverbial formations",
+   "patterns_en": [
+    "How are adverbs formed in Kinyarwanda?",
+    "What are some examples of adverbs of time?",
+    "How do adverbs modify the meaning of verbs?"
+   ],
+   "patterns_rw": [
+    "Imigereko mu Kinyarwanda iboneka ite?",
+    "Ni izihe ngero z'imigereko y'igihe?",
+    "Ese imigereko ihindura igisobanuro cy'inshinga gute?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Kinyarwanda, imigereko akenshi iboneka hifashishijwe inyuguti zifatwa ku nshinga cyangwa amazina. Hari n'igihe hakoreshwa utugaruriro tw'inyuguti cyangwa imigereko yihariye igaragaza uburyo, igihe cyangwa aho ibikorwa bibera.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In Kinyarwanda, adverbs are often formed by attaching prefixes or suffixes to verbs or nouns. Sometimes specific particles or distinct adverbial roots are used to indicate manner, time, or location of actions.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-30"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_94530bd4",
-   "category": "technology",
-   "title_rw": "Ibanze rya sisitemu y'imikorere ya mudasobwa",
-   "title_en": "Operating systems basics",
-   "summary_rw": "Sisitemu y'imikorere ni porogaramu y'ingenzi iyobora mudasobwa. Ifasha porogaramu zindi gukora kandi ikagenzura ibikoresho nka processor na memori.",
-   "summary_en": "An operating system is essential software that manages computer hardware and software resources. It provides common services for computer programs and controls hardware like processors and memory.",
-   "keywords": [
-    "sisitemu",
-    "mudasobwa",
-    "porogaramu",
-    "operating",
-    "system",
-    "software",
-    "hardware"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_c205b691",
-   "category": "technology",
-   "title_rw": "Ibice bigize mudasobwa bifatika",
-   "title_en": "Computer hardware components",
-   "summary_rw": "Mudasobwa igizwe n'ibice bifatika bitandukanye. Harimo processor itunganya amakuru, urwibutso rwa RAM rubika amakuru y'igihe gito, na hard drive ibika amakuru aramba. Hari n'ibindi nka motherboard ihuza byose n'amashanyarazi.",
-   "summary_en": "A computer consists of various physical parts. These include the processor that processes data, the RAM memory that temporarily stores data, and the hard drive for long-term storage. There is also the motherboard that connects everything and power supply.",
-   "keywords": [
-    "mudasobwa",
-    "computer",
-    "hardware",
-    "processor",
-    "ram",
-    "motherboard",
-    "ibice"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
   {
    "id": "ai16_1f72dc42",
    "category": "technology",
@@ -26233,6 +26195,44 @@
    ],
    "auto": true,
    "taught": "2026-12-29"
+  },
+  {
+   "id": "ai16_3e6c508b",
+   "category": "language",
+   "title_rw": "Uburyo bwo kubara mu Kinyarwanda",
+   "title_en": "Kinyarwanda counting systems",
+   "summary_rw": "Kinyarwanda gikoresha uburyo bwo kubara bushingiye ku mitwe y'amazina. Iyo babara ibintu bitandukanye, hakoreshwa imibare ijyanye n'icyo kintu. Imibare ya mbere ivuga umubare w'ibanze. Ubu buryo bufasha mu kugaragaza ubwoko n'ingano y'ibintu mu buzima bwa buri munsi.",
+   "summary_en": "Kinyarwanda uses a noun class-based counting system. When counting different items, numeral prefixes usually agree with the noun class. Basic numbers form the foundation of counting. This system helps indicate the type and quantity of objects in daily communication.",
+   "keywords": [
+    "kubara",
+    "imibare",
+    "ururimi",
+    "kinyarwanda",
+    "counting",
+    "numbers",
+    "language"
+   ],
+   "auto": true,
+   "taught": "2026-12-30"
+  },
+  {
+   "id": "ai16_f2301ddd",
+   "category": "language",
+   "title_rw": "Uko bishinga imigereko mu Kinyarwanda",
+   "title_en": "Kinyarwanda adverbial formations",
+   "summary_rw": "Mu Kinyarwanda, imigereko akenshi iboneka hifashishijwe inyuguti zifatwa ku nshinga cyangwa amazina. Hari n'igihe hakoreshwa utugaruriro tw'inyuguti cyangwa imigereko yihariye igaragaza uburyo, igihe cyangwa aho ibikorwa bibera.",
+   "summary_en": "In Kinyarwanda, adverbs are often formed by attaching prefixes or suffixes to verbs or nouns. Sometimes specific particles or distinct adverbial roots are used to indicate manner, time, or location of actions.",
+   "keywords": [
+    "imigereko",
+    "adverbs",
+    "kinyarwanda",
+    "imigaragarire",
+    "grammar",
+    "urupapuro",
+    "ururimi"
+   ],
+   "auto": true,
+   "taught": "2026-12-30"
   }
  ]
 }
