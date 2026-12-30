@@ -891,13 +891,20 @@ async function userRoute(env, body, c) {
 
 /* ===== MIFASA POSTS (D1: binding DB) ===== */
 let postReady = false;
+/* Amagambo atemewe (andi wayongera muri variable BADWORDS, utandukanyije na koma) */
+function isRude(env, text) {
+  const n = String(text).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z]+/g, " ");
+  const re = /\b(wambwa|wa mbwa|mbwawe|ikigoryi|ibigoryi|igicucu|ibicucu|injiji|fuck|shit\b|bitch|asshole|idiot|stupid)/;
+  const extra = String(env.BADWORDS || "").toLowerCase().split(",").map(x => x.trim()).filter(Boolean);
+  return re.test(n) || re.test(n.replace(/(.)\1+/g, "$1")) || extra.some(x => (" " + n + " ").includes(" " + x + " "));
+}
 async function postRoute(env, body, c) {
   const out = (o, s = 200) => json(o, s, { ...c.h, "Cache-Control": "no-store" });
   if (!env.DB || !env.RATE) return out({ error: "no_db" }, 500);
   const db = env.DB, q = (sql, ...a) => db.prepare(sql).bind(...a);
   if (!postReady) {
     await db.batch([
-      q("CREATE TABLE IF NOT EXISTS posts (id INTEGER PRIMARY KEY AUTOINCREMENT, uid TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, at INTEGER NOT NULL)"),
+      q("CREATE TABLE IF NOT EXISTS posts (id INTEGER PRIMARY KEY AUTOINCREMENT, uid TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, at INTEGER NOT NULL, target TEXT NOT NULL DEFAULT '')"),
       q("CREATE TABLE IF NOT EXISTS post_marks (post INTEGER NOT NULL, uid TEXT NOT NULL, kind TEXT NOT NULL, PRIMARY KEY (post, uid, kind))")
     ]);
     postReady = true;
@@ -909,20 +916,23 @@ async function postRoute(env, body, c) {
     if (x && (x.sv || 0) === s.sv) u = x;
   }
   const admin = !!u && String(env.POST_ADMINS || "").split(",").map(x => x.trim()).includes(u.id);
+  if (!u) return out({ error: "session" }, 401);       // nta konti, nta Post
   if (body.action === "post_list") {
-    const r = await q("SELECT p.id, p.uid, p.name, p.body, p.at, (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'like') AS likes, EXISTS(SELECT 1 FROM post_marks m WHERE m.post = p.id AND m.kind = 'like' AND m.uid = ?1) AS liked FROM posts p WHERE (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'report') < 3 AND p.id < ?2 ORDER BY p.id DESC LIMIT 20", u ? u.id : "", +body.before || 1e15).all();
-    return out({ posts: r.results.map(({ uid, ...p }) => ({ ...p, mine: admin || (!!u && uid === u.id) })) });
+    const r = await q("SELECT p.id, p.uid, p.target, p.name, p.body, p.at, (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'like') AS likes, EXISTS(SELECT 1 FROM post_marks m WHERE m.post = p.id AND m.kind = 'like' AND m.uid = ?1) AS liked FROM posts p WHERE (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'report') < 3 AND (p.target = '' OR p.uid = ?1 OR p.target = ?1) AND p.id < ?2 ORDER BY p.id DESC LIMIT 20", u.id, +body.before || 1e15).all();
+    return out({ posts: r.results.map(({ uid, target, ...p }) => ({ ...p, private: !!target, mine: admin || uid === u.id })) });
   }
-  if (!u) return out({ error: "session" }, 401);
   if (body.action === "post_add") {
     const text = String(body.text || "").trim();
     if (!text || text.length > 500) return out({ error: "bad_input" }, 400);
+    if (isRude(env, text)) return out({ error: "rude" }, 400);
+    const target = String(body.to || "").trim().toUpperCase();
+    if (target && !(await env.RATE.get("user:" + target))) return out({ error: "no_user" }, 404);
     const n = await q("SELECT COUNT(*) AS n FROM posts WHERE uid = ? AND at > ?", u.id, Date.now() - 864e5).first();
     if (n.n >= 10) return out({ error: "limit" }, 429);
-    await q("INSERT INTO posts (uid, name, body, at) VALUES (?, ?, ?, ?)", u.id, String(u.name || "?").split(" ")[0].slice(0, 30), text, Date.now()).run();
+    await q("INSERT INTO posts (uid, name, body, at, target) VALUES (?, ?, ?, ?, ?)", u.id, String(u.name || "?").split(" ")[0].slice(0, 30), text, Date.now(), target).run();
     return out({ ok: true });
   }
-  const id = +body.id || 0, p = await q("SELECT uid FROM posts WHERE id = ?", id).first();
+  const id = +body.id || 0, p = await q("SELECT uid FROM posts WHERE id = ?1 AND (target = '' OR uid = ?2 OR target = ?2)", id, u.id).first();
   if (!p) return out({ error: "gone" }, 404);
   if (body.action === "post_like") {
     const d = await q("DELETE FROM post_marks WHERE post = ? AND uid = ? AND kind = 'like'", id, u.id).run();
