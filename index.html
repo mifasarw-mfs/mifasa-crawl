@@ -270,13 +270,13 @@ body.dark-mode .card-ai{border-color:#353947;background:#20232d;color:#eceef4}
   <a href="igaibyubwengenubushakashatsibwamifasa.html">📚 Iga</a>
   <a href="abo-turi-bo.html">👤 Abo turi bo</a>
 </nav>
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:600px;margin:10px auto;padding:0 10px">
-  <a href="#latestNews" style="background:#e63946;color:#fff;border-radius:12px;padding:12px 4px;text-align:center;font-weight:700;text-decoration:none">📰<br>Amakuru</a>
-  <a href="/mifasa-ai.html" style="background:#e63946;color:#fff;border-radius:12px;padding:12px 4px;text-align:center;font-weight:700;text-decoration:none">🤖<br>MIFASA AI</a>
-  <a href="/post.html" style="background:#e63946;color:#fff;border-radius:12px;padding:12px 4px;text-align:center;font-weight:700;text-decoration:none">💬<br>Post</a>
-  <a href="/igaibyubwengenubushakashatsibwamifasa.html" style="background:#e63946;color:#fff;border-radius:12px;padding:12px 4px;text-align:center;font-weight:700;text-decoration:none">📚<br>Iga</a>
-  <a href="/app" style="background:#e63946;color:#fff;border-radius:12px;padding:12px 4px;text-align:center;font-weight:700;text-decoration:none">📲<br>Manura app</a>
-  <a href="/abo-turi-bo.html" style="background:#e63946;color:#fff;border-radius:12px;padding:12px 4px;text-align:center;font-weight:700;text-decoration:none">👤<br>Abo turi bo</a>
+<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:4px;max-width:600px;margin:6px auto;padding:0 6px;font-size:11px">
+  <a href="#latestNews" style="background:#e63946;color:#fff;border-radius:12px;padding:6px 0;text-align:center;font-weight:700;text-decoration:none">📰<br>Amakuru</a>
+  <a href="/mifasa-ai.html" style="background:#e63946;color:#fff;border-radius:12px;padding:6px 0;text-align:center;font-weight:700;text-decoration:none">🤖<br>MIFASA AI</a>
+  <a href="/post.html" style="background:#e63946;color:#fff;border-radius:12px;padding:6px 0;text-align:center;font-weight:700;text-decoration:none">💬<br>Post</a>
+  <a href="/igaibyubwengenubushakashatsibwamifasa.html" style="background:#e63946;color:#fff;border-radius:12px;padding:6px 0;text-align:center;font-weight:700;text-decoration:none">📚<br>Iga</a>
+  <a href="/app" style="background:#e63946;color:#fff;border-radius:12px;padding:6px 0;text-align:center;font-weight:700;text-decoration:none">📲<br>App</a>
+  <a href="/abo-turi-bo.html" style="background:#e63946;color:#fff;border-radius:12px;padding:6px 0;text-align:center;font-weight:700;text-decoration:none">👥<br>Abo turi bo</a>
 </div>
 <script>
 (function(){
@@ -590,6 +590,17 @@ if (new Date() >= new Date(2027, 0, 6)) { var nh = document.getElementById("nohe
 <script>
 /* Uri muri app: nta mpamvu yo kwerekana "Manura app" */
 if (/; wv\)/.test(navigator.userAgent) || matchMedia("(display-mode: standalone)").matches) { var na = document.getElementById("navApp"); if (na) na.style.display = "none"; }
+</script>
+<style>
+/* Header imeze nka app: izina ribanza ibumoso, ibindi byegeranye */
+header{padding-top:10px!important;padding-bottom:6px!important;margin:0!important}
+body>nav{position:sticky;top:0;z-index:100;justify-content:flex-start!important;gap:8px;align-items:center}
+.hot{margin:8px auto!important;border-radius:16px;box-shadow:0 8px 24px -10px #0008}
+.search-box{margin:10px auto!important;padding-left:10px;padding-right:10px;box-sizing:border-box}
+</style>
+<script>
+/* Ishakisha hejuru y'inkuru ikomeye */
+(function(){var s=document.querySelector(".search-box"),h=document.querySelector(".hot");if(s&&h)h.parentNode.insertBefore(s,h)})();
 </script>
 </body>
 </html>
