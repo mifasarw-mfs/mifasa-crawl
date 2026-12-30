@@ -602,5 +602,24 @@ body>nav{position:sticky;top:0;z-index:100;justify-content:flex-start!important;
 /* Ishakisha hejuru y'inkuru ikomeye */
 (function(){var s=document.querySelector(".search-box"),h=document.querySelector(".hot");if(s&&h)h.parentNode.insertBefore(s,h)})();
 </script>
+<style>
+/* Header na ticker ntibigaragara, ariko header iguma muri HTML (Google/SEO) */
+body>header{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap;padding:0!important}
+body>header .hdr-social,#ticker{display:none!important}
+.hdr-opt{text-align:right;margin:4px 10px}
+</style>
+<script>
+/* Amahitamo (ururimi, ibara, ubugari) ajya munsi ya nav */
+(function(){var o=document.querySelector("header .hdr-opt"),n=document.querySelector("body>nav");if(o&&n)n.insertAdjacentElement("afterend",o)})();
+</script>
+<style>
+/* Hot news ntoya */
+.hot .hot-media{height:165px!important;min-height:0!important;aspect-ratio:auto!important;padding:0!important}
+.hot #hotImage{width:100%!important;height:100%!important;object-fit:cover}
+.hot #hotTitle{font-size:15px!important;line-height:1.3!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hot .hot-body{display:flex!important;flex-wrap:nowrap!important;align-items:center;justify-content:center;gap:6px;padding:6px!important;margin:0!important}
+.hot .hot-body>*{margin:0!important;padding:6px 10px!important;font-size:12px!important;min-height:0!important;width:auto!important;white-space:nowrap}
+.hot .hot-dots{display:none!important}
+</style>
 </body>
 </html>
