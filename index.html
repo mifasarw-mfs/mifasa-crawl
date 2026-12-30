@@ -270,7 +270,7 @@ body.dark-mode .card-ai{border-color:#353947;background:#20232d;color:#eceef4}
   <a href="igaibyubwengenubushakashatsibwamifasa.html">📚 Iga</a>
   <a href="abo-turi-bo.html">👤 Abo turi bo</a>
 </nav>
-<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:4px;max-width:600px;margin:6px auto;padding:0 6px;font-size:11px">
+<div id="tiles" style="display:grid;grid-template-columns:repeat(6,1fr);gap:4px;max-width:600px;margin:6px auto;padding:0 6px;font-size:11px">
   <a href="#latestNews" style="background:#e63946;color:#fff;border-radius:12px;padding:6px 0;text-align:center;font-weight:700;text-decoration:none">📰<br>Amakuru</a>
   <a href="/mifasa-ai.html" style="background:#e63946;color:#fff;border-radius:12px;padding:6px 0;text-align:center;font-weight:700;text-decoration:none">🤖<br>MIFASA AI</a>
   <a href="/post.html" style="background:#e63946;color:#fff;border-radius:12px;padding:6px 0;text-align:center;font-weight:700;text-decoration:none">💬<br>Post</a>
@@ -629,6 +629,23 @@ body>header .hdr-social,#ticker{display:none!important}
 (function(){try{var u=JSON.parse(localStorage.getItem("mifasaUser")),a=JSON.parse(localStorage.getItem("mifasa_avatar")),n=document.querySelector("body>nav");
 if(!u||!a||a.id!==u.id||!n)return;var i=new Image();i.src=a.img;i.alt="";i.style.cssText="width:36px;height:36px;border-radius:50%;flex:none";n.prepend(i);
 window.addEventListener("mifasa-user",function(e){if(!e.detail||e.detail.id!==a.id)i.remove()})}catch(e){}})();
+</script>
+<style>
+/* Ahabanza hasukuye: hejuru ni izina na konti; ibindi muri ☰ */
+body>nav{overflow:visible!important;flex-wrap:wrap;padding:8px 12px!important}
+body>nav .brand{font-weight:800;font-size:19px;color:#fff;margin-right:auto;order:-1}
+body>nav>a,body>nav>#darkModeToggle{display:none!important}
+body>nav.open>a,body>nav.open>#darkModeToggle{display:block!important;width:100%;box-sizing:border-box;text-align:left;margin:0!important}
+#more3{order:9;background:none;border:0;color:#fff;font-size:24px;padding:0 4px}
+#tiles{grid-template-columns:repeat(3,1fr)!important;gap:8px!important;font-size:13px!important;padding:0 10px!important}
+#tiles a{background:#8881!important;color:inherit!important;border:1px solid #8883;line-height:1.5;padding:10px 0!important;font-size:13px}
+.hdr-opt{margin:0 10px!important}
+</style>
+<script>
+(function(){var n=document.querySelector("body>nav");if(!n)return;
+var s=document.createElement("span");s.className="brand";s.textContent="MIFASARW";n.prepend(s);
+var b=document.createElement("button");b.type="button";b.id="more3";b.textContent="☰";b.setAttribute("aria-label","Menu");b.setAttribute("aria-expanded","false");
+b.onclick=function(){b.setAttribute("aria-expanded",n.classList.toggle("open"))};n.appendChild(b)})();
 </script>
 </body>
 </html>
