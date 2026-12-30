@@ -11,11 +11,14 @@ article,textarea{display:block;width:100%;box-sizing:border-box;background:var(-
 article p{white-space:pre-wrap;overflow-wrap:anywhere}
 button{border:1px solid #8886;border-radius:10px;background:var(--card);color:var(--ink);padding:8px 12px;margin-right:6px;font:inherit}
 #send,#more{background:#e63946;color:#fff;border:0}
+.av{width:36px;height:36px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px;background:#8884}label.pick{display:inline-block;cursor:pointer;text-decoration:underline}
+.rep{border-left:3px solid #8886;padding-left:10px;margin-top:10px}.rep input{margin:8px 0}.rep button{padding:4px 10px;font-size:14px}.rep .av{width:26px;height:26px}
 </style></head><body>
 <nav><a href="/">← MIFASARW</a></nav>
 <main><h1>💬 Post</h1>
 <p id="wall">🔒 Post ni iz’abafite konti ya MIFASARW. Kanda buto 👤 <b>Injira</b> hejuru winjire cyangwa ufungure konti.</p>
-<div id="app" hidden><p>ID yawe: <b id="me"></b></p>
+<div id="app" hidden><p><img id="myav" class="av" alt="Ifoto yawe" hidden>ID yawe: <b id="me"></b></p>
+<p><label class="pick">📷 Hindura ifoto<input id="file" type="file" accept="image/*" hidden></label> <button id="noav" type="button" hidden>Kuraho ifoto</button></p>
 <p>Wandike kuri bose, cyangwa ku muntu umwe. Wubahe abandi, kandi ntushyiremo nimero, aderesi cyangwa ibanga ryawe.</p>
 <textarea id="t" rows="3" maxlength="500" placeholder="Urimo gutekereza iki?" aria-label="Inyandiko yawe"></textarea>
 <input id="to" maxlength="9" placeholder="Ku muntu umwe: ID ye MF-…… (siga ubusa = bose)" aria-label="ID y’uwo woherereza">
@@ -23,33 +26,62 @@ button{border:1px solid #8886;border-radius:10px;background:var(--card);color:va
 <div id="list"></div><button id="more" type="button" hidden>Izindi</button></div></main>
 <script>
 (function(){
-var API="https://mifasa-llm.mifasarw.workers.dev",$=function(i){return document.getElementById(i)},last=0;
+var isAdmin=false,API="https://mifasa-llm.mifasarw.workers.dev",$=function(i){return document.getElementById(i)},last=0;
 function token(){try{return JSON.parse(localStorage.getItem("mifasaUser")).token}catch(e){return ""}}
 function say(t){$("msg").textContent=t}
 async function call(d){
   d.token=token();
   try{var r=await fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)}),j=await r.json();
-    if(j.error)say({session:"Banza winjire (buto 👤 Injira).",rude:"Harimo amagambo atemewe. Hindura, wubahe abandi.",no_user:"Nta konti ifite iyo ID.",limit:"Post 10 gusa ku munsi.",no_db:"Database ntirahuzwa."}[j.error]||"Ntibikunze, ongera ugerageze.");
+    if(j.error)say({gone:"Iyi Post yasibwe.",session:"Banza winjire (buto 👤 Injira).",rude:"Harimo amagambo atemewe. Hindura, wubahe abandi.",no_user:"Nta konti ifite iyo ID.",limit:"Wagejeje ku mubare w’uyu munsi.",no_db:"Database ntirahuzwa."}[j.error]||"Ntibikunze, ongera ugerageze.");
     return j}catch(e){say("Nta internet cyangwa server ntisubiza.");return {error:1}}}
 function el(n,t){var e=document.createElement(n);if(t)e.textContent=t;return e}
 function card(p){
-  var a=el("article"),h=el("b",(p.private?"🔒 ":"")+p.name),d=el("small"," · "+new Date(p.at).toLocaleString());a.append(h,d,el("p",p.body));
+  var a=el("article");if(p.avatar){var i=el("img");i.className="av";i.alt="";i.src=p.avatar;a.appendChild(i)}var h=el("b",(p.private?"🔒 ":"")+p.name),d=el("small"," · "+new Date(p.at).toLocaleString());a.append(h,d,el("p",p.body));
   function btn(t,f){var b=el("button",t);b.type="button";b.onclick=f;a.appendChild(b)}
   btn((p.liked?"❤️ ":"🤍 ")+p.likes,async function(){if(!(await call({action:"post_like",id:p.id})).error)load()});
   btn("🚩 Rega",async function(){if(!(await call({action:"post_report",id:p.id})).error)say("Murakoze, twakiriye ikirego.")});
+  if(isAdmin&&p.avatar)btn("🚫 Ifoto",async function(){if(!(await call({action:"post_unavatar",id:p.id})).error)load()});
   if(p.mine){var sure=false;btn("🗑️",async function(){if(!sure){sure=true;say("Ongera ukande 🗑️ kugira ngo usibe.");return}if(!(await call({action:"post_delete",id:p.id})).error)load()})}
+  var box=el("div");box.className="rep";box.hidden=true;
+  btn("💬 Subiza"+(p.replies?" ("+p.replies+")":""),function(){box.hidden=!box.hidden;if(!box.hidden)thread(p,box)});
+  a.appendChild(box);
   return a}
+function button(box,t,f){var b=el("button",t);b.type="button";b.onclick=f;box.appendChild(b);return b}
+async function thread(p,box){
+  var j=await call({action:"post_replies",id:p.id});if(!j.replies)return;
+  box.textContent="";
+  j.replies.forEach(function(r){
+    var d=el("div");if(r.avatar){var i=el("img");i.className="av";i.alt="";i.src=r.avatar;d.appendChild(i)}
+    d.append(el("b",r.name),el("p",r.body));
+    button(d,"🚩",async function(){if(!(await call({action:"post_rreport",id:p.id,rid:r.id})).error)say("Murakoze, twakiriye ikirego.")}).title="Rega";
+    if(r.mine){var sure=false;button(d,"🗑️",async function(){if(!sure){sure=true;this.textContent="Siba koko?";return}if(!(await call({action:"post_rdelete",id:p.id,rid:r.id})).error)thread(p,box)})}
+    box.appendChild(d)});
+  var inp=el("input");inp.maxLength=300;inp.placeholder="Andika igisubizo…";inp.setAttribute("aria-label","Igisubizo");box.appendChild(inp);
+  var send=button(box,"Subiza",async function(){
+    var t=inp.value.trim();if(!t)return;send.disabled=true;
+    if(!(await call({action:"post_reply",id:p.id,text:t})).error){say("");thread(p,box)}else send.disabled=false});
+}
 async function load(older){
   var t=token();$("wall").hidden=!!t;$("app").hidden=!t;if(!t){$("list").textContent="";return}
   $("me").textContent=JSON.parse(localStorage.getItem("mifasaUser")).id;
   var j=await call({action:"post_list",before:older?last:0});if(!j.posts)return;
   if(!older)$("list").textContent="";
+  isAdmin=j.admin;$("myav").hidden=$("noav").hidden=!j.me;if(j.me)$("myav").src=j.me;
+  try{j.me?localStorage.setItem("mifasa_avatar",JSON.stringify({id:JSON.parse(localStorage.getItem("mifasaUser")).id,img:j.me})):localStorage.removeItem("mifasa_avatar")}catch(e){}
   j.posts.forEach(function(p){$("list").appendChild(card(p));last=p.id});
   $("more").hidden=j.posts.length<20;}
 $("send").onclick=async function(){
   var t=$("t").value.trim();if(!t)return;$("send").disabled=true;
   if(!(await call({action:"post_add",text:t,to:$("to").value})).error){$("t").value="";say("");load()}
   $("send").disabled=false};
+async function setPhoto(img){if(!(await call({action:"post_avatar",img:img})).error){say("");load()}}
+$("noav").onclick=function(){setPhoto("")};
+$("file").onchange=function(){
+  var f=this.files[0];this.value="";if(!f)return;
+  var u=URL.createObjectURL(f),im=new Image();
+  im.onload=function(){var c=document.createElement("canvas");c.width=c.height=96;var s=Math.min(im.width,im.height);
+    c.getContext("2d").drawImage(im,(im.width-s)/2,(im.height-s)/2,s,s,0,0,96,96);URL.revokeObjectURL(u);setPhoto(c.toDataURL("image/jpeg",.8))};
+  im.onerror=function(){say("Iyo dosiye si ifoto ishobora gusomwa.")};im.src=u};
 $("more").onclick=function(){load(true)};
 window.addEventListener("mifasa-user",function(){load()});
 load();

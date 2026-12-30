@@ -905,7 +905,9 @@ async function postRoute(env, body, c) {
   if (!postReady) {
     await db.batch([
       q("CREATE TABLE IF NOT EXISTS posts (id INTEGER PRIMARY KEY AUTOINCREMENT, uid TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, at INTEGER NOT NULL, target TEXT NOT NULL DEFAULT '')"),
-      q("CREATE TABLE IF NOT EXISTS post_marks (post INTEGER NOT NULL, uid TEXT NOT NULL, kind TEXT NOT NULL, PRIMARY KEY (post, uid, kind))")
+      q("CREATE TABLE IF NOT EXISTS post_marks (post INTEGER NOT NULL, uid TEXT NOT NULL, kind TEXT NOT NULL, PRIMARY KEY (post, uid, kind))"),
+      q("CREATE TABLE IF NOT EXISTS avatars (uid TEXT PRIMARY KEY, img TEXT NOT NULL)"),
+      q("CREATE TABLE IF NOT EXISTS replies (id INTEGER PRIMARY KEY AUTOINCREMENT, post INTEGER NOT NULL, uid TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, at INTEGER NOT NULL)")
     ]);
     postReady = true;
   }
@@ -918,8 +920,16 @@ async function postRoute(env, body, c) {
   const admin = !!u && String(env.POST_ADMINS || "").split(",").map(x => x.trim()).includes(u.id);
   if (!u) return out({ error: "session" }, 401);       // nta konti, nta Post
   if (body.action === "post_list") {
-    const r = await q("SELECT p.id, p.uid, p.target, p.name, p.body, p.at, (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'like') AS likes, EXISTS(SELECT 1 FROM post_marks m WHERE m.post = p.id AND m.kind = 'like' AND m.uid = ?1) AS liked FROM posts p WHERE (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'report') < 3 AND (p.target = '' OR p.uid = ?1 OR p.target = ?1) AND p.id < ?2 ORDER BY p.id DESC LIMIT 20", u.id, +body.before || 1e15).all();
-    return out({ posts: r.results.map(({ uid, target, ...p }) => ({ ...p, private: !!target, mine: admin || uid === u.id })) });
+    const r = await q("SELECT p.id, p.uid, p.target, p.name, (SELECT img FROM avatars a WHERE a.uid = p.uid) AS avatar, (SELECT COUNT(*) FROM replies c WHERE c.post = p.id) AS replies, p.body, p.at, (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'like') AS likes, EXISTS(SELECT 1 FROM post_marks m WHERE m.post = p.id AND m.kind = 'like' AND m.uid = ?1) AS liked FROM posts p WHERE (SELECT COUNT(*) FROM post_marks m WHERE m.post = p.id AND m.kind = 'report') < 3 AND (p.target = '' OR p.uid = ?1 OR p.target = ?1) AND p.id < ?2 ORDER BY p.id DESC LIMIT 20", u.id, +body.before || 1e15).all();
+    const me = await q("SELECT img FROM avatars WHERE uid = ?", u.id).first();
+    return out({ admin, me: me ? me.img : "", posts: r.results.map(({ uid, target, ...p }) => ({ ...p, private: !!target, mine: admin || uid === u.id })) });
+  }
+  if (body.action === "post_avatar") {                 // ifoto nto (JPEG) gusa; "" = kuyikuraho
+    const img = String(body.img || "");
+    if (!img) await q("DELETE FROM avatars WHERE uid = ?", u.id).run();
+    else if (img.length <= 20000 && /^data:image\/jpeg;base64,[A-Za-z0-9+\/]+=*$/.test(img)) await q("INSERT OR REPLACE INTO avatars VALUES (?, ?)", u.id, img).run();
+    else return out({ error: "bad_input" }, 400);
+    return out({ ok: true });
   }
   if (body.action === "post_add") {
     const text = String(body.text || "").trim();
@@ -934,14 +944,32 @@ async function postRoute(env, body, c) {
   }
   const id = +body.id || 0, p = await q("SELECT uid FROM posts WHERE id = ?1 AND (target = '' OR uid = ?2 OR target = ?2)", id, u.id).first();
   if (!p) return out({ error: "gone" }, 404);
-  if (body.action === "post_like") {
+  if (body.action === "post_replies") {
+    const r = await q("SELECT c.id, c.uid, c.name, c.body, (SELECT img FROM avatars a WHERE a.uid = c.uid) AS avatar FROM replies c WHERE c.post = ?1 AND (SELECT COUNT(*) FROM post_marks m WHERE m.post = ?1 AND m.kind = 'r:' || c.id) < 3 ORDER BY c.id DESC LIMIT 50", id).all();
+    return out({ replies: r.results.reverse().map(({ uid, ...x }) => ({ ...x, mine: admin || uid === u.id })) });
+  }
+  if (body.action === "post_reply") {
+    const text = String(body.text || "").trim();
+    if (!text || text.length > 300) return out({ error: "bad_input" }, 400);
+    if (isRude(env, text)) return out({ error: "rude" }, 400);
+    const n = await q("SELECT COUNT(*) AS n FROM replies WHERE uid = ? AND at > ?", u.id, Date.now() - 864e5).first();
+    if (n.n >= 50) return out({ error: "limit" }, 429);
+    await q("INSERT INTO replies (post, uid, name, body, at) VALUES (?, ?, ?, ?, ?)", id, u.id, String(u.name || "?").split(" ")[0].slice(0, 30), text, Date.now()).run();
+  } else if (body.action === "post_rreport") {
+    await q("INSERT OR IGNORE INTO post_marks VALUES (?, ?, ?)", id, u.id, "r:" + (+body.rid || 0)).run();
+  } else if (body.action === "post_rdelete") {
+    await q("DELETE FROM replies WHERE id = ?1 AND post = ?2 AND (uid = ?3 OR ?4 = 1)", +body.rid || 0, id, u.id, admin ? 1 : 0).run();
+  } else if (body.action === "post_like") {
     const d = await q("DELETE FROM post_marks WHERE post = ? AND uid = ? AND kind = 'like'", id, u.id).run();
     if (!d.meta.changes) await q("INSERT OR IGNORE INTO post_marks VALUES (?, ?, 'like')", id, u.id).run();
   } else if (body.action === "post_report") {
     await q("INSERT OR IGNORE INTO post_marks VALUES (?, ?, 'report')", id, u.id).run();
+  } else if (body.action === "post_unavatar") {        // admin akuraho ifoto idakwiye
+    if (!admin) return out({ error: "forbidden" }, 403);
+    await q("DELETE FROM avatars WHERE uid = ?", p.uid).run();
   } else if (body.action === "post_delete") {
     if (!admin && p.uid !== u.id) return out({ error: "forbidden" }, 403);
-    await db.batch([q("DELETE FROM posts WHERE id = ?", id), q("DELETE FROM post_marks WHERE post = ?", id)]);
+    await db.batch([q("DELETE FROM posts WHERE id = ?", id), q("DELETE FROM post_marks WHERE post = ?", id), q("DELETE FROM replies WHERE post = ?", id)]);
   } else return out({ error: "bad_input" }, 400);
   return out({ ok: true });
 }
