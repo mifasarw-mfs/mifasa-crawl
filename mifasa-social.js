@@ -49,7 +49,7 @@
     var want = [];
     document.querySelectorAll(".card").forEach(function (c) {
       var id = idOf(c); if (!id || c.querySelector(".mf-like")) return;
-      var row = c.querySelector("[data-audio-id],[data-share-id]").parentNode; row.appendChild(likeButton(id));
+      var row = c.querySelector("[data-audio-id],[data-share-id]").parentNode; row.appendChild(likeButton(id)); if (eye) eye.observe(c);
       if (!asked[id]) { asked[id] = 1; want.push(id); }
     });
     for (var i = 0; i < want.length; i += 25) call({ action: "post_news_stats", ids: want.slice(i, i + 25) }).then(function (j) {
@@ -57,11 +57,23 @@
     });
   }
   /* Paji y'inkuru imwe: barura view, ushyireho like */
-  var q = new URLSearchParams(location.search), sid = /story\.html/.test(location.pathname) ? q.get("news") || q.get("id") : "";
+  function view(id) { return call({ action: "post_news_view", nid: id }).then(function (j) { if (j.stats) { stats[id] = j.stats; document.querySelectorAll(".mf-like").forEach(paint); } }); }
+  /* Ahandi: view ibarwa inkuru imaze isegonda igaragara kuri ecran (kimwe cya kabiri) */
+  var seen = {}, timers = new WeakMap();
+  var eye = window.IntersectionObserver && new IntersectionObserver(function (list) {
+    list.forEach(function (e) {
+      clearTimeout(timers.get(e.target));
+      if (e.isIntersecting) timers.set(e.target, setTimeout(function () {
+        var id = idOf(e.target); eye.unobserve(e.target); if (id && !seen[id]) { seen[id] = 1; view(id); }
+      }, 1000));
+    });
+  }, { threshold: 0.5 });
+  /* Paji y'inkuru imwe (Neocities iyita /story, nta .html) */
+  var q = new URLSearchParams(location.search), sid = document.querySelector(".story-actions") ? q.get("news") || q.get("id") : "";
   if (sid) {
-    var holder = document.querySelector(".story-actions");
-    if (holder) holder.appendChild(likeButton(sid));
-    call({ action: "post_news_view", nid: sid }).then(function (j) { if (j.stats) { stats[sid] = j.stats; document.querySelectorAll(".mf-like").forEach(paint); } });
+    seen[sid] = 1;
+    document.querySelector(".story-actions").appendChild(likeButton(sid));
+    view(sid);
   }
   /* Share mu rurimi rwahiswemo */
   function shareLang() {
