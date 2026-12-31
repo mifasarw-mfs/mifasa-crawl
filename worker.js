@@ -643,7 +643,7 @@ async function ytSearch(env, body, c) {
 /* ---------- /v1  (MIFASA AI API) ---------- */
 async function apiRoute(req, env, url, path) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: apiCors });
-  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "10.7", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
+  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "10.8", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
   const key = await apiAuth(env, req);
   if (!key) return apiErr("Invalid or missing MIFASA AI API key. Send it as 'Authorization: Bearer mfs_...'.", 401, "invalid_api_key", "authentication_error");
   if (path === "/v1/models" && req.method === "GET") return json({ object: "list", data: ["mifasa-ai", "mifasa-ai-pro"].map(id => ({ id, object: "model", created: 1767225600, owned_by: "mifasa" })) }, 200, apiCors);
@@ -908,6 +908,8 @@ async function postRoute(env, body, c) {
       q("CREATE TABLE IF NOT EXISTS post_marks (post INTEGER NOT NULL, uid TEXT NOT NULL, kind TEXT NOT NULL, PRIMARY KEY (post, uid, kind))"),
       q("CREATE TABLE IF NOT EXISTS avatars (uid TEXT PRIMARY KEY, img TEXT NOT NULL)"),
       q("CREATE TABLE IF NOT EXISTS replies (id INTEGER PRIMARY KEY AUTOINCREMENT, post INTEGER NOT NULL, uid TEXT NOT NULL, name TEXT NOT NULL, body TEXT NOT NULL, at INTEGER NOT NULL)"),
+      q("CREATE TABLE IF NOT EXISTS news_likes (nid TEXT NOT NULL, uid TEXT NOT NULL, PRIMARY KEY (nid, uid))"),
+      q("CREATE TABLE IF NOT EXISTS news_views (nid TEXT NOT NULL, who TEXT NOT NULL, day INTEGER NOT NULL, PRIMARY KEY (nid, who, day))"),
       q("CREATE TABLE IF NOT EXISTS members (uid TEXT PRIMARY KEY, name TEXT NOT NULL)"),
       q("CREATE TABLE IF NOT EXISTS blocks (uid TEXT NOT NULL, other TEXT NOT NULL, name TEXT NOT NULL, PRIMARY KEY (uid, other))"),
       q("CREATE TABLE IF NOT EXISTS user_reports (uid TEXT NOT NULL, by_uid TEXT NOT NULL, PRIMARY KEY (uid, by_uid))")
@@ -921,6 +923,30 @@ async function postRoute(env, body, c) {
     if (x && (x.sv || 0) === s.sv) u = x;
   }
   const admin = !!u && String(env.POST_ADMINS || "").split(",").map(x => x.trim()).includes(u.id);
+  if (String(body.action).startsWith("post_news_")) {  // ❤️ na 👁 ku nkuru: kubireba ntibisaba konti
+    const ok = x => typeof x === "string" && /^[A-Za-z0-9_.-]{3,120}$/.test(x);
+    const read = async nid => {
+      const r = await q("SELECT (SELECT COUNT(*) FROM news_likes WHERE nid = ?1) AS likes, (SELECT COUNT(*) FROM news_views WHERE nid = ?1) AS views, EXISTS(SELECT 1 FROM news_likes WHERE nid = ?1 AND uid = ?2) AS liked", nid, u ? u.id : "").first();
+      return { likes: r.likes, views: r.views, liked: r.liked };
+    };
+    if (body.action === "post_news_stats") {
+      const all = {};
+      for (const nid of (Array.isArray(body.ids) ? body.ids : []).filter(ok).slice(0, 25)) all[nid] = await read(nid);
+      return out({ all });
+    }
+    const nid = body.nid;
+    if (!ok(nid)) return out({ error: "bad_input" }, 400);
+    if (body.action === "post_news_view") {             // view imwe ku muntu ku munsi
+      const day = Math.floor(Date.now() / 864e5);
+      const who = u ? u.id : (await sha256(day + "|" + (c.ip || ""))).slice(0, 24);
+      await q("INSERT OR IGNORE INTO news_views VALUES (?, ?, ?)", nid, who, day).run();
+    } else if (body.action === "post_news_like") {
+      if (!u) return out({ error: "session" }, 401);
+      const d = await q("DELETE FROM news_likes WHERE nid = ? AND uid = ?", nid, u.id).run();
+      if (!d.meta.changes) await q("INSERT OR IGNORE INTO news_likes VALUES (?, ?)", nid, u.id).run();
+    } else return out({ error: "bad_input" }, 400);
+    return out({ stats: await read(nid) });
+  }
   if (!u) return out({ error: "session" }, 401);       // nta konti, nta Post
   if (body.action === "post_list") {
     const mode = ["top", "mine", "private"].includes(body.mode) ? body.mode : "new";
@@ -1034,7 +1060,7 @@ export default {
     if (path === "/video") body.mode = "video";
 
     if (body.action === "owner_login") return ownerLogin(env, body.secret, ip, h);
-    if (String(body.action || "").startsWith("post_")) return postRoute(env, body, { h });
+    if (String(body.action || "").startsWith("post_")) return postRoute(env, body, { h, ip: req.headers.get("CF-Connecting-IP") || "x" });
     if (String(body.action || "").startsWith("user_")) return userRoute(env, body, { ip, h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "vault_save" || body.action === "vault_load") return vaultRoute(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
     if (body.action === "lyrics") return lyricsTask(env, body, { h, owner: body.owner ? await checkOwner(env, body.owner) : false });
