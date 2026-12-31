@@ -643,7 +643,7 @@ async function ytSearch(env, body, c) {
 /* ---------- /v1  (MIFASA AI API) ---------- */
 async function apiRoute(req, env, url, path) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: apiCors });
-  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "10.8", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
+  if (path === "/v1/health" || path === "/v1") return json({ ok: true, service: "MIFASA AI API", version: "10.9", models: ["mifasa-ai", "mifasa-ai-pro"], docs: "POST /v1/chat/completions with Authorization: Bearer <MIFASA AI API key>" }, 200, apiCors);
   const key = await apiAuth(env, req);
   if (!key) return apiErr("Invalid or missing MIFASA AI API key. Send it as 'Authorization: Bearer mfs_...'.", 401, "invalid_api_key", "authentication_error");
   if (path === "/v1/models" && req.method === "GET") return json({ object: "list", data: ["mifasa-ai", "mifasa-ai-pro"].map(id => ({ id, object: "model", created: 1767225600, owned_by: "mifasa" })) }, 200, apiCors);
@@ -923,6 +923,16 @@ async function postRoute(env, body, c) {
     if (x && (x.sv || 0) === s.sv) u = x;
   }
   const admin = !!u && String(env.POST_ADMINS || "").split(",").map(x => x.trim()).includes(u.id);
+  if (body.action === "post_admin") {                  // imibare, ba admin gusa
+    if (!admin) return out({ error: "forbidden" }, 403);
+    const week = Math.floor(Date.now() / 864e5) - 6, since = Date.now() - 6048e5;
+    let accounts = 0, cursor;
+    do { const l = await env.RATE.list({ prefix: "user:", cursor }); accounts += l.keys.length; cursor = l.list_complete ? null : l.cursor; } while (cursor);
+    const t = await q("SELECT (SELECT COUNT(*) FROM posts) AS posts, (SELECT COUNT(*) FROM posts WHERE at > ?1) AS posts7, (SELECT COUNT(*) FROM replies) AS replies, (SELECT COUNT(*) FROM news_likes) AS likes, (SELECT COUNT(*) FROM news_views) AS views, (SELECT COUNT(DISTINCT who) FROM news_views WHERE day >= ?2) AS readers, (SELECT COUNT(*) FROM (SELECT who FROM news_views WHERE day >= ?2 GROUP BY who HAVING COUNT(DISTINCT day) > 1)) AS back", since, week).first();
+    const days = await q("SELECT day, COUNT(*) AS views, COUNT(DISTINCT who) AS people FROM news_views WHERE day >= ? GROUP BY day ORDER BY day DESC", week).all();
+    const top = await q("SELECT nid, COUNT(*) AS views, (SELECT COUNT(*) FROM news_likes l WHERE l.nid = v.nid) AS likes FROM news_views v WHERE day >= ? GROUP BY nid ORDER BY views DESC LIMIT 10", week).all();
+    return out({ accounts, ...t, days: days.results, top: top.results });
+  }
   if (String(body.action).startsWith("post_news_")) {  // ❤️ na 👁 ku nkuru: kubireba ntibisaba konti
     const ok = x => typeof x === "string" && /^[A-Za-z0-9_.-]{3,120}$/.test(x);
     const read = async nid => {
