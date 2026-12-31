@@ -4,126 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_fca4df38_q",
-   "label_rw": "Ubwoko bw'ubucuruzi",
-   "label_en": "Types of business ownership",
-   "patterns_en": [
-    "What is the most common type of business?",
-    "How does a partnership business work?",
-    "What is the difference between a sole proprietorship and a corporation?"
-   ],
-   "patterns_rw": [
-    "Ni ubuhe bwoko bw'ubucuruzi bworohera abantu benshi?",
-    "Isosiyete y'abafatanyabikorwa ikora ite?",
-    "Ni iki gitandukanya ubucuruzi bw'umuntu umwe n'isosiyete?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Ubwoko bw'ingenzi bw'ubucuruzi burimo umuntu umwe ubyikorera, amsosiyete y'abafatanyabikorwa, n'amasosiyete y'ubucuruzi afite imigabane. Buri bwoko bufite uburyo bwihariye bw'imisoro, uburenganzira, n'inshingano ku mitungo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "The main types of business ownership include sole proprietorships, partnerships, and corporations. Each type has specific tax rules, legal rights, and liability responsibilities for owners.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_995271db_q",
-   "label_rw": "Gusobanukirwa n'imisoro mu Rwanda",
-   "label_en": "Understanding taxes in Rwanda",
-   "patterns_en": [
-    "Who is responsible for collecting taxes in Rwanda?",
-    "Why is paying taxes on time important?",
-    "What happens to a taxpayer who fails to comply?"
-   ],
-   "patterns_rw": [
-    "Ni nde ushinzwe gukusanya imisoro mu Rwanda?",
-    "Kuki kwishyura imisoro ku gihe ari ingenzi?",
-    "Ni iki gishobora kuba ku muturage utishyura imisoro?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Imisoro ni amafaranga yishyurwa Leta kugira ngo itange serivisi rusange. Ikigo cy'Igihugu cy'Imisoro n'Amahoro ni cyo gishinzwe gukusanya imisoro. Abacuruzi n'abaturage basabwa kwishyura imisoro ku gihe no gukurikiza amategeko kugira ngo birinde ibihano.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Taxes are compulsory payments to the government to fund public services. The Rwanda Revenue Authority is responsible for collecting taxes. Businesses and citizens are required to pay taxes on time and comply with regulations to avoid penalties.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_58884885_q",
-   "label_rw": "Inzira y'umusaruro w'ubuhinzi",
-   "label_en": "Agricultural value chain",
-   "patterns_en": [
-    "What is an agricultural value chain?",
-    "How do farmers connect to markets?",
-    "What is the benefit of managing agricultural products?"
-   ],
-   "patterns_rw": [
-    "Inzira y'umusaruro w'ubuhinzi ni iki?",
-    "Ni gute abahinzi bafatanya n'isoko?",
-    "Akamaro k'imicungire y'umusaruro ni akahe?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Inzira y'umusaruro w'ubuhinzi igizwe n'ibikorwa byose bihera ku ihinga kugeza umusaruro ugeze ku muguzi. Ibi birimo gutunganya umusaruro, kuwubika no kuwucuruza. Mu Rwanda, guteza imbere izi nzira bifasha abahinzi kubona inyungu no kugabanya igihombo cy'umusaruro.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "An agricultural value chain includes all activities from farming to delivering the product to the consumer. This usually involves processing, storage, and marketing. In Rwanda, developing these chains helps farmers increase profits and reduce post-harvest losses.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_0558c31d_q",
-   "label_rw": "Serivisi nziza ku bakiriya",
-   "label_en": "Customer service excellence",
-   "patterns_en": [
-    "Why is customer service excellence important?",
-    "How is good customer service measured?",
-    "How can employees improve their service delivery?"
-   ],
-   "patterns_rw": [
-    "Ni iki gituma serivisi nziza ku bakiriya iba ingenzi?",
-    "Twagena dute serivisi nziza ku bakiriya?",
-    "Ni gute abakozi bashobora kunoza serivisi batanga?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Serivisi nziza ku bakiriya ni ingenzi mu iterambere rya buri bucuruzi. Bisaba kumva ibyo umukiriya akeneye, kumutega amatwi no kumusubiza vuba kandi neza. Ibi bituma umukiriya agaruka kandi bikongera icyizere cy'ikigo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Customer service excellence is essential for business growth. It involves understanding client needs, active listening, and providing prompt and professional support. This builds customer loyalty and enhances company reputation.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_9db0a994_q",
-   "label_rw": "Ibanze mu kubika ibitabo by'imari",
-   "label_en": "Bookkeeping basics",
-   "patterns_en": [
-    "What is bookkeeping?",
-    "Why is keeping financial records important for taxes?",
-    "What key information is recorded in business accounts?"
-   ],
-   "patterns_rw": [
-    "Kubika ibitabo by'imari bisobanura iki?",
-    "Ni iki gituma kubika imari byoroshya imisoro?",
-    "Amakuru y'ingenzi yandikwa mu mari ni ayahe?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Kubika ibitabo by'imari bisobanura kwandika amakuru yose y'amafaranga yinjira n'asohoka mu rwego rwo gukurikirana ubuzima bw'ubucuruzi. Ibi bifasha abayobozi gufata ibyemezo byiza kandi byorohera isosiyete kwishyura imisoro ku gihe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Bookkeeping involves recording all financial transactions, including income and expenses, to track the financial health of a business. This practice helps managers make informed decisions and ensures accurate tax reporting.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
    "id": "ai16_7353e891_q",
    "label_rw": "Imisozi Miremire yo ku Isi",
    "label_en": "Major Mountain Ranges of the World",
@@ -14369,109 +14249,129 @@
    ],
    "auto": true,
    "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_decc3282_q",
+   "label_rw": "Ubumenyi bw'ibanze mu kubaza",
+   "label_en": "Basic woodworking skills",
+   "patterns_en": [
+    "What tools are used in woodworking?",
+    "How can someone make a simple chair?",
+    "Why are woodworking skills useful in daily life?"
+   ],
+   "patterns_rw": [
+    "Ni ibihe bikoresho bikoreshwa mu kubaza?",
+    "Ni gute umuntu yakora intebe yoroheje?",
+    "Ese kubaza bifasha iki mu buzima bwa buri munsi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kubaza bisaba kumenya gukoresha ibikoresho nka sawu, umando, na rula. Ubumenyi bw'ibanze bufasha abanyeshuri gukora intebe n'ameza byoroheje bifashisha ibiti bisanzwe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Woodworking requires knowing how to use tools like saws, hammers, and rulers. Basic skills help learners make simple chairs and tables using ordinary timber.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_9d79878f_q",
+   "label_rw": "Ububumbyi",
+   "label_en": "Introduction to pottery and ceramics",
+   "patterns_en": [
+    "What is pottery?",
+    "What materials are used in ceramics?",
+    "Why are clay objects fired in a fire?"
+   ],
+   "patterns_rw": [
+    "Ububumbyi ni iki?",
+    "Ibikoresho by'ububumbyi bikorwa mu ki?",
+    "Kuki ibumba rishyirwa mu muriro?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ububumbyi ni ubumenyi bwo gukora ibintu mu ibumba. Abantu bakoresha ibumba bakabumba amasafuriya n'ibindi bikoresho. Nyuma yaho babishyira mu muriro kugira ngo bikomere. Ni umwuga wa kera cyane mu Rwanda no ku isi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Pottery is the craft of making objects from clay. People shape clay into pots and other items, then fire them in a kiln to make them hard. It is an ancient profession in Rwanda and around the world.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_901c0992_q",
+   "label_rw": "Ubumenyi bw'ibanze mu kubika ibitabo by'imari",
+   "label_en": "Basic bookkeeping for students",
+   "patterns_en": [
+    "Why is basic bookkeeping important?",
+    "How do you record income and expenses?",
+    "How does financial literacy help a student?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma kubika ibitabo by'imari ari ngombwa?",
+    "Wakorate ute kugira ngo wandike amafaranga yinjira n'asohoka?",
+    "Ni gute ubumenyi bw'ibanze bw'imari bufasha umunyeshuri?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kubika ibitabo by'imari bifasha abanyeshuri kumenya uko biniza kandi bagasohora amafaranga. Harimo kwandika amafaranga yose yinjiye n'ayasohotse buri munsi. Ibi bituma umuntu abasha gutegura ingengo y'imari yizewe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Basic bookkeeping helps students track their income and expenses. It involves recording all daily financial transactions. This practice enables individuals to build a reliable budget.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_da385992_q",
+   "label_rw": "Ubumenyi bw'udukoko",
+   "label_en": "Introduction to Entomology",
+   "patterns_en": [
+    "What is entomology?",
+    "Why is studying insects important?",
+    "What are insects in science?"
+   ],
+   "patterns_rw": [
+    "Ubumenyi bw'udukoko ni iki?",
+    "Kuki kwiga udukoko ari ingenzi?",
+    "Udukoko ni iki muri siyansi?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubumenyi bw'udukoko ni ishami rya siyansi ryiga ku buzima bw'udukoko n'imiterere yabyo. Udukoko ni ryo tsinda rifite amoko menshi y'inyamaswa ku isi. Kwiga udukoko bifasha mu buhinzi no mu buzima bwiza.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Entomology is the scientific study of insects and their biology. Insects represent the most diverse group of animals on Earth. Studying insects helps improve agriculture and public health.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_a3e1573e_q",
+   "label_rw": "Umutekano mu kubaza",
+   "label_en": "Basic Carpentry Safety",
+   "patterns_en": [
+    "What is important for carpentry safety?",
+    "How do you prepare before using carpentry tools?",
+    "What protective gear should carpenters wear?"
+   ],
+   "patterns_rw": [
+    "Ni iki cy'ingenzi mu mutekano wo kubaza?",
+    "Witegura ute mbere yo gukoresha icyuma cyabugenewe?",
+    "Ni iyihe myenda ikwiye ababaza?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Gukoresha ibikoresho byo kubaza bisaba kwitonda no kwambara imyenda yabugenewe. Ababaza bagomba gusuzuma ibikoresho mbere yo kubikoresha kugira ngo birindeimpanuka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Using carpentry tools requires caution and wearing appropriate protective gear. Carpenters usually inspect their tools before use to prevent injuries.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_fca4df38",
-   "category": "business",
-   "title_rw": "Ubwoko bw'ubucuruzi",
-   "title_en": "Types of business ownership",
-   "summary_rw": "Ubwoko bw'ingenzi bw'ubucuruzi burimo umuntu umwe ubyikorera, amsosiyete y'abafatanyabikorwa, n'amasosiyete y'ubucuruzi afite imigabane. Buri bwoko bufite uburyo bwihariye bw'imisoro, uburenganzira, n'inshingano ku mitungo.",
-   "summary_en": "The main types of business ownership include sole proprietorships, partnerships, and corporations. Each type has specific tax rules, legal rights, and liability responsibilities for owners.",
-   "keywords": [
-    "ubucuruzi",
-    "business",
-    "isosiyete",
-    "company",
-    "imisoro",
-    "taxes",
-    "abafatanyabikorwa",
-    "partnership"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_995271db",
-   "category": "business",
-   "title_rw": "Gusobanukirwa n'imisoro mu Rwanda",
-   "title_en": "Understanding taxes in Rwanda",
-   "summary_rw": "Imisoro ni amafaranga yishyurwa Leta kugira ngo itange serivisi rusange. Ikigo cy'Igihugu cy'Imisoro n'Amahoro ni cyo gishinzwe gukusanya imisoro. Abacuruzi n'abaturage basabwa kwishyura imisoro ku gihe no gukurikiza amategeko kugira ngo birinde ibihano.",
-   "summary_en": "Taxes are compulsory payments to the government to fund public services. The Rwanda Revenue Authority is responsible for collecting taxes. Businesses and citizens are required to pay taxes on time and comply with regulations to avoid penalties.",
-   "keywords": [
-    "imisoro",
-    "rra",
-    "ubucuruzi",
-    "amategeko",
-    "taxes",
-    "business",
-    "compliance",
-    "rwanda"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_58884885",
-   "category": "business",
-   "title_rw": "Inzira y'umusaruro w'ubuhinzi",
-   "title_en": "Agricultural value chain",
-   "summary_rw": "Inzira y'umusaruro w'ubuhinzi igizwe n'ibikorwa byose bihera ku ihinga kugeza umusaruro ugeze ku muguzi. Ibi birimo gutunganya umusaruro, kuwubika no kuwucuruza. Mu Rwanda, guteza imbere izi nzira bifasha abahinzi kubona inyungu no kugabanya igihombo cy'umusaruro.",
-   "summary_en": "An agricultural value chain includes all activities from farming to delivering the product to the consumer. This usually involves processing, storage, and marketing. In Rwanda, developing these chains helps farmers increase profits and reduce post-harvest losses.",
-   "keywords": [
-    "ubuhinzi",
-    "agriculture",
-    "umusaruro",
-    "production",
-    "ubucuruzi",
-    "business",
-    "u rwanda",
-    "rwanda"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_0558c31d",
-   "category": "business",
-   "title_rw": "Serivisi nziza ku bakiriya",
-   "title_en": "Customer service excellence",
-   "summary_rw": "Serivisi nziza ku bakiriya ni ingenzi mu iterambere rya buri bucuruzi. Bisaba kumva ibyo umukiriya akeneye, kumutega amatwi no kumusubiza vuba kandi neza. Ibi bituma umukiriya agaruka kandi bikongera icyizere cy'ikigo.",
-   "summary_en": "Customer service excellence is essential for business growth. It involves understanding client needs, active listening, and providing prompt and professional support. This builds customer loyalty and enhances company reputation.",
-   "keywords": [
-    "serivisi",
-    "abakiriya",
-    "ubucuruzi",
-    "icyizere",
-    "customer",
-    "service",
-    "business",
-    "loyalty"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_9db0a994",
-   "category": "business",
-   "title_rw": "Ibanze mu kubika ibitabo by'imari",
-   "title_en": "Bookkeeping basics",
-   "summary_rw": "Kubika ibitabo by'imari bisobanura kwandika amakuru yose y'amafaranga yinjira n'asohoka mu rwego rwo gukurikirana ubuzima bw'ubucuruzi. Ibi bifasha abayobozi gufata ibyemezo byiza kandi byorohera isosiyete kwishyura imisoro ku gihe.",
-   "summary_en": "Bookkeeping involves recording all financial transactions, including income and expenses, to track the financial health of a business. This practice helps managers make informed decisions and ensures accurate tax reporting.",
-   "keywords": [
-    "ubucuruzi",
-    "imari",
-    "amafaranga",
-    "inyandiko",
-    "business",
-    "finance",
-    "money",
-    "records"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
   {
    "id": "ai16_7353e891",
    "category": "world",
@@ -26233,6 +26133,106 @@
     "business",
     "market",
     "behavior"
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_decc3282",
+   "category": "education",
+   "title_rw": "Ubumenyi bw'ibanze mu kubaza",
+   "title_en": "Basic woodworking skills",
+   "summary_rw": "Kubaza bisaba kumenya gukoresha ibikoresho nka sawu, umando, na rula. Ubumenyi bw'ibanze bufasha abanyeshuri gukora intebe n'ameza byoroheje bifashisha ibiti bisanzwe.",
+   "summary_en": "Woodworking requires knowing how to use tools like saws, hammers, and rulers. Basic skills help learners make simple chairs and tables using ordinary timber.",
+   "keywords": [
+    "kubaza",
+    "woodworking",
+    "ibiti",
+    "timber",
+    "ibikoresho",
+    "tools",
+    "ubumenyi",
+    "skills"
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_9d79878f",
+   "category": "education",
+   "title_rw": "Ububumbyi",
+   "title_en": "Introduction to pottery and ceramics",
+   "summary_rw": "Ububumbyi ni ubumenyi bwo gukora ibintu mu ibumba. Abantu bakoresha ibumba bakabumba amasafuriya n'ibindi bikoresho. Nyuma yaho babishyira mu muriro kugira ngo bikomere. Ni umwuga wa kera cyane mu Rwanda no ku isi.",
+   "summary_en": "Pottery is the craft of making objects from clay. People shape clay into pots and other items, then fire them in a kiln to make them hard. It is an ancient profession in Rwanda and around the world.",
+   "keywords": [
+    "ububumbyi",
+    "ibumba",
+    "amasafuriya",
+    "umuriro",
+    "pottery",
+    "clay",
+    "craft",
+    "ceramics"
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_901c0992",
+   "category": "education",
+   "title_rw": "Ubumenyi bw'ibanze mu kubika ibitabo by'imari",
+   "title_en": "Basic bookkeeping for students",
+   "summary_rw": "Kubika ibitabo by'imari bifasha abanyeshuri kumenya uko biniza kandi bagasohora amafaranga. Harimo kwandika amafaranga yose yinjiye n'ayasohotse buri munsi. Ibi bituma umuntu abasha gutegura ingengo y'imari yizewe.",
+   "summary_en": "Basic bookkeeping helps students track their income and expenses. It involves recording all daily financial transactions. This practice enables individuals to build a reliable budget.",
+   "keywords": [
+    "imari",
+    "ubumenyi",
+    "amafaranga",
+    "ingengo",
+    "finance",
+    "bookkeeping",
+    "money",
+    "budget"
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_da385992",
+   "category": "education",
+   "title_rw": "Ubumenyi bw'udukoko",
+   "title_en": "Introduction to Entomology",
+   "summary_rw": "Ubumenyi bw'udukoko ni ishami rya siyansi ryiga ku buzima bw'udukoko n'imiterere yabyo. Udukoko ni ryo tsinda rifite amoko menshi y'inyamaswa ku isi. Kwiga udukoko bifasha mu buhinzi no mu buzima bwiza.",
+   "summary_en": "Entomology is the scientific study of insects and their biology. Insects represent the most diverse group of animals on Earth. Studying insects helps improve agriculture and public health.",
+   "keywords": [
+    "udukoko",
+    "insects",
+    "ubumenyi",
+    "entomology",
+    "siyansi",
+    "science",
+    "ubuhinzi",
+    "agriculture"
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_a3e1573e",
+   "category": "education",
+   "title_rw": "Umutekano mu kubaza",
+   "title_en": "Basic Carpentry Safety",
+   "summary_rw": "Gukoresha ibikoresho byo kubaza bisaba kwitonda no kwambara imyenda yabugenewe. Ababaza bagomba gusuzuma ibikoresho mbere yo kubikoresha kugira ngo birindeimpanuka.",
+   "summary_en": "Using carpentry tools requires caution and wearing appropriate protective gear. Carpenters usually inspect their tools before use to prevent injuries.",
+   "keywords": [
+    "ububaji",
+    "umutekano",
+    "ibikoresho",
+    "kwitonda",
+    "carpentry",
+    "safety",
+    "tools",
+    "protection"
    ],
    "auto": true,
    "taught": "2026-12-31"
