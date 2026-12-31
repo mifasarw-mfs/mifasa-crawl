@@ -4,54 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_0aeffda0_q",
-   "label_rw": "Ubwami bwa kera bwa Kush",
-   "label_en": "Ancient Kingdom of Kush",
-   "patterns_en": [
-    "Where was the Kingdom of Kush located?",
-    "What contributed to the prosperity of Kush?",
-    "What was the relationship between Kush and ancient Egypt?"
-   ],
-   "patterns_rw": [
-    "Ubwami bwa Kush bwahozehe?",
-    "Ni iki cyateje imbere ubwami bwa Kush?",
-    "Ubwami bwa Kush bwari bufitanye sano iki na Egypt?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Ubwami bwa Kush bwari ubwami bukomeye muri Africa y'iburasirazuba, cyane cyane mu gice cya Sudan y'ubu. Bwateye imbere mu bucuruzi n'ubucukuzi bw'icyuma. Bwagiranye amateka akomeye n'ubwami bwa Egypt mu bihe bitandukanye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "The Kingdom of Kush was an ancient civilization in northeastern Africa, mainly located in present-day Sudan. It flourished through trade and iron production. It had a complex and often close relationship with ancient Egypt.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_ce2838b2_q",
-   "label_rw": "Imari Iciriritse mu Rwanda",
-   "label_en": "Microfinance in Rwanda",
-   "patterns_en": [
-    "What is microfinance in Rwanda?",
-    "How do people access small loans?",
-    "What is the importance of microfinance institutions?"
-   ],
-   "patterns_rw": [
-    "Imari iciriritse ni iki mu Rwanda?",
-    "Ni gute abantu bagerwaho n'inguzanyo nto?",
-    "Akamaro k'ibigo by'imari iciriritse ni akahe?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Imari iciriritse mu Rwanda itanga serivisi z'imari ku bantu batagerwaho na banki zikomeye. Ibyo birimo inguzanyo nto n'ubwizigame bifasha abaturage kwiteza imbere no gutangira imishinga mito.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Microfinance in Rwanda provides financial services to people who are usually unreached by traditional commercial banks. These institutions offer small loans and savings accounts that help citizens improve their livelihoods and start small businesses.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
    "id": "ai16_fca4df38_q",
    "label_rw": "Ubwoko bw'ubucuruzi",
    "label_en": "Types of business ownership",
@@ -14369,48 +14321,57 @@
    ],
    "auto": true,
    "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_f2a517e1_q",
+   "label_rw": "Uburyo bwo gutwara no kugeza ibicuruzwa ku isoko",
+   "label_en": "Supply chain logistics",
+   "patterns_en": [
+    "What is supply chain logistics?",
+    "How do goods reach the market?",
+    "Why is logistics important in business?"
+   ],
+   "patterns_rw": [
+    "Uburyo bwo gutwara ibicuruzwa ni iki?",
+    "Ni gute ibicuruzwa bigera ku isoko?",
+    "Akamaro ka logistics mu bucuruzi ni akahe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Uburyo bwo gutwara no kugeza ibicuruzwa ku isoko ni gahunda ihuza ibikorwa byose byo gutegura, gutwara, no kubika ibicuruzwa kuva aho byakorewe kugeza bigeze ku muguzi. Ibi bifasha inganda n'ubucuruzi kugabanya ibihombo no gutanga serivisi nziza ku gihe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Supply chain logistics refers to the coordinated network of activities involved in planning, transporting, and storing goods from the point of origin to the final consumer. This helps businesses minimize losses and deliver services efficiently.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_67482a4b_q",
+   "label_rw": "Isesengura ry'imyitwarire y'abaguzi",
+   "label_en": "Consumer behavior analysis",
+   "patterns_en": [
+    "What is consumer behavior analysis?",
+    "Why is consumer analysis important for businesses?",
+    "What influences consumer purchasing decisions?"
+   ],
+   "patterns_rw": [
+    "Isesengura ry'imyitwarire y'abaguzi ni iki?",
+    "Kuki isesengura ry'abaguzi ari ingenzi ku bacuruzi?",
+    "Ni iki gituma abaguzi bafata icyemezo cyo kugura?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Isesengura ry'imyitwarire y'abaguzi ni uburyo bukoreshwa mu kumenya icyo abaguzi bashaka, impamvu bagura, n'uburyo bafata ibyemezo byo kugura. Ibi bifasha abacuruzi gutegura ingamba zo kwamamaza no kunoza serivisi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Consumer behavior analysis is the study of how individuals make decisions to purchase products or services. It helps businesses understand customer preferences and improve marketing strategies.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_0aeffda0",
-   "category": "history",
-   "title_rw": "Ubwami bwa kera bwa Kush",
-   "title_en": "Ancient Kingdom of Kush",
-   "summary_rw": "Ubwami bwa Kush bwari ubwami bukomeye muri Africa y'iburasirazuba, cyane cyane mu gice cya Sudan y'ubu. Bwateye imbere mu bucuruzi n'ubucukuzi bw'icyuma. Bwagiranye amateka akomeye n'ubwami bwa Egypt mu bihe bitandukanye.",
-   "summary_en": "The Kingdom of Kush was an ancient civilization in northeastern Africa, mainly located in present-day Sudan. It flourished through trade and iron production. It had a complex and often close relationship with ancient Egypt.",
-   "keywords": [
-    "kush",
-    "sudan",
-    "egypt",
-    "africa",
-    "history",
-    "amateka",
-    "ubwami"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_ce2838b2",
-   "category": "business",
-   "title_rw": "Imari Iciriritse mu Rwanda",
-   "title_en": "Microfinance in Rwanda",
-   "summary_rw": "Imari iciriritse mu Rwanda itanga serivisi z'imari ku bantu batagerwaho na banki zikomeye. Ibyo birimo inguzanyo nto n'ubwizigame bifasha abaturage kwiteza imbere no gutangira imishinga mito.",
-   "summary_en": "Microfinance in Rwanda provides financial services to people who are usually unreached by traditional commercial banks. These institutions offer small loans and savings accounts that help citizens improve their livelihoods and start small businesses.",
-   "keywords": [
-    "imari",
-    "iciriritse",
-    "rwanda",
-    "inguzanyo",
-    "ubwizigame",
-    "microfinance",
-    "savings",
-    "loans"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
   {
    "id": "ai16_fca4df38",
    "category": "business",
@@ -26232,6 +26193,46 @@
     "ubuzima",
     "health",
     "imyitozo"
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_f2a517e1",
+   "category": "business",
+   "title_rw": "Uburyo bwo gutwara no kugeza ibicuruzwa ku isoko",
+   "title_en": "Supply chain logistics",
+   "summary_rw": "Uburyo bwo gutwara no kugeza ibicuruzwa ku isoko ni gahunda ihuza ibikorwa byose byo gutegura, gutwara, no kubika ibicuruzwa kuva aho byakorewe kugeza bigeze ku muguzi. Ibi bifasha inganda n'ubucuruzi kugabanya ibihombo no gutanga serivisi nziza ku gihe.",
+   "summary_en": "Supply chain logistics refers to the coordinated network of activities involved in planning, transporting, and storing goods from the point of origin to the final consumer. This helps businesses minimize losses and deliver services efficiently.",
+   "keywords": [
+    "ubucuruzi",
+    "ubwikorezi",
+    "isoko",
+    "ibicuruzwa",
+    "business",
+    "logistics",
+    "transport",
+    "supply"
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_67482a4b",
+   "category": "business",
+   "title_rw": "Isesengura ry'imyitwarire y'abaguzi",
+   "title_en": "Consumer behavior analysis",
+   "summary_rw": "Isesengura ry'imyitwarire y'abaguzi ni uburyo bukoreshwa mu kumenya icyo abaguzi bashaka, impamvu bagura, n'uburyo bafata ibyemezo byo kugura. Ibi bifasha abacuruzi gutegura ingamba zo kwamamaza no kunoza serivisi.",
+   "summary_en": "Consumer behavior analysis is the study of how individuals make decisions to purchase products or services. It helps businesses understand customer preferences and improve marketing strategies.",
+   "keywords": [
+    "abaguzi",
+    "ubucuruzi",
+    "isoko",
+    "imyitwarire",
+    "consumers",
+    "business",
+    "market",
+    "behavior"
    ],
    "auto": true,
    "taught": "2026-12-31"
