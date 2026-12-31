@@ -12,13 +12,14 @@
     "Listen": ["Écouter", "Sikiliza"], "Listen to Story": ["Écouter l’article", "Sikiliza habari"], "Share": ["Partager", "Shiriki"],
     "Share this story:": ["Partager cet article :", "Shiriki habari hii:"], "Watch": ["Regarder", "Tazama"], "Copy Link": ["Copier le lien", "Nakili kiungo"],
     "Published:": ["Publié :", "Imechapishwa:"], "Pause": ["Pause", "Simamisha"] };
+  Object.assign(T, {"Sign in": ["Se connecter", "Ingia"], "Injira": ["Se connecter", "Ingia"], "Sign out": ["Se déconnecter", "Toka"], "Sohoka": ["Se déconnecter", "Toka"], "Amakuru": ["Actualités", "Habari"], "Post": ["Publications", "Machapisho"], "Iga": ["Apprendre", "Jifunze"], "App": ["Application", "Programu"], "Abo turi bo": ["À propos", "Kuhusu sisi"], "Gukina": ["Jeux", "Michezo"], "Ibikoresho": ["Outils", "Zana"], "Njyewe": ["Moi", "Mimi"], "Ahabanza": ["Accueil", "Mwanzo"], "Amashusho": ["Vidéos", "Video"], "Menyeshwa": ["Notifications", "Arifa"], "Manura app": ["Télécharger l’app", "Pakua programu"], "Dark": ["Sombre", "Giza"], "Umwijima": ["Sombre", "Giza"], "Light": ["Clair", "Mwanga"], "Umucyo": ["Clair", "Mwanga"], "Dark Mode": ["Mode sombre", "Hali ya giza"], "Search Trending:": ["Tendances :", "Zinazovuma:"], "Shyira app": ["Installer l’app", "Sakinisha programu"]});
   var idx = x === "fr" ? 0 : 1;
   function translate(root) {
     if (!x) return;
     var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n;
     while ((n = w.nextNode())) {
       if (n.parentNode.closest && n.parentNode.closest("script,style,textarea,h1,h2,h3,p")) continue;
-      var m = /^(\s*(?:[^\p{L}\s]+\s+)?)([\s\S]*?)(\s*)$/u.exec(n.nodeValue);
+      var m = /^(\s*(?:[^\p{L}\s]+\s+)?)([\s\S]*?)(\s*✓?\s*)$/u.exec(n.nodeValue);
       if (m && T[m[2]] && T[m[2]][idx] !== m[2]) n.nodeValue = m[1] + T[m[2]][idx] + m[3];
     }
     root.querySelectorAll("input[placeholder],[aria-label]").forEach(function (e) {
