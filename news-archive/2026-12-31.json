@@ -1,7 +1,335 @@
 {
  "day": "2026-12-31",
- "count": 59,
+ "count": 75,
  "articles": [
+  {
+   "id": "crawl_3f3cam",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T23:26:28.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "title_en": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary_en": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "share_id": "MN202612_3f3camw8rg"
+  },
+  {
+   "id": "crawl_13637tw",
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T21:46:27.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+   "title_en": "Trump says US working to get stranded Americans out of Cuba",
+   "summary_en": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "share_id": "MN202612_13637tww4aq"
+  },
+  {
+   "id": "crawl_we9dr0",
+   "title": "DRC Government, FRN Agree to Halt Fighting During Humanitarian Pause",
+   "summary": "The Democratic Republic of Congo’s government and the Front for the Refoundation of the Nation (FRN) have agreed to stop hostilities on all active fronts for one month, creating a window for aid deliveries and civilian movement in conflict-affected areas. The humanitarian pause is scheduled to begin at 22:00 on December 31, 2026, East DRC […] The post DRC Government, FRN Agree to Halt Fighting…",
+   "link": "https://taarifa.rw/2026/12/31/drc-government-frn-agree-to-halt-fighting-during-humanitarian-pause/",
+   "url": "https://taarifa.rw/2026/12/31/drc-government-frn-agree-to-halt-fighting-during-humanitarian-pause/",
+   "date": "2026-12-31T21:23:07.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "DRC Special Edition"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG_9997.jpeg?fit=640%2C480&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/IMG_9997.jpeg?fit=640%2C480&ssl=1",
+   "title_en": "DRC Government, FRN Agree to Halt Fighting During Humanitarian Pause",
+   "summary_en": "The Democratic Republic of Congo’s government and the Front for the Refoundation of the Nation (FRN) have agreed to stop hostilities on all active fronts for one month, creating a window for aid deliveries and civilian movement in conflict-affected areas. The humanitarian pause is scheduled to begin at 22:00 on December 31, 2026, East DRC […] The post DRC Government, FRN Agree to Halt Fighting…",
+   "share_id": "MN202612_we9dr0wlfe"
+  },
+  {
+   "id": "crawl_efm54k",
+   "title": "Kagame Says Rwanda Will Not Be Weakened by Pressure as War Continues in Eastern DRC",
+   "summary": "President Paul Kagame has said Rwanda will not be deterred by pressure over its security concerns, warning that the continuing war in eastern Democratic Republic of Congo threatens peace and development across the region. In his end-of-year address, Kagame said peace in eastern DRC remained possible, but would require the parties and mediators to show […] The post Kagame Says Rwanda Will Not Be…",
+   "link": "https://taarifa.rw/2026/12/31/kagame-says-rwanda-will-not-be-weakened-by-pressure-as-war-continues-in-eastern-drc/",
+   "url": "https://taarifa.rw/2026/12/31/kagame-says-rwanda-will-not-be-weakened-by-pressure-as-war-continues-in-eastern-drc/",
+   "date": "2026-12-31T21:11:33.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "National"
+   ],
+   "title_en": "Kagame Says Rwanda Will Not Be Weakened by Pressure as War Continues in Eastern DRC",
+   "summary_en": "President Paul Kagame has said Rwanda will not be deterred by pressure over its security concerns, warning that the continuing war in eastern Democratic Republic of Congo threatens peace and development across the region. In his end-of-year address, Kagame said peace in eastern DRC remained possible, but would require the parties and mediators to show […] The post Kagame Says Rwanda Will Not Be…",
+   "share_id": "MN202612_efm54kmo7m"
+  },
+  {
+   "id": "crawl_1vym5ac",
+   "title": "'The toughest year for Cubans' - BBC reports from Havana",
+   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T21:09:02.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+   "title_en": "'The toughest year for Cubans' - BBC reports from Havana",
+   "summary_en": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+   "share_id": "MN202612_1vym5aceqea"
+  },
+  {
+   "id": "crawl_1de5zrg",
+   "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+   "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T20:39:11.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
+   "title_en": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+   "summary_en": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+   "share_id": "MN202612_1de5zrgxx62"
+  },
+  {
+   "id": "crawl_s6we1t",
+   "title": "Perezida Kagame yavuze ko nta gitutu kizaca intege Abanyarwanda",
+   "summary": "Perezida Paul Kagame yavuze ko ubukungu bw’u Rwanda bwakomeje gutera imbere mu 2026, nubwo isi yahuye n’ihungabana ry’ubukungu, ashimangira ko ibyagezweho bitaturutse ku mahirwe gusa, ahubwo (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/perezida-kagame-yavuze-ko-nta-gitutu-kizaca-intege-abanyarwanda",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/perezida-kagame-yavuze-ko-nta-gitutu-kizaca-intege-abanyarwanda",
+   "date": "2026-12-31T20:18:49.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-31_at_22.15_56.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-31_at_22.15_56.jpg",
+   "title_rw": "Perezida Kagame yavuze ko nta gitutu kizaca intege Abanyarwanda",
+   "summary_rw": "Perezida Paul Kagame yavuze ko ubukungu bw’u Rwanda bwakomeje gutera imbere mu 2026, nubwo isi yahuye n’ihungabana ry’ubukungu, ashimangira ko ibyagezweho bitaturutse ku mahirwe gusa, ahubwo (…)",
+   "share_id": "MN202612_s6we1trldr"
+  },
+  {
+   "id": "crawl_1e3yup9",
+   "title": "Kagame’s New Year Message: The Pursuit of Progress and the Resolve to Protect It",
+   "summary": "KIGALI – Rwanda is closing 2026 with strong economic performance, a historic continental sporting victory and new international partnerships that could open opportunities in areas ranging from tourism to investment.… The post Kagame’s New Year Message: The Pursuit of Progress and the Resolve to Protect It appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/kagames-new-year-message-the-pursuit-of-progress-and-the-resolve-to-protect-it/",
+   "url": "https://www.ktpress.rw/2026/12/kagames-new-year-message-the-pursuit-of-progress-and-the-resolve-to-protect-it/",
+   "date": "2026-12-31T20:17:44.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "National",
+    "big-story"
+   ],
+   "title_en": "Kagame’s New Year Message: The Pursuit of Progress and the Resolve to Protect It",
+   "summary_en": "KIGALI – Rwanda is closing 2026 with strong economic performance, a historic continental sporting victory and new international partnerships that could open opportunities in areas ranging from tourism to investment.… The post Kagame’s New Year Message: The Pursuit of Progress and the Resolve to Protect It appeared first on KT PRESS .",
+   "share_id": "MN202612_1e3yup9prwr"
+  },
+  {
+   "id": "crawl_1rh04dn",
+   "title": "Everton to open talks with Espanyol striker Fernandez",
+   "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T20:03:49.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
+   "title_en": "Everton to open talks with Espanyol striker Fernandez",
+   "summary_en": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+   "share_id": "MN202612_1rh04dns1s9"
+  },
+  {
+   "id": "crawl_1vuo6t7",
+   "title": "Congo yaba yumvikanye agahenge k'ukwezi n'umutwe wa FRN",
+   "summary": "Leta ya Congo Kinshasa yasohoye itangazo rivuga ko yumvikanye n’umutwe wa AFC/M23 ubu wabaye FRN wo gushyiraho agahenge ngo gatanmgira i saa ine za ninjoro kuri uyu wa 31 Ukuboza 2026 mu bice (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/congo-yaba-yumvikanye-agahenge-k-ukwezi-n-umutwe-wa-frn",
+   "url": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/congo-yaba-yumvikanye-agahenge-k-ukwezi-n-umutwe-wa-frn",
+   "date": "2026-12-31T19:53:51.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu mahanga",
+    "MobileBigStory",
+    "Jean de la Croix Tabaro"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/png/2026-12-31_21_48_03-greenshot.png",
+   "thumbnail": "https://www.kigalitoday.com/IMG/png/2026-12-31_21_48_03-greenshot.png",
+   "title_rw": "Congo yaba yumvikanye agahenge k'ukwezi n'umutwe wa FRN",
+   "summary_rw": "Leta ya Congo Kinshasa yasohoye itangazo rivuga ko yumvikanye n’umutwe wa AFC/M23 ubu wabaye FRN wo gushyiraho agahenge ngo gatanmgira i saa ine za ninjoro kuri uyu wa 31 Ukuboza 2026 mu bice (…)",
+   "share_id": "MN202612_1vuo6t7f40p"
+  },
+  {
+   "id": "crawl_1tccf8",
+   "title": "Black football pioneer Stacey dies aged 82",
+   "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T19:48:17.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg",
+   "title_en": "Black football pioneer Stacey dies aged 82",
+   "summary_en": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+   "share_id": "MN202612_1tccf88bsy"
+  },
+  {
+   "id": "crawl_qcv7yx",
+   "title": "Muhitemo intambara cyangwa ubuhuza tumenye aho tubasanga - Kabila yihanangirije u Burundi mu butumwa busoza umwaka",
+   "summary": "Uwahoze ari Perezida wa Repubulika Iharanira Demokarasi ya Congo, Joseph Kabila, yasabye Perezida Félix Tshisekedi kureka ibyo yise intambara yo kwitana ba mwana no guhora yerekana ko ari we (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/muhitemo-intambara-cyangwa-ubuhuza-tumenye-aho-tubasanga-kabila-yihanangirije-u-burundi-mu-butumwa-busoza-umwaka",
+   "url": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/muhitemo-intambara-cyangwa-ubuhuza-tumenye-aho-tubasanga-kabila-yihanangirije-u-burundi-mu-butumwa-busoza-umwaka",
+   "date": "2026-12-31T19:32:00.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu mahanga",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-31_at_21.25_28_1_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-31_at_21.25_28_1_.jpg",
+   "title_rw": "Muhitemo intambara cyangwa ubuhuza tumenye aho tubasanga - Kabila yihanangirije u Burundi mu butumwa busoza umwaka",
+   "summary_rw": "Uwahoze ari Perezida wa Repubulika Iharanira Demokarasi ya Congo, Joseph Kabila, yasabye Perezida Félix Tshisekedi kureka ibyo yise intambara yo kwitana ba mwana no guhora yerekana ko ari we (…)",
+   "share_id": "MN202612_qcv7yx1to7"
+  },
+  {
+   "id": "crawl_13wdk3a",
+   "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+   "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+   "link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T19:11:20.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg",
+   "title_en": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+   "summary_en": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+   "share_id": "MN202612_13wdk3a6578"
+  },
+  {
+   "id": "crawl_1ejl9u4",
+   "title": "The men's footballers who could be on the move in January",
+   "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T19:07:30.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
+   "title_en": "The men's footballers who could be on the move in January",
+   "summary_en": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+   "share_id": "MN202612_1ejl9u4d78q"
+  },
+  {
+   "id": "crawl_nt943u",
+   "title": "DRC’s Tragedy Under Tshisekedi: Governance Failures, Financial Scandals, Security Proxies, and Human Cost",
+   "summary": "For international policymakers, defense analysts, and institutional lenders, the Democratic Republic of the Congo (DRC) under President Félix Tshisekedi represents an acute convergence of domestic state capture, transnational financial scrutiny,… The post DRC’s Tragedy Under Tshisekedi: Governance Failures, Financial Scandals, Security Proxies, and Human Cost appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/drcs-tragedy-under-tshisekedi-governance-failures-financial-scandals-security-proxies-and-human-cost/",
+   "url": "https://www.ktpress.rw/2026/12/drcs-tragedy-under-tshisekedi-governance-failures-financial-scandals-security-proxies-and-human-cost/",
+   "date": "2026-12-31T18:32:57.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "Voices"
+   ],
+   "title_en": "DRC’s Tragedy Under Tshisekedi: Governance Failures, Financial Scandals, Security Proxies, and Human Cost",
+   "summary_en": "For international policymakers, defense analysts, and institutional lenders, the Democratic Republic of the Congo (DRC) under President Félix Tshisekedi represents an acute convergence of domestic state capture, transnational financial scrutiny,… The post DRC’s Tragedy Under Tshisekedi: Governance Failures, Financial Scandals, Security Proxies, and Human Cost appeared first on KT PRESS .",
+   "share_id": "MN202612_nt943u2lns"
+  },
+  {
+   "id": "crawl_hiue1h",
+   "title": "Football Daily",
+   "summary": "Rick & Lloyd ask an ex-player, a journalist, and a tactics analyst for their predictions.",
+   "link": "https://www.bbc.co.uk/sounds/play/m0035ynj?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/m0035ynj?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T17:26:00.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv9s53.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv9s53.jpg",
+   "title_en": "Football Daily",
+   "summary_en": "Rick & Lloyd ask an ex-player, a journalist, and a tactics analyst for their predictions.",
+   "share_id": "MN202612_hiue1hnik3"
+  },
   {
    "id": "crawl_1t25dmm",
    "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
@@ -1194,5 +1522,5 @@
    "share_id": "MN202612_i8y7k8q4yu"
   }
  ],
- "updated": "2026-12-31T18:21:00.632Z"
+ "updated": "2026-12-31T23:45:02.878Z"
 }

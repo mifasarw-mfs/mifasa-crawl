@@ -1,6 +1,6 @@
 {
  "day": "2026-12-24",
- "count": 82,
+ "count": 83,
  "articles": [
   {
    "id": "crawl_1wzxh3w",
@@ -1558,6 +1558,26 @@
    "share_id": "MN202612_awkmyfdjf9"
   },
   {
+   "id": "crawl_8xpfi1",
+   "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+   "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+   "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T03:00:39.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
+   "title_en": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+   "summary_en": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+   "share_id": "MN202612_8xpfi1llqv"
+  },
+  {
    "id": "crawl_1qdd6z5",
    "title": "Rwanda, Egypt review defence ties at fourth military committee meeting",
    "summary": "Rwanda and Egypt are reviewing the progress of their defence cooperation and identifying priorities for future collaboration at the fourth meeting of their Joint Military Committee in Cairo. The meeting, held from December 21 to 24, brings together the Rwanda Defence Force and the Egyptian Armed Forces. The annual committee provides a forum to assess […] The post Rwanda, Egypt review defence ties…",
@@ -1659,5 +1679,5 @@
    "share_id": "MN202612_5wea2x76jr"
   }
  ],
- "updated": "2026-12-26T20:22:54.996Z"
+ "updated": "2026-12-31T23:45:02.882Z"
 }
