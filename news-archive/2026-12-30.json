@@ -1,6 +1,6 @@
 {
  "day": "2026-12-30",
- "count": 89,
+ "count": 90,
  "articles": [
   {
    "id": "crawl_14hu8np",
@@ -1579,6 +1579,26 @@
    "share_id": "MN202612_1kye1f66xw0"
   },
   {
+   "id": "crawl_15m25vc",
+   "title": "More than the Score",
+   "summary": "Three runners are taking the men's marathon to its limits",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct9tpk?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct9tpk?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T06:00:00.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pshffl.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pshffl.jpg",
+   "title_en": "More than the Score",
+   "summary_en": "Three runners are taking the men's marathon to its limits",
+   "share_id": "MN202612_15m25vcvady"
+  },
+  {
    "id": "crawl_148hu3h",
    "title": "Where are Banksy's Spraycation artworks five years on?",
    "summary": "Some of the pieces created by the artist on his trip to the East Anglian coast can still be seen.",
@@ -1799,5 +1819,5 @@
    "share_id": "MN202612_182hskcap16"
   }
  ],
- "updated": "2026-12-31T03:16:26.481Z"
+ "updated": "2026-12-31T10:56:19.076Z"
 }

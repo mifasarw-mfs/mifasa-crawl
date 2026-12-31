@@ -1,6 +1,6 @@
 {
  "day": "2026-12-29",
- "count": 83,
+ "count": 84,
  "articles": [
   {
    "id": "crawl_1cercti",
@@ -624,6 +624,26 @@
    "title_en": "Discount retailer Poundstretcher on brink of administration",
    "summary_en": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
    "share_id": "MN202612_r7oxuyhubs"
+  },
+  {
+   "id": "crawl_1dmb4xf",
+   "title": "South Africa level series as England crumble in second Test",
+   "summary": "Joe Root reflects on England’s huge defeat to South Africa at Centurion.",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T16:11:00.000Z",
+   "source": "BBC Sport Africa",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Sport Africa",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwk2hq.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwk2hq.jpg",
+   "title_en": "South Africa level series as England crumble in second Test",
+   "summary_en": "Joe Root reflects on England’s huge defeat to South Africa at Centurion.",
+   "share_id": "MN202612_1dmb4xf07gx"
   },
   {
    "id": "crawl_1a0anqa",
@@ -1685,5 +1705,5 @@
    "share_id": "MN202612_hmrh3wkdkq"
   }
  ],
- "updated": "2026-12-30T10:00:55.449Z"
+ "updated": "2026-12-31T10:56:19.078Z"
 }

@@ -1,7 +1,534 @@
 {
  "day": "2026-12-31",
- "count": 9,
+ "count": 36,
  "articles": [
+  {
+   "id": "crawl_vbusa2",
+   "title": "Agahenge ka kabiri k'amasaha 48 hagati ya Ukraine n'Uburusiya katangiye",
+   "summary": "Aka gahenge k'ubunani, kitezwe kugeza ku mugoroba wo ku itariki ya mbere Mutarama (1), gakurikiye ibitero byiciwemo abantu ku mpande zombi.",
+   "link": "https://www.bbc.co.uk/gahuza/live/cme33vnvjwyzt?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/gahuza/live/cme33vnvjwyzt?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T10:55:01.340Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f415/live/a7a853a0-04cd-11f2-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f415/live/a7a853a0-04cd-11f2-b462-6bbda1ac84cb.jpg",
+   "title_rw": "Agahenge ka kabiri k'amasaha 48 hagati ya Ukraine n'Uburusiya katangiye",
+   "summary_rw": "Aka gahenge k'ubunani, kitezwe kugeza ku mugoroba wo ku itariki ya mbere Mutarama (1), gakurikiye ibitero byiciwemo abantu ku mpande zombi.",
+   "share_id": "MN202612_vbusa2nde0"
+  },
+  {
+   "id": "crawl_120zjwr",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T10:52:37.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+   "title_en": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "summary_en": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "share_id": "MN202612_120zjwrsgdl"
+  },
+  {
+   "id": "crawl_15pw0i7",
+   "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+   "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+   "link": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T10:50:55.000Z",
+   "source": "BBC Health",
+   "category": "health",
+   "lang": "en",
+   "keywords": [
+    "BBC Health",
+    "health"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17ca/live/c31e98f0-046f-11f2-922a-7dfd0ce134df.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17ca/live/c31e98f0-046f-11f2-922a-7dfd0ce134df.jpg",
+   "title_en": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+   "summary_en": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+   "share_id": "MN202612_15pw0i7owz1"
+  },
+  {
+   "id": "crawl_w7dj4i",
+   "title": "Trump yakuye u Rwanda n'Afurika y'Epfo mu masezerano y'ubucuruzi n'Amerika ya AGOA",
+   "summary": "Perezida w'Amerika yavuze ko ibihugu byombi \"bitubahirije ibisabwa\", mu gihe Minisitiri w'ububanyi n'amahanga w'u Rwanda yavuze ko iyi ari \"inkuru ishaje\".",
+   "link": "https://www.bbc.com/gahuza/articles/c6x227n82k10o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c6x227n82k10o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T10:37:28.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ecda/live/a0f71ed0-0502-11f2-b979-8da7a3a83feb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ecda/live/a0f71ed0-0502-11f2-b979-8da7a3a83feb.jpg",
+   "title_rw": "Trump yakuye u Rwanda n'Afurika y'Epfo mu masezerano y'ubucuruzi n'Amerika ya AGOA",
+   "summary_rw": "Perezida w'Amerika yavuze ko ibihugu byombi \"bitubahirije ibisabwa\", mu gihe Minisitiri w'ububanyi n'amahanga w'u Rwanda yavuze ko iyi ari \"inkuru ishaje\".",
+   "share_id": "MN202612_w7dj4i6flc"
+  },
+  {
+   "id": "crawl_1sqd790",
+   "title": "Dozens feared dead after avalanche buries Kashmir village",
+   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
+   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T10:33:42.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+   "title_en": "Dozens feared dead after avalanche buries Kashmir village",
+   "summary_en": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
+   "share_id": "MN202612_1sqd79063pu"
+  },
+  {
+   "id": "crawl_1482iok",
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "summary": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+   "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T10:11:44.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg",
+   "title_en": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "summary_en": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+   "share_id": "MN202612_1482iokvf5e"
+  },
+  {
+   "id": "crawl_1xh6huf",
+   "title": "Maguire penalty award at Arsenal was incorrect - panel",
+   "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T10:02:13.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg",
+   "title_en": "Maguire penalty award at Arsenal was incorrect - panel",
+   "summary_en": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+   "share_id": "MN202612_1xh6hufyf91"
+  },
+  {
+   "id": "crawl_12aqofl",
+   "title": "Oxford appoint Appleton as interim head coach",
+   "summary": "Oxford United appoint former boss Michael Appleton as their interim head coach.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6899g1g44zpo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6899g1g44zpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T09:37:39.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5b2/live/81d40f00-03bc-11f2-a841-eb6a387cfc73.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5b2/live/81d40f00-03bc-11f2-a841-eb6a387cfc73.jpg",
+   "title_en": "Oxford appoint Appleton as interim head coach",
+   "summary_en": "Oxford United appoint former boss Michael Appleton as their interim head coach.",
+   "share_id": "MN202612_12aqoflilu7"
+  },
+  {
+   "id": "crawl_16o4h88",
+   "title": "Household energy bills forecast to fall in spring - but by just 1%",
+   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T09:21:59.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+   "title_en": "Household energy bills forecast to fall in spring - but by just 1%",
+   "summary_en": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+   "share_id": "MN202612_16o4h88xdp2"
+  },
+  {
+   "id": "crawl_1kv4dk5",
+   "title": "The Song That Led Kagame to Reflect on Rwanda’s Three Generations of Protectors",
+   "summary": "KIGALI – President Paul Kagame was driving when a song playing caught his attention. Struck by the depth of its lyrics, he wanted to know more about the composition and… The post The Song That Led Kagame to Reflect on Rwanda’s Three Generations of Protectors appeared first on KT PRESS .",
+   "link": "https://www.ktpress.rw/2026/12/the-song-that-led-kagame-to-reflect-on-rwandas-three-generations-of-protectors/",
+   "url": "https://www.ktpress.rw/2026/12/the-song-that-led-kagame-to-reflect-on-rwandas-three-generations-of-protectors/",
+   "date": "2026-12-31T09:12:11.000Z",
+   "source": "KT Press",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "KT Press",
+    "news",
+    "National",
+    "big-story"
+   ],
+   "title_en": "The Song That Led Kagame to Reflect on Rwanda’s Three Generations of Protectors",
+   "summary_en": "KIGALI – President Paul Kagame was driving when a song playing caught his attention. Struck by the depth of its lyrics, he wanted to know more about the composition and… The post The Song That Led Kagame to Reflect on Rwanda’s Three Generations of Protectors appeared first on KT PRESS .",
+   "share_id": "MN202612_1kv4dk5varn"
+  },
+  {
+   "id": "crawl_1u6m7m8",
+   "title": "Kagame, First Lady Host End-of-Year Reception at Kigali Convention Centre",
+   "summary": "President Paul Kagame and First Lady Jeannette Kagame hosted an end-of-year reception at the Kigali Convention Centre on Wednesday, December 30, 2026, bringing together distinguished guests from across Rwanda’s political, diplomatic, business and cultural sectors. The reception marked the close of 2026 and provided an opportunity for leaders, representatives of different institutions and members…",
+   "link": "https://taarifa.rw/2026/12/31/kagame-first-lady-host-end-of-year-reception-at-kigali-convention-centre/",
+   "url": "https://taarifa.rw/2026/12/31/kagame-first-lady-host-end-of-year-reception-at-kigali-convention-centre/",
+   "date": "2026-12-31T09:06:09.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Government Affairs"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/FB_IMG_1798706000732.jpg?fit=1600%2C1272&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2026/12/FB_IMG_1798706000732.jpg?fit=1600%2C1272&ssl=1",
+   "title_en": "Kagame, First Lady Host End-of-Year Reception at Kigali Convention Centre",
+   "summary_en": "President Paul Kagame and First Lady Jeannette Kagame hosted an end-of-year reception at the Kigali Convention Centre on Wednesday, December 30, 2026, bringing together distinguished guests from across Rwanda’s political, diplomatic, business and cultural sectors. The reception marked the close of 2026 and provided an opportunity for leaders, representatives of different institutions and members…",
+   "share_id": "MN202612_1u6m7m84pym"
+  },
+  {
+   "id": "crawl_13t1ckl",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T08:35:33.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg",
+   "title_en": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "summary_en": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "share_id": "MN202612_13t1cklu91f"
+  },
+  {
+   "id": "crawl_1hpavr7",
+   "title": "Bet365 boss gets £276m payout but profits fall",
+   "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T08:11:04.000Z",
+   "source": "BBC Business",
+   "category": "business",
+   "lang": "en",
+   "keywords": [
+    "BBC Business",
+    "business"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
+   "title_en": "Bet365 boss gets £276m payout but profits fall",
+   "summary_en": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+   "share_id": "MN202612_1hpavr73s81"
+  },
+  {
+   "id": "crawl_1lebt3q",
+   "title": "Umu 'cameraman' wa Al Jazeera yiciwe mu gitero cya 'drone' kuri hoteli muri Sudan",
+   "summary": "Al Jazeera ivuga ko Al-Tayeb Hassan yapfiriye mu gitero kuri hoteli, mu gihe hari amakuru avuga ko humvikanye ibiturika byinshi hirya no hino mu mujyi wa Gedaref.",
+   "link": "https://www.bbc.com/gahuza/articles/c9vggpnl8k70o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/c9vggpnl8k70o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T08:09:03.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/690d/live/25751940-04f0-11f2-b114-f7f97bf34b2c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/690d/live/25751940-04f0-11f2-b114-f7f97bf34b2c.jpg",
+   "title_rw": "Umu 'cameraman' wa Al Jazeera yiciwe mu gitero cya 'drone' kuri hoteli muri Sudan",
+   "summary_rw": "Al Jazeera ivuga ko Al-Tayeb Hassan yapfiriye mu gitero kuri hoteli, mu gihe hari amakuru avuga ko humvikanye ibiturika byinshi hirya no hino mu mujyi wa Gedaref.",
+   "share_id": "MN202612_1lebt3q4pkk"
+  },
+  {
+   "id": "crawl_1orbvyv",
+   "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+   "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T08:05:56.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png",
+   "title_en": "Transfer sagas and wonder kids - young players to watch in 2027",
+   "summary_en": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+   "share_id": "MN202612_1orbvyv3tdh"
+  },
+  {
+   "id": "crawl_my5nxl",
+   "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+   "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T07:56:20.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png",
+   "title_en": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+   "summary_en": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+   "share_id": "MN202612_my5nxlxlc7"
+  },
+  {
+   "id": "crawl_16y952d",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T07:20:23.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+   "title_en": "Trump signs legislation to ban Chinese cars from US market",
+   "summary_en": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "share_id": "MN202612_16y952d21j7"
+  },
+  {
+   "id": "crawl_fk6gve",
+   "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+   "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T06:52:41.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12f0/live/9fc321c0-fadc-11f0-8c49-a7c41488f50e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12f0/live/9fc321c0-fadc-11f0-8c49-a7c41488f50e.jpg",
+   "title_en": "Record rainfall and summer heatwaves, NI's weather in 2026",
+   "summary_en": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+   "share_id": "MN202612_fk6gvezdc8"
+  },
+  {
+   "id": "crawl_1e1l0z4",
+   "title": "Former Liberia vice-president ordered back to prison over drug charges",
+   "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+   "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T06:48:52.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
+   "title_en": "Former Liberia vice-president ordered back to prison over drug charges",
+   "summary_en": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+   "share_id": "MN202612_1e1l0z4dxfy"
+  },
+  {
+   "id": "crawl_ywxnva",
+   "title": "Perezida Kagame yagarutse ku mateka ari mu ndirimbo “Indinde” ya Mariya Yohana",
+   "summary": "Perezida Paul Kagame yavuze ko igitekerezo cy’“Indinde ya Gatatu” gikwiye gushingira ku bana bakomotse ku Banyarwanda barokotse amateka akomeye Igihugu cyanyuzemo, bakaba bafite inshingano zo (…)",
+   "link": "https://www.kigalitoday.com/Inkuru-Zicukumbuye/article/perezida-kagame-yagarutse-ku-mateka-ari-mu-ndirimbo-indinde-ya-mariya-yohana",
+   "url": "https://www.kigalitoday.com/Inkuru-Zicukumbuye/article/perezida-kagame-yagarutse-ku-mateka-ari-mu-ndirimbo-indinde-ya-mariya-yohana",
+   "date": "2026-12-31T06:32:00.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Inkuru Zicukumbuye",
+    "MobileBigStory",
+    "Jean de la Croix Tabaro"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-31_at_03.04_20.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-31_at_03.04_20.jpg",
+   "title_rw": "Perezida Kagame yagarutse ku mateka ari mu ndirimbo “Indinde” ya Mariya Yohana",
+   "summary_rw": "Perezida Paul Kagame yavuze ko igitekerezo cy’“Indinde ya Gatatu” gikwiye gushingira ku bana bakomotse ku Banyarwanda barokotse amateka akomeye Igihugu cyanyuzemo, bakaba bafite inshingano zo (…)",
+   "share_id": "MN202612_ywxnva4z90"
+  },
+  {
+   "id": "crawl_huqrhp",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T06:29:03.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "summary_en": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "share_id": "MN202612_huqrhpiowb"
+  },
+  {
+   "id": "crawl_13t1f84",
+   "title": "Astronaut wants to inspire more girls into space",
+   "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
+   "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T06:14:43.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2f4/live/cc0233c0-045e-11f2-b858-7d969661e661.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2f4/live/cc0233c0-045e-11f2-b858-7d969661e661.jpg",
+   "title_en": "Astronaut wants to inspire more girls into space",
+   "summary_en": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
+   "share_id": "MN202612_13t1f84uboy"
+  },
+  {
+   "id": "crawl_1pmixpr",
+   "title": "What hit the headlines in Sussex this year?",
+   "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T06:13:34.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaa6/live/7750f470-f45f-11f0-9d3e-19fc3cce7a2f.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaa6/live/7750f470-f45f-11f0-9d3e-19fc3cce7a2f.jpg",
+   "title_en": "What hit the headlines in Sussex this year?",
+   "summary_en": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
+   "share_id": "MN202612_1pmixprbu6l"
+  },
+  {
+   "id": "crawl_1md735x",
+   "title": "How heatwaves are causing mass fish deaths",
+   "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
+   "link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T06:10:39.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34af/live/3b7e9070-fd4f-11f1-857b-116d6e26972c.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34af/live/3b7e9070-fd4f-11f1-857b-116d6e26972c.png",
+   "title_en": "How heatwaves are causing mass fish deaths",
+   "summary_en": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
+   "share_id": "MN202612_1md735xzzmr"
+  },
+  {
+   "id": "crawl_19d4tit",
+   "title": "Raporo nshya ya LONI yongeye kugaragaza ko FDLR iri mu gisirikare cya Congo",
+   "summary": "Impuguke z’Umuryango w’Abibumbye zatangaje ko abarwanyi b’umutwe wa FDLR bakomeje kurwana ku ruhande rw’Ingabo za Congo (FARDC) n’indi mitwe yitwaje intwaro irimo na Wazalendo mu ntambara (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/raporo-nshya-ya-loni-yongeye-kugaragaza-ko-fdlr-iri-mu-gisirikare-cya-congo",
+   "url": "https://www.kigalitoday.com/amakuru/mu-mahanga/article/raporo-nshya-ya-loni-yongeye-kugaragaza-ko-fdlr-iri-mu-gisirikare-cya-congo",
+   "date": "2026-12-31T05:57:35.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu mahanga",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-30_at_21.48_01.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-30_at_21.48_01.jpg",
+   "title_rw": "Raporo nshya ya LONI yongeye kugaragaza ko FDLR iri mu gisirikare cya Congo",
+   "summary_rw": "Impuguke z’Umuryango w’Abibumbye zatangaje ko abarwanyi b’umutwe wa FDLR bakomeje kurwana ku ruhande rw’Ingabo za Congo (FARDC) n’indi mitwe yitwaje intwaro irimo na Wazalendo mu ntambara (…)",
+   "share_id": "MN202612_19d4titl6ab"
+  },
+  {
+   "id": "crawl_1syuc8f",
+   "title": "#2 IZARANZE 2026: Kugura ibirwanisho: Ibihugu 10 vya mbere bigura ibirwanisho vyinshi muri Afrika yo musi ya Sahara",
+   "summary": "Ibi ni ibihugu 10 vya mbere bigura ibirwanisho vyinshi muri Afurika yo munsi ya Sahara muri 42 biri ku rutonde rwo hagati ya 2021 na 2025.",
+   "link": "https://www.bbc.com/gahuza/articles/cm2p6mp1z8eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cm2p6mp1z8eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T05:00:55.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0788/live/bee47e50-4a0a-11f1-ac78-2112837ce2aa.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0788/live/bee47e50-4a0a-11f1-ac78-2112837ce2aa.png",
+   "title_rw": "#2 IZARANZE 2026: Kugura ibirwanisho: Ibihugu 10 vya mbere bigura ibirwanisho vyinshi muri Afrika yo musi ya Sahara",
+   "summary_rw": "Ibi ni ibihugu 10 vya mbere bigura ibirwanisho vyinshi muri Afurika yo munsi ya Sahara muri 42 biri ku rutonde rwo hagati ya 2021 na 2025.",
+   "share_id": "MN202612_1syuc8fmgi5"
+  },
   {
    "id": "crawl_cf1ikj",
    "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
@@ -21,6 +548,26 @@
    "title_en": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
    "summary_en": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
    "share_id": "MN202612_cf1ikjuf1d"
+  },
+  {
+   "id": "crawl_x4xif2",
+   "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+   "summary": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
+   "link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T01:57:48.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1413/live/c65664c0-0506-11f2-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1413/live/c65664c0-0506-11f2-857b-116d6e26972c.jpg",
+   "title_en": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+   "summary_en": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
+   "share_id": "MN202612_x4xif2qevw"
   },
   {
    "id": "crawl_19x0f66",
@@ -183,5 +730,5 @@
    "share_id": "MN202612_i8y7k8q4yu"
   }
  ],
- "updated": "2026-12-31T03:16:26.480Z"
+ "updated": "2026-12-31T10:56:19.075Z"
 }
