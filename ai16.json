@@ -4,78 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_9fb9691a_q",
-   "label_rw": "Guhisha amakuru",
-   "label_en": "Data Encryption",
-   "patterns_en": [
-    "What is data encryption?",
-    "How is information protected digitally?",
-    "Why is data security important?"
-   ],
-   "patterns_rw": [
-    "Guhisha amakuru bisobanura iki?",
-    "Ni gute amakuru arindwa mu ikoranabuhanga?",
-    "Kuki umutekano w'amakuru ari ngombwa?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Guhisha amakuru ni uburyo bwo guhindura amakuru asanzwe akaba umubare udasobanutse. Ibyo bifasha kurinda amakuru y'ibanga kugira ngo abantu batabifitiye uburenganzira batayabona. Koresha imfunguzo zidasanzwe kugira ngo wongere umutekano w'amakuru yawe mu gihe uyohereza cyangwa uyabika.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Encryption is the process of converting plain text data into unreadable cipher text. This helps protect sensitive information from unauthorized access. Strong cryptographic keys are typically used to secure data both in transit and at rest.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_f020819e_q",
-   "label_rw": "Inzira yo gukora porogaramu za mudasobwa",
-   "label_en": "Software development life cycle",
-   "patterns_en": [
-    "What does the software development life cycle consist of?",
-    "Why is software testing important?",
-    "What makes a software development project successful?"
-   ],
-   "patterns_rw": [
-    "Inzira yo gukora porogaramu igizwe n'iki?",
-    "Kuki gusuzuma porogaramu ari ingenzi?",
-    "Ni iki gituma gahunda yo gukora software igenda neza?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Inzira yo gukora porogaramu za mudasobwa igizwe n'intambwe zifatika zo gutegura, kwandika kode, no gusuzuma porogaramu. Iyi nzira ifasha abanyabugeni gutanga serivisi nziza mu gihe gito kandi zidakoresha amakosa menshi. Ibituma ikorwa neza ni ukumenya icyo abakiriya bakeneye mbere yo gutangira.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "The software development life cycle consists of practical steps for planning, writing code, and testing software. This process helps developers deliver good services quickly and with fewer errors. Success depends on understanding client needs before starting.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_51cdf573_q",
-   "label_rw": "Ubucuruzi bw'abacakara bwo mu Nyanja ya Atlantika",
-   "label_en": "Transatlantic slave trade",
-   "patterns_en": [
-    "When did the transatlantic slave trade take place?",
-    "Who was transported during the transatlantic slave trade?",
-    "What were the impacts of the slave trade?"
-   ],
-   "patterns_rw": [
-    "Ubucuruzi bw'abacakara bwo mu Nyanja ya Atlantika bwabaye ryari?",
-    "Ni bande batwawe mu bucuruzi bw'abacakara bwo muri Atlantika?",
-    "Ni izihe ngaruka z'ubucuruzi bw'abacakara?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Ubucuruzi bw'abacakara bwo mu Nyanja ya Atlantika bwabayeho kuva mu kinyejana cya 16 kugeza mu cya 19. Abantu baturutse muri Afurika batwawe ku ngufu ku Mugabane wa Amerika. Ibi byagize ingaruka zikomeye ku mibereho y'abantu no ku iterambere ry'ibihugu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "The transatlantic slave trade occurred from the 16th to the 19th century. People from Africa were forcibly transported to the Americas. This caused major impacts on human societies and national development.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
    "id": "ai16_0aeffda0_q",
    "label_rw": "Ubwami bwa kera bwa Kush",
    "label_en": "Ancient Kingdom of Kush",
@@ -14369,67 +14297,81 @@
    ],
    "auto": true,
    "taught": "2026-12-30"
+  },
+  {
+   "id": "ai16_60631976_q",
+   "label_rw": "Kwita ku birenge",
+   "label_en": "Importance of foot care",
+   "patterns_en": [
+    "Why is foot care important?",
+    "Who needs to pay special attention to their feet?",
+    "What is the best way to clean feet?"
+   ],
+   "patterns_rw": [
+    "Kuki kwita ku birenge ari ingenzi?",
+    "Ni iki cyatuma umuntu yita ku birenge bye cyane?",
+    "Ni ubuhe buryo bwiza bwo gusukura ibirenge?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kwita ku birenge bifasha mu gukumira indwara n'ibyambukiriranya bikomoka ku mwanda cyangwa ibikomere. Gukaraba no gusukura ibirenge buri munsi ni ingenzi, cyane cyane ku bantu bafite indwara ya diyabete. Kumenya uko wakita ku birenge byawe birinda uburibwe no kwangirika kw'uruhu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Proper foot care helps prevent infections and complications resulting from poor hygiene or injuries. Washing and inspecting feet daily is essential, especially for people with diabetes. Knowing how to care for your feet prevents pain and skin damage.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_42b7e14e_q",
+   "label_rw": "Gucunga umutwe udashira",
+   "label_en": "Managing chronic headaches",
+   "patterns_en": [
+    "What causes chronic headaches?",
+    "How can you manage a headache?",
+    "When should you see a doctor?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera umutwe udashira?",
+    "Wafasha ute umuntu urwaye umutwe?",
+    "Ni ryari wakwitabaza umuganga?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Umutwe udashira ushobora guterwa n'impamvu zitandukanye zirimo stresses, kubura ibitotsi, cyangwa kutanywa amazi ahagije. Kwirinda ibi no gukora siporo bifasha kugabanya uburibwe. Iyo byanze, ni byiza kugana umuganga kugira ngo aguhe ubufasha.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Chronic headaches can be caused by various factors including stress, lack of sleep, or dehydration. Avoiding these triggers and exercising helps reduce pain. If symptoms persist, it is best to consult a doctor for proper guidance.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_aa5454d6_q",
+   "label_rw": "Ubumenyi bw'ibanze ku buzima bw'amagufa na osteoporosis",
+   "label_en": "Basic knowledge on bone health and osteoporosis",
+   "patterns_en": [
+    "What causes osteoporosis?",
+    "Which foods help strengthen bones?",
+    "How can a person prevent osteoporosis?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera indwara ya osteoporosis?",
+    "Ni ibihe biryo bifasha mu kongera imbaraga z'amagufa?",
+    "Ni gute umuntu yirinda osteoporosis?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Osteoporosis ni indwara ituma amagufa yorohera kandi akaba yabavamo nk'uko byemezwa na sosiyete y'ubuvuzi. Iyi ndwara ikunze kwibasira abageze mu za bukuru. Kurya ibirimo calcium na Vitamin D bifasha amagufa gukomera. Imyitozo ngororamubiri nayo irafasha mu kurinda iyi ndwara.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Osteoporosis is a medical condition that makes bones weak and fragile, according to health authorities. It typically affects older adults. Consuming calcium and Vitamin D helps maintain bone strength. Physical exercise also aids in preventing this condition.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_9fb9691a",
-   "category": "technology",
-   "title_rw": "Guhisha amakuru",
-   "title_en": "Data Encryption",
-   "summary_rw": "Guhisha amakuru ni uburyo bwo guhindura amakuru asanzwe akaba umubare udasobanutse. Ibyo bifasha kurinda amakuru y'ibanga kugira ngo abantu batabifitiye uburenganzira batayabona. Koresha imfunguzo zidasanzwe kugira ngo wongere umutekano w'amakuru yawe mu gihe uyohereza cyangwa uyabika.",
-   "summary_en": "Encryption is the process of converting plain text data into unreadable cipher text. This helps protect sensitive information from unauthorized access. Strong cryptographic keys are typically used to secure data both in transit and at rest.",
-   "keywords": [
-    "encryption",
-    "security",
-    "data",
-    "guhisha",
-    "amakuru",
-    "umutekano",
-    "ikoranabuhanga"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_f020819e",
-   "category": "technology",
-   "title_rw": "Inzira yo gukora porogaramu za mudasobwa",
-   "title_en": "Software development life cycle",
-   "summary_rw": "Inzira yo gukora porogaramu za mudasobwa igizwe n'intambwe zifatika zo gutegura, kwandika kode, no gusuzuma porogaramu. Iyi nzira ifasha abanyabugeni gutanga serivisi nziza mu gihe gito kandi zidakoresha amakosa menshi. Ibituma ikorwa neza ni ukumenya icyo abakiriya bakeneye mbere yo gutangira.",
-   "summary_en": "The software development life cycle consists of practical steps for planning, writing code, and testing software. This process helps developers deliver good services quickly and with fewer errors. Success depends on understanding client needs before starting.",
-   "keywords": [
-    "porogaramu",
-    "mudasobwa",
-    "kode",
-    "software",
-    "development",
-    "lifecycle",
-    "gahunda"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_51cdf573",
-   "category": "history",
-   "title_rw": "Ubucuruzi bw'abacakara bwo mu Nyanja ya Atlantika",
-   "title_en": "Transatlantic slave trade",
-   "summary_rw": "Ubucuruzi bw'abacakara bwo mu Nyanja ya Atlantika bwabayeho kuva mu kinyejana cya 16 kugeza mu cya 19. Abantu baturutse muri Afurika batwawe ku ngufu ku Mugabane wa Amerika. Ibi byagize ingaruka zikomeye ku mibereho y'abantu no ku iterambere ry'ibihugu.",
-   "summary_en": "The transatlantic slave trade occurred from the 16th to the 19th century. People from Africa were forcibly transported to the Americas. This caused major impacts on human societies and national development.",
-   "keywords": [
-    "ubucuruzi",
-    "trade",
-    "abacakara",
-    "slaves",
-    "atlantika",
-    "atlantic",
-    "afurika",
-    "africa"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
   {
    "id": "ai16_0aeffda0",
    "category": "history",
@@ -26233,6 +26175,66 @@
    ],
    "auto": true,
    "taught": "2026-12-30"
+  },
+  {
+   "id": "ai16_60631976",
+   "category": "health",
+   "title_rw": "Kwita ku birenge",
+   "title_en": "Importance of foot care",
+   "summary_rw": "Kwita ku birenge bifasha mu gukumira indwara n'ibyambukiriranya bikomoka ku mwanda cyangwa ibikomere. Gukaraba no gusukura ibirenge buri munsi ni ingenzi, cyane cyane ku bantu bafite indwara ya diyabete. Kumenya uko wakita ku birenge byawe birinda uburibwe no kwangirika kw'uruhu.",
+   "summary_en": "Proper foot care helps prevent infections and complications resulting from poor hygiene or injuries. Washing and inspecting feet daily is essential, especially for people with diabetes. Knowing how to care for your feet prevents pain and skin damage.",
+   "keywords": [
+    "birenge",
+    "feet",
+    "diyabete",
+    "diabetes",
+    "isuku",
+    "hygiene",
+    "ubuzima",
+    "health"
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_42b7e14e",
+   "category": "health",
+   "title_rw": "Gucunga umutwe udashira",
+   "title_en": "Managing chronic headaches",
+   "summary_rw": "Umutwe udashira ushobora guterwa n'impamvu zitandukanye zirimo stresses, kubura ibitotsi, cyangwa kutanywa amazi ahagije. Kwirinda ibi no gukora siporo bifasha kugabanya uburibwe. Iyo byanze, ni byiza kugana umuganga kugira ngo aguhe ubufasha.",
+   "summary_en": "Chronic headaches can be caused by various factors including stress, lack of sleep, or dehydration. Avoiding these triggers and exercising helps reduce pain. If symptoms persist, it is best to consult a doctor for proper guidance.",
+   "keywords": [
+    "umutwe",
+    "uburibwe",
+    "ubuzima",
+    "headache",
+    "pain",
+    "health",
+    "muganga",
+    "doctor"
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_aa5454d6",
+   "category": "health",
+   "title_rw": "Ubumenyi bw'ibanze ku buzima bw'amagufa na osteoporosis",
+   "title_en": "Basic knowledge on bone health and osteoporosis",
+   "summary_rw": "Osteoporosis ni indwara ituma amagufa yorohera kandi akaba yabavamo nk'uko byemezwa na sosiyete y'ubuvuzi. Iyi ndwara ikunze kwibasira abageze mu za bukuru. Kurya ibirimo calcium na Vitamin D bifasha amagufa gukomera. Imyitozo ngororamubiri nayo irafasha mu kurinda iyi ndwara.",
+   "summary_en": "Osteoporosis is a medical condition that makes bones weak and fragile, according to health authorities. It typically affects older adults. Consuming calcium and Vitamin D helps maintain bone strength. Physical exercise also aids in preventing this condition.",
+   "keywords": [
+    "amagufa",
+    "bones",
+    "osteoporosis",
+    "calcium",
+    "vitamin d",
+    "ubuzima",
+    "health",
+    "imyitozo"
+   ],
+   "auto": true,
+   "taught": "2026-12-31"
   }
  ]
 }
