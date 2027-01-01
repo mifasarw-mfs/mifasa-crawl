@@ -4,54 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_09e6a557_q",
-   "label_rw": "Guteranya no Gukuramo",
-   "label_en": "Addition and Subtraction",
-   "patterns_en": [
-    "What is addition in mathematics?",
-    "How does subtraction work?",
-    "What is the difference between addition and subtraction?"
-   ],
-   "patterns_rw": [
-    "Guteranya ni iki muri mathematika?",
-    "Gukuramo bikorwa bite?",
-    "Ni iki gitandukanya guteranya n'gukuramo?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Guteranya ni igikorwa cy'imibare cyo kongera umubare ku wundi kugira ngo ubone igiteranyo. Gukuramo ni igikorwa cyo kugabanya umubare ku wundi kugira ngo ubone asigaye. Ibi bikorwa byombi bifitanye isano ya bugufi kandi ni urufatiro rwa mathematika.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Addition is a mathematical operation used to combine numbers to find a total sum. Subtraction is the operation of taking one number away from another to find the difference. These two operations are closely related and form the foundation of mathematics.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-10"
-  },
-  {
-   "id": "ai16_a6ccd55f_q",
-   "label_rw": "Inyigisho y'Alujebura",
-   "label_en": "Algebraic Equations",
-   "patterns_en": [
-    "What is algebra in mathematics?",
-    "What makes an algebraic equation true?",
-    "What do letters represent in algebraic equations?"
-   ],
-   "patterns_rw": [
-    "Alujebura ni iki mu mibare?",
-    "Ni iki gituma urugero rw'alujebura ruba ruri ukuri?",
-    "Inyuguti zikoreshwa mu alujebura zihagararikiye iki?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Alujebura ni igice cy'imibare gikoresha inyuguti kugira ngo zihagararire imibare itazwi mu muringanyize. Ingero z'imibare n'inyuguti zigizwe n'ibimenyetso n'ingana zerekana uburinganire bw'ibice bibiri. Gukemura izi ngero bisobanura gushaka agaciro k'inyuguti zitazwi kugira ngo urugero rube ruri ukuri.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Algebra is a branch of mathematics that uses letters to represent unknown numbers in equations. Algebraic equations consist of expressions and an equals sign showing that two amounts are equal. Solving these equations typically involves finding the value of the unknown letter that makes the equation true.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-10"
-  },
-  {
    "id": "ai16_ad727b45_q",
    "label_rw": "Intangiriro ku Ishoramari",
    "label_en": "Introduction to Investing",
@@ -14368,47 +14320,57 @@
    ],
    "auto": true,
    "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_b41e290c_q",
+   "label_rw": "Gusobanukirwa Inshingano z'Imari n'Imanza",
+   "label_en": "Understanding Personal Liability and Lawsuits",
+   "patterns_en": [
+    "What is personal financial liability?",
+    "How can a lawsuit affect personal assets?",
+    "How can individuals protect their wealth from lawsuits?"
+   ],
+   "patterns_rw": [
+    "Inshingano z'imari ni iki?",
+    "Ese urubanza rushobora guteza iki ku mutungo?",
+    "Twafasha dute kurinda umutungo wacu?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Inshingano z'imari zigaragaza uburyo umuntu cyangwa isosiyete bifitiye umwenda abandi bantu. Iyo habayeho urubanza mu nkiko, umutungo witeganyirijwe cyangwa uw'umuntu ku giti cye ushobora kwishyura imyenda cyangwa ibihano. Gukoresha uburyo bwo kwandikisha sosiyete neza bizitira umutungo witeganyirijwe kugira ngo utajyana n'ibyago by'ubucuruzi. Ibi bifasha abantu kurinda ubukungu bwabo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Personal financial liability refers to the legal obligations an individual or business has to pay debts or damages. In a lawsuit, personal or business assets may be used to satisfy judgments. Establishing formal business structures like corporations usually helps separate personal assets from business risks. This legal separation helps individuals protect their accumulated wealth.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_242b4630_q",
+   "label_rw": "Ubwishingizi bw'Abaturage Hagati yabo",
+   "label_en": "Peer-to-Peer Insurance",
+   "patterns_en": [
+    "What is peer-to-peer insurance?",
+    "How do individuals pool resources in this system?",
+    "What happens to the remaining funds?"
+   ],
+   "patterns_rw": [
+    "Ubwishingizi bw'abaturage hagati yabo ni iki?",
+    "Ni gute abantu bishyira hamwe muri ubu bwishingizi?",
+    "Ni iki kiba ku mafaranga asigaye mu kigega?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ubwishingizi bw'abaturage hagati yabo ni uburyo abantu bahurira hamwe bagashinga ikigega cyo kwikingira ibyago bifite isano. Nta isosiyete nini y'ubwishingizi iba iri hagati yabo. Abanyamuryango bishingira ubwabo. Iyo nta cyago kibaye, amafaranga asigaye aragarurwa cyangwa agashorwa mu bindi bikorwa.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Peer-to-peer insurance is a model where a group of individuals pool their resources together to insure against shared risks without traditional insurance intermediaries. Members manage the pool collectively. If no claims are made, remaining funds are typically returned or saved.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_09e6a557",
-   "category": "math",
-   "title_rw": "Guteranya no Gukuramo",
-   "title_en": "Addition and Subtraction",
-   "summary_rw": "Guteranya ni igikorwa cy'imibare cyo kongera umubare ku wundi kugira ngo ubone igiteranyo. Gukuramo ni igikorwa cyo kugabanya umubare ku wundi kugira ngo ubone asigaye. Ibi bikorwa byombi bifitanye isano ya bugufi kandi ni urufatiro rwa mathematika.",
-   "summary_en": "Addition is a mathematical operation used to combine numbers to find a total sum. Subtraction is the operation of taking one number away from another to find the difference. These two operations are closely related and form the foundation of mathematics.",
-   "keywords": [
-    "guteranya",
-    "gukuramo",
-    "imibare",
-    "addition",
-    "subtraction",
-    "math",
-    "igiteranyo"
-   ],
-   "auto": true,
-   "taught": "2026-11-10"
-  },
-  {
-   "id": "ai16_a6ccd55f",
-   "category": "math",
-   "title_rw": "Inyigisho y'Alujebura",
-   "title_en": "Algebraic Equations",
-   "summary_rw": "Alujebura ni igice cy'imibare gikoresha inyuguti kugira ngo zihagararire imibare itazwi mu muringanyize. Ingero z'imibare n'inyuguti zigizwe n'ibimenyetso n'ingana zerekana uburinganire bw'ibice bibiri. Gukemura izi ngero bisobanura gushaka agaciro k'inyuguti zitazwi kugira ngo urugero rube ruri ukuri.",
-   "summary_en": "Algebra is a branch of mathematics that uses letters to represent unknown numbers in equations. Algebraic equations consist of expressions and an equals sign showing that two amounts are equal. Solving these equations typically involves finding the value of the unknown letter that makes the equation true.",
-   "keywords": [
-    "alujebura",
-    "algebra",
-    "equations",
-    "inyuguti",
-    "imibare",
-    "math",
-    "mathematics"
-   ],
-   "auto": true,
-   "taught": "2026-11-10"
-  },
   {
    "id": "ai16_ad727b45",
    "category": "finance",
@@ -26232,6 +26194,46 @@
     "waste",
     "environment",
     "recycling"
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_b41e290c",
+   "category": "finance",
+   "title_rw": "Gusobanukirwa Inshingano z'Imari n'Imanza",
+   "title_en": "Understanding Personal Liability and Lawsuits",
+   "summary_rw": "Inshingano z'imari zigaragaza uburyo umuntu cyangwa isosiyete bifitiye umwenda abandi bantu. Iyo habayeho urubanza mu nkiko, umutungo witeganyirijwe cyangwa uw'umuntu ku giti cye ushobora kwishyura imyenda cyangwa ibihano. Gukoresha uburyo bwo kwandikisha sosiyete neza bizitira umutungo witeganyirijwe kugira ngo utajyana n'ibyago by'ubucuruzi. Ibi bifasha abantu kurinda ubukungu bwabo.",
+   "summary_en": "Personal financial liability refers to the legal obligations an individual or business has to pay debts or damages. In a lawsuit, personal or business assets may be used to satisfy judgments. Establishing formal business structures like corporations usually helps separate personal assets from business risks. This legal separation helps individuals protect their accumulated wealth.",
+   "keywords": [
+    "inshingano",
+    "imari",
+    "urubanza",
+    "umutungo",
+    "liability",
+    "lawsuit",
+    "assets",
+    "finance"
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_242b4630",
+   "category": "finance",
+   "title_rw": "Ubwishingizi bw'Abaturage Hagati yabo",
+   "title_en": "Peer-to-Peer Insurance",
+   "summary_rw": "Ubwishingizi bw'abaturage hagati yabo ni uburyo abantu bahurira hamwe bagashinga ikigega cyo kwikingira ibyago bifite isano. Nta isosiyete nini y'ubwishingizi iba iri hagati yabo. Abanyamuryango bishingira ubwabo. Iyo nta cyago kibaye, amafaranga asigaye aragarurwa cyangwa agashorwa mu bindi bikorwa.",
+   "summary_en": "Peer-to-peer insurance is a model where a group of individuals pool their resources together to insure against shared risks without traditional insurance intermediaries. Members manage the pool collectively. If no claims are made, remaining funds are typically returned or saved.",
+   "keywords": [
+    "ubwishingizi",
+    "insurance",
+    "abaturage",
+    "peers",
+    "amafaranga",
+    "funds",
+    "ibyago",
+    "risks"
    ],
    "auto": true,
    "taught": "2027-01-01"
