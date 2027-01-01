@@ -4,102 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_7353e891_q",
-   "label_rw": "Imisozi Miremire yo ku Isi",
-   "label_en": "Major Mountain Ranges of the World",
-   "patterns_en": [
-    "What is the highest mountain in the world?",
-    "Where are the Himalayas located?",
-    "How are major mountain ranges formed?"
-   ],
-   "patterns_rw": [
-    "Ni uwuhe musozi muremure cyane ku Isi?",
-    "Imisozi ya Himalaya iherereye he?",
-    "Imigongo y'imisozi minini ikozwe n'iki?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Isi ifite imisozi miremire igabanyije mu migongo minini. Himalaya muri Aziya niyo ifite umusozi muremure cyane wa Everest. Imisozi nka Andes, Rocky Mountains, na Alps nayo iri mu zihagarariye Isi. Imisozi iterwa n'imbaraga zo munsi y'ubutaka.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "The Earth features major mountain ranges formed by tectonic forces. The Himalayas in Asia contain Mount Everest, the highest peak globally. Other notable ranges include the Andes, the Rocky Mountains, and the Alps.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_6178e6b7_q",
-   "label_rw": "Inzira z'Inyanja n'Imiyoboro y'Amato",
-   "label_en": "Major Sea Routes and Canals",
-   "patterns_en": [
-    "Where is the Suez Canal located?",
-    "Why are shipping canals important?",
-    "Which sea routes connect countries?"
-   ],
-   "patterns_rw": [
-    "Ese umuyoboro wa Suez uherereye he?",
-    "Ni iki gituma imiyoboro y'amato ari ingenzi?",
-    "Ni izihe nzira z'inyanja zihuje ibihugu?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Inzira z'inyanja n'imiyoboro y'amato ni ingenzi mu buhahirane bw'isi. Inzira nyamukuru zihuza imigabane. Imiyoboro nka Suez na Panama igabanya igihe cy'urugendo. Amato y'ubucuruzi yambukiranya inyanja buri munsi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Major sea routes and canals are essential for global trade. Main routes connect continents. Canals like Suez and Panama significantly reduce travel time. Cargo ships cross the oceans daily.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_7a4dc10b_q",
-   "label_rw": "Gutekereza cyane no gukemura ibibazo",
-   "label_en": "Critical thinking and problem solving",
-   "patterns_en": [
-    "What does critical thinking mean in education?",
-    "How do students solve problems at school?",
-    "Why is critical thinking important?"
-   ],
-   "patterns_rw": [
-    "Gutekereza cyane bisobanura iki mu burezi?",
-    "Ni gute abanyeshuri bakemura ibibazo mu ishuri?",
-    "Kuki gutekereza cyane ari ngombwa?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Gutekereza cyane bifasha umunyeshuri gusesengura amakuru no gufata ibyemezo bifatika. Mu mashuri mu Rwanda, abanyeshuri batozwa gukemura ibibazo bifashishije ubushakashatsi n'ubumenyi bwabo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Critical thinking helps students analyze information and make sound decisions. In Rwandan schools, students are trained to solve problems using research and their knowledge.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_82b6ff05_q",
-   "label_rw": "Gucunga neza igihe mu gihe cy'ibizamini",
-   "label_en": "Time management during exams",
-   "patterns_en": [
-    "How can I manage my time during exams?",
-    "Why is it important to read all questions first?",
-    "How can I reduce anxiety during exams?"
-   ],
-   "patterns_rw": [
-    "Ni gute nacunga igihe cyange mu gihe cy'ibizamini?",
-    "Kuki ari ingenzi gusoma ibibazo byose mbere yo gusubiza?",
-    "Nshobora kwirinda nte impungenge mu gihe cy'ibizamini?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Gucunga neza igihe mu bizamini bifasha abanyeshuri gusubiza ibibazo byose uko bikwiye. Ni byiza kubanza gusoma ibibazo byose no guha buri kibazo igihe gihwanye n'amanota gifite. Ibi bigabanya impungenge kandi bigafasha umunyesuri kurangiza ku gihe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Good time management during exams helps students answer all questions properly. It is usually helpful to read through all questions first and allocate time based on the marks available. This practice reduces anxiety and helps students finish on time.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
    "id": "ai16_2661b99e_q",
    "label_rw": "Akamaro k'ibikorwa by'inyongera ku ishuri",
    "label_en": "Importance of extracurricular activities",
@@ -14369,89 +14273,104 @@
    ],
    "auto": true,
    "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_ddb6d7fb_q",
+   "label_rw": "Inshinga zifasha mu Kinyarwanda",
+   "label_en": "Kinyarwanda auxiliary verbs",
+   "patterns_en": [
+    "What are auxiliary verbs in Kinyarwanda?",
+    "How are they used?",
+    "How do they help indicate tense?"
+   ],
+   "patterns_rw": [
+    "Inshinga zifasha ni izihe mu Kinyarwanda?",
+    "Zifasha zite mu kwerekana igihe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Kinyarwanda, inshinga zifasha zifatanya n'izindi nshinga kugira ngo zerekane igihe cyangwa uko igikorwa cyagenze. Zifasha abantu kuvuga neza no kumvikana mu biganiro bya buri munsi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In Kinyarwanda, auxiliary verbs combine with other verbs to indicate tense or aspect. They help speakers communicate clearly and accurately in daily conversations.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_e8d3a7d0_q",
+   "label_rw": "Uburyo bwo kugereranya mu Kinyarwanda",
+   "label_en": "Comparative forms in Kinyarwanda",
+   "patterns_en": [
+    "What is used for comparison in Kinyarwanda?",
+    "Does the base word change in comparative forms?",
+    "When are 'kurusha' or 'kuruta' used?"
+   ],
+   "patterns_rw": [
+    "Ni iki gikoreshwa mu kugereranya mu Kinyarwanda?",
+    "Ese ijambo ry'ifatizo rirahinduka mu kugereranya?",
+    "Ni ryari hakoreshwa 'kurusha' cyangwa 'kuruta'?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Kinyarwanda, kugereranya bikoresha amagambo nka 'kurusha' cyangwa 'kuruta' kugira ngo byerekane isumbuye hagati y'ibintu bibiri cyangwa byinshi. Nta mpinduka ziba ku ijambo nyir'izina ry'igenzurwa nk'uko bigenda mu zindi ndimi, ahubwo hakoreshwa inteko n'inyongera z'amagambo.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In Kinyarwanda, comparison typically uses words like 'kurusha' or 'kuruta' to show a higher degree between two or more entities. Unlike some other languages, the base word itself usually does not change form, but rather relies on auxiliary words and noun classes.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_4de54695_q",
+   "label_rw": "Amategeko mu Kinyarwanda",
+   "label_en": "Kinyarwanda Imperatives",
+   "patterns_en": [
+    "How do Kinyarwanda imperatives change for groups?",
+    "What is the command form for a single person?",
+    "Why are imperatives important in Kinyarwanda grammar?"
+   ],
+   "patterns_rw": [
+    "Ni iki gituma amategeko ahinduka mu Kinyarwanda?",
+    "Wavuga ute 'genda' ku bantu benshi?",
+    "Amategeko akoreshwa iki mu Kinyarwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Kinyarwanda, amategeko cyangwa ibyemezo bikoreshwa kugira ngo usabe umuntu gukora ikintu ako kanya. Incamake y'ingenzi ni uko biterateranywa hakoreshejwe urwego rw'umuntu ubwira, nko kuvuga ngo 'genda' ku muntu umwe cyangwa 'nimugende' ku bantu benshi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In Kinyarwanda, imperatives are used to give direct commands or instructions to someone. They usually change form depending on whether you are addressing a single person or a group, such as using singular or plural verb forms.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_c44b1c69_q",
+   "label_rw": "Inshinga n'inshinga zihabwa n'izakirwa mu Kinyarwanda",
+   "label_en": "Kinyarwanda Direct and Indirect Objects",
+   "patterns_en": [
+    "What is a direct object in Kinyarwanda?",
+    "How does an indirect object differ from a direct object?",
+    "Can you give an example of a sentence with both objects?"
+   ],
+   "patterns_rw": [
+    "Inshinga yakirwa ni iki mu Kinyarwanda?",
+    "Inshinga ihabwa itandukaniye ite n'iyakirwa?",
+    "Urugero rw'interuro ifite ibikorwa byombi ni uruhe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Mu Kinyarwanda, inteko y'inshinga ishobora kugira ibintu byakira igikorwa binyuranye. Igikoresho cyakira igikorwa cy'ibanze kitaziguye cyitwa inshinga yakirwa. Igikoresho cyakira igikorwa ku bw'undi muntu cyangwa ikindi kintu kitwa inshinga ihabwa. Ibi bifasha gusobanura neza aho igikorwa cyerekeye mu nteruro.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "In Kinyarwanda, verb structures can include different types of object participants. The direct object receives the primary action of the verb directly. The indirect object usually represents a recipient or beneficiary of the action. These object distinctions help clarify the direction of the action within a sentence.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_7353e891",
-   "category": "world",
-   "title_rw": "Imisozi Miremire yo ku Isi",
-   "title_en": "Major Mountain Ranges of the World",
-   "summary_rw": "Isi ifite imisozi miremire igabanyije mu migongo minini. Himalaya muri Aziya niyo ifite umusozi muremure cyane wa Everest. Imisozi nka Andes, Rocky Mountains, na Alps nayo iri mu zihagarariye Isi. Imisozi iterwa n'imbaraga zo munsi y'ubutaka.",
-   "summary_en": "The Earth features major mountain ranges formed by tectonic forces. The Himalayas in Asia contain Mount Everest, the highest peak globally. Other notable ranges include the Andes, the Rocky Mountains, and the Alps.",
-   "keywords": [
-    "imisozi",
-    "mountains",
-    "himalaya",
-    "everest",
-    "andes",
-    "alps",
-    "isi",
-    "earth"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_6178e6b7",
-   "category": "world",
-   "title_rw": "Inzira z'Inyanja n'Imiyoboro y'Amato",
-   "title_en": "Major Sea Routes and Canals",
-   "summary_rw": "Inzira z'inyanja n'imiyoboro y'amato ni ingenzi mu buhahirane bw'isi. Inzira nyamukuru zihuza imigabane. Imiyoboro nka Suez na Panama igabanya igihe cy'urugendo. Amato y'ubucuruzi yambukiranya inyanja buri munsi.",
-   "summary_en": "Major sea routes and canals are essential for global trade. Main routes connect continents. Canals like Suez and Panama significantly reduce travel time. Cargo ships cross the oceans daily.",
-   "keywords": [
-    "inyanja",
-    "ocean",
-    "ubucuruzi",
-    "trade",
-    "umuyoboro",
-    "canal",
-    "amato",
-    "ships"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_7a4dc10b",
-   "category": "education",
-   "title_rw": "Gutekereza cyane no gukemura ibibazo",
-   "title_en": "Critical thinking and problem solving",
-   "summary_rw": "Gutekereza cyane bifasha umunyeshuri gusesengura amakuru no gufata ibyemezo bifatika. Mu mashuri mu Rwanda, abanyeshuri batozwa gukemura ibibazo bifashishije ubushakashatsi n'ubumenyi bwabo.",
-   "summary_en": "Critical thinking helps students analyze information and make sound decisions. In Rwandan schools, students are trained to solve problems using research and their knowledge.",
-   "keywords": [
-    "education",
-    "uburezi",
-    "critical",
-    "gutekereza",
-    "problem",
-    "ikibazo",
-    "students",
-    "abanyeshuri"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_82b6ff05",
-   "category": "education",
-   "title_rw": "Gucunga neza igihe mu gihe cy'ibizamini",
-   "title_en": "Time management during exams",
-   "summary_rw": "Gucunga neza igihe mu bizamini bifasha abanyeshuri gusubiza ibibazo byose uko bikwiye. Ni byiza kubanza gusoma ibibazo byose no guha buri kibazo igihe gihwanye n'amanota gifite. Ibi bigabanya impungenge kandi bigafasha umunyesuri kurangiza ku gihe.",
-   "summary_en": "Good time management during exams helps students answer all questions properly. It is usually helpful to read through all questions first and allocate time based on the marks available. This practice reduces anxiety and helps students finish on time.",
-   "keywords": [
-    "igihe",
-    "ibizamini",
-    "umunyesuri",
-    "amanota",
-    "time",
-    "exams",
-    "student",
-    "management"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
   {
    "id": "ai16_2661b99e",
    "category": "education",
@@ -26236,6 +26155,84 @@
    ],
    "auto": true,
    "taught": "2026-12-31"
+  },
+  {
+   "id": "ai16_ddb6d7fb",
+   "category": "language",
+   "title_rw": "Inshinga zifasha mu Kinyarwanda",
+   "title_en": "Kinyarwanda auxiliary verbs",
+   "summary_rw": "Mu Kinyarwanda, inshinga zifasha zifatanya n'izindi nshinga kugira ngo zerekane igihe cyangwa uko igikorwa cyagenze. Zifasha abantu kuvuga neza no kumvikana mu biganiro bya buri munsi.",
+   "summary_en": "In Kinyarwanda, auxiliary verbs combine with other verbs to indicate tense or aspect. They help speakers communicate clearly and accurately in daily conversations.",
+   "keywords": [
+    "inyarwanda",
+    "ururimi",
+    "inshinga",
+    "language",
+    "grammar",
+    "verbs",
+    "icyongereza"
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_e8d3a7d0",
+   "category": "language",
+   "title_rw": "Uburyo bwo kugereranya mu Kinyarwanda",
+   "title_en": "Comparative forms in Kinyarwanda",
+   "summary_rw": "Mu Kinyarwanda, kugereranya bikoresha amagambo nka 'kurusha' cyangwa 'kuruta' kugira ngo byerekane isumbuye hagati y'ibintu bibiri cyangwa byinshi. Nta mpinduka ziba ku ijambo nyir'izina ry'igenzurwa nk'uko bigenda mu zindi ndimi, ahubwo hakoreshwa inteko n'inyongera z'amagambo.",
+   "summary_en": "In Kinyarwanda, comparison typically uses words like 'kurusha' or 'kuruta' to show a higher degree between two or more entities. Unlike some other languages, the base word itself usually does not change form, but rather relies on auxiliary words and noun classes.",
+   "keywords": [
+    "kinyarwanda",
+    "grammar",
+    "comparative",
+    "superlative",
+    "ururimi",
+    "kwiga",
+    "language"
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_4de54695",
+   "category": "language",
+   "title_rw": "Amategeko mu Kinyarwanda",
+   "title_en": "Kinyarwanda Imperatives",
+   "summary_rw": "Mu Kinyarwanda, amategeko cyangwa ibyemezo bikoreshwa kugira ngo usabe umuntu gukora ikintu ako kanya. Incamake y'ingenzi ni uko biterateranywa hakoreshejwe urwego rw'umuntu ubwira, nko kuvuga ngo 'genda' ku muntu umwe cyangwa 'nimugende' ku bantu benshi.",
+   "summary_en": "In Kinyarwanda, imperatives are used to give direct commands or instructions to someone. They usually change form depending on whether you are addressing a single person or a group, such as using singular or plural verb forms.",
+   "keywords": [
+    "kinyarwanda",
+    "amategeko",
+    "commands",
+    "grammar",
+    "ururimi",
+    "language",
+    "verbs",
+    "ibinyazina"
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_c44b1c69",
+   "category": "language",
+   "title_rw": "Inshinga n'inshinga zihabwa n'izakirwa mu Kinyarwanda",
+   "title_en": "Kinyarwanda Direct and Indirect Objects",
+   "summary_rw": "Mu Kinyarwanda, inteko y'inshinga ishobora kugira ibintu byakira igikorwa binyuranye. Igikoresho cyakira igikorwa cy'ibanze kitaziguye cyitwa inshinga yakirwa. Igikoresho cyakira igikorwa ku bw'undi muntu cyangwa ikindi kintu kitwa inshinga ihabwa. Ibi bifasha gusobanura neza aho igikorwa cyerekeye mu nteruro.",
+   "summary_en": "In Kinyarwanda, verb structures can include different types of object participants. The direct object receives the primary action of the verb directly. The indirect object usually represents a recipient or beneficiary of the action. These object distinctions help clarify the direction of the action within a sentence.",
+   "keywords": [
+    "kinyarwanda",
+    "grammar",
+    "verbs",
+    "objects",
+    "syntax",
+    "ururimi",
+    "inteko",
+    "interuro"
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
   }
  ]
 }
