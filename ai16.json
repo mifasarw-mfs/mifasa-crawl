@@ -4,54 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_2661b99e_q",
-   "label_rw": "Akamaro k'ibikorwa by'inyongera ku ishuri",
-   "label_en": "Importance of extracurricular activities",
-   "patterns_en": [
-    "Why are extracurricular activities helpful for students?",
-    "What are some examples of extracurricular activities?",
-    "What skills do students gain from extracurricular activities?"
-   ],
-   "patterns_rw": [
-    "Ni iki gituma ibikorwa by'inyongera bifasha abanyeshuri?",
-    "Ni izihe ngero z'ibikorwa by'inyongera ku ishuri?",
-    "Ese ibikorwa by'inyongera bitanga ubuhe buhanga?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Ibikorwa by'inyongera ku ishuri bifasha abanyeshuri kwiga ubuhanga bushya. Bituma bagira imibereho myiza kandi bikabongerera ubushobozi bwo kuyobora. Ibyo bikorwa birimo imikino n'inteko z'abanyeshuri.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Extracurricular activities help students learn new skills. They improve overall well-being and usually enhance leadership abilities. These activities include sports and student clubs.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_096e1de2_q",
-   "label_rw": "Uburyo bwo kwandika inyandiko z'amasomo",
-   "label_en": "Note-taking strategies in class",
-   "patterns_en": [
-    "What is the best way to take notes in class?",
-    "How can you capture key points?",
-    "Why is reviewing class notes important?"
-   ],
-   "patterns_rw": [
-    "Ni ubuhe buryo bwiza bwo kwandika mu ishuri?",
-    "Ni gute wafata inyandiko z'ingenzi?",
-    "Kuki gusubiramo inyandiko z'amasomo ari ingenzi?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Kwandika inyandiko nziza z'amasomo bifasha abanyeshuri kwibuka ibyo bize. Hari uburyo butandukanye bwo kwandika nka Cornell, amashusho y'ibitekerezo, n'urutonde rw'ingenzi. Gusubiramo izo nyandiko bikomeza ubumenyi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Taking good class notes helps students remember what they learn. There are different methods for note-taking such as the Cornell method, mind mapping, and outlining. Reviewing these notes reinforces knowledge.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
    "id": "ai16_09e6a557_q",
    "label_rw": "Guteranya no Gukuramo",
    "label_en": "Addition and Subtraction",
@@ -14368,49 +14320,57 @@
    ],
    "auto": true,
    "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_15b8b4e8_q",
+   "label_rw": "Uburyo bwo Kurwanya Isuri mu Rwanda",
+   "label_en": "Soil Erosion Control Methods in Rwanda",
+   "patterns_en": [
+    "What methods are used to control soil erosion in Rwanda?",
+    "How do radical terraces help in agriculture?",
+    "Why is soil erosion a major issue in Rwanda?"
+   ],
+   "patterns_rw": [
+    "Ni ubuhe buryo bukoreshwa mu kurwanya isuri mu Rwanda?",
+    "Amaterasi y'indinganire afasha iki mu buhinzi?",
+    "Kuki isuri ari ikibazo gikomeye mu Rwanda?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "U Rwanda rufite imisozi miremire ituma rutakaza ubutaka bwiza binyuze mu isuri. Kugira ngo ibi bikumirwe, hifashishwa uburyo butandukanye nko gukora amaterasi y'indinganire, gutera ibiti ku gasozi, no guhinga mu mirongo ikurikira amakoreri y'imisozi. Ibi bikorwa bifasha kongera umusaruro w'ubuhinzi no kubungabunga ibidukikije.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Rwanda has steep hillsides that cause fertile soil loss through erosion. To prevent this, various methods are used such as constructing radical terraces, planting agroforestry trees, and contour farming. These practices help increase agricultural productivity and protect the environment.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_da84c276_q",
+   "label_rw": "Gucunga Imyanda i Kigali",
+   "label_en": "Waste Management in Kigali",
+   "patterns_en": [
+    "How is waste managed in Kigali?",
+    "When were plastic bags banned in Rwanda?",
+    "Who collects waste in Kigali?"
+   ],
+   "patterns_rw": [
+    "Imyanda i Kigali icungwa gute?",
+    "Ni ryari amashashi ya pulasitiki yabuzwa mu Rwanda?",
+    "Ni bande batunganya imyanda i Kigali?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Umujyi wa Kigali ugira gahunda yo gucunga no gutunganya imyanda kugira ngo umujyi ube mwiza kandi utangiza ibidukikije. Imyanda ikurwa mu ngo igashyikirizwa ibigo biyitunganya. Amashashi ya pulasitiki abuzwa gukoreshwa mu Rwanda kuva mu mwaka wa 2008 kugira ngo ibidukikije birengerwe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "The City of Kigali has systems for managing and recycling waste to keep the city clean and protect the environment. Household waste is collected by authorized companies. Plastic bags have been banned in Rwanda since 2008 to protect the environment.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_2661b99e",
-   "category": "education",
-   "title_rw": "Akamaro k'ibikorwa by'inyongera ku ishuri",
-   "title_en": "Importance of extracurricular activities",
-   "summary_rw": "Ibikorwa by'inyongera ku ishuri bifasha abanyeshuri kwiga ubuhanga bushya. Bituma bagira imibereho myiza kandi bikabongerera ubushobozi bwo kuyobora. Ibyo bikorwa birimo imikino n'inteko z'abanyeshuri.",
-   "summary_en": "Extracurricular activities help students learn new skills. They improve overall well-being and usually enhance leadership abilities. These activities include sports and student clubs.",
-   "keywords": [
-    "education",
-    "students",
-    "skills",
-    "sports",
-    "uburezi",
-    "abanyeshuri",
-    "ubuhanga",
-    "imikino"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
-  {
-   "id": "ai16_096e1de2",
-   "category": "education",
-   "title_rw": "Uburyo bwo kwandika inyandiko z'amasomo",
-   "title_en": "Note-taking strategies in class",
-   "summary_rw": "Kwandika inyandiko nziza z'amasomo bifasha abanyeshuri kwibuka ibyo bize. Hari uburyo butandukanye bwo kwandika nka Cornell, amashusho y'ibitekerezo, n'urutonde rw'ingenzi. Gusubiramo izo nyandiko bikomeza ubumenyi.",
-   "summary_en": "Taking good class notes helps students remember what they learn. There are different methods for note-taking such as the Cornell method, mind mapping, and outlining. Reviewing these notes reinforces knowledge.",
-   "keywords": [
-    "inyandiko",
-    "notes",
-    "amasomo",
-    "classes",
-    "uburyo",
-    "strategies",
-    "kwiga",
-    "learning"
-   ],
-   "auto": true,
-   "taught": "2026-11-09"
-  },
   {
    "id": "ai16_09e6a557",
    "category": "math",
@@ -26230,6 +26190,48 @@
     "ururimi",
     "inteko",
     "interuro"
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_15b8b4e8",
+   "category": "environment",
+   "title_rw": "Uburyo bwo Kurwanya Isuri mu Rwanda",
+   "title_en": "Soil Erosion Control Methods in Rwanda",
+   "summary_rw": "U Rwanda rufite imisozi miremire ituma rutakaza ubutaka bwiza binyuze mu isuri. Kugira ngo ibi bikumirwe, hifashishwa uburyo butandukanye nko gukora amaterasi y'indinganire, gutera ibiti ku gasozi, no guhinga mu mirongo ikurikira amakoreri y'imisozi. Ibi bikorwa bifasha kongera umusaruro w'ubuhinzi no kubungabunga ibidukikije.",
+   "summary_en": "Rwanda has steep hillsides that cause fertile soil loss through erosion. To prevent this, various methods are used such as constructing radical terraces, planting agroforestry trees, and contour farming. These practices help increase agricultural productivity and protect the environment.",
+   "keywords": [
+    "isuri",
+    "ubutaka",
+    "amaterasi",
+    "ubuhinzi",
+    "ibidukikije",
+    "erosion",
+    "soil",
+    "terraces",
+    "agriculture",
+    "environment"
+   ],
+   "auto": true,
+   "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_da84c276",
+   "category": "environment",
+   "title_rw": "Gucunga Imyanda i Kigali",
+   "title_en": "Waste Management in Kigali",
+   "summary_rw": "Umujyi wa Kigali ugira gahunda yo gucunga no gutunganya imyanda kugira ngo umujyi ube mwiza kandi utangiza ibidukikije. Imyanda ikurwa mu ngo igashyikirizwa ibigo biyitunganya. Amashashi ya pulasitiki abuzwa gukoreshwa mu Rwanda kuva mu mwaka wa 2008 kugira ngo ibidukikije birengerwe.",
+   "summary_en": "The City of Kigali has systems for managing and recycling waste to keep the city clean and protect the environment. Household waste is collected by authorized companies. Plastic bags have been banned in Rwanda since 2008 to protect the environment.",
+   "keywords": [
+    "imyanda",
+    "kigali",
+    "ibidukikije",
+    "gutunganya",
+    "pulasitiki",
+    "waste",
+    "environment",
+    "recycling"
    ],
    "auto": true,
    "taught": "2027-01-01"
