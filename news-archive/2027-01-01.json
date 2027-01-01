@@ -1,7 +1,451 @@
 {
  "day": "2027-01-01",
- "count": 22,
+ "count": 46,
  "articles": [
+  {
+   "id": "crawl_2z98e6",
+   "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+   "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T20:17:58.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
+   "title_en": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+   "summary_en": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+   "share_id": "MN202701_2z98e657rw"
+  },
+  {
+   "id": "crawl_6v9na8",
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T19:52:32.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg",
+   "title_en": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "summary_en": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "share_id": "MN202701_6v9na82jr2"
+  },
+  {
+   "id": "crawl_19s4azg",
+   "title": "Truck explosion in New York City injures eight people",
+   "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+   "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T19:12:43.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+   "title_en": "Truck explosion in New York City injures eight people",
+   "summary_en": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+   "share_id": "MN202701_19s4azgx7ga"
+  },
+  {
+   "id": "crawl_r36tth",
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T19:10:11.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+   "title_en": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary_en": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "share_id": "MN202701_r36tthzqab"
+  },
+  {
+   "id": "crawl_nzoul1",
+   "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+   "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T19:08:26.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+   "title_en": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+   "summary_en": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+   "share_id": "MN202701_nzoul1grzn"
+  },
+  {
+   "id": "crawl_1qklfdm",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T18:18:02.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+   "title_en": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary_en": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "share_id": "MN202701_1qklfdmebug"
+  },
+  {
+   "id": "crawl_17r0cyh",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T17:37:50.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+   "title_en": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "summary_en": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "share_id": "MN202701_17r0cyht9fb"
+  },
+  {
+   "id": "crawl_15cucl8",
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T17:12:38.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+   "title_en": "Inside Havana shipyard targeted by US strikes",
+   "summary_en": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "share_id": "MN202701_15cucl8mxp6"
+  },
+  {
+   "id": "crawl_u2m385",
+   "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+   "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T16:52:59.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
+   "title_en": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+   "summary_en": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+   "share_id": "MN202701_u2m385e0mr"
+  },
+  {
+   "id": "crawl_1cfr1o8",
+   "title": "Nimuhumure 2026 ntizagaruka",
+   "summary": "Mu gihe umwaka wa 2026 wari ugeze ku musozo, abakunzi ba Kigali Today Ltd ku mbuga nkoranyambaga bagaragaje uko bawubayemo, bamwe bawita umwaka w’ibigeragezo n’umwaku, abandi bawibukana agahinda (…)",
+   "link": "https://www.kigalitoday.com/agaseke-ka-weekend/ati-iki/article/nimuhumure-2026-ntizagaruka",
+   "url": "https://www.kigalitoday.com/agaseke-ka-weekend/ati-iki/article/nimuhumure-2026-ntizagaruka",
+   "date": "2027-01-01T16:42:04.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Ati iki?",
+    "Oswald Niyonzima",
+    "AKW-047",
+    "AKW-047-MAIN"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-30_at_15.55_50_1_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-30_at_15.55_50_1_.jpg",
+   "title_rw": "Nimuhumure 2026 ntizagaruka",
+   "summary_rw": "Mu gihe umwaka wa 2026 wari ugeze ku musozo, abakunzi ba Kigali Today Ltd ku mbuga nkoranyambaga bagaragaje uko bawubayemo, bamwe bawita umwaka w’ibigeragezo n’umwaku, abandi bawibukana agahinda (…)",
+   "share_id": "MN202701_1cfr1o851w6"
+  },
+  {
+   "id": "crawl_bpqlhz",
+   "title": "Nitwa Paul, yitwa Paulette...Ibyishimo Paulette yatewe no kuba Perezida Kagame yaramwise inshuti",
+   "summary": "Paulette Mpano yavuze ko atazibagirwa ibihe yagiriye mu birori byo gusoza umwaka wa 2026, byateguwe na Perezida Paul Kagame na Madamu Jeannette Kagame, aho yari umwe mu bayoboye ibyo birori. Mu (…)",
+   "link": "https://www.kigalitoday.com/agaseke-ka-weekend/ati-iki/article/nitwa-paul-yitwa-paulette-ibyishimo-paulette-yatewe-no-kuba-perezida-kagame-yaramwise-inshuti",
+   "url": "https://www.kigalitoday.com/agaseke-ka-weekend/ati-iki/article/nitwa-paul-yitwa-paulette-ibyishimo-paulette-yatewe-no-kuba-perezida-kagame-yaramwise-inshuti",
+   "date": "2027-01-01T16:41:38.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Ati iki?",
+    "Ruzindana Janvier",
+    "AKW-047",
+    "AKW-047-MAIN"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2027-01-01_at_16.42_23.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2027-01-01_at_16.42_23.jpg",
+   "title_rw": "Nitwa Paul, yitwa Paulette...Ibyishimo Paulette yatewe no kuba Perezida Kagame yaramwise inshuti",
+   "summary_rw": "Paulette Mpano yavuze ko atazibagirwa ibihe yagiriye mu birori byo gusoza umwaka wa 2026, byateguwe na Perezida Paul Kagame na Madamu Jeannette Kagame, aho yari umwe mu bayoboye ibyo birori. Mu (…)",
+   "share_id": "MN202701_bpqlhzh0tx"
+  },
+  {
+   "id": "crawl_odx2sb",
+   "title": "Ibirego, ibihano n'amasezerano: Dipolomasi y'u Rwanda muri 2026",
+   "summary": "Umwaka wa 2026 wasize u Rwanda rwongereye ibikorwa by’ububanyi n’amahanga, rusinyana n’ibindi bihugu amasezerano arenga 40 y’ubufatanye, rufungura Ambasade nshya muri Espagne, rusubukura n’u (…)",
+   "link": "https://www.kigalitoday.com/agaseke-ka-weekend/ati-iki/article/ibirego-ibihano-n-amasezerano-dipolomasi-y-u-rwanda-muri-2026",
+   "url": "https://www.kigalitoday.com/agaseke-ka-weekend/ati-iki/article/ibirego-ibihano-n-amasezerano-dipolomasi-y-u-rwanda-muri-2026",
+   "date": "2027-01-01T16:41:21.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Ati iki?",
+    "Ruzindana Janvier",
+    "AKW-047",
+    "AKW-047-MAIN"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2027-01-01_at_15.11_22_1_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2027-01-01_at_15.11_22_1_.jpg",
+   "title_rw": "Ibirego, ibihano n'amasezerano: Dipolomasi y'u Rwanda muri 2026",
+   "summary_rw": "Umwaka wa 2026 wasize u Rwanda rwongereye ibikorwa by’ububanyi n’amahanga, rusinyana n’ibindi bihugu amasezerano arenga 40 y’ubufatanye, rufungura Ambasade nshya muri Espagne, rusubukura n’u (…)",
+   "share_id": "MN202701_odx2sbfat5"
+  },
+  {
+   "id": "crawl_1xt0d22",
+   "title": "Nyuma y'umwuzure wo mu gihe cya Noah, abantu bongeye kororoka bate?",
+   "summary": "Iyo usomye inkuru y’Umwuzure uvugwa muri Bibiliya, hari ikibazo gikomeye ushobora kwibaza: Niba Imana yararimbuye abantu bose igasigaza Noah n’umuryango we gusa w’abantu umunani (8), abantu (…)",
+   "link": "https://www.kigalitoday.com/agaseke-ka-weekend/ati-iki/article/nyuma-y-umwuzure-wo-mu-gihe-cya-noah-abantu-bongeye-kororoka-bate",
+   "url": "https://www.kigalitoday.com/agaseke-ka-weekend/ati-iki/article/nyuma-y-umwuzure-wo-mu-gihe-cya-noah-abantu-bongeye-kororoka-bate",
+   "date": "2027-01-01T16:40:55.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Ati iki?",
+    "Gasana Marcellin",
+    "AKW-047",
+    "AKW-047-MAIN"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-31_at_14.52_30.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-31_at_14.52_30.jpg",
+   "title_rw": "Nyuma y'umwuzure wo mu gihe cya Noah, abantu bongeye kororoka bate?",
+   "summary_rw": "Iyo usomye inkuru y’Umwuzure uvugwa muri Bibiliya, hari ikibazo gikomeye ushobora kwibaza: Niba Imana yararimbuye abantu bose igasigaza Noah n’umuryango we gusa w’abantu umunani (8), abantu (…)",
+   "share_id": "MN202701_1xt0d22dmbc"
+  },
+  {
+   "id": "crawl_e3wu29",
+   "title": "Kuki iyo hagiye kuba impanuka y'indege/ubwato bavuga ‘Mayday'?",
+   "summary": "Ijambo Mayday rikoreshwa ku rwego mpuzamahanga nk’intabaza yo mu rwego ruhanitse (cyane cyane mu ndege no mu bwato), igihe abitwaye bari mu kaga gakomeye gashobora guhitana ubuzima bw’abantu. (…)",
+   "link": "https://www.kigalitoday.com/agaseke-ka-weekend/ni-impamo-da/article/kuki-iyo-hagiye-kuba-impanuka-y-indege-ubwato-bavuga-mayday",
+   "url": "https://www.kigalitoday.com/agaseke-ka-weekend/ni-impamo-da/article/kuki-iyo-hagiye-kuba-impanuka-y-indege-ubwato-bavuga-mayday",
+   "date": "2027-01-01T16:40:29.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Ni Impamo da!",
+    "Gasana Marcellin",
+    "AKW-047",
+    "AKW-047-MAIN"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-31_at_15.41_20.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2026-12-31_at_15.41_20.jpg",
+   "title_rw": "Kuki iyo hagiye kuba impanuka y'indege/ubwato bavuga ‘Mayday'?",
+   "summary_rw": "Ijambo Mayday rikoreshwa ku rwego mpuzamahanga nk’intabaza yo mu rwego ruhanitse (cyane cyane mu ndege no mu bwato), igihe abitwaye bari mu kaga gakomeye gashobora guhitana ubuzima bw’abantu. (…)",
+   "share_id": "MN202701_e3wu294dqn"
+  },
+  {
+   "id": "crawl_vfeviy",
+   "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+   "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T15:44:39.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
+   "title_en": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+   "summary_en": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+   "share_id": "MN202701_vfeviy6sxk"
+  },
+  {
+   "id": "crawl_1qb0r7t",
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T15:21:46.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
+   "title_en": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "summary_en": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "share_id": "MN202701_1qb0r7ttnon"
+  },
+  {
+   "id": "crawl_1ibaqjo",
+   "title": "U Rwanda ntirwavuzwe mu masezerano y'agahenge hagati ya RDC na FRN - Nduhungirehe",
+   "summary": "Minisitiri w’Ububanyi n’Amahanga w’u Rwanda, Olivier Nduhungirehe, yanyomoje ibyatangajwe na Kenneth Roth, wahoze ayobora umuryango uharanira uburenganzira bwa muntu wa Human Rights Watch, wavuze (…)",
+   "link": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/u-rwanda-ntirwavuzwe-mu-masezerano-y-agahenge-hagati-ya-rdc-na-frn-nduhungirehe",
+   "url": "https://www.kigalitoday.com/amakuru/mu-rwanda/article/u-rwanda-ntirwavuzwe-mu-masezerano-y-agahenge-hagati-ya-rdc-na-frn-nduhungirehe",
+   "date": "2027-01-01T14:09:39.000Z",
+   "source": "Kigali Today",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "Kigali Today",
+    "news",
+    "Mu Rwanda",
+    "MobileBigStory",
+    "Ruzindana Janvier"
+   ],
+   "image": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2027-01-01_at_15.32_51_2_.jpg",
+   "thumbnail": "https://www.kigalitoday.com/IMG/jpg/whatsapp_image_2027-01-01_at_15.32_51_2_.jpg",
+   "title_rw": "U Rwanda ntirwavuzwe mu masezerano y'agahenge hagati ya RDC na FRN - Nduhungirehe",
+   "summary_rw": "Minisitiri w’Ububanyi n’Amahanga w’u Rwanda, Olivier Nduhungirehe, yanyomoje ibyatangajwe na Kenneth Roth, wahoze ayobora umuryango uharanira uburenganzira bwa muntu wa Human Rights Watch, wavuze (…)",
+   "share_id": "MN202701_1ibaqjonhz6"
+  },
+  {
+   "id": "crawl_1tlj58o",
+   "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+   "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+   "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T13:48:33.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg",
+   "title_en": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+   "summary_en": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+   "share_id": "MN202701_1tlj58oc1pi"
+  },
+  {
+   "id": "crawl_1mg6qc7",
+   "title": "Charlton sign former Brighton winger March",
+   "summary": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T13:16:30.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg",
+   "title_en": "Charlton sign former Brighton winger March",
+   "summary_en": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
+   "share_id": "MN202701_1mg6qc7ynqt"
+  },
+  {
+   "id": "crawl_14y64ip",
+   "title": "Rwanda’s FM Nduhungirehe Blasts Kenneth Roth Over Ceasefire in Kivu",
+   "summary": "The conflict in the East of Democratic Republic of Congo is not isolated in the tropical jungles but it’s at different fronts, sometimes far away from the battlefield. Former President Joseph Kabila leading the FRN movement agreed with the Congolese troops to a temporary ceasefire to allow humanitarian access. However, Kenneth Roth, a Former Human […] The post Rwanda’s FM Nduhungirehe Blasts…",
+   "link": "https://taarifa.rw/2027/01/01/rwandas-fm-nduhungirehe-blasts-kenneth-roth-over-ceasefire-in-kivu/",
+   "url": "https://taarifa.rw/2027/01/01/rwandas-fm-nduhungirehe-blasts-kenneth-roth-over-ceasefire-in-kivu/",
+   "date": "2027-01-01T13:05:13.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "National"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2027/01/Screenshot_20270101-150413.jpg?fit=720%2C687&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2027/01/Screenshot_20270101-150413.jpg?fit=720%2C687&ssl=1",
+   "title_en": "Rwanda’s FM Nduhungirehe Blasts Kenneth Roth Over Ceasefire in Kivu",
+   "summary_en": "The conflict in the East of Democratic Republic of Congo is not isolated in the tropical jungles but it’s at different fronts, sometimes far away from the battlefield. Former President Joseph Kabila leading the FRN movement agreed with the Congolese troops to a temporary ceasefire to allow humanitarian access. However, Kenneth Roth, a Former Human […] The post Rwanda’s FM Nduhungirehe Blasts…",
+   "share_id": "MN202701_14y64ip6xq7"
+  },
+  {
+   "id": "crawl_48hicz",
+   "title": "We discussed following legends - Maresca on Moyes chat",
+   "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T12:50:54.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
+   "title_en": "We discussed following legends - Maresca on Moyes chat",
+   "summary_en": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
+   "share_id": "MN202701_48hiczdhqp"
+  },
   {
    "id": "crawl_c6xb35",
    "title": "DRC Adopts Ambitious 2027-2030 Program to Modernize Army",
@@ -44,6 +488,26 @@
    "share_id": "MN202701_1cg1a9wu6qq"
   },
   {
+   "id": "crawl_m73xzo",
+   "title": "Lana Del Rey reveals release date for two new albums",
+   "summary": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
+   "link": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T11:19:42.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1c9/live/4c599300-05cd-11f2-8bbd-7fc3ccdec2af.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1c9/live/4c599300-05cd-11f2-8bbd-7fc3ccdec2af.jpg",
+   "title_en": "Lana Del Rey reveals release date for two new albums",
+   "summary_en": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
+   "share_id": "MN202701_m73xzowugi"
+  },
+  {
    "id": "crawl_yl4tif",
    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -84,6 +548,27 @@
    "share_id": "MN202701_z3lbzse8gm"
   },
   {
+   "id": "crawl_1a7qy5h",
+   "title": "Barcelona and Real Madrid Face Espanyol and Getafe in 18th Round",
+   "summary": "Barcelona will face Espanyol away on Saturday, in the 18th round of the Spanish La Liga, which also features several important matches for the top teams, most notably Real Madrid against Getafe, Atletico Madrid against Rayo Vallecano, and Real Betis against Alaves. In the first match, Barcelona enters the game leading the standings with 51 […] The post Barcelona and Real Madrid Face Espanyol and…",
+   "link": "https://taarifa.rw/2027/01/01/barcelona-and-real-madrid-face-espanyol-and-getafe-in-18th-round/",
+   "url": "https://taarifa.rw/2027/01/01/barcelona-and-real-madrid-face-espanyol-and-getafe-in-18th-round/",
+   "date": "2027-01-01T10:34:48.000Z",
+   "source": "Taarifa Rwanda",
+   "category": "news",
+   "lang": "en",
+   "keywords": [
+    "Taarifa Rwanda",
+    "news",
+    "Sports"
+   ],
+   "image": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2027/01/images.jpeg?fit=739%2C415&ssl=1",
+   "thumbnail": "https://i0.wp.com/taarifa.rw/wp-content/uploads/2027/01/images.jpeg?fit=739%2C415&ssl=1",
+   "title_en": "Barcelona and Real Madrid Face Espanyol and Getafe in 18th Round",
+   "summary_en": "Barcelona will face Espanyol away on Saturday, in the 18th round of the Spanish La Liga, which also features several important matches for the top teams, most notably Real Madrid against Getafe, Atletico Madrid against Rayo Vallecano, and Real Betis against Alaves. In the first match, Barcelona enters the game leading the standings with 51 […] The post Barcelona and Real Madrid Face Espanyol and…",
+   "share_id": "MN202701_1a7qy5hd60z"
+  },
+  {
    "id": "crawl_mn325f",
    "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
    "summary": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
@@ -122,6 +607,26 @@
    "title_en": "The surprise contenders in Europe's top leagues",
    "summary_en": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
    "share_id": "MN202701_mlqos3im6p"
+  },
+  {
+   "id": "crawl_svp59o",
+   "title": "The Who to return with first album in nearly eight years in 2027",
+   "summary": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
+   "link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T09:40:46.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a71d/live/88e2b5a0-05c2-11f2-a0fd-d55129ceb920.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a71d/live/88e2b5a0-05c2-11f2-a0fd-d55129ceb920.jpg",
+   "title_en": "The Who to return with first album in nearly eight years in 2027",
+   "summary_en": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
+   "share_id": "MN202701_svp59oi1qi"
   },
   {
    "id": "crawl_1mhitrt",
@@ -444,5 +949,5 @@
    "share_id": "MN202701_11gl565e1mz"
   }
  ],
- "updated": "2027-01-01T12:36:43.966Z"
+ "updated": "2027-01-01T20:26:31.520Z"
 }
