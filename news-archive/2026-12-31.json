@@ -1,6 +1,6 @@
 {
  "day": "2026-12-31",
- "count": 75,
+ "count": 76,
  "articles": [
   {
    "id": "crawl_3f3cam",
@@ -1482,6 +1482,26 @@
    "share_id": "MN202612_873hjvzgxl"
   },
   {
+   "id": "crawl_fca3jd",
+   "title": "Coventry can't afford defensive errors - Warnock",
+   "summary": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T00:08:36.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/baba/live/cdad0120-04ac-11f2-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/baba/live/cdad0120-04ac-11f2-83aa-1be806eb3ef7.jpg",
+   "title_en": "Coventry can't afford defensive errors - Warnock",
+   "summary_en": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
+   "share_id": "MN202612_fca3jdnf0n"
+  },
+  {
    "id": "crawl_5gjea6",
    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
    "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
@@ -1522,5 +1542,5 @@
    "share_id": "MN202612_i8y7k8q4yu"
   }
  ],
- "updated": "2026-12-31T23:45:02.878Z"
+ "updated": "2027-01-01T12:36:43.967Z"
 }

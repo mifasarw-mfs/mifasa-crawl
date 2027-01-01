@@ -1,6 +1,6 @@
 {
  "day": "2026-12-30",
- "count": 90,
+ "count": 91,
  "articles": [
   {
    "id": "crawl_14hu8np",
@@ -221,6 +221,26 @@
    "title_en": "Match of the Day: Premier League highlights",
    "summary_en": "All the goals from the final round of Premier League fixtures in 2026.",
    "share_id": "MN202612_qnhw8ggfwu"
+  },
+  {
+   "id": "crawl_4vrolp",
+   "title": "VAR is being ruined by the 'human' element - Lampard",
+   "summary": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T22:54:06.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c519/live/a28a83f0-049d-11f2-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c519/live/a28a83f0-049d-11f2-83aa-1be806eb3ef7.jpg",
+   "title_en": "VAR is being ruined by the 'human' element - Lampard",
+   "summary_en": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
+   "share_id": "MN202612_4vrolp502z"
   },
   {
    "id": "crawl_s6e7nn",
@@ -1819,5 +1839,5 @@
    "share_id": "MN202612_182hskcap16"
   }
  ],
- "updated": "2026-12-31T10:56:19.076Z"
+ "updated": "2027-01-01T12:36:43.969Z"
 }
