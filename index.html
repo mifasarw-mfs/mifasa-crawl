@@ -114,29 +114,6 @@ body.dark-mode #vp{--ink:#eceef4;--muted:#a3a9b8;--line:#2c3040;--paper:#12141b;
 .vcard .fav{position:absolute;left:8px;top:8px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;font-size:16px;cursor:pointer}
 .mfv{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:8px}
 .vopen{margin-top:10px;border:0;border-radius:99px;padding:8px 16px;background:linear-gradient(135deg,#e63946,#c81e3a);color:#fff;font:700 13px Poppins,sans-serif;cursor:pointer}
-/* ===== Noheri & Umwaka Mushya ===== */
-#noheri { padding-top: 110px; }
-.xmas-card {
-    position: relative; overflow: hidden;
-    display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: center;
-    padding: 28px; border-radius: 22px;
-    background:
-      radial-gradient(circle at 12% 18%, rgba(255,201,60,.18), transparent 45%),
-      radial-gradient(circle at 90% 90%, rgba(47,214,117,.16), transparent 45%),
-      rgba(0,217,255,.05);
-    border: 1px solid rgba(255,201,60,.55);
-}
-.xmas-photo { width: 220px; height: 220px; object-fit: cover; border-radius: 50%; border: 4px solid var(--gold); box-shadow: 0 14px 40px -12px rgba(255,201,60,.55); }
-.xmas-body h2 { margin: 6px 0 12px; font-size: clamp(1.5rem, 3.2vw, 2.2rem); color: var(--gold); }
-.xmas-body p { margin: 0 0 10px; line-height: 1.75; }
-.xmas-en { opacity: .85; font-style: italic; padding-top: 10px; border-top: 1px dashed rgba(0,217,255,.3); }
-.xmas-sign { margin-top: 14px !important; font-weight: 700; color: var(--blue); }
-.xmas-flake { position: absolute; top: -10px; color: #fff; opacity: .7; pointer-events: none; animation: xfall linear infinite; }
-@keyframes xfall { to { transform: translateY(420px) rotate(180deg); opacity: 0; } }
-@media (max-width: 700px) {
-    .xmas-card { grid-template-columns: 1fr; text-align: center; padding: 22px; }
-    .xmas-photo { margin: 0 auto; width: 180px; height: 180px; }
-}
 </style>
 <style id="mfLayout">
 /* The floating 🎬 button no longer covers the news: videos open from "🎬 Amashusho" in the menu (nav).
@@ -351,18 +328,6 @@ body.dark-mode .card-ai{border-color:#353947;background:#20232d;color:#eceef4}
   <a href="https://tiktok.com/@mifasarw" class="channel-btn" target="_blank" rel="noopener">TikTok</a>
 </div>
 
-<section id="noheri" class="reveal">
-    <div class="xmas-card" id="xmasCard">
-        <img class="xmas-photo" src="face-Mizero_Fabrice_Samuel_MIFASA-5.jpg" alt="Mizero Fabrice Samuel MIFASA" loading="lazy">
-        <div class="xmas-body">
-            <span class="eyebrow-sm">🎄 Noheri 2026 · Umwaka Mushya 2027</span>
-            <h2>Noheri Nziza n'Umwaka Mushya Muhire! 🎉</h2>
-            <p>Bakunzi ba MIFASA, ndabashimira ku mutima ku rukundo n'inkunga mukomeje kungaragariza umwaka wose. Noheri nziza! Umwaka wa 2027 uzababere uw'amahoro, ubuzima bwiza, umunezero n'imigisha myinshi. Dukomeze dufatanye mu muziki, mu ikoranabuhanga no mu nkuru nziza. 🎶</p>
-            <p class="xmas-en">Dear MIFASA fans, thank you from the bottom of my heart for your love and support all year long. Merry Christmas! May 2027 bring you peace, good health, joy and many blessings. Let's keep creating music, technology and great stories together. 🎶</p>
-            <p class="xmas-sign">— Mizero Fabrice Samuel (MIFASA) ❤️</p>
-        </div>
-    </div>
-</section>
 <footer>
   © 2026 MIFASARW | Rwanda and World News Platform <strong>Language:</strong> Kinyarwanda and English<br>
   Yaremwe na <a href="abo-turi-bo.html" style="color:#ffe066;text-decoration:none;font-weight:600;">Mifasa Mizero Fabrice Samuel</a>
@@ -564,29 +529,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 </script>
 <script src="/mifasa-app.js?v=3" defer></script>
 <script src="/mifasa-plus.js" defer></script>
-<script>
-(function () {
-  var card = document.getElementById("xmasCard"), sec = document.getElementById("noheri");
-  if (!card) return;
-  var d = new Date(), m = d.getMonth(), day = d.getDate();
-  if (!(m === 11 || (m === 0 && day <= 10))) { sec.style.display = "none"; return; }
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  for (var i = 0; i < 18; i++) {
-    var f = document.createElement("span");
-    f.className = "xmas-flake"; f.textContent = "❄";
-    f.style.left = Math.random() * 100 + "%";
-    f.style.fontSize = (10 + Math.random() * 12) + "px";
-    f.style.animationDuration = (5 + Math.random() * 6) + "s";
-    f.style.animationDelay = (-Math.random() * 8) + "s";
-    card.appendChild(f);
-  }
-})();
-</script>
 <script src="/mifasa-login.js?v=6" defer></script>
-<script>
-/* Ubutumwa bwa Noheri n'Ubunani buvaho nyuma ya 5 Mutarama 2027 */
-if (new Date() >= new Date(2027, 0, 6)) { var nh = document.getElementById("noheri"); if (nh) nh.style.display = "none"; }
-</script>
 <script>
 /* Uri muri app: nta mpamvu yo kwerekana "Manura app" */
 if (/; wv\)/.test(navigator.userAgent) || matchMedia("(display-mode: standalone)").matches) { var na = document.getElementById("navApp"); if (na) na.style.display = "none"; }
