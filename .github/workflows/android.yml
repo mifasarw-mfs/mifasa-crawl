@@ -288,6 +288,7 @@ jobs:
           public class BrowserActivity extends Activity {
             static final String HOME = "https://mifasarw.neocities.org/";
             static final String APP = HOME;
+            static final String RELEASE = "https://github.com/__REPO__/releases/download/apk-latest/";
             View full; WebChromeClient.CustomViewCallback fullDone;
             WebView web; final List<WebView> tabs = new ArrayList<>(); FrameLayout holder; boolean saver; EditText bar; ProgressBar load; ValueCallback<Uri[]> picker; SharedPreferences store;
             android.speech.tts.TextToSpeech tts;
@@ -332,6 +333,7 @@ jobs:
               shared(getIntent());
               shortcuts();
               youtubeLater(root);
+              root.postDelayed(this::checkUpdate, 4000);
               if (getIntent().getBooleanExtra("yt", false)) subscribe();
             }
 
@@ -588,6 +590,39 @@ jobs:
                 else try { startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*"), 6); }
                   catch (Exception e) { toast("Nta file manager ibonetse"); }
               }).show();
+            }
+            /* Is there a newer signed APK on GitHub Releases? */
+            void checkUpdate() {
+              if (getPackageName().endsWith(".test") || System.currentTimeMillis() - store.getLong("updateLater", 0) < 86400000L) return;
+              new Thread(() -> {
+                try {
+                  java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(RELEASE + "build-info.txt").openConnection();
+                  c.setConnectTimeout(10000); c.setReadTimeout(10000); c.setUseCaches(false);
+                  String info;
+                  try (Scanner in = new Scanner(c.getInputStream(), "UTF-8").useDelimiter("\\A")) { info = in.next(); }
+                  java.util.regex.Matcher found = java.util.regex.Pattern.compile("Version: 6\\.0\\.(\\d+)").matcher(info);
+                  if (!found.find()) return;
+                  int latest = Integer.parseInt(found.group(1));
+                  int mine = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode;
+                  if (latest <= mine) return;
+                  runOnUiThread(() -> {
+                    if (isFinishing() || isDestroyed()) return;
+                    new AlertDialog.Builder(this).setTitle("🆕 Version nshya: 6.0." + latest)
+                      .setMessage("Hari update ya MIFASARW. Kanda Vugurura, APK nimara kumanuka uyifungure ukande Update. Ntusibe app usanganywe.")
+                      .setPositiveButton("Vugurura", (d, i) -> getUpdate())
+                      .setNegativeButton("Nyuma", (d, i) -> store.edit().putLong("updateLater", System.currentTimeMillis()).apply()).show();
+                  });
+                } catch (Exception e) { }
+              }).start();
+            }
+            void getUpdate() {
+              Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(RELEASE + "MIFASARW.apk"));
+              try { startActivity(new Intent(i).setPackage("com.android.chrome")); }
+              catch (Exception e) {
+                Intent choose = Intent.createChooser(i, "Fungura na");
+                if (Build.VERSION.SDK_INT >= 24) choose.putExtra(Intent.EXTRA_EXCLUDE_COMPONENTS, new ComponentName[]{getComponentName()});
+                open(choose);
+              }
             }
             void leaveFull() {
               if (full == null) return;
@@ -998,6 +1033,8 @@ jobs:
             public void onBackPressed() { if (full != null) leaveFull(); else if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
           }
           JAVA
+
+          sed -i "s#__REPO__#${GITHUB_REPOSITORY}#" "$JAVA_DIR/BrowserActivity.java"
 
           python3 <<'PY'
           from pathlib import Path
