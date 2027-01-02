@@ -233,9 +233,6 @@ body.dark-mode .card-ai{border-color:#353947;background:#20232d;color:#eceef4}
   </div>
 </header>
 
-<!-- Ticker -->
-<div id="ticker"><div id="tickerWrapper"><div id="tickerContent">Nyabuneka tegereza...</div></div></div>
-
 <!-- Nav -->
 <nav>
   <button id="darkModeToggle">🌙 Dark Mode</button>
@@ -313,6 +310,95 @@ body.dark-mode .card-ai{border-color:#353947;background:#20232d;color:#eceef4}
   <div id="noResultsMsg"></div>
 </div>
 
+<!-- Videos zawe: algorithm ya MIFASARW (ubumenyi bumwe na paji ya Reels: mifasa_reels) -->
+<style>
+#forYou{max-width:1120px;margin:18px auto;padding:0 10px}
+#forYou[hidden]{display:none}
+#fyRow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 0}
+.fy{flex:0 0 min(84%,340px);scroll-snap-align:start;border:1px solid #8884;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.fy-media{position:relative;aspect-ratio:16/9;background:#111}
+.fy-media img,.fy-media iframe{width:100%;height:100%;border:0;display:block;object-fit:cover}
+.fy-media button{position:absolute;inset:0;width:100%;border:0;background:transparent;color:#fff;font-size:44px;text-shadow:0 2px 12px #000;cursor:pointer}
+.fy b{padding:8px 10px 0;font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fy small{padding:2px 10px;opacity:.7}
+.fy-acts{display:flex;gap:6px;padding:8px 10px 10px;margin-top:auto}
+.fy-acts button{flex:1;border:1px solid #8886;border-radius:99px;background:none;color:inherit;padding:8px 4px;font:700 13px Poppins,sans-serif;cursor:pointer}
+</style>
+<section id="forYou" hidden aria-labelledby="fyTitle"><div class="section-title" id="fyTitle"></div><div id="fyRow"></div></section>
+<script>
+(function(){"use strict";
+var KEY="mifasa_reels";
+function read(){var me={seen:{},like:{}};try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.seen&&s.like)me=s}catch(e){}return me}
+function save(me){var k=Object.keys(me.seen);k.slice(0,Math.max(0,k.length-400)).forEach(function(i){delete me.seen[i]});try{localStorage.setItem(KEY,JSON.stringify(me))}catch(e){}}
+function chan(v){return String(v.ch||v.src||v.by||"").split(" · ")[0].replace(/ YouTube$/i,"")}
+function taste(v,n){var me=read(),c=chan(v);me.like[c]=Math.max(-3,Math.min(6,(me.like[c]||0)+n));save(me)}
+function seen(id){var me=read();me.seen[id]=1;save(me)}
+/* ALGORITHM: bishya + channel ukunda + utarabona + gutungurana; channel imwe ntirenza 2 zikurikirana */
+function rank(input){
+  var me=read(),list=input.map(function(v){var t=Date.parse(v.d),days=isNaN(t)?60:Math.max(0,(Date.now()-t)/864e5);
+    return{v:v,ch:chan(v),score:3*Math.pow(.5,days/10)+(me.like[chan(v)]||0)*.5-(me.seen[v.id]?4:0)+Math.random()*1.2}});
+  list.sort(function(a,b){return b.score-a.score});
+  var out=[];
+  while(list.length){var last=out.slice(-2),i=0;
+    while(i<list.length-1&&last.length===2&&last[0].ch===list[i].ch&&last[1].ch===list[i].ch)i++;
+    out.push(list.splice(i,1)[0])}
+  return out.map(function(o){return o.v});
+}
+window.MifasaTaste={rank:rank,like:taste,seen:seen};
+
+var box=document.getElementById("forYou"),row=document.getElementById("fyRow"),all=[],shown=0;
+function en(){var l=window.currentLang;try{l=l||localStorage.getItem("siteLang")}catch(e){}return l==="en"}
+function T(rw,e){return en()?e:rw}
+function okId(i){return /^[\w-]{11}$/.test(String(i||""))}
+function slug(n){return String(n).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
+function jget(u){return fetch(u,{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
+function thumb(c){var m=c.querySelector(".fy-media"),i=el("img"),b=el("button",null,"▶");m.textContent="";
+  i.loading="lazy";i.alt=c.v.title;i.src="https://i.ytimg.com/vi/"+c.v.id+"/hqdefault.jpg";
+  b.type="button";b.setAttribute("aria-label",T("Reba","Play"));b.onclick=function(){play(c)};m.append(i,b)}
+function play(c){
+  row.querySelectorAll("iframe").forEach(function(f){thumb(f.closest(".fy"))});
+  var f=el("iframe"),m=c.querySelector(".fy-media");f.title=c.v.title;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
+  f.referrerPolicy="strict-origin-when-cross-origin";f.src="https://www.youtube-nocookie.com/embed/"+c.v.id+"?autoplay=1&playsinline=1&rel=0";
+  m.textContent="";m.append(f);taste(c.v,.5);seen(c.v.id)}
+function link(v){return location.origin+"/?v="+v.id+"&lang="+(en()?"en":"rw")}
+function btn(text,label,fn){var b=el("button",null,text);b.type="button";b.setAttribute("aria-label",label);b.onclick=function(){fn(b)};return b}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var c=e.target;clearTimeout(c.t);
+  if(e.intersectionRatio>.6){c.t=setTimeout(function(){seen(c.v.id)},3000);if(c===row.lastElementChild)more()}
+  else if(e.intersectionRatio===0&&c.querySelector("iframe"))thumb(c)})},{threshold:[0,.6]});
+function card(v){
+  var c=el("article","fy"),acts=el("div","fy-acts");c.v=v;
+  acts.append(
+    btn("❤️",T("Nkunze","Like"),function(b){if(b.textContent==="✓")return;taste(v,1);b.textContent="✓"}),
+    btn("WhatsApp","WhatsApp",function(){taste(v,1);window.open("https://wa.me/?text="+encodeURIComponent(v.title+"\n▶ "+link(v)),"_blank","noopener")}),
+    btn("🔗",T("Sangiza","Share"),function(b){taste(v,1);
+      if(navigator.share)navigator.share({title:v.title,url:link(v)}).catch(function(){});
+      else if(navigator.clipboard)navigator.clipboard.writeText(link(v)).then(function(){b.textContent="✓"}).catch(function(){prompt("Link",link(v))});
+      else prompt("Link",link(v))}),
+    btn("🙈",T("Sinshaka ibi","Not interested"),function(){taste(v,-2);seen(v.id);io.unobserve(c);clearTimeout(c.t);c.remove();if(row.children.length<3)more()}));
+  c.append(el("div","fy-media"),el("b",null,v.title),el("small",null,v.ch+(v.d?" · "+v.d.slice(0,10):"")),acts);
+  thumb(c);return c}
+function more(){var next=all.slice(shown,shown+8);shown+=next.length;next.forEach(function(v){var c=card(v);row.append(c);io.observe(c)})}
+function title(){document.getElementById("fyTitle").textContent=T("🔥 Videos zawe","🔥 Videos for you")}
+function load(){
+  jget("videos/index.json").then(function(j){
+    var like=read().like,names=(j.channels||[]).map(function(c){return c.name}).filter(Boolean).map(function(n){return{n:n,s:(like[chan({ch:n})]||0)+Math.random()*2}});
+    names.sort(function(a,b){return b.s-a.s});
+    return Promise.all(names.slice(0,12).map(function(o){                 /* channels 12 gusa: internet nke */
+      return jget("videos/"+slug(o.n)+".json").then(function(c){var ch=chan({ch:c.name||o.n});
+        return(c.videos||[]).filter(function(v){return okId(v.id)}).slice(0,12).map(function(v){return{id:v.id,title:String(v.t||""),d:String(v.d||""),ch:ch}})
+      }).catch(function(){return[]})}))
+  }).then(function(r){var dup={};all=rank([].concat.apply([],r).filter(function(v){if(dup[v.id])return false;dup[v.id]=1;return true}));
+    if(!all.length){box.hidden=true;return}title();more();
+  }).catch(function(){box.hidden=true});
+}
+if(!("IntersectionObserver" in window))return;
+box.hidden=false;title();
+var start=new IntersectionObserver(function(es){if(es[0].isIntersecting){start.disconnect();load()}},{rootMargin:"300px"});start.observe(box);
+var ls=document.getElementById("langSelect");if(ls)ls.addEventListener("change",function(){setTimeout(function(){title();row.querySelectorAll(".fy").forEach(function(c){io.unobserve(c)});row.textContent="";shown=0;more()},100)});
+})();
+</script>
+
 <!-- Amakuru ava kuzindi mbuga (crawl): script.js ayashyira hano -->
 <div id="mifasaCrawlNews"></div>
 
@@ -353,7 +439,7 @@ body.dark-mode .card-ai{border-color:#353947;background:#20232d;color:#eceef4}
   window.MIFASA_ASK_SELECTOR = "#mfAsk";   /* search iyobora kuri mifasa-ai ikoresheje buto yihishe #mfAsk */
 </script>
 <script src="/mifasa-lang-url.js?v=1"></script>
-  <script src="script.js?v=20261229"></script>
+  <script src="script.js?v=20270103"></script>
 <script src="mifasa-photo-match.js?v=4" defer></script>
 <script src="mifasa-photo-search.js?v=6" defer></script>
 <script src="mifasa-i18n.js?v=1"></script>
@@ -468,8 +554,8 @@ function prefs(){try{var p=JSON.parse(localStorage.getItem(PK)||"{}");p.ch=p.ch|
 function savePrefs(p){try{p.fav=p.fav.slice(0,60);p.seen=p.seen.slice(-200);localStorage.setItem(PK,JSON.stringify(p))}catch(e){}}
 function isFav(id){return prefs().fav.some(function(v){return v.id===id})}
 function toggleFav(id){var p=prefs(),i=p.fav.findIndex(function(v){return v.id===id});if(i>-1)p.fav.splice(i,1);else{var v=cache.find(function(x){return x.id===id});if(v)p.fav.unshift({id:v.id,title:v.title,by:v.by,src:v.src||"",cat:v.cat||""})}savePrefs(p);return i===-1}
-function note(id){var v=cache.find(function(x){return x.id===id});if(!v)return;var p=prefs();if(v.src)p.ch[v.src]=(p.ch[v.src]||0)+1;if(p.seen.indexOf(id)<0)p.seen.push(id);savePrefs(p)}
-function forYou(a){var p=prefs();if(!Object.keys(p.ch).length)return a;return a.map(function(v,i){return{v:v,s:(p.ch[v.src]||0)*2-i*.15-(p.seen.indexOf(v.id)>-1?3:0)}}).sort(function(x,y){return y.s-x.s}).map(function(o){return o.v})}
+function note(id){var v=cache.find(function(x){return x.id===id});if(!v||!window.MifasaTaste)return;MifasaTaste.like(v,.5);MifasaTaste.seen(id)}
+function forYou(a){return window.MifasaTaste?MifasaTaste.rank(a):a}
 function applyFlt(a){if(flt.k==="src")return a.filter(function(v){return v.src===flt.v});if(flt.k==="cat")return a.filter(function(v){return v.cat===flt.v});return a}
 function chips(sv,ix){var el=$("vChips");if(!el)return;if(tab===3||!sv.length){el.innerHTML="";return}var c={},s={};sv.forEach(function(v){if(v.cat)c[v.cat]=1;if(v.src)s[v.src]=(s[v.src]||0)+1});
  (ix||[]).forEach(function(c){if(c.name)s[c.name]=Math.max(s[c.name]||0,c.total||1)});
@@ -546,9 +632,9 @@ body>nav{position:sticky;top:0;z-index:100;justify-content:flex-start!important;
 (function(){var s=document.querySelector(".search-box"),h=document.querySelector(".hot");if(s&&h)h.parentNode.insertBefore(s,h)})();
 </script>
 <style>
-/* Header na ticker ntibigaragara, ariko header iguma muri HTML (Google/SEO) */
+/* Header ntigaragara, ariko header iguma muri HTML (Google/SEO) */
 body>header{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap;padding:0!important}
-body>header .hdr-social,#ticker{display:none!important}
+body>header .hdr-social{display:none!important}
 .hdr-opt{text-align:right;margin:4px 10px}
 </style>
 <script>
