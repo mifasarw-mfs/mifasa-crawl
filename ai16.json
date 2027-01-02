@@ -4,124 +4,6 @@
  "description": "Knowledge taught by an LLM (teach.js on GitHub). Low priority; never overrides hand-written modules. Delete any entry with \"auto\": true if it is wrong.",
  "intents": [
   {
-   "id": "ai16_ad727b45_q",
-   "label_rw": "Intangiriro ku Ishoramari",
-   "label_en": "Introduction to Investing",
-   "patterns_en": [
-    "What is investing?",
-    "What are common types of investments?",
-    "Why should one be careful when investing?"
-   ],
-   "patterns_rw": [
-    "Ishoramari ni iki?",
-    "Ni ubuhe buryo bw'ishoramari buhari?",
-    "Niuki wakwitondera mu ishoramari?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Ishoramari ni ugushyira amafaranga mu bikorwa cyangwa ibintu kugira ngo bizatange inyungu mu gihe kizaza. Hari uburyo bwinshi bwo gushora imari nko mu migabane, mu mitungo itimukanwa no mu bigega. Gushora imari bifasha abantu kwiteza imbere no kwitegura ejo hazaza, ariko bisaba kwitondera ibyago bishobora kubaho.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Investing involves allocating money into assets or ventures with the expectation of generating a return over time. Common investment vehicles include stocks, real estate, and mutual funds. Investing helps individuals build wealth and prepare for the future, though it usually carries financial risks that require careful management.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-10"
-  },
-  {
-   "id": "ai16_3a12b85c_q",
-   "label_rw": "Ubumenyi bw'Ibanze ku Misoro ku Baturage",
-   "label_en": "Tax Basics for Individuals",
-   "patterns_en": [
-    "What are taxes used for?",
-    "Who is required to pay income tax?"
-   ],
-   "patterns_rw": [
-    "Ese imisoro ikoreshwa mu ki?",
-    "Ni bande basabwa gutanga imisoro ku nyungu?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Imisoro ni amafaranga leta ikura ku baturage no ku bigo kugira ngo yubake ibikorwa remezo n'imitangire ya serivisi rusange. Mu Rwanda, Ikigo cy'Igihugu cy'Imisoro n'Amahoro ni cyo gishinzwe gukusanya imisoro. Abakozi n'abikorera bose basabwa gutanga umusoro ku nyungu cyangwa ku mishahara yabo mu gihe cyagenwe.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Taxes are compulsory financial contributions levied by the government on individuals and businesses to fund public infrastructure and services. In Rwanda, the Rwanda Revenue Authority is responsible for tax collection. Workers and business owners are generally required to pay income taxes based on their earnings.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-10"
-  },
-  {
-   "id": "ai16_4c86b0bf_q",
-   "label_rw": "Ubugeni bwa Imigongo",
-   "label_en": "Imigongo Cow Dung Art",
-   "patterns_en": [
-    "Who founded the Imigongo art form?",
-    "In which region of Rwanda did Imigongo originate?",
-    "What materials are primarily used to make Imigongo art?"
-   ],
-   "patterns_rw": [
-    "Ubugeni bwa Imigongo bwatangijwe na nde?",
-    "Imigongo ikorerwa mu karere ki?",
-    "Ibikoresho fatizo mu gukora imigongo ni ibihe?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Imigongo ni ubugeni bwo mu Rwanda bugaragara cyane mu Karere ka Kirehe. Bwatangijwe na Prince Kakira mu kinyejana cya 18. Abagore bo mu Karere ka Gisaka nibwo bakora cyane bifashishije amase y'inka n'ibara karemano. Bakora imiterere itandukanye irimo amashusho y'ibyibonetse na geometric patterns.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Imigongo is a traditional art form from Rwanda, originating in the eastern region of Gisaka. It was founded by Prince Kakira in the 18th century. Local women create geometric patterns and designs using cow dung mixed with natural colors on wooden boards.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-11"
-  },
-  {
-   "id": "ai16_e686b12a_q",
-   "label_rw": "Umwami Rwabugiri n'Ubwaguke bw'u Rwanda",
-   "label_en": "King Rwabugiri and the Expansion of Rwanda",
-   "patterns_en": [
-    "When did King Rwabugiri rule Rwanda?",
-    "Where did Rwabugiri expand the borders of Rwanda?",
-    "What was King Kigeri IV Rwabugiri's impact on Rwanda?"
-   ],
-   "patterns_rw": [
-    "Umwami Rwabugiri yayoboye u Rwanda ryari?",
-    "Ni hehe Rwabugiri yaguye imbibi z'u Rwanda?",
-    "Kigeri IV Rwabugiri yakoze iki mu mateka y'u Rwanda?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Umwami Kigeri IV Rwabugiri yayoboye u Rwanda mu kinyejana cya 19. Yatsinze ibihugu bituranyi bitandukanye. Yaguye imbibi z'u Rwanda cyane mu majyaruguru no mu burengerazuba. Yashyizeho gahunda y'ubutegetsi bwakomeje igihugu.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "King Kigeri IV Rwabugiri ruled Rwanda in the nineteenth century. He conquered several neighboring territories. He significantly expanded the borders of Rwanda to the north and west. He established administrative systems that strengthened the kingdom.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-11"
-  },
-  {
-   "id": "ai16_a707b746_q",
-   "label_rw": "Amateka y'Inkiko Gacaca",
-   "label_en": "History of Gacaca Courts",
-   "patterns_en": [
-    "What were the Gacaca courts?",
-    "When did the Gacaca courts operate?",
-    "What was the legacy of the Gacaca courts?"
-   ],
-   "patterns_rw": [
-    "Ni iki cyari Inkiko Gacaca?",
-    "Inkiko Gacaca zatangiye ryari?",
-    "Umusaruro w'Inkiko Gacaca wari uwuhe?"
-   ],
-   "priority": 3,
-   "answer_rw": [
-    "Inkiko Gacaca ni uburyo bw'ubutabera gakondo bwifashishijwe mu Rwanda kugira ngo hacwe urubanza ku byaha bya Jenoside yakorewe Abatutsi mu 1994. Zatangiye mu mwaka wa 2002 zirangira mu 2012. Zafashije mu kwihutisha imanza, kumenya amateka y'ukuri, no guteza imbere ubumwe n'ubwiyunge mu banyarwanda.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
-   ],
-   "answer_en": [
-    "Gacaca courts were traditional community-based tribunals used in Rwanda to try suspects of the 1994 Genocide against the Tutsi. Operating from about 2002 to 2012, they helped accelerate trials, uncover the truth about the genocide, and promote national unity and reconciliation.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
-   ],
-   "auto": true,
-   "taught": "2026-11-11"
-  },
-  {
    "id": "ai16_84776b1d_q",
    "label_rw": "Ubukwe bwa Kinyarwanda",
    "label_en": "Rwandan Wedding Traditions",
@@ -14368,106 +14250,129 @@
    ],
    "auto": true,
    "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_dafc9b7e_q",
+   "label_rw": "Akamaro ko kwicara neza ku ntebe",
+   "label_en": "Importance of posture while sitting at a desk",
+   "patterns_en": [
+    "Why is good posture important?",
+    "How can you tell if you are sitting incorrectly?",
+    "How can you prevent back pain at work?"
+   ],
+   "patterns_rw": [
+    "Kuki kwicaraabi byiza?",
+    "Wabwirwa n'iki ko wicaye nabi?",
+    "Ni gute wakwirinda uburibwe bw'umugongo?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kwicara neza ku ntebe birinda uburibwe mu mugongo n'amajosi. Bituma umubiri ukora neza kandi bikagabanya umunaniro mu gihe ukora akazi ka buri munsi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Good posture while sitting at a desk helps prevent back and neck pain. It promotes proper bodily function and generally reduces fatigue during daily work.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-02"
+  },
+  {
+   "id": "ai16_7c47125b_q",
+   "label_rw": "Kumenya ibimenyetso by'umwuma mu basaza n'abakecuru",
+   "label_en": "Recognizing signs of dehydration in the elderly",
+   "patterns_en": [
+    "What are the signs of dehydration in the elderly?",
+    "Why do older adults get dehydrated quickly?",
+    "How can dehydration be prevented in seniors?"
+   ],
+   "patterns_rw": [
+    "Ni ibihe bimenyetso by'umwuma mu basaza?",
+    "Kuki abageze mu za bukuru bagira umwuma vuba?",
+    "Twakumira dute umwuma mu bakecuru?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Abasaza n'abakecuru bashobora kugira umwuma vuba bitewe n'imyaka yabo. Ibimenyetso birimo umunaniro, umunwa wumye, guhinduka k'uruhu, no gucika intege. Kunywa amazi bihoraho bifasha kwirinda ubu burwayi.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Older adults may experience dehydration quickly due to age-related factors. Common signs include fatigue, dry mouth, skin changes, and weakness. Drinking water regularly helps prevent this condition.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-02"
+  },
+  {
+   "id": "ai16_fb205089_q",
+   "label_rw": "Akamaro ko kugabanya umunyu",
+   "label_en": "Benefits of reducing salt intake",
+   "patterns_en": [
+    "Why is it important to reduce salt?",
+    "What diseases does reducing salt prevent?",
+    "What causes high blood pressure?"
+   ],
+   "patterns_rw": [
+    "Kuki bikwiye kugabanya umunyu?",
+    "Ese kugabanya umunyu birinda indwara ki?",
+    "Ni iki cyatera umuvuduko w'amaraso?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Kugabanya umunyu mu byo kurya bifasha kugabanya umuvuduko ukabije w'amaraso. Binagabanya ibyago byo kurwara indwara z'umutima n'iz'ibiyiko by'amaraso. Biba byiza ku buzima bwiza muri rusange.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Reducing salt in the diet helps lower high blood pressure. It also decreases the risk of heart disease and stroke. This practice generally supports overall good health.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-02"
+  },
+  {
+   "id": "ai16_b57f5a44_q",
+   "label_rw": "Kwita ku ruhu rwumye",
+   "label_en": "Managing dry skin",
+   "patterns_en": [
+    "What causes dry skin?",
+    "How can you soothe dry skin?",
+    "Does drinking water help skin dryness?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera uruhu rwumye?",
+    "Wafasha ute uruhu rwumye ngo rworohere?",
+    "Ese kunywa amazi bifasha bite uruhu?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Uruhu rwumye rushobora guterwa n'ubukonje cyangwa kubura amazi mu mubiri. Kugira ngo uruhe rworohere, ni byiza kwisiga amavuta arimo aside hyaluroni cyangwa se aside lakitike nyuma yo koga mu mazi y'akyuya. Kunywa amazi menshi bifasha umubiri kuguma utoshye.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Dry skin is often caused by cold weather or dehydration. To help soothe dry skin, it is usually helpful to apply moisturizers containing ingredients like hyaluronic acid or lactic acid right after bathing in warm water. Drinking plenty of water also helps keep the skin hydrated.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-02"
+  },
+  {
+   "id": "ai16_76668713_q",
+   "label_rw": "Gusobanukirwa ububabare bw'ingingo n'indwara ya rubagiza",
+   "label_en": "Understanding joint pain and arthritis basics",
+   "patterns_en": [
+    "What causes joint pain?",
+    "What is arthritis?",
+    "How can you protect your joints?"
+   ],
+   "patterns_rw": [
+    "Ni iki gitera ububabare bw'ingingo?",
+    "Rubagiza ni iki?",
+    "Washinga ute ingingo zawe?"
+   ],
+   "priority": 3,
+   "answer_rw": [
+    "Ububabare bw'ingingo bushobora guterwa n'indwara nka rubagiza. Rubagiza itera uburibazi no kubyimba mu ngingo. Hari ubwoko bwinshi bw'iyi ndwara. Kwivuza kare bifasha kugabanya ububabare.\n\n⚠️ Ubu bumenyi bwigishijwe na AI, bushobora kwibeshya."
+   ],
+   "answer_en": [
+    "Joint pain can be caused by conditions like arthritis. Arthritis usually causes pain and swelling in the joints. There are many types of this condition. Early treatment helps reduce discomfort.\n\n⚠️ This knowledge was taught by an AI and may contain mistakes."
+   ],
+   "auto": true,
+   "taught": "2027-01-02"
   }
  ],
  "knowledge": [
-  {
-   "id": "ai16_ad727b45",
-   "category": "finance",
-   "title_rw": "Intangiriro ku Ishoramari",
-   "title_en": "Introduction to Investing",
-   "summary_rw": "Ishoramari ni ugushyira amafaranga mu bikorwa cyangwa ibintu kugira ngo bizatange inyungu mu gihe kizaza. Hari uburyo bwinshi bwo gushora imari nko mu migabane, mu mitungo itimukanwa no mu bigega. Gushora imari bifasha abantu kwiteza imbere no kwitegura ejo hazaza, ariko bisaba kwitondera ibyago bishobora kubaho.",
-   "summary_en": "Investing involves allocating money into assets or ventures with the expectation of generating a return over time. Common investment vehicles include stocks, real estate, and mutual funds. Investing helps individuals build wealth and prepare for the future, though it usually carries financial risks that require careful management.",
-   "keywords": [
-    "ishoramari",
-    "investing",
-    "amafaranga",
-    "money",
-    "inyungu",
-    "returns",
-    "imigabane",
-    "stocks"
-   ],
-   "auto": true,
-   "taught": "2026-11-10"
-  },
-  {
-   "id": "ai16_3a12b85c",
-   "category": "finance",
-   "title_rw": "Ubumenyi bw'Ibanze ku Misoro ku Baturage",
-   "title_en": "Tax Basics for Individuals",
-   "summary_rw": "Imisoro ni amafaranga leta ikura ku baturage no ku bigo kugira ngo yubake ibikorwa remezo n'imitangire ya serivisi rusange. Mu Rwanda, Ikigo cy'Igihugu cy'Imisoro n'Amahoro ni cyo gishinzwe gukusanya imisoro. Abakozi n'abikorera bose basabwa gutanga umusoro ku nyungu cyangwa ku mishahara yabo mu gihe cyagenwe.",
-   "summary_en": "Taxes are compulsory financial contributions levied by the government on individuals and businesses to fund public infrastructure and services. In Rwanda, the Rwanda Revenue Authority is responsible for tax collection. Workers and business owners are generally required to pay income taxes based on their earnings.",
-   "keywords": [
-    "imisoro",
-    "taxes",
-    "leta",
-    "government",
-    "rra",
-    "amafaranga",
-    "finance"
-   ],
-   "auto": true,
-   "taught": "2026-11-10"
-  },
-  {
-   "id": "ai16_4c86b0bf",
-   "category": "rwanda",
-   "title_rw": "Ubugeni bwa Imigongo",
-   "title_en": "Imigongo Cow Dung Art",
-   "summary_rw": "Imigongo ni ubugeni bwo mu Rwanda bugaragara cyane mu Karere ka Kirehe. Bwatangijwe na Prince Kakira mu kinyejana cya 18. Abagore bo mu Karere ka Gisaka nibwo bakora cyane bifashishije amase y'inka n'ibara karemano. Bakora imiterere itandukanye irimo amashusho y'ibyibonetse na geometric patterns.",
-   "summary_en": "Imigongo is a traditional art form from Rwanda, originating in the eastern region of Gisaka. It was founded by Prince Kakira in the 18th century. Local women create geometric patterns and designs using cow dung mixed with natural colors on wooden boards.",
-   "keywords": [
-    "imigongo",
-    "ubugeni",
-    "art",
-    "rwanda",
-    "kakira",
-    "gisaka",
-    "kirehe"
-   ],
-   "auto": true,
-   "taught": "2026-11-11"
-  },
-  {
-   "id": "ai16_e686b12a",
-   "category": "rwanda",
-   "title_rw": "Umwami Rwabugiri n'Ubwaguke bw'u Rwanda",
-   "title_en": "King Rwabugiri and the Expansion of Rwanda",
-   "summary_rw": "Umwami Kigeri IV Rwabugiri yayoboye u Rwanda mu kinyejana cya 19. Yatsinze ibihugu bituranyi bitandukanye. Yaguye imbibi z'u Rwanda cyane mu majyaruguru no mu burengerazuba. Yashyizeho gahunda y'ubutegetsi bwakomeje igihugu.",
-   "summary_en": "King Kigeri IV Rwabugiri ruled Rwanda in the nineteenth century. He conquered several neighboring territories. He significantly expanded the borders of Rwanda to the north and west. He established administrative systems that strengthened the kingdom.",
-   "keywords": [
-    "rwabugiri",
-    "u rwanda",
-    "umwami",
-    "amateka",
-    "ubwaguke",
-    "rwanda",
-    "king",
-    "history"
-   ],
-   "auto": true,
-   "taught": "2026-11-11"
-  },
-  {
-   "id": "ai16_a707b746",
-   "category": "rwanda",
-   "title_rw": "Amateka y'Inkiko Gacaca",
-   "title_en": "History of Gacaca Courts",
-   "summary_rw": "Inkiko Gacaca ni uburyo bw'ubutabera gakondo bwifashishijwe mu Rwanda kugira ngo hacwe urubanza ku byaha bya Jenoside yakorewe Abatutsi mu 1994. Zatangiye mu mwaka wa 2002 zirangira mu 2012. Zafashije mu kwihutisha imanza, kumenya amateka y'ukuri, no guteza imbere ubumwe n'ubwiyunge mu banyarwanda.",
-   "summary_en": "Gacaca courts were traditional community-based tribunals used in Rwanda to try suspects of the 1994 Genocide against the Tutsi. Operating from about 2002 to 2012, they helped accelerate trials, uncover the truth about the genocide, and promote national unity and reconciliation.",
-   "keywords": [
-    "gacaca",
-    "rwanda",
-    "genoside",
-    "ubutabera",
-    "justice",
-    "reconciliation",
-    "amateka"
-   ],
-   "auto": true,
-   "taught": "2026-11-11"
-  },
   {
    "id": "ai16_84776b1d",
    "category": "rwanda",
@@ -26237,6 +26142,106 @@
    ],
    "auto": true,
    "taught": "2027-01-01"
+  },
+  {
+   "id": "ai16_dafc9b7e",
+   "category": "health",
+   "title_rw": "Akamaro ko kwicara neza ku ntebe",
+   "title_en": "Importance of posture while sitting at a desk",
+   "summary_rw": "Kwicara neza ku ntebe birinda uburibwe mu mugongo n'amajosi. Bituma umubiri ukora neza kandi bikagabanya umunaniro mu gihe ukora akazi ka buri munsi.",
+   "summary_en": "Good posture while sitting at a desk helps prevent back and neck pain. It promotes proper bodily function and generally reduces fatigue during daily work.",
+   "keywords": [
+    "kwicara",
+    "untebe",
+    "umugongo",
+    "uburibwe",
+    "posture",
+    "desk",
+    "back",
+    "health"
+   ],
+   "auto": true,
+   "taught": "2027-01-02"
+  },
+  {
+   "id": "ai16_7c47125b",
+   "category": "health",
+   "title_rw": "Kumenya ibimenyetso by'umwuma mu basaza n'abakecuru",
+   "title_en": "Recognizing signs of dehydration in the elderly",
+   "summary_rw": "Abasaza n'abakecuru bashobora kugira umwuma vuba bitewe n'imyaka yabo. Ibimenyetso birimo umunaniro, umunwa wumye, guhinduka k'uruhu, no gucika intege. Kunywa amazi bihoraho bifasha kwirinda ubu burwayi.",
+   "summary_en": "Older adults may experience dehydration quickly due to age-related factors. Common signs include fatigue, dry mouth, skin changes, and weakness. Drinking water regularly helps prevent this condition.",
+   "keywords": [
+    "umwuma",
+    "dehydration",
+    "abasaza",
+    "elderly",
+    "amazi",
+    "water",
+    "ubuzima",
+    "health"
+   ],
+   "auto": true,
+   "taught": "2027-01-02"
+  },
+  {
+   "id": "ai16_fb205089",
+   "category": "health",
+   "title_rw": "Akamaro ko kugabanya umunyu",
+   "title_en": "Benefits of reducing salt intake",
+   "summary_rw": "Kugabanya umunyu mu byo kurya bifasha kugabanya umuvuduko ukabije w'amaraso. Binagabanya ibyago byo kurwara indwara z'umutima n'iz'ibiyiko by'amaraso. Biba byiza ku buzima bwiza muri rusange.",
+   "summary_en": "Reducing salt in the diet helps lower high blood pressure. It also decreases the risk of heart disease and stroke. This practice generally supports overall good health.",
+   "keywords": [
+    "umunyu",
+    "salt",
+    "umuvuduko",
+    "blood pressure",
+    "umutima",
+    "heart",
+    "ubuzima",
+    "health"
+   ],
+   "auto": true,
+   "taught": "2027-01-02"
+  },
+  {
+   "id": "ai16_b57f5a44",
+   "category": "health",
+   "title_rw": "Kwita ku ruhu rwumye",
+   "title_en": "Managing dry skin",
+   "summary_rw": "Uruhu rwumye rushobora guterwa n'ubukonje cyangwa kubura amazi mu mubiri. Kugira ngo uruhe rworohere, ni byiza kwisiga amavuta arimo aside hyaluroni cyangwa se aside lakitike nyuma yo koga mu mazi y'akyuya. Kunywa amazi menshi bifasha umubiri kuguma utoshye.",
+   "summary_en": "Dry skin is often caused by cold weather or dehydration. To help soothe dry skin, it is usually helpful to apply moisturizers containing ingredients like hyaluronic acid or lactic acid right after bathing in warm water. Drinking plenty of water also helps keep the skin hydrated.",
+   "keywords": [
+    "uruhu",
+    "skin",
+    "amavuta",
+    "moisturizer",
+    "amazi",
+    "water",
+    "uburyo",
+    "care"
+   ],
+   "auto": true,
+   "taught": "2027-01-02"
+  },
+  {
+   "id": "ai16_76668713",
+   "category": "health",
+   "title_rw": "Gusobanukirwa ububabare bw'ingingo n'indwara ya rubagiza",
+   "title_en": "Understanding joint pain and arthritis basics",
+   "summary_rw": "Ububabare bw'ingingo bushobora guterwa n'indwara nka rubagiza. Rubagiza itera uburibazi no kubyimba mu ngingo. Hari ubwoko bwinshi bw'iyi ndwara. Kwivuza kare bifasha kugabanya ububabare.",
+   "summary_en": "Joint pain can be caused by conditions like arthritis. Arthritis usually causes pain and swelling in the joints. There are many types of this condition. Early treatment helps reduce discomfort.",
+   "keywords": [
+    "ububabare",
+    "ingingo",
+    "rubagiza",
+    "arthritis",
+    "pain",
+    "joints",
+    "health",
+    "ubuzima"
+   ],
+   "auto": true,
+   "taught": "2027-01-02"
   }
  ]
 }
