@@ -1,7 +1,267 @@
 {
  "day": "2027-01-02",
- "count": 2,
+ "count": 15,
  "articles": [
+  {
+   "id": "crawl_1hvjcsq",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T07:48:16.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
+   "title_en": "What we know about US and Israel's latest strikes on Iran",
+   "summary_en": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "share_id": "MN202701_1hvjcsqc99k"
+  },
+  {
+   "id": "crawl_1tfyfcp",
+   "title": "Imvo n'Imvano: Ikiganiro cakurikiranywe n'abantu benshi mu 2026 – Ishingwa rya FRN",
+   "summary": "N'ikiganiro twakoze muri Gitugutu (10), igihe umuhari AFC/M23 wahindura izina uba FRN, hakanatangazwa ko uyobowe n'uwahora ari umukuru w'ico gihugu Joseph Kabila.",
+   "link": "https://www.bbc.com/gahuza/listen/cxyvvm525gyvo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/listen/cxyvvm525gyvo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T07:27:01.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d68b/live/0bbb31d0-067e-11f2-8230-fbd81835ad29.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d68b/live/0bbb31d0-067e-11f2-8230-fbd81835ad29.jpg",
+   "title_rw": "Imvo n'Imvano: Ikiganiro cakurikiranywe n'abantu benshi mu 2026 – Ishingwa rya FRN",
+   "summary_rw": "N'ikiganiro twakoze muri Gitugutu (10), igihe umuhari AFC/M23 wahindura izina uba FRN, hakanatangazwa ko uyobowe n'uwahora ari umukuru w'ico gihugu Joseph Kabila.",
+   "share_id": "MN202701_1tfyfcpr0gn"
+  },
+  {
+   "id": "crawl_1417oy3",
+   "title": "Four new year wildlife walks in Lincolnshire",
+   "summary": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+   "link": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T07:25:34.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45a3/live/ae7b1c40-fedc-11f1-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45a3/live/ae7b1c40-fedc-11f1-b462-6bbda1ac84cb.jpg",
+   "title_en": "Four new year wildlife walks in Lincolnshire",
+   "summary_en": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+   "share_id": "MN202701_1417oy30lex"
+  },
+  {
+   "id": "crawl_n70eij",
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T06:53:12.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+   "title_en": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "summary_en": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "share_id": "MN202701_n70eijx1ll"
+  },
+  {
+   "id": "crawl_ni4qak",
+   "title": "Turbulent times for farming and environment - but what's ahead?",
+   "summary": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T06:50:25.000Z",
+   "source": "BBC Science",
+   "category": "science",
+   "lang": "en",
+   "keywords": [
+    "BBC Science",
+    "science"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6d3/live/563c48a0-fad7-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6d3/live/563c48a0-fad7-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "title_en": "Turbulent times for farming and environment - but what's ahead?",
+   "summary_en": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+   "share_id": "MN202701_ni4qakxmre"
+  },
+  {
+   "id": "crawl_yhjcta",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T06:37:08.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "summary_en": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "share_id": "MN202701_yhjctaba7w"
+  },
+  {
+   "id": "crawl_1m4d92q",
+   "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+   "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T06:33:31.000Z",
+   "source": "BBC Football",
+   "category": "sports",
+   "lang": "en",
+   "keywords": [
+    "BBC Football",
+    "sports"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
+   "title_en": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+   "summary_en": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+   "share_id": "MN202701_1m4d92q56hc"
+  },
+  {
+   "id": "crawl_1ifsy60",
+   "title": "Umujyanama mukuru wa Iran yiciwe mu bitero by'Amerika na Israel",
+   "summary": "Saeed Jalili yari umujyanama mukuru w'umutegetsi w'ikirenga wa Iran ndetse yahoze akuriye intumwa za Iran mu biganiro kuri gahunda yayo ya nikleyeri.",
+   "link": "https://www.bbc.com/gahuza/articles/cm3665zl92l5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cm3665zl92l5o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T06:20:33.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89dd/live/26919ef0-0673-11f2-b3c5-ed38e7cdd1aa.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89dd/live/26919ef0-0673-11f2-b3c5-ed38e7cdd1aa.jpg",
+   "title_rw": "Umujyanama mukuru wa Iran yiciwe mu bitero by'Amerika na Israel",
+   "summary_rw": "Saeed Jalili yari umujyanama mukuru w'umutegetsi w'ikirenga wa Iran ndetse yahoze akuriye intumwa za Iran mu biganiro kuri gahunda yayo ya nikleyeri.",
+   "share_id": "MN202701_1ifsy60lumu"
+  },
+  {
+   "id": "crawl_1tsngme",
+   "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+   "summary": "The opener of the latest series has attracted positive reviews from critics.",
+   "link": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T05:27:29.000Z",
+   "source": "BBC Entertainment",
+   "category": "entertainment",
+   "lang": "en",
+   "keywords": [
+    "BBC Entertainment",
+    "entertainment"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df0e/live/74773660-0665-11f2-857b-116d6e26972c.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df0e/live/74773660-0665-11f2-857b-116d6e26972c.jpg",
+   "title_en": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+   "summary_en": "The opener of the latest series has attracted positive reviews from critics.",
+   "share_id": "MN202701_1tsngmegd38"
+  },
+  {
+   "id": "crawl_11mn403",
+   "title": "Amerika na Israel byagabye ibitero bishya kuri Iran mu gihe Tehran yihoreye igaba ibitero muri ako karere",
+   "summary": "Umwe mu bari bagambiriwe muri ibyo bitero ni umutegetsi w'ikirenga wa Iran Mojtaba Khamenei, nubwo uko ameze ubu bitaramenyekana.",
+   "link": "https://www.bbc.com/gahuza/articles/cm2llkveenv8o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.com/gahuza/articles/cm2llkveenv8o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T05:18:03.000Z",
+   "source": "BBC Gahuza",
+   "category": "news",
+   "lang": "rw",
+   "keywords": [
+    "BBC Gahuza",
+    "news"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2003/live/50cb3e60-0664-11f2-aa96-23c6f9306dba.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2003/live/50cb3e60-0664-11f2-aa96-23c6f9306dba.jpg",
+   "title_rw": "Amerika na Israel byagabye ibitero bishya kuri Iran mu gihe Tehran yihoreye igaba ibitero muri ako karere",
+   "summary_rw": "Umwe mu bari bagambiriwe muri ibyo bitero ni umutegetsi w'ikirenga wa Iran Mojtaba Khamenei, nubwo uko ameze ubu bitaramenyekana.",
+   "share_id": "MN202701_11mn403g0gx"
+  },
+  {
+   "id": "crawl_8aaa62",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T03:28:53.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+   "title_en": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "summary_en": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "share_id": "MN202701_8aaa6236mw"
+  },
+  {
+   "id": "crawl_18ybow7",
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T02:33:52.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
+   "title_en": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "summary_en": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+   "share_id": "MN202701_18ybow74ld1"
+  },
+  {
+   "id": "crawl_kz3c3h",
+   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+   "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T01:47:25.000Z",
+   "source": "BBC World",
+   "category": "world",
+   "lang": "en",
+   "keywords": [
+    "BBC World",
+    "world"
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
+   "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
+   "title_en": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "summary_en": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+   "share_id": "MN202701_kz3c3hw8kb"
+  },
   {
    "id": "crawl_1qph5b3",
    "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
@@ -43,5 +303,5 @@
    "share_id": "MN202701_1iqhhlqy4zg"
   }
  ],
- "updated": "2027-01-02T01:25:15.870Z"
+ "updated": "2027-01-02T08:00:12.390Z"
 }
