@@ -149,11 +149,15 @@ jobs:
 
           manifest = Path("src/main/AndroidManifest.xml")
           xml = manifest.read_text()
-          for name in ["INTERNET", "ACCESS_NETWORK_STATE", "POST_NOTIFICATIONS"]:
+          for name in ["INTERNET", "ACCESS_NETWORK_STATE", "POST_NOTIFICATIONS", "RECORD_AUDIO", "MODIFY_AUDIO_SETTINGS", "CAMERA"]:
               permission = f"android.permission.{name}"
               if permission not in xml:
                   entry = f'<uses-permission android:name="{permission}" />'
                   xml = re.sub(r'(<manifest\b[^>]*>)', r'\1\n    ' + entry, xml, count=1)
+          feature = '<uses-feature android:name="android.hardware.microphone" android:required="false" />'
+          xml = re.sub(r'(<manifest\b[^>]*>)', r'\1\n    ' + feature, xml, count=1)
+          camera = '<uses-feature android:name="android.hardware.camera" android:required="false" />'
+          xml = re.sub(r'(<manifest\b[^>]*>)', r'\1\n    ' + camera, xml, count=1)
           manifest.write_text(xml)
           PY
 
@@ -225,6 +229,42 @@ jobs:
           </script></body></html>
           HOMEPAGE
 
+          cat > app/android/app/src/main/assets/speech.js <<'SPEECHJS'
+          (function(){
+            var n=window.mifasaNative; if(!n) return;
+            function send(o){n.postMessage(JSON.stringify(o))}
+            function fire(o,name,ev){if(o&&typeof o['on'+name]==='function')o['on'+name](ev||{type:name})}
+            var queue=[],cur=null,rec=null;
+            function U(text){this.text=text||'';this.lang='rw-RW';this.rate=1;this.onstart=this.onend=this.onerror=null}
+            function next(){
+              if(cur||!queue.length)return;
+              cur=queue.shift();synth.speaking=true;
+              send({t:'speak',text:String(cur.text).slice(0,3900),lang:cur.lang||'rw-RW',rate:cur.rate||1});
+            }
+            var synth={speaking:false,pending:false,paused:false,onvoiceschanged:null,
+              getVoices:function(){return[{name:'Android',lang:'rw-RW',default:true,localService:true,voiceURI:'android'}]},
+              speak:function(u){queue.push(u);next()},
+              cancel:function(){queue=[];cur=null;synth.speaking=false;send({t:'stop'})},
+              pause:function(){},resume:function(){},addEventListener:function(){},removeEventListener:function(){}};
+            function R(){this.lang='rw-RW';this.continuous=false;this.interimResults=false;this.onstart=this.onresult=this.onerror=this.onend=null}
+            R.prototype.start=function(){rec=this;fire(this,'start');send({t:'listen',lang:this.lang})};
+            R.prototype.stop=R.prototype.abort=function(){var r=rec;rec=null;fire(r,'end')};
+            R.prototype.addEventListener=function(name,f){this['on'+name]=f};
+            n.onmessage=function(m){
+              var d=JSON.parse(m.data);
+              if(d.e==='start')fire(cur,'start');
+              else if(d.e==='end'||d.e==='error'){var u=cur;cur=null;synth.speaking=false;fire(u,d.e);next()}
+              else if(d.e==='result'){
+                var one=[{transcript:d.text,confidence:1}];one.isFinal=true;
+                fire(rec,'result',{resultIndex:0,results:[one]});var r=rec;rec=null;fire(r,'end');
+              }else if(d.e==='nothing'){var x=rec;rec=null;fire(x,'error',{error:'no-speech'});fire(x,'end')}
+            };
+            Object.defineProperty(window,'speechSynthesis',{value:synth,configurable:true});
+            window.SpeechSynthesisUtterance=U;
+            window.SpeechRecognition=window.webkitSpeechRecognition=R;
+          })();
+          SPEECHJS
+
           cat > "$JAVA_DIR/BrowserActivity.java" <<'JAVA'
           package rw.mifasarw.app;
 
@@ -238,6 +278,9 @@ jobs:
           import android.view.*;
           import android.view.inputmethod.EditorInfo;
           import android.webkit.*;
+          import androidx.webkit.JavaScriptReplyProxy;
+          import androidx.webkit.WebViewCompat;
+          import androidx.webkit.WebViewFeature;
           import android.widget.*;
           import java.io.OutputStream;
           import java.util.*;
@@ -351,12 +394,29 @@ jobs:
                   setRequestedOrientation(android.content.pm.ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
                 }
                 public void onHideCustomView() { leaveFull(); }
+                public void onPermissionRequest(PermissionRequest req) {
+                  runOnUiThread(() -> {
+                    // only our own site may use the microphone and camera
+                    Uri from = req.getOrigin();
+                    if (!"https".equals(from.getScheme()) || !"mifasarw.neocities.org".equals(from.getHost())) { req.deny(); return; }
+                    List<String> wanted = new ArrayList<>(), needed = new ArrayList<>();
+                    for (String r : req.getResources()) {
+                      if (PermissionRequest.RESOURCE_AUDIO_CAPTURE.equals(r)) { wanted.add(r); needed.add("android.permission.RECORD_AUDIO"); }
+                      if (PermissionRequest.RESOURCE_VIDEO_CAPTURE.equals(r)) { wanted.add(r); needed.add("android.permission.CAMERA"); }
+                    }
+                    if (wanted.isEmpty()) { req.deny(); return; }
+                    withPerms(needed.toArray(new String[0]), () -> req.grant(wanted.toArray(new String[0])), () -> req.deny());
+                  });
+                }
                 public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> cb, FileChooserParams params) {
                   if (picker != null) picker.onReceiveValue(null);
                   picker = cb;
-                  Intent choose = params.createIntent();
-                  if (params.getMode() == FileChooserParams.MODE_OPEN_MULTIPLE) choose.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true);
-                  try { startActivityForResult(choose, 1); } catch (Exception e) { picker = null; return false; }
+                  String types = String.join(",", params.getAcceptTypes());
+                  boolean photo = types.isEmpty() || types.contains("image") || types.matches("(?i).*\\.(jpe?g|png|webp).*");
+                  boolean video = types.isEmpty() || types.contains("video") || types.matches("(?i).*\\.(mp4|webm|mov).*");
+                  if (Build.VERSION.SDK_INT >= 29 && (photo || video))
+                    withPerms(new String[]{"android.permission.CAMERA"}, () -> chooseFile(params, photo, video), () -> chooseFile(params, false, false));
+                  else chooseFile(params, false, false);
                   return true;
                 }
               });
@@ -367,9 +427,167 @@ jobs:
               if (Build.VERSION.SDK_INT >= 33) s.setAlgorithmicDarkeningAllowed(true);
               else if (Build.VERSION.SDK_INT >= 29 && night) s.setForceDark(WebSettings.FORCE_DARK_AUTO);
               if (nextPrivate) { priv.add(w); s.setCacheMode(WebSettings.LOAD_NO_CACHE); nextPrivate = false; }
+              speechBridge(w);
               w.setTag(Collections.synchronizedSet(new LinkedHashSet<String>()));
               w.setOnLongClickListener(v -> held(w));
               tabs.add(w); waiting.put(w, start); if (now) select(w);
+            }
+            android.speech.tts.TextToSpeech voice; boolean voiceReady; JavaScriptReplyProxy mouth, ear;
+            Runnable permYes, permNo;
+            android.media.MediaRecorder recorder; ParcelFileDescriptor recFile; Uri recUri; String recName; AlertDialog recBox;
+
+            void speechBridge(WebView w) {
+              if (!WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)
+                  || !WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) return;
+              Set<String> ours = Collections.singleton("https://mifasarw.neocities.org");
+              try (java.io.InputStream in = getAssets().open("speech.js")) {
+                String js = new Scanner(in, "UTF-8").useDelimiter("\\A").next();
+                WebViewCompat.addWebMessageListener(w, "mifasaNative", ours, (view, message, origin, main, reply) -> {
+                  if (!main || view != web) return;
+                  try {
+                    org.json.JSONObject m = new org.json.JSONObject(message.getData());
+                    String t = m.getString("t");
+                    if (t.equals("speak")) say(m.getString("text"), m.optString("lang", "rw-RW"), (float) m.optDouble("rate", 1), reply);
+                    else if (t.equals("stop")) { if (voice != null) voice.stop(); }
+                    else if (t.equals("listen")) {
+                      ear = reply;
+                      try {
+                        startActivityForResult(new Intent(android.speech.RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
+                          .putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE_MODEL, android.speech.RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+                          .putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE, m.optString("lang", "rw-RW")), 4);
+                      } catch (Exception e) { toast("Telefone ntishyigikiye kumva ijwi"); tell(reply, "nothing", null); }
+                    }
+                  } catch (org.json.JSONException e) { }
+                });
+                WebViewCompat.addDocumentStartJavaScript(w, js, ours);
+              } catch (java.io.IOException e) { }
+            }
+            void tell(JavaScriptReplyProxy to, String event, String text) {
+              if (to == null) return;
+              runOnUiThread(() -> {
+                try { to.postMessage(new org.json.JSONObject().put("e", event).put("text", text).toString()); } catch (Exception e) { }
+              });
+            }
+            void say(String text, String lang, float rate, JavaScriptReplyProxy reply) {
+              mouth = reply;
+              Runnable speak = () -> {
+                if (voice.setLanguage(Locale.forLanguageTag(lang)) < 0) { toast("Nta jwi ry'uru rurimi riri muri telefone"); tell(mouth, "error", null); return; }
+                voice.setSpeechRate(rate);
+                voice.speak(text, 0, null, "web");
+              };
+              if (voiceReady) { speak.run(); return; }
+              voice = new android.speech.tts.TextToSpeech(this, status -> {
+                if (status != android.speech.tts.TextToSpeech.SUCCESS) { tell(mouth, "error", null); return; }
+                voiceReady = true;
+                voice.setOnUtteranceProgressListener(new android.speech.tts.UtteranceProgressListener() {
+                  public void onStart(String id) { tell(mouth, "start", null); }
+                  public void onDone(String id) { tell(mouth, "end", null); }
+                  public void onError(String id) { tell(mouth, "error", null); }
+                });
+                speak.run();
+              });
+            }
+            void withPerms(String[] perms, Runnable yes, Runnable no) {
+              boolean all = true;
+              for (String p : perms) if (checkSelfPermission(p) != android.content.pm.PackageManager.PERMISSION_GRANTED) all = false;
+              if (all) { yes.run(); return; }
+              if (permNo != null) permNo.run();
+              permYes = yes; permNo = no;
+              requestPermissions(perms, 5);
+            }
+            public void onRequestPermissionsResult(int code, String[] names, int[] results) {
+              super.onRequestPermissionsResult(code, names, results);
+              if (code != 5 || permYes == null) return;
+              boolean all = results.length > 0;
+              for (int r : results) if (r != android.content.pm.PackageManager.PERMISSION_GRANTED) all = false;
+              Runnable next = all ? permYes : permNo;
+              permYes = null; permNo = null;
+              next.run();
+            }
+            final List<Uri> shots = new ArrayList<>();
+            Intent capture(String action, Uri collection, String dir, String type, String ext) {
+              ContentValues v = new ContentValues();
+              v.put(MediaStore.MediaColumns.DISPLAY_NAME, "mifasa-" + System.currentTimeMillis() + ext);
+              v.put(MediaStore.MediaColumns.MIME_TYPE, type);
+              v.put(MediaStore.MediaColumns.RELATIVE_PATH, dir + "/MIFASARW");
+              Uri shot = getContentResolver().insert(collection, v);
+              shots.add(shot);
+              Intent i = new Intent(action).putExtra(MediaStore.EXTRA_OUTPUT, shot)
+                .addFlags(Intent.FLAG_GRANT_WRITE_URI_PERMISSION | Intent.FLAG_GRANT_READ_URI_PERMISSION);
+              i.setClipData(ClipData.newRawUri("", shot));
+              return i;
+            }
+            void chooseFile(WebChromeClient.FileChooserParams params, boolean photo, boolean video) {
+              if (picker == null) return;
+              dropShots(null);
+              try {
+                Intent pick = params.createIntent();
+                if (params.getMode() == WebChromeClient.FileChooserParams.MODE_OPEN_MULTIPLE) pick.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true);
+                List<Intent> cameras = new ArrayList<>();
+                if (photo) cameras.add(capture(MediaStore.ACTION_IMAGE_CAPTURE, MediaStore.Images.Media.EXTERNAL_CONTENT_URI, "Pictures", "image/jpeg", ".jpg"));
+                if (video) cameras.add(capture(MediaStore.ACTION_VIDEO_CAPTURE, MediaStore.Video.Media.EXTERNAL_CONTENT_URI, "Movies", "video/mp4", ".mp4"));
+                startActivityForResult(Intent.createChooser(pick, "Hitamo").putExtra(Intent.EXTRA_INITIAL_INTENTS, cameras.toArray(new Intent[0])), 1);
+              } catch (Exception e) { dropShots(null); picker.onReceiveValue(null); picker = null; }
+            }
+            Uri taken() {
+              for (Uri u : shots)
+                try (ParcelFileDescriptor p = getContentResolver().openFileDescriptor(u, "r")) { if (p.getStatSize() > 0) return u; }
+                catch (Exception e) { }
+              return null;
+            }
+            void dropShots(Uri[] keep) {
+              for (Uri u : shots)
+                if (keep == null || !Arrays.asList(keep).contains(u))
+                  try { getContentResolver().delete(u, null, null); } catch (Exception e) { }
+              shots.clear();
+            }
+            void recordVoice() {
+              if (Build.VERSION.SDK_INT < 29) { toast("Bisaba Android 10 cyangwa irenzeho"); return; }
+              withPerms(new String[]{"android.permission.RECORD_AUDIO"}, this::startRecording, () -> toast("Uruhushya rwa micro rwanzwe"));
+            }
+            void startRecording() {
+              try {
+                recName = "amajwi-" + System.currentTimeMillis() + ".m4a";
+                ContentValues v = new ContentValues();
+                v.put(MediaStore.MediaColumns.DISPLAY_NAME, recName);
+                v.put(MediaStore.MediaColumns.MIME_TYPE, "audio/mp4");
+                v.put(MediaStore.MediaColumns.RELATIVE_PATH, "Music/MIFASARW");
+                recUri = getContentResolver().insert(MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, v);
+                recFile = getContentResolver().openFileDescriptor(recUri, "w");
+                recorder = new android.media.MediaRecorder();
+                recorder.setAudioSource(android.media.MediaRecorder.AudioSource.MIC);
+                recorder.setOutputFormat(android.media.MediaRecorder.OutputFormat.MPEG_4);
+                recorder.setAudioEncoder(android.media.MediaRecorder.AudioEncoder.AAC);
+                recorder.setOutputFile(recFile.getFileDescriptor());
+                recorder.prepare();
+                recorder.start();
+                recBox = new AlertDialog.Builder(this).setMessage("🎙️ Amajwi arimo gufatwa…").setCancelable(false)
+                  .setPositiveButton("Bika", (d, i) -> stopRecording(true))
+                  .setNegativeButton("Siba", (d, i) -> stopRecording(false)).show();
+              } catch (Exception e) { stopRecording(false); toast("Gufata amajwi byanze"); }
+            }
+            void stopRecording(boolean keep) {
+              if (recorder != null) {
+                try { recorder.stop(); } catch (RuntimeException e) { keep = false; }
+                recorder.release(); recorder = null;
+              }
+              try { if (recFile != null) recFile.close(); } catch (java.io.IOException e) { }
+              recFile = null;
+              if (recUri != null) {
+                if (keep) { record(-1, recName, recUri.toString()); toast("Byabitswe muri Music/MIFASARW"); }
+                else getContentResolver().delete(recUri, null, null);
+                recUri = null;
+              }
+              if (recBox != null) { recBox.dismiss(); recBox = null; }
+            }
+            void phoneFiles() {
+              String[] choices = {"Ibyamanuwe muri app", "Downloads za telefone", "Fungura file iri muri telefone"};
+              new AlertDialog.Builder(this).setTitle("🗂️ Amafayili").setItems(choices, (d, i) -> {
+                if (i == 0) downloads();
+                else if (i == 1) open(new Intent(DownloadManager.ACTION_VIEW_DOWNLOADS));
+                else try { startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*"), 6); }
+                  catch (Exception e) { toast("Nta file manager ibonetse"); }
+              }).show();
             }
             void leaveFull() {
               if (full == null) return;
@@ -578,7 +796,7 @@ jobs:
               PopupMenu m = new PopupMenu(this, v);
               String[] items = {"Bika iyi paji", "Bookmarks", "History", "Sangiza", "Fungura muri Chrome", "Tabs", "✨ TL;DR / Baza kuri iyi paji", "Data saver (nta mafoto)",
                 "Shakisha uvuga", "Nsomere / Hagarika", "Bika usome nta internet", "Paji zabitswe",
-                "🔴 Subscribe YouTube @MIFASARW", "🛡️ AdBlocker: ON/OFF", "🔍 Find in Page", "🖥️ Desktop Mode", "🕵️ Private Tab", "📖 Reader Mode", "🔔 Imenyesha (Owner)", "🔄 Refresh", "🎬 MIFASA Studio", "🎵 Umuziki", "📂 Amafayili yanjye"};
+                "🔴 Subscribe YouTube @MIFASARW", "🛡️ AdBlocker: ON/OFF", "🔍 Find in Page", "🖥️ Desktop Mode", "🕵️ Private Tab", "📖 Reader Mode", "🔔 Imenyesha (Owner)", "🔄 Refresh", "🎬 MIFASA Studio", "🎵 Umuziki", "📂 Amafayili yanjye", "🎙️ Fata amajwi", "🗂️ Amafayili ya telefone"};
               for (int i = 0; i < items.length; i++) m.getMenu().add(0, i, i, items[i]);
               m.setOnMenuItemClickListener(x -> {
                 String url = web.getUrl(); if (url == null) url = HOME;
@@ -604,6 +822,8 @@ jobs:
                   case 20: web.loadUrl(HOME + "studio.html"); break;
                   case 21: web.loadUrl(HOME + "music.html"); break;
                   case 22: web.loadUrl(HOME + "files.html"); break;
+                  case 23: recordVoice(); break;
+                  case 24: phoneFiles(); break;
                   case 15: desktop = !desktop; store.edit().putBoolean("desktop", desktop).apply(); for (WebView t : tabs) t.getSettings().setUserAgentString(desktop ? DESKTOP : null); web.reload(); break;
                   default: open(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).setPackage("com.android.chrome"));
                 }
@@ -746,23 +966,35 @@ jobs:
                 List<String> said = data.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS);
                 if (said != null && !said.isEmpty()) go(said.get(0));
               }
+              if (code == 4) {
+                List<String> heard = result == RESULT_OK && data != null ? data.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS) : null;
+                if (heard != null && !heard.isEmpty()) tell(ear, "result", heard.get(0)); else tell(ear, "nothing", null);
+              }
+              if (code == 6 && result == RESULT_OK && data != null && data.getData() != null) {
+                Uri file = data.getData();
+                open(new Intent(Intent.ACTION_VIEW).setDataAndType(file, getContentResolver().getType(file)).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION));
+              }
               if (code == 1 && picker != null) {
                 Uri[] picked = WebChromeClient.FileChooserParams.parseResult(result, data);
                 if (result == RESULT_OK && data != null && data.getClipData() != null) {
                   picked = new Uri[data.getClipData().getItemCount()];
                   for (int i = 0; i < picked.length; i++) picked[i] = data.getClipData().getItemAt(i).getUri();
                 }
+                if (result != RESULT_OK) picked = null;
+                else if (picked == null || picked.length == 0) { Uri shot = taken(); if (shot != null) picked = new Uri[]{shot}; }
+                dropShots(picked);
                 picker.onReceiveValue(picked); picker = null;
               }
             }
             protected void onNewIntent(Intent i) { super.onNewIntent(i); shared(i); if (i.getData() != null) { if (tabs.size() < 8) newTab(i.getData().toString()); else web.loadUrl(i.getData().toString()); } if (i.getBooleanExtra("yt", false)) subscribe(); }
             protected void onPause() {
               super.onPause();
+              if (recorder != null) stopRecording(true);
               StringBuilder all = new StringBuilder();
               for (WebView t : tabs) { String u = waiting.containsKey(t) ? waiting.get(t) : t.getUrl(); if (u != null && u.startsWith("http") && !priv.contains(t)) all.append(u).append("\n"); }
               store.edit().putString("tabs", all.toString()).apply();
             }
-            protected void onDestroy() { if (tts != null) tts.shutdown(); for (WebView t : tabs) t.destroy(); super.onDestroy(); }
+            protected void onDestroy() { if (tts != null) tts.shutdown(); if (voice != null) voice.shutdown(); for (WebView t : tabs) t.destroy(); super.onDestroy(); }
             public void onBackPressed() { if (full != null) leaveFull(); else if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
           }
           JAVA
@@ -791,7 +1023,7 @@ jobs:
           m.write_text(x)
           g = Path("app/android/app/build.gradle")
           g.write_text(g.read_text()
-              + "\ndependencies { implementation 'com.onesignal:OneSignal:[5.1.0, 5.99.99]' }\n"
+              + "\ndependencies { implementation 'com.onesignal:OneSignal:[5.1.0, 5.99.99]'; implementation 'androidx.webkit:webkit:1.12.1' }\n"
               + 'android { buildTypes { debug { applicationIdSuffix ".test" } } }\n')
           PY
 
